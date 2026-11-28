@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T21:02:04Z",
+ "updatedAt": "2026-11-28T21:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59240.6914,
-   "changePct": -1.03,
+   "price": 59246.1094,
+   "changePct": -1.02,
    "prevClose": 59858.4883,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1644.1,
+   "price": 1643.99,
    "changePct": -1.01,
    "prevClose": 1660.84,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,7 +94,7 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-28T20:10:12Z"
+   "asOf": "2026-11-28T21:10:33Z"
   },
   {
    "symbol": "BRENT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,7 +117,7 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-28T20:10:12Z"
+   "asOf": "2026-11-28T21:10:33Z"
   },
   {
    "symbol": "CRACK",
@@ -129,7 +129,7 @@
    "prevClose": 35.09,
    "note": "Gasoline 19.56 · Diesel 72.93",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -180,9 +180,9 @@
    "unit": "$/gal",
    "decimals": 3,
    "price": 3.64,
-   "changePct": -6.7,
+   "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-28T20:10:12Z"
+   "asOf": "2026-11-28T21:10:33Z"
   },
   {
    "symbol": "JET",
@@ -191,9 +191,9 @@
    "unit": "$/gal",
    "decimals": 3,
    "price": 3.4,
-   "changePct": -7.1,
+   "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-28T20:10:12Z"
+   "asOf": "2026-11-28T21:10:33Z"
   },
   {
    "symbol": "PROPANE",
@@ -202,9 +202,9 @@
    "unit": "$/gal",
    "decimals": 3,
    "price": 0.97,
-   "changePct": -4.0,
+   "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-28T20:10:12Z"
+   "asOf": "2026-11-28T21:10:33Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.48,
    "note": "Week ago 3.6594 · Year ago 3.0222",
    "source": "AAA",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.37,
    "note": "Week ago 4.0357 · Year ago 3.1403",
    "source": "AAA",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.67,
    "note": "Week ago 5.8649 · Year ago 3.7673",
    "source": "AAA",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.23,
    "note": "Week ago 6.261 · Year ago 3.9419",
    "source": "AAA",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T21:02:04Z"
+   "asOf": "2026-11-28T21:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-11-28T20:10:12Z"
+   "asOf": "2026-11-28T21:10:33Z"
   }
  ],
  "weather": {
@@ -702,20 +702,6 @@
  },
  "news": [
   {
-   "title": "Nearly Half of Surveyed Drivers Are Cutting Holiday Gift Budgets to Afford Gas",
-   "source": "Yahoo! Autos",
-   "summary": "The silver lining is that U.S.",
-   "body": "The silver lining is that U.S. gasoline prices are gradually declining despite remaining higher than last year. As of November 27, 's national average price for regular gasoline stood at $3.55 per gallon, compared to $3.03 per gallon on Thanksgiving Day in 2025. In addition, the U.S. auto market is holding up better than expected, with raising its full-year 2026 new-vehicle sales forecast from 15.8 million to 16.1 million units. According to the (NADA), conventional hybrids have been a bright spot, accounting for 15.7% of new-vehicle sales through October, up from 12.6% during the same period last year. Given these developments, more buyers could become aware of the potential fuel…",
-   "sources": [
-    "https://autos.yahoo.com/policy-and-environment/articles/nearly-half-surveyed-drivers-cutting-153000035.html"
-   ],
-   "publishedAt": "2026-11-28T18:39:22Z",
-   "topic": "Energy",
-   "id": "25DABB6F113A6C66210AF634DF889B4F",
-   "provider": "Bigdata.com",
-   "sentiment": 0.23
-  },
-  {
    "title": "U.S. gas prices are falling-but these states face a spike",
    "source": "AOL.com",
    "summary": "The surge created a political challenge for President Donald Trump's administration, which had made lower energy costs a central campaign promise.",
@@ -727,7 +713,21 @@
    "topic": "Energy",
    "id": "73C5D428D3D8959FB5CDBD4E1DFFFED5",
    "provider": "Bigdata.com",
-   "sentiment": -0.4
+   "sentiment": -0.43
+  },
+  {
+   "title": "Prices of petrol and LPG to drop by a significant margin from December 1 - COMAC",
+   "source": "Adom Online",
+   "summary": "Petrol and Liquefied Petroleum Gas (LPG) prices are set to drop significantly per litre and kilogramme from December 1, 2026.",
+   "body": "Petrol and Liquefied Petroleum Gas (LPG) prices are set to drop significantly per litre and kilogramme from December 1, 2026. However, diesel prices will increase by 3.81% per litre. This was captured in the Chamber of Oil Marketing Companies (COMAC) pricing outlook for the various petrol products for the first pricing window of December 2026. Based on the Pricing data that JOYBUSINESS has picked up, petrol, which is currently selling at around GH¢13.69, could go down as much as 15.13% per litre, whereas diesel, which is also going to GH¢17.95, representing almost a 4% hike per litre. LPG, which has been going up by some significant margin over the past weeks, will this time round, be…",
+   "sources": [
+    "https://www.adomonline.com/prices-of-petrol-and-lpg-to-drop-by-a-significant-margin-from-december-1-comac/"
+   ],
+   "publishedAt": "2026-11-28T18:32:01Z",
+   "topic": "Energy",
+   "id": "BCB7C475D8F1489E7CF231F57DC82154",
+   "provider": "Bigdata.com",
+   "sentiment": -0.52
   },
   {
    "title": "This Week in Palestine: Israel Kills UNRWA Worker and Strikes Doctors Without Borders Clinic",
@@ -767,20 +767,6 @@
    "id": "CD85106A33798B217082A91F3BCA547F",
    "provider": "Bigdata.com",
    "sentiment": -0.65
-  },
-  {
-   "title": "Global Energy Market Pulse: Supply, Tech Breakthroughs & Policy Shifts in 2024",
-   "source": "Stock Sensor",
-   "summary": "Corporate Analysis of Global Energy Markets The past week has underscored the resilience of the energy sector in the face of fluctuating commodity prices and evolving regulatory frameworks.",
-   "body": "Corporate Analysis of Global Energy Markets The past week has underscored the resilience of the energy sector in the face of fluctuating commodity prices and evolving regulatory frameworks. While U.S. equity markets posted modest gains, the underlying energy narrative reveals a more nuanced story of supply-demand dynamics, technological breakthroughs, and policy-driven shifts that are redefining both traditional and renewable energy landscapes. Supply-Demand Fundamentals Oil: Brent crude settled at $84.60 per barrel, marking a 2.4 % decline from the previous week. This dip is attributable to a combination of geopolitical developments in the Middle East and a gradual easing of OPEC+…",
-   "sources": [
-    "https://aktiensensor.com/articles/global-energy-market-pulse-supply-tech-breakthroughs--policy-shifts-in-2024/"
-   ],
-   "publishedAt": "2026-11-28T16:20:37Z",
-   "topic": "Energy",
-   "id": "FD90D7412F213418A9AA2793FD4BF676",
-   "provider": "Bigdata.com",
-   "sentiment": 0.05
   },
   {
    "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
@@ -847,20 +833,6 @@
    "sentiment": -0.62
   },
   {
-   "title": "Gas tax reprieve ends on Monday",
-   "source": "Daily Reflector",
-   "summary": "Motorists have enjoyed a brief respite from high fuel prices thanks to a state-mandated gas tax holiday.",
-   "body": "Motorists have enjoyed a brief respite from high fuel prices thanks to a state-mandated gas tax holiday. But that's about to come to an end. On Oct. 9, Gov. Josh Stein signed a law rescinding state taxes on the sale of gasoline and diesel fuel to relieve motorists of high prices brought on by the U.S. war in Iran. That order expires Monday and with it will go a 41-cent per gallon decrease to retail gasoline prices. The temporary elimination of the gasoline tax played a part in bringing the price of a gallon of gas locally into the $2.50 range - the low price Friday was $2.58, according to GasBuddy.com - despite the continued hardship of bringing oil through the Strait of Hormuz, where…",
-   "sources": [
-    "http://www.reflector.com/news/gas-tax-reprieve-ends-on-monday/article_81009592-0ff1-4eb7-a2cb-201a9532dfcb.html"
-   ],
-   "publishedAt": "2026-11-28T10:59:49Z",
-   "topic": "Energy",
-   "id": "84282DA55EE9CE10740D0514E545CEA8",
-   "provider": "Bigdata.com",
-   "sentiment": -0.48
-  },
-  {
    "title": "Amendment 3 will put local governments on a diet | Opinion letters",
    "source": "AOL.com",
    "summary": "A vicious cycle Over the past few years, Donald Trump has been a monopolist who has claimed our attention in the press by waging a destabilizing war by vacating affordability with tariffs, by delivering Ukraine to…",
@@ -901,6 +873,34 @@
    "id": "DD623CD9C43DAF183F21F0B411337BBA",
    "provider": "Bigdata.com",
    "sentiment": -0.1
+  },
+  {
+   "title": "Oil Prices Rise as Supply Concerns and Geopolitical Tensions Mount",
+   "source": "EUROPE SAYS",
+   "summary": "Australia has also made headlines with its new legislation mandating liquefied natural gas (LNG) exporters to reserve a percentage of their output for domestic needs, aiming to address rising energy prices at home.",
+   "body": "Australia has also made headlines with its new legislation mandating liquefied natural gas (LNG) exporters to reserve a percentage of their output for domestic needs, aiming to address rising energy prices at home. In a related context, further unsettling news comes from Yemen, where Houthi militias reported attacks on Saudi oil facilities, initiating concerns regarding long-term production impacts. Satellite imaging has confirmed damage, although Saudi authorities have yet to elucidate on the scale of the impact. Moreover, as tensions rise in the Gulf region, other developments, such as the damage inflicted on a Russian refining facility by Ukrainian forces, underscore the complexities…",
+   "sources": [
+    "https://www.europesays.com/3406574/"
+   ],
+   "publishedAt": "2026-11-28T09:27:52Z",
+   "topic": "Energy",
+   "id": "8EDA07AE6146DD675E0E53D881290736",
+   "provider": "Bigdata.com",
+   "sentiment": -0.53
+  },
+  {
+   "title": "Gas prices drop ahead of Thanksgiving but remain above last year",
+   "source": "MSN",
+   "summary": "Gas prices drop ahead of Thanksgiving but remain above last year",
+   "body": "Gas prices drop ahead of Thanksgiving but remain above last year",
+   "sources": [
+    "https://www.msn.com/en-us/money/general/gas-prices-drop-ahead-of-thanksgiving-but-remain-above-last-year/ss-AA2ipEkp?ocid=finance-verthp-feeds"
+   ],
+   "publishedAt": "2026-11-28T08:21:48Z",
+   "topic": "Energy",
+   "id": "BC75EAD9AE054315BD75EEFD319681E2",
+   "provider": "Bigdata.com",
+   "sentiment": 0.06
   },
   {
    "title": "Israeli Forces Arrest American Human Rights Worker Mel Duncan in the West Bank",
