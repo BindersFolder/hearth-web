@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T18:02:04Z",
+ "updatedAt": "2026-11-28T18:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59342.9492,
-   "changePct": -0.86,
+   "price": 59364.5,
+   "changePct": -0.83,
    "prevClose": 59858.4883,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1643.62,
+   "price": 1643.64,
    "changePct": -1.04,
    "prevClose": 1660.84,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,7 +94,7 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-28T17:10:11Z"
+   "asOf": "2026-11-28T18:10:38Z"
   },
   {
    "symbol": "BRENT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,7 +117,7 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-28T17:10:11Z"
+   "asOf": "2026-11-28T18:10:38Z"
   },
   {
    "symbol": "CRACK",
@@ -129,7 +129,7 @@
    "prevClose": 35.09,
    "note": "Gasoline 19.56 · Diesel 72.93",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.64,
    "changePct": -6.7,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-28T17:10:11Z"
+   "asOf": "2026-11-28T18:10:38Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": -7.1,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-28T17:10:11Z"
+   "asOf": "2026-11-28T18:10:38Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": -4.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-28T17:10:11Z"
+   "asOf": "2026-11-28T18:10:38Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.48,
    "note": "Week ago 3.6594 · Year ago 3.0222",
    "source": "AAA",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.37,
    "note": "Week ago 4.0357 · Year ago 3.1403",
    "source": "AAA",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.67,
    "note": "Week ago 5.8649 · Year ago 3.7673",
    "source": "AAA",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.23,
    "note": "Week ago 6.261 · Year ago 3.9419",
    "source": "AAA",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-28T18:02:04Z"
+   "asOf": "2026-11-28T18:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-11-28T17:10:11Z"
+   "asOf": "2026-11-28T18:10:38Z"
   }
  ],
  "weather": {
@@ -702,6 +702,73 @@
  },
  "news": [
   {
+   "title": "This Week in Palestine: Israel Kills UNRWA Worker and Strikes Doctors Without Borders Clinic",
+   "source": "Zeteo",
+   "summary": "Zeteo’s weekly round-up of the stories you may have missed out of occupied Gaza and the West Bank, as Israel continues its genocidal war and apartheid policies.",
+   "body": "Zeteo’s weekly round-up of the stories you may have missed out of occupied Gaza and the West Bank, as Israel continues its genocidal war and apartheid policies.",
+   "sources": [
+    "https://zeteo.com/p/this-week-in-palestine-israel-kills-c5f"
+   ],
+   "publishedAt": "2026-11-28T18:01:00Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "Fuel price retreat brings relief to drivers and central banks",
+   "source": "The Economic Times",
+   "summary": "Gasoline prices have fallen in the United States and Europe, providing relief for drivers during the Thanksgiving season.",
+   "body": "Gasoline prices have fallen in the United States and Europe, providing relief for drivers during the Thanksgiving season. The drop is attributed to increased oil flows through major shipping routes and high refinery outputs. Additionally, consumption has decreased significantly, prompting emergency stock releases from countries in the International Energy Agency. Although inflation is easing, uncertainties remain due to ongoing global conflicts affecting supply chains. Early signs of that relief came on Friday, when inflation in France and Spain slowed much more than anticipated as energy pressures eased. American drivers were spared record gasoline prices when they hit the roads for…",
+   "sources": [
+    "https://economictimes.indiatimes.com/news/international/world-news/fuel-price-retreat-brings-relief-to-drivers-and-central-banks/articleshow/136252433.cms"
+   ],
+   "publishedAt": "2026-11-28T17:29:06Z",
+   "topic": "Energy",
+   "id": "B32F4E8F6726C1DB3136EAB4413743E9",
+   "provider": "Bigdata.com",
+   "sentiment": -0.16
+  },
+  {
+   "title": "Poland's call for a no-fly zone in Ukraine means NATO direct war with Russia",
+   "source": "Signs Of The Times",
+   "summary": "The Europeans are alarmed that U.S.",
+   "body": "The Europeans are alarmed that U.S. President Donald Trump is advocating a diplomatic settlement of the Ukraine conflict. Russian foreign minister Sergey Lavrov noted this week that the Americans are aware of the need to address \"root causes\" and for a collective security arrangement in Europe. By contrast, the European Russophobes are dead against any such diplomacy. They share the insulting view of unelected Ukrainian leader, Vladimir - \"give me more money\" - Zelensky, that Trump's friendliness towards Russian President Vladimir Putin is like being a friend of Hitler. Trump this week called on all sides to stop expanding the war. Implicit in that is an end to Ukraine's and NATO's…",
+   "sources": [
+    "https://www.sott.net/article/509673-Polands-call-for-a-no-fly-zone-in-Ukraine-means-NATO-direct-war-with-Russia"
+   ],
+   "publishedAt": "2026-11-28T17:25:23Z",
+   "topic": "World",
+   "id": "CD85106A33798B217082A91F3BCA547F",
+   "provider": "Bigdata.com",
+   "sentiment": -0.65
+  },
+  {
+   "title": "Global Energy Market Pulse: Supply, Tech Breakthroughs & Policy Shifts in 2024",
+   "source": "Stock Sensor",
+   "summary": "Corporate Analysis of Global Energy Markets The past week has underscored the resilience of the energy sector in the face of fluctuating commodity prices and evolving regulatory frameworks.",
+   "body": "Corporate Analysis of Global Energy Markets The past week has underscored the resilience of the energy sector in the face of fluctuating commodity prices and evolving regulatory frameworks. While U.S. equity markets posted modest gains, the underlying energy narrative reveals a more nuanced story of supply-demand dynamics, technological breakthroughs, and policy-driven shifts that are redefining both traditional and renewable energy landscapes. Supply-Demand Fundamentals Oil: Brent crude settled at $84.60 per barrel, marking a 2.4 % decline from the previous week. This dip is attributable to a combination of geopolitical developments in the Middle East and a gradual easing of OPEC+…",
+   "sources": [
+    "https://aktiensensor.com/articles/global-energy-market-pulse-supply-tech-breakthroughs--policy-shifts-in-2024/"
+   ],
+   "publishedAt": "2026-11-28T16:20:37Z",
+   "topic": "Energy",
+   "id": "FD90D7412F213418A9AA2793FD4BF676",
+   "provider": "Bigdata.com",
+   "sentiment": 0.05
+  },
+  {
+   "title": "Trump digs in on unpopular policies after Democrats' midterm election rout",
+   "source": "Firstpost",
+   "summary": "On Wednesday, he avoided discussing a government report showing that the personal consumption expenditures price index, the Federal Reserve's preferred measure of inflation, had risen 3.8 per cent over the previous…",
+   "body": "On Wednesday, he avoided discussing a government report showing that the personal consumption expenditures price index, the Federal Reserve's preferred measure of inflation, had risen 3.8 per cent over the previous 12 months. Instead, Trump highlighted the recent fall in petrol prices and suggested that fuel costs had been artificially high before the November 3 election as a means of putting political pressure on Republicans. Energy prices had initially risen after he launched the war with Iran in February. \"Gasoline is coming way down,\" Trump said on Thursday. \"That happened right after the election was over.\" The American Petroleum Institute, in a report published on November 19,…",
+   "sources": [
+    "https://www.firstpost.com/world/united-states/trump-digs-in-on-unpopular-policies-after-democrats-midterm-election-rout-14063331.html"
+   ],
+   "publishedAt": "2026-11-28T16:07:25Z",
+   "topic": "Energy",
+   "id": "E1757451B411E2B9CAD84C22AF0B4295",
+   "provider": "Bigdata.com",
+   "sentiment": -0.29
+  },
+  {
    "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
    "source": "Yahoo! Finance",
    "summary": "(Bloomberg) In a few short weeks, global fuel markets have lurched out of crisis, for now at least.",
@@ -714,20 +781,6 @@
    "id": "F8CE99689EA1BFDDA75831CDC3439CA2",
    "provider": "Bigdata.com",
    "sentiment": -0.59
-  },
-  {
-   "title": "DWP latest to be hit in string of cyber incidents raising alarm across US and Europe",
-   "source": "Yahoo! News",
-   "summary": "The UK rolled out its \"Be Ready\" campaign earlier this year, in the event of an emergency such as a cyber attack or severe weather.",
-   "body": "The UK rolled out its \"Be Ready\" campaign earlier this year, in the event of an emergency such as a cyber attack or severe weather. has warned its own residents to have 72 hours' worth of food, while has suggested that citizens should have as much as 10 days' worth of supplies ready. US vice president JD Vance has insisted there is no need for Americans to stock up and \"build a bunker\", but told Fox News: \"We don't see a crisis coming down, but you have to be prepared for everything. We want to make sure we prevent the worst outcomes, but we're also prepared for the worst outcomes.\" Commons Science and Technology Committee chairwoman Dame Chi Onwurah said DWP disruption should be a…",
-   "sources": [
-    "https://au.news.yahoo.com/dwp-latest-hit-string-cyber-150703886.html"
-   ],
-   "publishedAt": "2026-11-28T15:13:55Z",
-   "topic": "World",
-   "id": "22ECEACF5CE0617E9313B26E9E85780B",
-   "provider": "Bigdata.com",
-   "sentiment": -0.6
   },
   {
    "title": "Opinion: Far-left terrorism is not the biggest threat to America",
@@ -822,34 +875,6 @@
    "sentiment": -0.09
   },
   {
-   "title": "Gas prices drop ahead of Thanksgiving but remain above last year",
-   "source": "MSN",
-   "summary": "Gas prices drop ahead of Thanksgiving but remain above last year",
-   "body": "Gas prices drop ahead of Thanksgiving but remain above last year",
-   "sources": [
-    "https://www.msn.com/en-us/money/general/gas-prices-drop-ahead-of-thanksgiving-but-remain-above-last-year/ss-AA2ipEkp?ocid=finance-verthp-feeds"
-   ],
-   "publishedAt": "2026-11-28T08:21:48Z",
-   "topic": "Energy",
-   "id": "BC75EAD9AE054315BD75EEFD319681E2",
-   "provider": "Bigdata.com",
-   "sentiment": 0.06
-  },
-  {
-   "title": "Up to P3/liter diesel, gasoline rollback expected next week",
-   "source": "GMA News Online",
-   "summary": "Another round of price reduction in pump prices will greet motorists in the coming week, according to an oil industry source.",
-   "body": "Another round of price reduction in pump prices will greet motorists in the coming week, according to an oil industry source. Citing the Mean of Platts Singapore trading and foreign exchange averages from November 23 to 27, an oil industry source said price rollbacks could be as follows: Diesel - P2.00 to P3.00 per liter Gasoline - P2.00 to P3.00 per liter The source noted that ocean freight, insurance, and biofuel costs are not included in the estimated price adjustments next week. \"Diesel remained lower this week as improving replacement supply prospects helped reduce near-term supply concerns, despite the recent rally following attacks on Saudi Arabia's largest oil refineries and…",
-   "sources": [
-    "https://www.gmanetwork.com/news/money/economy/1011052/up-to-p3-liter-diesel-gasoline-rollback-expected-next-week/story/"
-   ],
-   "publishedAt": "2026-11-28T07:41:13Z",
-   "topic": "Energy",
-   "id": "08C4B6B29E4A8750BF93278EBB7B86B7",
-   "provider": "Bigdata.com",
-   "sentiment": -0.39
-  },
-  {
    "title": "Trump's tariffs have become America's new normal",
    "source": "Al Jazeera",
    "summary": "Even a Democratic administration may struggle to reverse tariffs that help finance Trump's tax cuts.",
@@ -862,20 +887,6 @@
    "id": "A77FBF91F698233372AE15FEB191C3DC",
    "provider": "Bigdata.com",
    "sentiment": -0.49
-  },
-  {
-   "title": "You Decide: Is There Any Good News?",
-   "source": "EUROPE SAYS",
-   "summary": "By Mike Walden We've seen and heard a lot of bad news in the headlines recently, with much of it being economic in nature.",
-   "body": "By Mike Walden We've seen and heard a lot of bad news in the headlines recently, with much of it being economic in nature. Necessities like gasoline, food and electricity have experienced price hikes, resulting in what many call the affordability crisis. The US conflict with Iran has raised questions about the reliability of oil supplies and several other commodities. Growth in the job market has been inconsistent, creating concerns among new and existing workers seeking a job change. And, to top off the situation, interest rates have trended up, making it more difficult for buyers - particularly first-time buyers - to purchase big-ticket items like homes where borrowing is often a…",
-   "sources": [
-    "https://www.europesays.com/3406152/"
-   ],
-   "publishedAt": "2026-11-28T04:58:56Z",
-   "topic": "Energy",
-   "id": "0ABBBFB869B9C9FF6FB9108207AFB4D5",
-   "provider": "Bigdata.com",
-   "sentiment": -0.61
   },
   {
    "title": "Argentine Peso Slips to 1,605 per Dollar",
@@ -900,17 +911,6 @@
     "https://theintercept.com/2026/11/27/mel-duncan-west-bank-arrest-israel/"
    ],
    "publishedAt": "2026-11-28T00:29:27Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "‘Wired to Steal’: How Neuroscience Can Explain Zionism and Settler Colonialism",
-   "source": "Zeteo",
-   "summary": "Yoav Litvin and Ilan Pappé talk to Mehdi about how Zionism manipulates fear, and whether anything will change for Palestinians even if Israel forms a new government.",
-   "body": "Yoav Litvin and Ilan Pappé talk to Mehdi about how Zionism manipulates fear, and whether anything will change for Palestinians even if Israel forms a new government.",
-   "sources": [
-    "https://zeteo.com/p/wired-to-steal-how-neuroscience-can"
-   ],
-   "publishedAt": "2026-11-27T16:03:05Z",
    "topic": "Independent"
   }
  ],
