@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T12:02:04Z",
+ "updatedAt": "2026-11-29T12:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59000.4492,
-   "changePct": -0.53,
+   "price": 58946.2109,
+   "changePct": -0.62,
    "prevClose": 59315.9805,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1636.4399,
-   "changePct": -0.57,
+   "price": 1634.47,
+   "changePct": -0.69,
    "prevClose": 1645.85,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,7 +94,7 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T11:10:13Z"
+   "asOf": "2026-11-29T12:10:45Z"
   },
   {
    "symbol": "BRENT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,7 +117,7 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T11:10:13Z"
+   "asOf": "2026-11-29T12:10:45Z"
   },
   {
    "symbol": "CRACK",
@@ -129,7 +129,7 @@
    "prevClose": 35.09,
    "note": "Gasoline 19.53 · Diesel 71.28",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.64,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T11:10:13Z"
+   "asOf": "2026-11-29T12:10:45Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T11:10:13Z"
+   "asOf": "2026-11-29T12:10:45Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T11:10:13Z"
+   "asOf": "2026-11-29T12:10:45Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.37,
    "note": "Week ago 3.6448 · Year ago 3.0119",
    "source": "AAA",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.23,
    "note": "Week ago 4.0228 · Year ago 3.1376",
    "source": "AAA",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.16,
    "note": "Week ago 5.8445 · Year ago 3.7537",
    "source": "AAA",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.18,
    "note": "Week ago 6.2545 · Year ago 3.9409",
    "source": "AAA",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T12:02:04Z"
+   "asOf": "2026-11-29T12:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-11-29T11:10:13Z"
+   "asOf": "2026-11-29T12:10:45Z"
   }
  ],
  "weather": {
@@ -702,6 +702,48 @@
  },
  "news": [
   {
+   "title": "Mike Huckabee says he hears the calls to halt aid to Israel. Then he reveals the manufacturing jobs he claims will be lost as a result",
+   "source": "We Got This Covered",
+   "summary": "Public sentiment regarding Israel has shifted significantly since the Hamas attacks on October 7, 2023.",
+   "body": "Public sentiment regarding Israel has shifted significantly since the Hamas attacks on October 7, 2023. Recent data from the Pew Research Center indicates that unfavorable views of Israel have increased, rising from 42 percent in 2022 to 60 percent as of April. These views are divided along partisan lines, with 80 percent of Democrats expressing an unfavorable view compared to 49 percent of Republicans. Within the GOP, age appears to be a major factor, as 57 percent of Republicans under the age of 50 hold an unfavorable view. Huckabee attributed this decline in support among younger generations to the consumption of unreliable news sources. He noted that many people under 35 rely on…",
+   "sources": [
+    "https://wegotthiscovered.com/news/mike-huckabee-says-he-hears-the-calls-to-halt-aid-to-israel-then-he-reveals-the-manufacturing-jobs-he-claims-will-be-lost-as-a-result/"
+   ],
+   "publishedAt": "2026-11-29T12:01:43Z",
+   "topic": "World",
+   "id": "E6ED40B51BB0528D80336CD5523CE761",
+   "provider": "Bigdata.com",
+   "sentiment": -0.31
+  },
+  {
+   "title": "The Sharp Fall and Rise of a Tech CEO - \"The Sunday Political Brunch\" -- November 29, 2026",
+   "source": "Across America - Patch",
+   "summary": "\"Gas Prices Are Falling\" - If you haven't noticed, gas prices have fallen dramatically over the past month, but they were still too high to help Republicans on Election Day.",
+   "body": "\"Gas Prices Are Falling\" - If you haven't noticed, gas prices have fallen dramatically over the past month, but they were still too high to help Republicans on Election Day. At the station in Florida that I use most often, a gallon of gas was $4.19 on October 14. On November 24, the price had dropped to $3.35 a gallon, an 84-cent difference. Crude oil was $117 a month ago, while it has dropped to $83 per barrel now. It is an issue that matters to people. While it's not scientific, I informally polled friends and family about what influenced them the most on Election Day. Almost all of the answers were gas prices. \"More Tariffs Coming\" - The White House announced this past Wednesday that…",
+   "sources": [
+    "http://patch.com/us/across-america/sharp-fall-rise-tech-ceo-sunday-political-brunch-november-29-2026"
+   ],
+   "publishedAt": "2026-11-29T11:42:49Z",
+   "topic": "Energy",
+   "id": "38C7EAF5E2E22494375DB4AF0E6EAE88",
+   "provider": "Bigdata.com",
+   "sentiment": -0.34
+  },
+  {
+   "title": "Column: World power meetings and Democratic changes on the horizon",
+   "source": "The Macomb Daily",
+   "summary": "Clearly, Ukrainian President Volodymyr Zelenskyy and his country were the big losers in this meeting, as, some might argue, was world peace.",
+   "body": "Clearly, Ukrainian President Volodymyr Zelenskyy and his country were the big losers in this meeting, as, some might argue, was world peace. AI continues to be a concern today and perhaps more importantly in the future. What will the world be like with AI in the future? How will artificial intelligence affect us in the future? Democrats will try to impose controls on AI and data centers, but Trump has argued that we cannot let China get ahead of us, and if we implement controls, we will lose the race for supremacy in world military and economic power. Trump feels that he has to protect America from the Democrats' effort to control our safety and future. While Democrats have a significant…",
+   "sources": [
+    "https://www.macombdaily.com/2026/11/29/fouts-world-power-meetings-and-democratic-changes-on-the-horizon/"
+   ],
+   "publishedAt": "2026-11-29T11:16:11Z",
+   "topic": "World",
+   "id": "60AE2B4452CDA617152FB576114D89C0",
+   "provider": "Bigdata.com",
+   "sentiment": -0.46
+  },
+  {
    "title": "From an Incarcerated Writer: Botched Executions Show Journalists Need More Access to Prisons",
    "source": "The Intercept",
    "summary": "Media bans on press at the White House and Pentagon make headlines",
@@ -711,20 +753,6 @@
    ],
    "publishedAt": "2026-11-29T11:15:00Z",
    "topic": "Independent"
-  },
-  {
-   "title": "From midnight tomorrow: Gasoline price to fall by 24 agorot per liter",
-   "source": "Israel National News",
-   "summary": "The Energy Ministry announced that the price of self-service gasoline will fall from NIS 7.85 to NIS 7.61 per liter.",
-   "body": "The Energy Ministry announced that the price of self-service gasoline will fall from NIS 7.85 to NIS 7.61 per liter. In Eilat, the price will drop by 20 agorot per liter.",
-   "sources": [
-    "https://www.israelnationalnews.com/flashes/698810"
-   ],
-   "publishedAt": "2026-11-29T10:20:50Z",
-   "topic": "Energy",
-   "id": "21DB9F2F4CFA315D9B14F323B5A8DF19",
-   "provider": "Bigdata.com",
-   "sentiment": -0.18
   },
   {
    "title": "Motorists, businesses to get relief as fuel prices set to drop for fourth straight week",
@@ -853,20 +881,6 @@
    "sentiment": -0.48
   },
   {
-   "title": "because of the ban",
-   "source": "Glaad (United States)",
-   "summary": "The ban harms the military's reputation The transgender ban harms the military's reputation and hence its appeal to millions of qualified non-transgender Americans by casting the armed forces as unwelcoming and…",
-   "body": "The ban harms the military's reputation The transgender ban harms the military's reputation and hence its appeal to millions of qualified non-transgender Americans by casting the armed forces as unwelcoming and intolerant. Mainstream editorial pages, for example, have been scathing in their criticism of the military's ban. The New York Times ran headlines such as \"Trump's Heartless Transgender Military Ban Gets a Second Shot,\" with its editorial board calling the ban the \"latest example of [the president's] disgraceful proclivity ... to transform America 37 into a country that divides and dehumanizes its people.\" A column in USA Today was 38 entitled, \"Transgender military ban: Trump…",
-   "sources": [
-    "https://palmcenterlegacy.org/wp-content/uploads/DoDs-Transgender-Ban-Has-Harmed-Military-Readiness-copy-3.pdf"
-   ],
-   "publishedAt": "2026-11-29T00:07:48Z",
-   "topic": "World",
-   "id": "B011DE45D7B852FCAB6A6B5E36B73926",
-   "provider": "Bigdata.com",
-   "sentiment": -0.67
-  },
-  {
    "title": "This Week in Palestine: Israel Kills UNRWA Worker and Strikes Doctors Without Borders Clinic",
    "source": "Zeteo",
    "summary": "Zeteo’s weekly round-up of the stories you may have missed out of occupied Gaza and the West Bank, as Israel continues its genocidal war and apartheid policies.",
@@ -876,20 +890,6 @@
    ],
    "publishedAt": "2026-11-28T18:01:00Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Poland's call for a no-fly zone in Ukraine means NATO direct war with Russia",
-   "source": "Signs Of The Times",
-   "summary": "The Europeans are alarmed that U.S.",
-   "body": "The Europeans are alarmed that U.S. President Donald Trump is advocating a diplomatic settlement of the Ukraine conflict. Russian foreign minister Sergey Lavrov noted this week that the Americans are aware of the need to address \"root causes\" and for a collective security arrangement in Europe. By contrast, the European Russophobes are dead against any such diplomacy. They share the insulting view of unelected Ukrainian leader, Vladimir - \"give me more money\" - Zelensky, that Trump's friendliness towards Russian President Vladimir Putin is like being a friend of Hitler. Trump this week called on all sides to stop expanding the war. Implicit in that is an end to Ukraine's and NATO's…",
-   "sources": [
-    "https://www.sott.net/article/509673-Polands-call-for-a-no-fly-zone-in-Ukraine-means-NATO-direct-war-with-Russia"
-   ],
-   "publishedAt": "2026-11-28T17:25:23Z",
-   "topic": "World",
-   "id": "CD85106A33798B217082A91F3BCA547F",
-   "provider": "Bigdata.com",
-   "sentiment": -0.65
   },
   {
    "title": "Powerful Cowards Enabled Trump. What Happens to Them Now?",
