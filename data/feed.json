@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T16:02:04Z",
+ "updatedAt": "2026-11-29T16:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59924.6914,
-   "changePct": 1.03,
+   "price": 59887.5898,
+   "changePct": 0.96,
    "prevClose": 59315.9805,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1658.02,
-   "changePct": 0.74,
+   "price": 1656.9,
+   "changePct": 0.67,
    "prevClose": 1645.85,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,7 +94,7 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T15:10:34Z"
+   "asOf": "2026-11-29T16:10:30Z"
   },
   {
    "symbol": "BRENT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,7 +117,7 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T15:10:34Z"
+   "asOf": "2026-11-29T16:10:30Z"
   },
   {
    "symbol": "CRACK",
@@ -129,7 +129,7 @@
    "prevClose": 35.09,
    "note": "Gasoline 19.53 · Diesel 71.28",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.64,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T15:10:34Z"
+   "asOf": "2026-11-29T16:10:30Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T15:10:34Z"
+   "asOf": "2026-11-29T16:10:30Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T15:10:34Z"
+   "asOf": "2026-11-29T16:10:30Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.37,
    "note": "Week ago 3.6448 · Year ago 3.0119",
    "source": "AAA",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.23,
    "note": "Week ago 4.0228 · Year ago 3.1376",
    "source": "AAA",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.16,
    "note": "Week ago 5.8445 · Year ago 3.7537",
    "source": "AAA",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.18,
    "note": "Week ago 6.2545 · Year ago 3.9409",
    "source": "AAA",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T16:02:04Z"
+   "asOf": "2026-11-29T16:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-11-29T15:10:34Z"
+   "asOf": "2026-11-29T16:10:30Z"
   }
  ],
  "weather": {
@@ -702,6 +702,20 @@
  },
  "news": [
   {
+   "title": "Taiwanese President Hails Election Win for Democracy as Beijing Vows to Take Taiwan",
+   "source": "NTD",
+   "summary": "Such tactics routinely include dispatching Chinese military aircraft and naval vessels around Taiwan-pressure that continued right up to the vote.",
+   "body": "Such tactics routinely include dispatching Chinese military aircraft and naval vessels around Taiwan-pressure that continued right up to the vote. In the 24 hours ending at 6 a.m. local time on election day, Taiwan's Defense Ministry detected 33 sorties by Chinese military aircraft near the island, as well as eight navy vessels and four official ships. Joseph Wu, secretary-general of Taiwan's National Security Council, condemned the Chinese deployments in an X post on Nov. 27, criticizing China's People's Liberation Army (PLA) for trying to sway voters. \"Right before the people of Taiwan go to the polls to choose their mayors & local reps, the PLA sent a large group of military aircraft…",
+   "sources": [
+    "https://www.ntd.com/taiwanese-president-hails-election-win-for-democracy-as-beijing-vows-to-take-taiwan_1188042.html"
+   ],
+   "publishedAt": "2026-11-29T15:52:42Z",
+   "topic": "World",
+   "id": "7E4DDD1847D92ED64B45309615CBB2C9",
+   "provider": "Bigdata.com",
+   "sentiment": -0.7
+  },
+  {
    "title": "One of AIPAC’s Biggest Supporters Is Set To Be House Speaker. Zeteo’s New Film Exposes the Pro-Israel Lobby’s Influence.",
    "source": "Zeteo",
    "summary": "Watch Zeteo’s groundbreaking new investigative documentary, ‘Night Flower: Inside AIPAC’s Fight for Influence,’ which pulls back the curtain on one of the biggest lobbying groups in the country.",
@@ -825,20 +839,6 @@
    "sentiment": -0.34
   },
   {
-   "title": "Column: World power meetings and Democratic changes on the horizon",
-   "source": "The Macomb Daily",
-   "summary": "Clearly, Ukrainian President Volodymyr Zelenskyy and his country were the big losers in this meeting, as, some might argue, was world peace.",
-   "body": "Clearly, Ukrainian President Volodymyr Zelenskyy and his country were the big losers in this meeting, as, some might argue, was world peace. AI continues to be a concern today and perhaps more importantly in the future. What will the world be like with AI in the future? How will artificial intelligence affect us in the future? Democrats will try to impose controls on AI and data centers, but Trump has argued that we cannot let China get ahead of us, and if we implement controls, we will lose the race for supremacy in world military and economic power. Trump feels that he has to protect America from the Democrats' effort to control our safety and future. While Democrats have a significant…",
-   "sources": [
-    "https://www.macombdaily.com/2026/11/29/fouts-world-power-meetings-and-democratic-changes-on-the-horizon/"
-   ],
-   "publishedAt": "2026-11-29T11:16:11Z",
-   "topic": "World",
-   "id": "60AE2B4452CDA617152FB576114D89C0",
-   "provider": "Bigdata.com",
-   "sentiment": -0.46
-  },
-  {
    "title": "From an Incarcerated Writer: Botched Executions Show Journalists Need More Access to Prisons",
    "source": "The Intercept",
    "summary": "Media bans on press at the White House and Pentagon make headlines",
@@ -848,6 +848,20 @@
    ],
    "publishedAt": "2026-11-29T11:15:00Z",
    "topic": "Independent"
+  },
+  {
+   "title": "From midnight tomorrow: Gasoline price to fall by 24 agorot per liter",
+   "source": "Israel National News",
+   "summary": "The Energy Ministry announced that the price of self-service gasoline will fall from NIS 7.85 to NIS 7.61 per liter.",
+   "body": "The Energy Ministry announced that the price of self-service gasoline will fall from NIS 7.85 to NIS 7.61 per liter. In Eilat, the price will drop by 20 agorot per liter.",
+   "sources": [
+    "https://www.israelnationalnews.com/flashes/698810"
+   ],
+   "publishedAt": "2026-11-29T10:20:50Z",
+   "topic": "Energy",
+   "id": "21DB9F2F4CFA315D9B14F323B5A8DF19",
+   "provider": "Bigdata.com",
+   "sentiment": -0.18
   },
   {
    "title": "Motorists, businesses to get relief as fuel prices set to drop for fourth straight week",
@@ -876,20 +890,6 @@
    "id": "E2AC3B60148DD7DB78D11A30A5BAD928",
    "provider": "Bigdata.com",
    "sentiment": -0.51
-  },
-  {
-   "title": "More Relief as NPA Further Cuts Fuel Price Floor for Dec",
-   "source": "High Street Journal",
-   "summary": "Consumers are set to enjoy further relief at the pumps after the National Petroleum Authority (NPA) reduced the minimum price floor for petroleum products ahead of the December 1-16, 2026 pricing window.",
-   "body": "Consumers are set to enjoy further relief at the pumps after the National Petroleum Authority (NPA) reduced the minimum price floor for petroleum products ahead of the December 1-16, 2026 pricing window. Under the revised directive, the price floor for petrol drops by 9.72% from GH¢13.69 to GH¢12.36 per litre, compared to the previous window set on November 14, 2026. Liquefied Petroleum Gas (LPG) also recorded a sharp 19.08% reduction, falling from GH¢15.93 to GH¢12.98 per kilogram (with retail adjustments also pointing toward GH¢12.89 in market projections). The NPA noted that these floor figures exclude premiums charged by international oil trading companies, operating margins for Bulk…",
-   "sources": [
-    "https://thehighstreetjournal.com/more-relief-as-npa-further-cuts-fuel-price-floor-for-dec/"
-   ],
-   "publishedAt": "2026-11-29T05:29:36Z",
-   "topic": "Energy",
-   "id": "A93C3D90CAFE2AC2820C79A246BE4F65",
-   "provider": "Bigdata.com",
-   "sentiment": -0.04
   },
   {
    "title": "This Week in Palestine: Israel Kills UNRWA Worker and Strikes Doctors Without Borders Clinic",
