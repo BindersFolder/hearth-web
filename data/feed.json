@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T18:02:04Z",
+ "updatedAt": "2026-11-29T18:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59970.1484,
-   "changePct": 1.1,
+   "price": 60543.7109,
+   "changePct": 2.07,
    "prevClose": 59315.9805,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1655.64,
-   "changePct": 0.59,
+   "price": 1671.3101,
+   "changePct": 1.55,
    "prevClose": 1645.85,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,7 +94,7 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T17:10:37Z"
+   "asOf": "2026-11-29T18:10:18Z"
   },
   {
    "symbol": "BRENT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,7 +117,7 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T17:10:37Z"
+   "asOf": "2026-11-29T18:10:18Z"
   },
   {
    "symbol": "CRACK",
@@ -129,7 +129,7 @@
    "prevClose": 35.09,
    "note": "Gasoline 19.53 · Diesel 71.28",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.64,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T17:10:37Z"
+   "asOf": "2026-11-29T18:10:18Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T17:10:37Z"
+   "asOf": "2026-11-29T18:10:18Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T17:10:37Z"
+   "asOf": "2026-11-29T18:10:18Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.37,
    "note": "Week ago 3.6448 · Year ago 3.0119",
    "source": "AAA",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.23,
    "note": "Week ago 4.0228 · Year ago 3.1376",
    "source": "AAA",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.16,
    "note": "Week ago 5.8445 · Year ago 3.7537",
    "source": "AAA",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.18,
    "note": "Week ago 6.2545 · Year ago 3.9409",
    "source": "AAA",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.035,
-   "changePct": 0.22,
+   "price": 104.014,
+   "changePct": 0.2,
    "prevClose": 103.81,
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T18:02:04Z"
+   "asOf": "2026-11-29T18:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-11-29T17:10:37Z"
+   "asOf": "2026-11-29T18:10:18Z"
   }
  ],
  "weather": {
@@ -702,6 +702,34 @@
  },
  "news": [
   {
+   "title": "GUEST VIEWPOINT: An angry, anxious and change election",
+   "source": "Ellensburg Daily Record",
+   "summary": "A Public Religion Research institute in October found \"A Darkening Mood and Shifting Loyalties Ahead of Midterms.\" Seven in 10 Americans said the country, and the economy, were on the wrong track, including a…",
+   "body": "A Public Religion Research institute in October found \"A Darkening Mood and Shifting Loyalties Ahead of Midterms.\" Seven in 10 Americans said the country, and the economy, were on the wrong track, including a majority of Republicans; a majority agreed \"Trump is a dangerous dictator who should be limited before he destroys US democracy\"; and just over half had confidence in U.S. elections (something that maybe changed after? with Republicans being concerned with election fraud and Democrats, that people would be denied their legitimate right to vote. What's my post-election prognosis based on this, going forward? Yes, voters want relief from negative economic and foreign impacts, if not…",
+   "sources": [
+    "http://www.dailyrecordnews.com/opinion/guest-viewpoint-an-angry-anxious-and-change-election/article_95bc52f6-8cc4-410a-8c89-fb3277ab3f19.html"
+   ],
+   "publishedAt": "2026-11-29T17:37:33Z",
+   "topic": "World",
+   "id": "A06D2C2980ABBAE5A29C78A374BD7CED",
+   "provider": "Bigdata.com",
+   "sentiment": -0.35
+  },
+  {
+   "title": "'Defending Human Rights Is Not Terrorism'",
+   "source": "The Nation Magazine",
+   "summary": "It is clear that the United States and several other countries have a great disregard for the ICC, and that international law is under assault by some of the most powerful countries in the world.",
+   "body": "It is clear that the United States and several other countries have a great disregard for the ICC, and that international law is under assault by some of the most powerful countries in the world. How do you confront that? What should our response be? International law is a tool to regulate conduct. This is what has allowed the West to preserve peace and stability, mostly for us. The people in other parts of the world have not seen much of it. But today we have reached a level of lawlessness that is unprecedented. I think that this is the beginning of the end for us, because if the laws that have protected us until now get eroded to the point of not having safeguards anymore, we will…",
+   "sources": [
+    "https://www.thenation.com/article/world/francesca-albanese-interviewer-republish/"
+   ],
+   "publishedAt": "2026-11-29T17:26:50Z",
+   "topic": "World",
+   "id": "09DD27C23C6F7AECF966D46894DBFBB2",
+   "provider": "Bigdata.com",
+   "sentiment": -0.72
+  },
+  {
    "title": "Taiwanese President Hails Election Win for Democracy as Beijing Vows to Take Taiwan",
    "source": "NTD",
    "summary": "Such tactics routinely include dispatching Chinese military aircraft and naval vessels around Taiwan-pressure that continued right up to the vote.",
@@ -783,20 +811,6 @@
    "sentiment": -0.38
   },
   {
-   "title": "Iva Vukusic for \"Vijesti\": The truth would jeopardize political and",
-   "source": "Vijesti Online",
-   "summary": "It's hard to talk about one international community.",
-   "body": "It's hard to talk about one international community. It's always been that way - out of the 190 or so UN member states, when we say that phrase we usually don't mean Trinidad and Tobago, Fiji and Mongolia, but the larger countries of the Western world. These days, that West has fragmented. The United States is openly violent towards others, including threatening its own allies - think Greenland - and no longer even rhetorically supports international courts. Moreover, currently a court in The Hague is sanctioning something that is absolutely abnormal and illegitimate. So it is difficult to say anything about that community of states. The UN Security Council has not been functioning…",
-   "sources": [
-    "https://en.vijesti.me/news-b/politika/838755/iva-vukusic-za-vijesti-istina-bi-ugrozila-politicke-i-ratnoprofiterske-elite"
-   ],
-   "publishedAt": "2026-11-29T13:02:05Z",
-   "topic": "World",
-   "id": "547C0D4A4B7576A7E9AF711517270E13",
-   "provider": "Bigdata.com",
-   "sentiment": -0.67
-  },
-  {
    "title": "Tariff Risks Hit China ETFs and U.S. Imports",
    "source": "Adalytica.com",
    "summary": "US-China Relations7SentimentNegativePositiveDeeply NegativeUS-China Relations sentiment is 7, indicating it is deeply negative.",
@@ -809,20 +823,6 @@
    "id": "C283F491438F2F7F123DC794BB42BC11",
    "provider": "Bigdata.com",
    "sentiment": -0.49
-  },
-  {
-   "title": "Mike Huckabee says he hears the calls to halt aid to Israel. Then he reveals the manufacturing jobs he claims will be lost as a result",
-   "source": "We Got This Covered",
-   "summary": "Public sentiment regarding Israel has shifted significantly since the Hamas attacks on October 7, 2023.",
-   "body": "Public sentiment regarding Israel has shifted significantly since the Hamas attacks on October 7, 2023. Recent data from the Pew Research Center indicates that unfavorable views of Israel have increased, rising from 42 percent in 2022 to 60 percent as of April. These views are divided along partisan lines, with 80 percent of Democrats expressing an unfavorable view compared to 49 percent of Republicans. Within the GOP, age appears to be a major factor, as 57 percent of Republicans under the age of 50 hold an unfavorable view. Huckabee attributed this decline in support among younger generations to the consumption of unreliable news sources. He noted that many people under 35 rely on…",
-   "sources": [
-    "https://wegotthiscovered.com/news/mike-huckabee-says-he-hears-the-calls-to-halt-aid-to-israel-then-he-reveals-the-manufacturing-jobs-he-claims-will-be-lost-as-a-result/"
-   ],
-   "publishedAt": "2026-11-29T12:01:43Z",
-   "topic": "World",
-   "id": "E6ED40B51BB0528D80336CD5523CE761",
-   "provider": "Bigdata.com",
-   "sentiment": -0.31
   },
   {
    "title": "The Sharp Fall and Rise of a Tech CEO - \"The Sunday Political Brunch\" -- November 29, 2026",
