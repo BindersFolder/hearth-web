@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T20:02:04Z",
+ "updatedAt": "2026-11-29T20:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 60459.5586,
-   "changePct": 1.93,
+   "price": 60316.2305,
+   "changePct": 1.69,
    "prevClose": 59315.9805,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1669.17,
-   "changePct": 1.42,
+   "price": 1665.04,
+   "changePct": 1.17,
    "prevClose": 1645.85,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,7 +94,7 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T19:10:24Z"
+   "asOf": "2026-11-29T20:10:23Z"
   },
   {
    "symbol": "BRENT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,7 +117,7 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T19:10:24Z"
+   "asOf": "2026-11-29T20:10:23Z"
   },
   {
    "symbol": "CRACK",
@@ -129,7 +129,7 @@
    "prevClose": 35.09,
    "note": "Gasoline 19.53 · Diesel 71.28",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.64,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T19:10:24Z"
+   "asOf": "2026-11-29T20:10:23Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T19:10:24Z"
+   "asOf": "2026-11-29T20:10:23Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T19:10:24Z"
+   "asOf": "2026-11-29T20:10:23Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.37,
    "note": "Week ago 3.6448 · Year ago 3.0119",
    "source": "AAA",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.23,
    "note": "Week ago 4.0228 · Year ago 3.1376",
    "source": "AAA",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.16,
    "note": "Week ago 5.8445 · Year ago 3.7537",
    "source": "AAA",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.18,
    "note": "Week ago 6.2545 · Year ago 3.9409",
    "source": "AAA",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T20:02:04Z"
+   "asOf": "2026-11-29T20:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-11-29T19:10:24Z"
+   "asOf": "2026-11-29T20:10:23Z"
   }
  ],
  "weather": {
@@ -702,6 +702,34 @@
  },
  "news": [
   {
+   "title": "CPC, Formosa maintain fuel prices for 11th week",
+   "source": "Taipei Times Online",
+   "summary": "It is the 11th consecutive week that CPC Corp, Taiwan (CPC, &#21488;&#28771;&#20013;&#27833;) and Formosa Petrochemical Corp (&#21488;&#22609;&#30707;&#21270;) have maintained domestic gasoline and diesel prices at…",
+   "body": "It is the 11th consecutive week that CPC Corp, Taiwan (CPC, &#21488;&#28771;&#20013;&#27833;) and Formosa Petrochemical Corp (&#21488;&#22609;&#30707;&#21270;) have maintained domestic gasoline and diesel prices at the same level to keep a lid on inflation and to comply with the government's pricing mechanism of keeping fuel prices lower than in neighboring markets. It comes as continued attacks on Middle East shipping routes and Saudi Arabia energy facilities raised regional supply concerns, causing international oil prices to fluctuate. Front-month Brent crude oil futures - a global benchmark - last week rose 3.1 percent to settle at US$95.44 per barrel on the Intercontinental Exchange…",
+   "sources": [
+    "https://www.taipeitimes.com/News/biz/archives/2026/11/30/2003868602"
+   ],
+   "publishedAt": "2026-11-29T19:45:21Z",
+   "topic": "Energy",
+   "id": "E11ED796D754A75C59F8EE6C5D00E0D1",
+   "provider": "Bigdata.com",
+   "sentiment": -0.56
+  },
+  {
+   "title": "Iva Vukusic for \"Vijesti\": The truth would endanger the political and war profiteering elites",
+   "source": "Vijesti Online",
+   "summary": "It's hard to talk about one international community.",
+   "body": "It's hard to talk about one international community. It's always been that way - out of the 190 or so UN member states, when we say that phrase we usually don't mean Trinidad and Tobago, Fiji and Mongolia, but the larger countries of the Western world. These days, that West has fragmented. The United States is openly violent towards others, including threatening its own allies - think Greenland - and no longer even rhetorically supports international courts. Moreover, currently a court in The Hague is sanctioning something that is absolutely abnormal and illegitimate. So it is difficult to say anything about that community of states. The UN Security Council has not been functioning…",
+   "sources": [
+    "https://en.vijesti.me/news-b/politika/838755/Iva-Vukusic-for-news%3A-the-truth-would-endanger-the-political-and-war-profiteering-elites"
+   ],
+   "publishedAt": "2026-11-29T19:44:56Z",
+   "topic": "World",
+   "id": "67D9C079B83FC99678F5FD3B50D20F69",
+   "provider": "Bigdata.com",
+   "sentiment": -0.67
+  },
+  {
    "title": "The Era of Buying U.S. Treasuries for Risk Hedging Is Officially Over",
    "source": "EUROPE SAYS",
    "summary": "Recent Market Overview Recently, US Treasury bond trading is characterized by rising long-dated term premium, violent shocks at high levels, and continuous impact of geopolitical energy risks and fiscal supply…",
@@ -811,34 +839,6 @@
    "sentiment": -0.36
   },
   {
-   "title": "Gautam Mukunda: Americans are better preppers than their government",
-   "source": "Miami Herald (MH)",
-   "summary": "Shortly after the tech outages and glitches that plagued airports, inboxes and surveillance networks in November, Vice President JD Vance was asked whether Americans should prepare for a crisis.",
-   "body": "Shortly after the tech outages and glitches that plagued airports, inboxes and surveillance networks in November, Vice President JD Vance was asked whether Americans should prepare for a crisis. \"My answer to that is no,\" he said. Maybe so, but Americans don't seem to be listening: Retailers such as Walmart and Costco are reporting increased sales of everything from propane tanks to canned food. Even if the disaster never comes, U.S. families are showing more foresight than their government. For decades, U.S. politicians have explained that acting on climate change is something that the country just can't afford, even though it can afford to pour 3% of GDP into a speculative AI buildout.…",
-   "sources": [
-    "https://www.miamiherald.com/opinion/us-viewpoints/article318302869.html#storylink=hpdigest_opinion"
-   ],
-   "publishedAt": "2026-11-29T13:20:35Z",
-   "topic": "World",
-   "id": "279F7BE08FE6843C1211B64AC01CA7B8",
-   "provider": "Bigdata.com",
-   "sentiment": -0.38
-  },
-  {
-   "title": "Russia's ballistic missiles use this Volga plant's rubber-drones reportedly just set it on fire",
-   "source": "EUROPE SAYS",
-   "summary": "\"There is nothing to trade, there is almost no market now,\" one trader said.",
-   "body": "\"There is nothing to trade, there is almost no market now,\" one trader said. Russia's diesel sales on the St. Petersburg International Mercantile Exchange fell from 87,911 tonnes in the week of 16-20 November to 29,445 tonnes in the week of 23-27 November 2026. Chart: Euromaidan Press. Gas stations in Chelyabinsk and Yekaterinburg are short of fuel again, Exilenova+ reported, and locals in Volgograd and other cities are buying up fuel. Lines were also forming at gas stations in occupied Crimea, the channel said, citing locals. Chelyabinsk and Yekaterinburg are reeling from a new wave of fuel shortages at gas stations. In Volgograd and other Russian cities, locals are also aggressively…",
-   "sources": [
-    "https://www.europesays.com/russia/95623/"
-   ],
-   "publishedAt": "2026-11-29T13:08:46Z",
-   "topic": "Energy",
-   "id": "8EE28D8A73F38613D9609D8C24E52902",
-   "provider": "Bigdata.com",
-   "sentiment": -0.62
-  },
-  {
    "title": "Tariff Risks Hit China ETFs and U.S. Imports",
    "source": "Adalytica.com",
    "summary": "US-China Relations7SentimentNegativePositiveDeeply NegativeUS-China Relations sentiment is 7, indicating it is deeply negative.",
@@ -878,18 +878,18 @@
    "topic": "Independent"
   },
   {
-   "title": "As energy bills will rise by 26% in January our predictor will estimate what you are likely to pay",
-   "source": "Yahoo! News",
-   "summary": "Energy bills will soar by 26% for millions households in January as Donald Trump's war in Iran continues to push up gas prices.",
-   "body": "Energy bills will soar by 26% for millions households in January as Donald Trump's war in Iran continues to push up gas prices. Ofgem has announced the latest energy price cap, with typical bills set to rise to £2,166 a year for those paying for gas and electricity by Direct Debit. The increase has been blamed on the conflict in the Middle East which is pushing up international gas prices. Gas prices are increasing by more than electricity prices due to the shift in electricity generation away from gas fired power stations to renewables. The cap affects around 20 million households on standard variable tariffs. Around 10 million households on fixed tariffs will not be affected by this…",
+   "title": "From midnight tomorrow: Gasoline price to fall by 24 agorot per liter",
+   "source": "Israel National News",
+   "summary": "The Energy Ministry announced that the price of self-service gasoline will fall from NIS 7.85 to NIS 7.61 per liter.",
+   "body": "The Energy Ministry announced that the price of self-service gasoline will fall from NIS 7.85 to NIS 7.61 per liter. In Eilat, the price will drop by 20 agorot per liter.",
    "sources": [
-    "https://uk.news.yahoo.com/energy-bills-rise-26-january-105135099.html"
+    "https://www.israelnationalnews.com/flashes/698810"
    ],
-   "publishedAt": "2026-11-29T10:58:51Z",
+   "publishedAt": "2026-11-29T10:20:50Z",
    "topic": "Energy",
-   "id": "B6FCCB25E3968E931C5544F40CFD9873",
+   "id": "21DB9F2F4CFA315D9B14F323B5A8DF19",
    "provider": "Bigdata.com",
-   "sentiment": -0.51
+   "sentiment": -0.18
   },
   {
    "title": "This Week in Palestine: Israel Kills UNRWA Worker and Strikes Doctors Without Borders Clinic",
