@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T14:02:04Z",
+ "updatedAt": "2026-11-29T14:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59635.4609,
-   "changePct": 0.54,
+   "price": 59561.4297,
+   "changePct": 0.41,
    "prevClose": 59315.9805,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1652.14,
+   "price": 1652.04,
    "changePct": 0.38,
    "prevClose": 1645.85,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,7 +94,7 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T13:10:56Z"
+   "asOf": "2026-11-29T14:10:10Z"
   },
   {
    "symbol": "BRENT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,7 +117,7 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T13:10:56Z"
+   "asOf": "2026-11-29T14:10:10Z"
   },
   {
    "symbol": "CRACK",
@@ -129,7 +129,7 @@
    "prevClose": 35.09,
    "note": "Gasoline 19.53 · Diesel 71.28",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.64,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T13:10:56Z"
+   "asOf": "2026-11-29T14:10:10Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T13:10:56Z"
+   "asOf": "2026-11-29T14:10:10Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T13:10:56Z"
+   "asOf": "2026-11-29T14:10:10Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.37,
    "note": "Week ago 3.6448 · Year ago 3.0119",
    "source": "AAA",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.23,
    "note": "Week ago 4.0228 · Year ago 3.1376",
    "source": "AAA",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.16,
    "note": "Week ago 5.8445 · Year ago 3.7537",
    "source": "AAA",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.18,
    "note": "Week ago 6.2545 · Year ago 3.9409",
    "source": "AAA",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T14:02:04Z"
+   "asOf": "2026-11-29T14:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-11-29T13:10:56Z"
+   "asOf": "2026-11-29T14:10:10Z"
   }
  ],
  "weather": {
@@ -702,6 +702,34 @@
  },
  "news": [
   {
+   "title": "Rubio Overtakes Vance In New 2028 GOP Poll As Midterm Fallout Shakes Up The Field",
+   "source": "AOL.com",
+   "summary": "The shakeup in the polls follows a bruising election night that wiped out the GOP's governing trifecta in Washington.",
+   "body": "The shakeup in the polls follows a bruising election night that wiped out the GOP's governing trifecta in Washington. Republicans entered November 3 holding a 53-47 Senate majority, only for early November 4 returns to show Democrats flipping seven seats for a 54-44 advantage, with two races still undecided. Democrats also broke through in House districts long viewed as safe Republican strongholds, including a Lexington-area seat in Kentucky that Trump carried with 57 percent of the vote in 2024. Speaking on election night, House Speaker Mike Johnson acknowledged the uphill climb, noting that Republicans would have had to defy more than a century of midterm history to hold onto the…",
+   "sources": [
+    "https://www.aol.com/articles/rubio-overtakes-vance-2028-gop-133000000.html"
+   ],
+   "publishedAt": "2026-11-29T13:57:38Z",
+   "topic": "World",
+   "id": "4CC3BEBB0B389A543CE18D940F71F645",
+   "provider": "Bigdata.com",
+   "sentiment": -0.36
+  },
+  {
+   "title": "Gautam Mukunda: Americans are better preppers than their government",
+   "source": "Miami Herald (MH)",
+   "summary": "Shortly after the tech outages and glitches that plagued airports, inboxes and surveillance networks in November, Vice President JD Vance was asked whether Americans should prepare for a crisis.",
+   "body": "Shortly after the tech outages and glitches that plagued airports, inboxes and surveillance networks in November, Vice President JD Vance was asked whether Americans should prepare for a crisis. \"My answer to that is no,\" he said. Maybe so, but Americans don't seem to be listening: Retailers such as Walmart and Costco are reporting increased sales of everything from propane tanks to canned food. Even if the disaster never comes, U.S. families are showing more foresight than their government. For decades, U.S. politicians have explained that acting on climate change is something that the country just can't afford, even though it can afford to pour 3% of GDP into a speculative AI buildout.…",
+   "sources": [
+    "https://www.miamiherald.com/opinion/us-viewpoints/article318302869.html#storylink=hpdigest_opinion"
+   ],
+   "publishedAt": "2026-11-29T13:20:35Z",
+   "topic": "World",
+   "id": "279F7BE08FE6843C1211B64AC01CA7B8",
+   "provider": "Bigdata.com",
+   "sentiment": -0.38
+  },
+  {
    "title": "Iva Vukusic for \"Vijesti\": The truth would jeopardize political and",
    "source": "Vijesti Online",
    "summary": "It's hard to talk about one international community.",
@@ -837,34 +865,6 @@
    "id": "A93C3D90CAFE2AC2820C79A246BE4F65",
    "provider": "Bigdata.com",
    "sentiment": -0.04
-  },
-  {
-   "title": "Trump's Hidden Stroke? Therapist Links POTUS' Repeated Leg Tapping To Brain Injury",
-   "source": "The Times Of India",
-   "summary": "US Aircraft Sends SOS Over Qatar; KC-46A Tanker Squawks 7700 Emergency Amid Explosions Near Qeshm A US Air Force KC-46A Pegasus refuelling tanker declared a mid-air emergency over Qatar, triggering a 7700 distress…",
-   "body": "US Aircraft Sends SOS Over Qatar; KC-46A Tanker Squawks 7700 Emergency Amid Explosions Near Qeshm A US Air Force KC-46A Pegasus refuelling tanker declared a mid-air emergency over Qatar, triggering a 7700 distress alert while flying southeast of Al Udeid Air Base, America's largest military facility in the Middle East. The aircraft reportedly returned towards the base and was later seen circling at an altitude of around 5,000 feet. The cause of the emergency remains unknown, with no official explanation from the US Air Force. The incident comes amid reports of loud explosions on Iran's strategic Qeshm Island near the Strait of Hormuz. Did Iran target a US military aircraft? Could the two…",
-   "sources": [
-    "https://timesofindia.indiatimes.com/videos/international/trumps-hidden-stroke-therapist-links-potus-repeated-leg-tapping-to-brain-injury/videoshow/136260226.cms"
-   ],
-   "publishedAt": "2026-11-29T05:28:42Z",
-   "topic": "World",
-   "id": "B92ADE138BB21AEF027FA67F2862AE11",
-   "provider": "Bigdata.com",
-   "sentiment": -0.67
-  },
-  {
-   "title": "Trump policies erode America's power: US ex-official",
-   "source": "Prokerala",
-   "summary": "\"The consequences - which will probably include a more chaotic, less America-friendly world - might not be fully visible now, or in the remainder of Mr.",
-   "body": "\"The consequences - which will probably include a more chaotic, less America-friendly world - might not be fully visible now, or in the remainder of Mr. Trump's term. But the incoming Democratic Congress should take note: Shoring up America's reputation must begin immediately if the damage is to be contained,\" he said. Public attitudes towards the United States have weakened in many countries, according to research published earlier this year. A Pew Research Center survey released in June found a median of 37 per cent of adults across 36 countries viewed the United States favourably, while 57 per cent viewed it unfavourably. Favourable ratings had fallen significantly in 15 of the 24…",
-   "sources": [
-    "https://www.prokerala.com/news/articles/a1842431.html"
-   ],
-   "publishedAt": "2026-11-29T03:53:56Z",
-   "topic": "World",
-   "id": "7D941A97B9751ABB94C516D4AAB57626",
-   "provider": "Bigdata.com",
-   "sentiment": -0.41
   },
   {
    "title": "Energy Market Wrap: Crude Oil Prices Surge, Brent Tops $96",
