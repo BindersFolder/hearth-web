@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T03:02:04Z",
+ "updatedAt": "2026-11-29T03:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59322.9297,
-   "changePct": 0.01,
+   "price": 59342.2383,
+   "changePct": 0.04,
    "prevClose": 59315.9805,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1645.46,
+   "price": 1645.49,
    "changePct": -0.02,
    "prevClose": 1645.85,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,7 +94,7 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T02:10:08Z"
+   "asOf": "2026-11-29T03:10:34Z"
   },
   {
    "symbol": "BRENT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,7 +117,7 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T02:10:08Z"
+   "asOf": "2026-11-29T03:10:34Z"
   },
   {
    "symbol": "CRACK",
@@ -129,7 +129,7 @@
    "prevClose": 35.09,
    "note": "Gasoline 19.56 · Diesel 72.93",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.64,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T02:10:08Z"
+   "asOf": "2026-11-29T03:10:34Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T02:10:08Z"
+   "asOf": "2026-11-29T03:10:34Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T02:10:08Z"
+   "asOf": "2026-11-29T03:10:34Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.48,
    "note": "Week ago 3.6594 · Year ago 3.0222",
    "source": "AAA",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.37,
    "note": "Week ago 4.0357 · Year ago 3.1403",
    "source": "AAA",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.67,
    "note": "Week ago 5.8649 · Year ago 3.7673",
    "source": "AAA",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.23,
    "note": "Week ago 6.261 · Year ago 3.9419",
    "source": "AAA",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T03:02:04Z"
+   "asOf": "2026-11-29T03:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-11-29T02:10:08Z"
+   "asOf": "2026-11-29T03:10:34Z"
   }
  ],
  "weather": {
@@ -351,7 +351,7 @@
   "low": 35,
   "humidity": 73,
   "wind": 7,
-  "summary": "Mostly clear, with a low around 35. West wind around 7 mph. Mostly clear, with a low around 35. West wind around 7 mph. Mostly sunny. High near 55, with temperatures falling to around 50 in the afternoon. Southwest wind around 6 mph.",
+  "summary": "Partly cloudy, with a low around 35. West wind around 7 mph. Partly cloudy, with a low around 35. West wind around 7 mph. Mostly sunny. High near 55, with temperatures falling to around 50 in the afternoon. Southwest wind around 6 mph.",
   "alerts": [],
   "hourly": [
    {
@@ -578,15 +578,15 @@
     "night": {
      "low": 35,
      "condition": "clearNight",
-     "conditionText": "Mostly Clear",
-     "summary": "Mostly clear, with a low around 35. West wind around 7 mph.",
-     "precipPct": 2
+     "conditionText": "Partly Cloudy",
+     "summary": "Partly cloudy, with a low around 35. West wind around 7 mph.",
+     "precipPct": 3
     },
     "high": 45,
-    "conditionText": "Mostly Clear",
+    "conditionText": "Partly Cloudy",
     "condition": "clearNight",
-    "summary": "Mostly clear, with a low around 35. West wind around 7 mph.",
-    "precipPct": 2
+    "summary": "Partly cloudy, with a low around 35. West wind around 7 mph.",
+    "precipPct": 3
    },
    {
     "date": "2026-11-29",
@@ -700,6 +700,20 @@
  },
  "news": [
   {
+   "title": "WHO chief urges US to lift sanctions on Cuba",
+   "source": "Straits Times",
+   "summary": "The 2025 figures predate the US fuel blockade imposed in January.",
+   "body": "The 2025 figures predate the US fuel blockade imposed in January. The blockade, which builds on a six-decade US trade embargo, sharply accelerated the worst crisis in Cuba in decades, leaving state services on the brink of collapse. US President Donald Trump has hinted at launching a military intervention to overthrow the country's Communist ruling party, and US Secretary of State Marco Rubio urged Cubans in October to work with American intelligence services. Cuba has also been under a US trade embargo since 1962. WHO chief Tedros painted a grim picture of a health system in \"critical\" condition on Nov 24 during a visit to Havana. He said the infant mortality rate had more than doubled,…",
+   "sources": [
+    "https://www.straitstimes.com/world/united-states/who-chief-urges-us-to-lift-sanctions-on-cuba?ref=latest-headlines"
+   ],
+   "publishedAt": "2026-11-29T02:05:20Z",
+   "topic": "World",
+   "id": "DFF367CD6629FE7F6027E95886760387",
+   "provider": "Bigdata.com",
+   "sentiment": -0.67
+  },
+  {
    "title": "Energy Market Wrap: Crude Oil Prices Surge, Brent Tops $96",
    "source": "EUROPE SAYS",
    "summary": "Russia's attacks on energy and port infrastructure in Ukraine, as well as an attack targeting a refinery belonging to Russian oil company Lukoil in the Perm region, more than 1,500 kilometers from the Ukrainian…",
@@ -728,20 +742,6 @@
    "sentiment": -0.48
   },
   {
-   "title": "WHO chief urges US to lift sanctions on Cuba",
-   "source": "Malay Mail",
-   "summary": "The 2025 figures predate the US fuel blockade imposed in January.",
-   "body": "The 2025 figures predate the US fuel blockade imposed in January. The blockade, which builds on a six-decade US trade embargo, sharply accelerated the worst crisis in Cuba in decades, leaving state services on the brink of collapse. US President Donald Trump has hinted at launching a military intervention to overthrow the country's Communist ruling party, and US Secretary of State Marco Rubio urged Cubans last month to work with American intelligence services. Cuba has also been under a US trade embargo since 1962. WHO chief Tedros painted a grim picture of a health system in \"critical\" condition on Tuesday during a visit to Havana. He said the infant mortality rate had more than…",
-   "sources": [
-    "https://www.malaymail.com/news/world/2026/11/29/who-chief-urges-us-to-lift-sanctions-on-cuba/245181"
-   ],
-   "publishedAt": "2026-11-29T01:16:56Z",
-   "topic": "World",
-   "id": "63D6B390AB9FBC70D04D7333E5407E65",
-   "provider": "Bigdata.com",
-   "sentiment": -0.68
-  },
-  {
    "title": "UAE petrol prices: Could drivers see a price cut in December 2026?",
    "source": "ArabianBusiness.com",
    "summary": "UAE petrol prices for December 2026 The UAE's Gasoline and Diesel Prices Follow-up Committee reduced petrol prices by 5.6 per cent in November, while diesel prices declined by 1.04 per cent compared with October.",
@@ -758,8 +758,8 @@
   {
    "title": "Plunging fuel prices bring relief for drivers and central banks",
    "source": "Yahoo! News",
-   "summary": "Those gauges, which measure the difference between crude and fuel prices, have been stubbornly wide for much of this year.",
-   "body": "Those gauges, which measure the difference between crude and fuel prices, have been stubbornly wide for much of this year. In the last few weeks, they've reversed, with European gasoline trading at its smallest premium to crude since 2023. Across the US and Asia, equivalent premiums of gasoline and diesel are at multimonth lows. Rising flows While prices are cooling into the end of the year, there's still a threat of fresh increases in 2027. Sky-high crack spreads had incentivised refiners to maximise fuel production, prompting many to defer planned maintenance. Some analysts warn that could lead to larger-than-usual outages, increasing the risk of renewed price spikes during periods of…",
+   "summary": "American drivers were spared record gasoline prices when they hit the roads for Thanksgiving, with prices sliding near US$3.50 a gallon.",
+   "body": "American drivers were spared record gasoline prices when they hit the roads for Thanksgiving, with prices sliding near US$3.50 a gallon. In Europe it was down 15% after nine consecutive weekly drops. (Nov 29): In a few short weeks, global fuel markets have lurched out of crisis, for now at least. American drivers were spared record gasoline prices when they hit the roads for Thanksgiving, with prices sliding near US$3.50 a gallon. The picture is similar elsewhere, with pump costs in Europe down 15% after nine consecutive weekly drops and prices falling from Thailand to Malaysia. Even diesel markets are reversing a near-uninterrupted ascent since the Iran war began. It's the latest sharp…",
    "sources": [
     "https://sg.finance.yahoo.com/news/plunging-fuel-prices-bring-relief-075944059.html"
    ],
