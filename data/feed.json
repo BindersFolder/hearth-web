@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T21:02:04Z",
+ "updatedAt": "2026-11-29T21:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59832.9414,
-   "changePct": 0.87,
+   "price": 59845.0508,
+   "changePct": 0.89,
    "prevClose": 59315.9805,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1651.1,
-   "changePct": 0.32,
+   "price": 1652.8101,
+   "changePct": 0.42,
    "prevClose": 1645.85,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,7 +94,7 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T20:10:23Z"
+   "asOf": "2026-11-29T21:10:26Z"
   },
   {
    "symbol": "BRENT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,7 +117,7 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T20:10:23Z"
+   "asOf": "2026-11-29T21:10:26Z"
   },
   {
    "symbol": "CRACK",
@@ -129,7 +129,7 @@
    "prevClose": 35.09,
    "note": "Gasoline 19.53 · Diesel 71.28",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.64,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T20:10:23Z"
+   "asOf": "2026-11-29T21:10:26Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T20:10:23Z"
+   "asOf": "2026-11-29T21:10:26Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T20:10:23Z"
+   "asOf": "2026-11-29T21:10:26Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.37,
    "note": "Week ago 3.6448 · Year ago 3.0119",
    "source": "AAA",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.23,
    "note": "Week ago 4.0228 · Year ago 3.1376",
    "source": "AAA",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.16,
    "note": "Week ago 5.8445 · Year ago 3.7537",
    "source": "AAA",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.18,
    "note": "Week ago 6.2545 · Year ago 3.9409",
    "source": "AAA",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T21:02:04Z"
+   "asOf": "2026-11-29T21:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-11-29T20:10:23Z"
+   "asOf": "2026-11-29T21:10:26Z"
   }
  ],
  "weather": {
@@ -351,7 +351,7 @@
   "low": 45,
   "humidity": 55,
   "wind": 5,
-  "summary": "Mostly sunny. High near 56, with temperatures falling to around 53 in the afternoon. South wind around 5 mph. Rain after 1am. Mostly cloudy. Low around 45, with temperatures rising to around 51 overnight. Southeast wind 3 to 12 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch…",
+  "summary": "Partly sunny. High near 56, with temperatures falling to around 53 in the afternoon. South wind around 5 mph. Rain after 1am. Mostly cloudy. Low around 45, with temperatures rising to around 51 overnight. Southeast wind 3 to 12 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch…",
   "alerts": [],
   "hourly": [
    {
@@ -575,12 +575,12 @@
    {
     "date": "2026-11-29",
     "high": 56,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
     "precipPct": 0,
     "wind": 5,
     "windText": "S 5 mph",
-    "summary": "Mostly sunny. High near 56, with temperatures falling to around 53 in the afternoon. South wind around 5 mph.",
+    "summary": "Partly sunny. High near 56, with temperatures falling to around 53 in the afternoon. South wind around 5 mph.",
     "low": 45,
     "night": {
      "low": 45,
@@ -702,6 +702,48 @@
  },
  "news": [
   {
+   "title": "OPEC+ Leaves 2027 Quotas Unpublished as Capacity Talks Continue",
+   "source": "The Financial",
+   "summary": "For the United States, the agency reported commercial crude inventories of 410 million barrels at the end of October, the lowest end-of-October level since 2014.",
+   "body": "For the United States, the agency reported commercial crude inventories of 410 million barrels at the end of October, the lowest end-of-October level since 2014. It forecast American crude output reaching 14.3 million barrels a day in 2027. It also projected average U.S. retail diesel and gasoline prices of $5.03 and $3.73 a gallon, respectively, next year, with petroleum-product supply constraints continuing through 2027. Those are forecasts issued November 10 with model inputs finalized November 5. They predate Sunday's OPEC+ discussions and do not represent a market-price response to the meeting. The agency's forecast distinguishes expected crude supply recovery from the continuing…",
+   "sources": [
+    "https://finchannel.com/opec-leaves-2027-quotas-unpublished-as-capacity-talks-continue/143342/world-2/2026/11/"
+   ],
+   "publishedAt": "2026-11-29T20:58:14Z",
+   "topic": "Energy",
+   "id": "CC05B2AA86B2854B267A4679091D8467",
+   "provider": "Bigdata.com",
+   "sentiment": -0.16
+  },
+  {
+   "title": "Jews are losing political power in America, and Israel could pay the price - opinion",
+   "source": "Jpost.com",
+   "summary": "While support for Israel is no longer automatic, Congress, as a whole, remains more pro-Israel than one might think from social media postings.",
+   "body": "While support for Israel is no longer automatic, Congress, as a whole, remains more pro-Israel than one might think from social media postings.",
+   "sources": [
+    "https://www.jpost.com/opinion/article-915781"
+   ],
+   "publishedAt": "2026-11-29T20:55:10Z",
+   "topic": "World",
+   "id": "D71C8353A684D027A6FC564A156B6E8B",
+   "provider": "Bigdata.com",
+   "sentiment": 0.02
+  },
+  {
+   "title": "Trump's unpredictable policies eroding US global influence, warns former official",
+   "source": "Daijiworldcom",
+   "summary": "Arguing that America's global standing and influence were declining, Smart said foreign investors continued to value the country's record of innovation and economic growth but were increasingly learning how to resist…",
+   "body": "Arguing that America's global standing and influence were declining, Smart said foreign investors continued to value the country's record of innovation and economic growth but were increasingly learning how to resist Washington's economic pressure. \"The consequences - which will probably include a more chaotic, less America-friendly world - might not be fully visible now, or in the remainder of Mr. Trump's term. But the incoming Democratic Congress should take note: Shoring up America's reputation must begin immediately if the damage is to be contained,\" he wrote. Public opinion towards the United States has also weakened in several countries, according to research published earlier this…",
+   "sources": [
+    "https://www.daijiworld.com/news/newsDisplay?newsID=1336663"
+   ],
+   "publishedAt": "2026-11-29T20:36:09Z",
+   "topic": "World",
+   "id": "8DB79251F3813D5EE42BBD50739EFC09",
+   "provider": "Bigdata.com",
+   "sentiment": -0.44
+  },
+  {
    "title": "‘Some’ Say the New York Times Has a Genocidal Pro-Israel Bias",
    "source": "Zeteo",
    "summary": "The NYT propagated false claims of antisemitism, seemingly justifying NBC’s decision to censor an ad about Israel’s genocide in Gaza.",
@@ -711,6 +753,20 @@
    ],
    "publishedAt": "2026-11-29T20:23:15Z",
    "topic": "Independent"
+  },
+  {
+   "title": "Is AIPAC losing power in the US? | UpFront",
+   "source": "Al Jazeera Youtube",
+   "summary": "Is AIPAC losing power in the US?",
+   "body": "Is AIPAC losing power in the US? UpFront For decades, the American Israel Public Affairs Committee (AIPAC) has been one of the most powerful forces in United States politics. But the recent US midterm elections exposed growing cracks in its influence, as millions spent backing pro-Israel candidates failed to deliver key victories. Amid growing backlash over Israel's genocidal war in Gaza, AIPAC funding has increasingly become a political liability. So is the lobby's power beginning to wane? This week on UpFront, Marc Lamont Hill speaks with Eli Clifton, the author of Israel's Lobby: America in the Grip of a Foreign Power, about the midterms and AIPAC's diminishing power in US…",
+   "sources": [
+    "https://www.youtube.com/watch?v=Re_hyWdVtQw"
+   ],
+   "publishedAt": "2026-11-29T20:00:09Z",
+   "topic": "World",
+   "id": "3E9C5ACAF798EDE8F074F9802FB4C42A",
+   "provider": "Bigdata.com",
+   "sentiment": -0.33
   },
   {
    "title": "CPC, Formosa maintain fuel prices for 11th week",
@@ -783,20 +839,6 @@
    "sentiment": -0.72
   },
   {
-   "title": "Taiwanese President Hails Election Win for Democracy as Beijing Vows to Take Taiwan",
-   "source": "NTD",
-   "summary": "Such tactics routinely include dispatching Chinese military aircraft and naval vessels around Taiwan-pressure that continued right up to the vote.",
-   "body": "Such tactics routinely include dispatching Chinese military aircraft and naval vessels around Taiwan-pressure that continued right up to the vote. In the 24 hours ending at 6 a.m. local time on election day, Taiwan's Defense Ministry detected 33 sorties by Chinese military aircraft near the island, as well as eight navy vessels and four official ships. Joseph Wu, secretary-general of Taiwan's National Security Council, condemned the Chinese deployments in an X post on Nov. 27, criticizing China's People's Liberation Army (PLA) for trying to sway voters. \"Right before the people of Taiwan go to the polls to choose their mayors & local reps, the PLA sent a large group of military aircraft…",
-   "sources": [
-    "https://www.ntd.com/taiwanese-president-hails-election-win-for-democracy-as-beijing-vows-to-take-taiwan_1188042.html"
-   ],
-   "publishedAt": "2026-11-29T15:52:42Z",
-   "topic": "World",
-   "id": "7E4DDD1847D92ED64B45309615CBB2C9",
-   "provider": "Bigdata.com",
-   "sentiment": -0.7
-  },
-  {
    "title": "One of AIPAC’s Biggest Supporters Is Set To Be House Speaker. Zeteo’s New Film Exposes the Pro-Israel Lobby’s Influence.",
    "source": "Zeteo",
    "summary": "Watch Zeteo’s groundbreaking new investigative documentary, ‘Night Flower: Inside AIPAC’s Fight for Influence,’ which pulls back the curtain on one of the biggest lobbying groups in the country.",
@@ -806,20 +848,6 @@
    ],
    "publishedAt": "2026-11-29T15:03:24Z",
    "topic": "Independent"
-  },
-  {
-   "title": "US troops in Europe: Is the withdrawal merely being postponed, or is it being fundamentally reconsidered?",
-   "source": "WELTEXPRESS",
-   "summary": "On 26 November, Trump once again called on Russian President Vladimir Putin to make military concessions via his platform \" Truth Social \".",
-   "body": "On 26 November, Trump once again called on Russian President Vladimir Putin to make military concessions via his platform \" Truth Social \". This followed an evening meeting with NATO Secretary-General Mark Rutte at Mar-a-Lago, Florida, during which the US military presence in Europe was also discussed at length. From the US perspective, maintaining its military presence could also serve to strengthen its own negotiating position vis-à-vis Moscow. However, no direct link between the stalled peace process and the postponement of the Pentagon's decision has yet been established. Shifting power dynamics in Washington The third possible explanation relates to domestic political developments…",
-   "sources": [
-    "https://en.weltexpress.info/us-troops-in-europe-is-the-withdrawal-merely-being-postponed-or-is-it-being-fundamentally-reconsidered/"
-   ],
-   "publishedAt": "2026-11-29T14:54:06Z",
-   "topic": "World",
-   "id": "85F4490841B232F8095F57492A5E45AE",
-   "provider": "Bigdata.com",
-   "sentiment": -0.38
   },
   {
    "title": "US Treasury Prices Rise Ahead of PCE Inflation Data",
@@ -834,20 +862,6 @@
    "id": "E7CFFC6DEFEDDE7D6D530DE4212F9158",
    "provider": "Bigdata.com",
    "sentiment": 0.05
-  },
-  {
-   "title": "Rubio Overtakes Vance In New 2028 GOP Poll As Midterm Fallout Shakes Up The Field",
-   "source": "AOL.com",
-   "summary": "The shakeup in the polls follows a bruising election night that wiped out the GOP's governing trifecta in Washington.",
-   "body": "The shakeup in the polls follows a bruising election night that wiped out the GOP's governing trifecta in Washington. Republicans entered November 3 holding a 53-47 Senate majority, only for early November 4 returns to show Democrats flipping seven seats for a 54-44 advantage, with two races still undecided. Democrats also broke through in House districts long viewed as safe Republican strongholds, including a Lexington-area seat in Kentucky that Trump carried with 57 percent of the vote in 2024. Speaking on election night, House Speaker Mike Johnson acknowledged the uphill climb, noting that Republicans would have had to defy more than a century of midterm history to hold onto the…",
-   "sources": [
-    "https://www.aol.com/articles/rubio-overtakes-vance-2028-gop-133000000.html"
-   ],
-   "publishedAt": "2026-11-29T13:57:38Z",
-   "topic": "World",
-   "id": "4CC3BEBB0B389A543CE18D940F71F645",
-   "provider": "Bigdata.com",
-   "sentiment": -0.36
   },
   {
    "title": "Tariff Risks Hit China ETFs and U.S. Imports",
@@ -887,20 +901,6 @@
    ],
    "publishedAt": "2026-11-29T11:15:00Z",
    "topic": "Independent"
-  },
-  {
-   "title": "From midnight tomorrow: Gasoline price to fall by 24 agorot per liter",
-   "source": "Israel National News",
-   "summary": "The Energy Ministry announced that the price of self-service gasoline will fall from NIS 7.85 to NIS 7.61 per liter.",
-   "body": "The Energy Ministry announced that the price of self-service gasoline will fall from NIS 7.85 to NIS 7.61 per liter. In Eilat, the price will drop by 20 agorot per liter.",
-   "sources": [
-    "https://www.israelnationalnews.com/flashes/698810"
-   ],
-   "publishedAt": "2026-11-29T10:20:50Z",
-   "topic": "Energy",
-   "id": "21DB9F2F4CFA315D9B14F323B5A8DF19",
-   "provider": "Bigdata.com",
-   "sentiment": -0.18
   },
   {
    "title": "Journalists Could Be Forced to Out Their Sources Unless the Supreme Court Steps In",
