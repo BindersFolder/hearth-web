@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T02:02:04Z",
+ "updatedAt": "2026-11-29T02:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59212.8984,
-   "changePct": -0.17,
+   "price": 59275.6406,
+   "changePct": -0.07,
    "prevClose": 59315.9805,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1641.9,
-   "changePct": -0.24,
+   "price": 1643.14,
+   "changePct": -0.16,
    "prevClose": 1645.85,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,7 +94,7 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T01:10:28Z"
+   "asOf": "2026-11-29T02:10:08Z"
   },
   {
    "symbol": "BRENT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,7 +117,7 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T01:10:28Z"
+   "asOf": "2026-11-29T02:10:08Z"
   },
   {
    "symbol": "CRACK",
@@ -129,7 +129,7 @@
    "prevClose": 35.09,
    "note": "Gasoline 19.56 · Diesel 72.93",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.64,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T01:10:28Z"
+   "asOf": "2026-11-29T02:10:08Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T01:10:28Z"
+   "asOf": "2026-11-29T02:10:08Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-29T01:10:28Z"
+   "asOf": "2026-11-29T02:10:08Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.48,
    "note": "Week ago 3.6594 · Year ago 3.0222",
    "source": "AAA",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.37,
    "note": "Week ago 4.0357 · Year ago 3.1403",
    "source": "AAA",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.67,
    "note": "Week ago 5.8649 · Year ago 3.7673",
    "source": "AAA",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.23,
    "note": "Week ago 6.261 · Year ago 3.9419",
    "source": "AAA",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-29T02:02:04Z"
+   "asOf": "2026-11-29T02:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-11-29T01:10:28Z"
+   "asOf": "2026-11-29T02:10:08Z"
   }
  ],
  "weather": {
@@ -700,6 +700,48 @@
  },
  "news": [
   {
+   "title": "Energy Market Wrap: Crude Oil Prices Surge, Brent Tops $96",
+   "source": "EUROPE SAYS",
+   "summary": "Russia's attacks on energy and port infrastructure in Ukraine, as well as an attack targeting a refinery belonging to Russian oil company Lukoil in the Perm region, more than 1,500 kilometers from the Ukrainian…",
+   "body": "Russia's attacks on energy and port infrastructure in Ukraine, as well as an attack targeting a refinery belonging to Russian oil company Lukoil in the Perm region, more than 1,500 kilometers from the Ukrainian border, also added to supply concerns. On the supply side, Libya's National Oil Corporation (NOC) resumed crude oil flows from the Sharara oil field following the reopening of its pipeline, according to international media reports, adding to expectations of improved supply. Meanwhile, US inventory data provided some support to prices, limiting the downward pressure from improving supply prospects. According to data released by the Energy Information Administration (EIA), US…",
+   "sources": [
+    "https://www.europesays.com/3408042/"
+   ],
+   "publishedAt": "2026-11-29T01:59:13Z",
+   "topic": "Energy",
+   "id": "3C7275BE1F9AA34D1914BE9D5CEFDEEA",
+   "provider": "Bigdata.com",
+   "sentiment": -0.54
+  },
+  {
+   "title": "Petrol and diesel prices today, November 29: Check fuel cost in Delhi, Mumbai, Bengaluru",
+   "source": "Livemint",
+   "summary": "In recent weeks, though, oil product flows have picked up through the Strait of Hormuz, adding crucial extra barrels to the market.",
+   "body": "In recent weeks, though, oil product flows have picked up through the Strait of Hormuz, adding crucial extra barrels to the market. Refineries elsewhere have been running at breakneck speed to fill the supply gap. All the while, demand has cratered, with the International Energy Agency seeing consumption falling almost 3 million barrels a day this year. Further emergency stockpile releases from IEA member countries are also taking some of the heat out of fuel markets, with European nations set to release at least 15 million barrels of diesel between early November and the end of February, according to the Paris-based watchdog. Those factors have combined to ease cost pressures that…",
+   "sources": [
+    "https://www.livemint.com/news/india/petrol-and-diesel-prices-today-november-29-check-fuel-cost-in-delhi-mumbai-bengaluru-11795915563816.html"
+   ],
+   "publishedAt": "2026-11-29T01:48:10Z",
+   "topic": "Energy",
+   "id": "06A6204B025EDAF80B847D68AC9DBC00",
+   "provider": "Bigdata.com",
+   "sentiment": -0.48
+  },
+  {
+   "title": "WHO chief urges US to lift sanctions on Cuba",
+   "source": "Malay Mail",
+   "summary": "The 2025 figures predate the US fuel blockade imposed in January.",
+   "body": "The 2025 figures predate the US fuel blockade imposed in January. The blockade, which builds on a six-decade US trade embargo, sharply accelerated the worst crisis in Cuba in decades, leaving state services on the brink of collapse. US President Donald Trump has hinted at launching a military intervention to overthrow the country's Communist ruling party, and US Secretary of State Marco Rubio urged Cubans last month to work with American intelligence services. Cuba has also been under a US trade embargo since 1962. WHO chief Tedros painted a grim picture of a health system in \"critical\" condition on Tuesday during a visit to Havana. He said the infant mortality rate had more than…",
+   "sources": [
+    "https://www.malaymail.com/news/world/2026/11/29/who-chief-urges-us-to-lift-sanctions-on-cuba/245181"
+   ],
+   "publishedAt": "2026-11-29T01:16:56Z",
+   "topic": "World",
+   "id": "63D6B390AB9FBC70D04D7333E5407E65",
+   "provider": "Bigdata.com",
+   "sentiment": -0.68
+  },
+  {
    "title": "UAE petrol prices: Could drivers see a price cut in December 2026?",
    "source": "ArabianBusiness.com",
    "summary": "UAE petrol prices for December 2026 The UAE's Gasoline and Diesel Prices Follow-up Committee reduced petrol prices by 5.6 per cent in November, while diesel prices declined by 1.04 per cent compared with October.",
@@ -726,20 +768,6 @@
    "id": "7C4DABF8C552E268AE333D56AEDF7C27",
    "provider": "Bigdata.com",
    "sentiment": -0.39
-  },
-  {
-   "title": "because of the ban",
-   "source": "Glaad (United States)",
-   "summary": "The ban harms the military's reputation The transgender ban harms the military's reputation and hence its appeal to millions of qualified non-transgender Americans by casting the armed forces as unwelcoming and…",
-   "body": "The ban harms the military's reputation The transgender ban harms the military's reputation and hence its appeal to millions of qualified non-transgender Americans by casting the armed forces as unwelcoming and intolerant. Mainstream editorial pages, for example, have been scathing in their criticism of the military's ban. The New York Times ran headlines such as \"Trump's Heartless Transgender Military Ban Gets a Second Shot,\" with its editorial board calling the ban the \"latest example of [the president's] disgraceful proclivity ... to transform America 37 into a country that divides and dehumanizes its people.\" A column in USA Today was 38 entitled, \"Transgender military ban: Trump…",
-   "sources": [
-    "https://palmcenterlegacy.org/wp-content/uploads/DoDs-Transgender-Ban-Has-Harmed-Military-Readiness-copy-3.pdf"
-   ],
-   "publishedAt": "2026-11-29T00:07:48Z",
-   "topic": "World",
-   "id": "B011DE45D7B852FCAB6A6B5E36B73926",
-   "provider": "Bigdata.com",
-   "sentiment": -0.67
   },
   {
    "title": "U.S. gas prices are falling-but these states face a spike",
@@ -779,20 +807,6 @@
    ],
    "publishedAt": "2026-11-28T18:01:00Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Fuel price retreat brings relief to drivers and central banks",
-   "source": "The Economic Times",
-   "summary": "Gasoline prices have fallen in the United States and Europe, providing relief for drivers during the Thanksgiving season.",
-   "body": "Gasoline prices have fallen in the United States and Europe, providing relief for drivers during the Thanksgiving season. The drop is attributed to increased oil flows through major shipping routes and high refinery outputs. Additionally, consumption has decreased significantly, prompting emergency stock releases from countries in the International Energy Agency. Although inflation is easing, uncertainties remain due to ongoing global conflicts affecting supply chains. Early signs of that relief came on Friday, when inflation in France and Spain slowed much more than anticipated as energy pressures eased. American drivers were spared record gasoline prices when they hit the roads for…",
-   "sources": [
-    "https://economictimes.indiatimes.com/news/international/world-news/fuel-price-retreat-brings-relief-to-drivers-and-central-banks/articleshow/136252433.cms"
-   ],
-   "publishedAt": "2026-11-28T17:29:06Z",
-   "topic": "Energy",
-   "id": "B32F4E8F6726C1DB3136EAB4413743E9",
-   "provider": "Bigdata.com",
-   "sentiment": -0.16
   },
   {
    "title": "Poland's call for a no-fly zone in Ukraine means NATO direct war with Russia",
@@ -885,20 +899,6 @@
    "id": "B88B5A2848FABE7CEA0EFC5EB4DFBF04",
    "provider": "Bigdata.com",
    "sentiment": -0.09
-  },
-  {
-   "title": "Oil Prices Rise as Supply Concerns and Geopolitical Tensions Mount",
-   "source": "EUROPE SAYS",
-   "summary": "Australia has also made headlines with its new legislation mandating liquefied natural gas (LNG) exporters to reserve a percentage of their output for domestic needs, aiming to address rising energy prices at home.",
-   "body": "Australia has also made headlines with its new legislation mandating liquefied natural gas (LNG) exporters to reserve a percentage of their output for domestic needs, aiming to address rising energy prices at home. In a related context, further unsettling news comes from Yemen, where Houthi militias reported attacks on Saudi oil facilities, initiating concerns regarding long-term production impacts. Satellite imaging has confirmed damage, although Saudi authorities have yet to elucidate on the scale of the impact. Moreover, as tensions rise in the Gulf region, other developments, such as the damage inflicted on a Russian refining facility by Ukrainian forces, underscore the complexities…",
-   "sources": [
-    "https://www.europesays.com/3406574/"
-   ],
-   "publishedAt": "2026-11-28T09:27:52Z",
-   "topic": "Energy",
-   "id": "8EDA07AE6146DD675E0E53D881290736",
-   "provider": "Bigdata.com",
-   "sentiment": -0.53
   },
   {
    "title": "Israeli Forces Arrest American Human Rights Worker Mel Duncan in the West Bank",
