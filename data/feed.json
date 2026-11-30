@@ -1,90 +1,90 @@
 {
- "updatedAt": "2026-11-30T16:32:04Z",
+ "updatedAt": "2026-11-30T16:47:04Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 731.38,
-   "changePct": 0.01,
+   "price": 730.68,
+   "changePct": -0.08,
    "prevClose": 731.3,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 656.775,
-   "changePct": 0.95,
+   "price": 655.83,
+   "changePct": 0.8,
    "prevClose": 650.62,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 507.67,
-   "changePct": -0.24,
+   "price": 507.36,
+   "changePct": -0.3,
    "prevClose": 508.88,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 273.14,
-   "changePct": -0.69,
+   "price": 273.06,
+   "changePct": -0.72,
    "prevClose": 275.0486,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 58838.6992,
-   "changePct": -1.84,
+   "price": 58722.8086,
+   "changePct": -2.03,
    "prevClose": 59938.7891,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1632.23,
-   "changePct": -1.35,
+   "price": 1630.6899,
+   "changePct": -1.44,
    "prevClose": 1654.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 84.03,
-   "changePct": -0.08,
+   "price": 83.62,
+   "changePct": -0.57,
    "prevClose": 84.1,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T16:10:56Z"
+   "asOf": "2026-11-30T16:11:00Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 89.14,
-   "changePct": -2.89,
+   "price": 88.79,
+   "changePct": -3.27,
    "prevClose": 91.79,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T16:10:56Z"
+   "asOf": "2026-11-30T16:11:00Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 36.94,
-   "changePct": -0.62,
+   "price": 36.62,
+   "changePct": -1.48,
    "prevClose": 37.17,
-   "note": "Gasoline 19.82 · Diesel 71.18",
+   "note": "Gasoline 19.67 · Diesel 70.52",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.404,
-   "changePct": -1.68,
+   "price": 3.377,
+   "changePct": -2.46,
    "prevClose": 3.462,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4726,
-   "changePct": 0.16,
+   "price": 2.4592,
+   "changePct": -0.38,
    "prevClose": 2.4686,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.6954,
-   "changePct": -0.8,
+   "price": 3.67,
+   "changePct": -1.48,
    "prevClose": 3.7251,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.76,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T16:10:56Z"
+   "asOf": "2026-11-30T16:11:00Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T16:10:56Z"
+   "asOf": "2026-11-30T16:11:00Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T16:10:56Z"
+   "asOf": "2026-11-30T16:11:00Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.31,
    "note": "Week ago 3.6366 · Year ago 3.0048",
    "source": "AAA",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.24,
    "note": "Week ago 4.0135 · Year ago 3.134",
    "source": "AAA",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.44,
    "note": "Week ago 5.8182 · Year ago 3.7498",
    "source": "AAA",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,84 +252,84 @@
    "changePct": -0.29,
    "note": "Week ago 6.2472 · Year ago 3.9353",
    "source": "AAA",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3661.7,
-   "changePct": -1.05,
+   "price": 3654.8999,
+   "changePct": -1.24,
    "prevClose": 3700.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.4,
-   "changePct": -2.68,
+   "price": 43.155,
+   "changePct": -3.23,
    "prevClose": 44.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.548,
-   "changePct": -1.56,
+   "price": 5.5325,
+   "changePct": -1.84,
    "prevClose": 5.636,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 4.972,
-   "changePct": 0.73,
+   "price": 4.97,
+   "changePct": 0.69,
    "prevClose": 4.936,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.505,
-   "changePct": 0.38,
+   "price": 104.57,
+   "changePct": 0.45,
    "prevClose": 104.106,
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 22.8,
+   "price": 23.01,
    "changePct": null,
    "prevClose": 23.81,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T16:32:04Z"
+   "asOf": "2026-11-30T16:47:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-11-30T16:10:56Z"
+   "asOf": "2026-11-30T16:11:00Z"
   }
  ],
  "weather": {
@@ -351,7 +351,7 @@
   "low": 32,
   "humidity": 93,
   "wind": 9,
-  "summary": "Rain likely before 10am. Partly sunny. High near 59, with temperatures falling to around 50 in the afternoon. West wind 8 to 17 mph, with gusts as high as 39 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible. Mostly clear. Low around 32, with temperatures rising to around 34…",
+  "summary": "A slight chance of rain before 10am. Partly sunny. High near 59, with temperatures falling to around 50 in the afternoon. West wind 8 to 17 mph, with gusts as high as 39 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible. Mostly clear. Low around 32, with temperatures rising to…",
   "alerts": [],
   "hourly": [
    {
@@ -576,11 +576,11 @@
     "date": "2026-11-30",
     "high": 59,
     "condition": "rain",
-    "conditionText": "Light Rain Likely then Partly Sunny",
-    "precipPct": 68,
+    "conditionText": "Slight Chance Light Rain then Partly Sunny",
+    "precipPct": 19,
     "wind": 17,
     "windText": "W 8 to 17 mph",
-    "summary": "Rain likely before 10am. Partly sunny. High near 59, with temperatures falling to around 50 in the afternoon. West wind 8 to 17 mph, with gusts as high as 39 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
+    "summary": "A slight chance of rain before 10am. Partly sunny. High near 59, with temperatures falling to around 50 in the afternoon. West wind 8 to 17 mph, with gusts as high as 39 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
     "low": 32,
     "night": {
      "low": 32,
