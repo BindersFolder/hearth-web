@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T23:32:04Z",
+ "updatedAt": "2026-11-30T23:47:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59523.4219,
-   "changePct": -0.69,
+   "price": 59602.6797,
+   "changePct": -0.56,
    "prevClose": 59938.7891,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1664.15,
-   "changePct": 0.58,
+   "price": 1664.79,
+   "changePct": 0.62,
    "prevClose": 1654.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 82.4,
-   "changePct": -2.02,
+   "price": 82.41,
+   "changePct": -2.01,
    "prevClose": 84.1,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 35.56,
-   "changePct": -4.33,
+   "price": 35.51,
+   "changePct": -4.47,
    "prevClose": 37.17,
-   "note": "Gasoline 19.23 · Diesel 68.22",
+   "note": "Gasoline 19.16 · Diesel 68.21",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.409,
-   "changePct": -1.53,
+   "price": 3.408,
+   "changePct": -1.56,
    "prevClose": 3.462,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4197,
-   "changePct": -1.98,
+   "price": 2.4184,
+   "changePct": -2.03,
    "prevClose": 2.4686,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.5862,
+   "price": 3.5863,
    "changePct": -3.73,
    "prevClose": 3.7251,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.31,
    "note": "Week ago 3.6366 · Year ago 3.0048",
    "source": "AAA",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.24,
    "note": "Week ago 4.0135 · Year ago 3.134",
    "source": "AAA",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.44,
    "note": "Week ago 5.8182 · Year ago 3.7498",
    "source": "AAA",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.29,
    "note": "Week ago 6.2472 · Year ago 3.9353",
    "source": "AAA",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3657.5,
-   "changePct": -1.17,
+   "price": 3655.6001,
+   "changePct": -1.22,
    "prevClose": 3700.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.325,
-   "changePct": -2.85,
+   "price": 43.27,
+   "changePct": -2.97,
    "prevClose": 44.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.5775,
-   "changePct": -1.04,
+   "price": 5.57,
+   "changePct": -1.17,
    "prevClose": 5.636,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T23:32:04Z"
+   "asOf": "2026-11-30T23:47:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -344,25 +344,16 @@
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
-  "condition": "sun",
-  "conditionText": "Mostly Sunny",
-  "temp": 47,
-  "high": 59,
+  "condition": "clearNight",
+  "conditionText": "Mostly Clear",
+  "temp": 45,
+  "high": 45,
   "low": 33,
   "humidity": 60,
-  "wind": 15,
-  "summary": "Mostly sunny. High near 59, with temperatures falling to around 47 in the afternoon. Northwest wind around 17 mph, with gusts as high as 33 mph. Clear, with a low around 33. Northwest wind 6 to 14 mph, with gusts as high as 29 mph. Sunny. High near 46, with temperatures falling to around 42 in the afternoon. Northwest wind…",
+  "wind": 14,
+  "summary": "Clear, with a low around 33. Northwest wind 6 to 14 mph, with gusts as high as 29 mph. Clear, with a low around 33. Northwest wind 6 to 14 mph, with gusts as high as 29 mph. Sunny. High near 46, with temperatures falling to around 42 in the afternoon. Northwest wind around 5 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-11-30T17:00:00-05:00",
-    "temp": 47,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
-    "precipPct": 0,
-    "wind": 15,
-    "humidity": 60
-   },
    {
     "time": "2026-11-30T18:00:00-05:00",
     "temp": 45,
@@ -569,18 +560,20 @@
     "precipPct": 0,
     "wind": 3,
     "humidity": 53
+   },
+   {
+    "time": "2026-12-01T17:00:00-05:00",
+    "temp": 42,
+    "condition": "cloud",
+    "conditionText": "Mostly Cloudy",
+    "precipPct": 0,
+    "wind": 2,
+    "humidity": 60
    }
   ],
   "daily": [
    {
     "date": "2026-11-30",
-    "high": 59,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
-    "precipPct": 0,
-    "wind": 17,
-    "windText": "NW 17 mph",
-    "summary": "Mostly sunny. High near 59, with temperatures falling to around 47 in the afternoon. Northwest wind around 17 mph, with gusts as high as 33 mph.",
     "low": 33,
     "night": {
      "low": 33,
@@ -588,7 +581,12 @@
      "conditionText": "Clear",
      "summary": "Clear, with a low around 33. Northwest wind 6 to 14 mph, with gusts as high as 29 mph.",
      "precipPct": 0
-    }
+    },
+    "high": 45,
+    "conditionText": "Clear",
+    "condition": "clearNight",
+    "summary": "Clear, with a low around 33. Northwest wind 6 to 14 mph, with gusts as high as 29 mph.",
+    "precipPct": 0
    },
    {
     "date": "2026-12-01",
@@ -622,7 +620,7 @@
      "low": 32,
      "condition": "fog",
      "conditionText": "Partly Cloudy then Patchy Fog",
-     "summary": "Patchy fog after 2am. Partly cloudy, with a low around 32.",
+     "summary": "Patchy fog after 2am. Partly cloudy, with a low around 32. Southwest wind around 2 mph.",
      "precipPct": 0
     }
    },
@@ -634,7 +632,7 @@
     "precipPct": 0,
     "wind": 7,
     "windText": "SW 1 to 7 mph",
-    "summary": "Patchy fog before 9am. Mostly sunny, with a high near 57.",
+    "summary": "Patchy fog before 9am. Mostly sunny. High near 57, with temperatures falling to around 53 in the afternoon.",
     "low": 41,
     "night": {
      "low": 41,
@@ -694,7 +692,7 @@
      "low": 36,
      "condition": "rain",
      "conditionText": "Chance Light Rain",
-     "summary": "A chance of rain after 7pm. Mostly cloudy, with a low around 36.",
+     "summary": "A chance of rain after 7pm. Mostly cloudy, with a low around 36. Chance of precipitation is 30%.",
      "precipPct": 31
     }
    }
