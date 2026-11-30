@@ -1,77 +1,77 @@
 {
- "updatedAt": "2026-11-30T15:02:04Z",
+ "updatedAt": "2026-11-30T15:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 731.685,
-   "changePct": 0.05,
+   "price": 731.23,
+   "changePct": -0.01,
    "prevClose": 731.3,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 656.285,
-   "changePct": 0.87,
+   "price": 655.7,
+   "changePct": 0.78,
    "prevClose": 650.62,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 508.68,
-   "changePct": -0.04,
+   "price": 508.58,
+   "changePct": -0.06,
    "prevClose": 508.88,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 273.86,
-   "changePct": -0.43,
+   "price": 273.255,
+   "changePct": -0.65,
    "prevClose": 275.0486,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 58989.7617,
-   "changePct": -1.58,
+   "price": 58907.5117,
+   "changePct": -1.72,
    "prevClose": 59938.7891,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1636.64,
-   "changePct": -1.08,
+   "price": 1637.35,
+   "changePct": -1.04,
    "prevClose": 1654.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T14:10:45Z"
+   "asOf": "2026-11-30T15:10:49Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 88.98,
-   "changePct": -3.06,
+   "price": 89.06,
+   "changePct": -2.97,
    "prevClose": 91.79,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T14:10:45Z"
+   "asOf": "2026-11-30T15:10:49Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.25,
-   "changePct": 0.22,
+   "price": 37.56,
+   "changePct": 1.05,
    "prevClose": 37.17,
-   "note": "Gasoline 20.08 · Diesel 71.59",
+   "note": "Gasoline 20.35 · Diesel 71.98",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4748,
-   "changePct": 0.25,
+   "price": 2.4812,
+   "changePct": 0.51,
    "prevClose": 2.4686,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7013,
-   "changePct": -0.64,
+   "price": 3.7105,
+   "changePct": -0.39,
    "prevClose": 3.7251,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.76,
+   "price": 3.73,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T14:10:45Z"
+   "asOf": "2026-11-30T15:10:49Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T14:10:45Z"
+   "asOf": "2026-11-30T15:10:49Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T14:10:45Z"
+   "asOf": "2026-11-30T15:10:49Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.31,
    "note": "Week ago 3.6366 · Year ago 3.0048",
    "source": "AAA",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.24,
    "note": "Week ago 4.0135 · Year ago 3.134",
    "source": "AAA",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.44,
    "note": "Week ago 5.8182 · Year ago 3.7498",
    "source": "AAA",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,84 +252,84 @@
    "changePct": -0.29,
    "note": "Week ago 6.2472 · Year ago 3.9353",
    "source": "AAA",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3650.7,
-   "changePct": -1.35,
+   "price": 3672.3999,
+   "changePct": -0.76,
    "prevClose": 3700.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.11,
-   "changePct": -3.33,
+   "price": 43.34,
+   "changePct": -2.81,
    "prevClose": 44.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.545,
-   "changePct": -1.61,
+   "price": 5.542,
+   "changePct": -1.67,
    "prevClose": 5.636,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 4.96,
-   "changePct": 0.49,
+   "price": 4.974,
+   "changePct": 0.77,
    "prevClose": 4.936,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.419,
-   "changePct": 0.3,
+   "price": 104.439,
+   "changePct": 0.32,
    "prevClose": 104.106,
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 23.15,
+   "price": 23.07,
    "changePct": null,
    "prevClose": 23.81,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T15:02:04Z"
+   "asOf": "2026-11-30T15:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-11-30T14:10:45Z"
+   "asOf": "2026-11-30T15:10:49Z"
   }
  ],
  "weather": {
@@ -351,7 +351,7 @@
   "low": 32,
   "humidity": 100,
   "wind": 8,
-  "summary": "Rain before 10am. Partly sunny. High near 59, with temperatures falling to around 50 in the afternoon. Southwest wind 8 to 17 mph, with gusts as high as 39 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible. Mostly clear. Low around 32, with temperatures rising to around 34…",
+  "summary": "Rain likely before 10am. Partly sunny. High near 59, with temperatures falling to around 50 in the afternoon. West wind 8 to 17 mph, with gusts as high as 39 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible. Mostly clear. Low around 32, with temperatures rising to around 34…",
   "alerts": [],
   "hourly": [
    {
@@ -576,11 +576,11 @@
     "date": "2026-11-30",
     "high": 59,
     "condition": "rain",
-    "conditionText": "Light Rain then Partly Sunny",
-    "precipPct": 86,
+    "conditionText": "Light Rain Likely then Partly Sunny",
+    "precipPct": 68,
     "wind": 17,
-    "windText": "SW 8 to 17 mph",
-    "summary": "Rain before 10am. Partly sunny. High near 59, with temperatures falling to around 50 in the afternoon. Southwest wind 8 to 17 mph, with gusts as high as 39 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible.",
+    "windText": "W 8 to 17 mph",
+    "summary": "Rain likely before 10am. Partly sunny. High near 59, with temperatures falling to around 50 in the afternoon. West wind 8 to 17 mph, with gusts as high as 39 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
     "low": 32,
     "night": {
      "low": 32,
@@ -702,6 +702,60 @@
  },
  "news": [
   {
+   "title": "US stocks rise again to trim their big loss for November",
+   "source": "Killeen Daily Herald",
+   "summary": "The U.S.",
+   "body": "The U.S. stock market is rising and trimming its loss for a manic November marred by some of Wall Street's sharpest swings in years NEW YORK (AP) - The U.S. stock market is rising Monday and trimming its loss for a manic November marred by some of Wall Street's sharpest swings in years. The S&P 500 climbed 0.6%, and technology stocks helped lead the way. Gains for companies like Broadcom and Micron Technology drove the Nasdaq composite up a market-leading 0.9%, as of 9:35 a.m. Eastern time, while the Dow Jones Industrial Average was up 154 points, or 0.3%.",
+   "sources": [
+    "https://kdhnews.com/news/nation/us-stocks-rise-again-to-trim-their-big-loss-for-november/article_ac7fd373-90a0-50cd-94c2-714e555cb9d9.html"
+   ],
+   "publishedAt": "2026-11-30T15:00:26Z",
+   "topic": "Markets",
+   "id": "FBBD2F8C25B49E430C3B69AF4EB55DF6",
+   "provider": "Bigdata.com",
+   "sentiment": 0.43
+  },
+  {
+   "title": "US STOCKS-US stocks advance as AI recovery continues after choppy run",
+   "source": "Devdiscourse",
+   "summary": "Money markets data showed that traders &#8288;were fully pricing in a quarter-percentage-point rate increase after last week's data pointed to resilient economic growth and persistent inflation pressures.",
+   "body": "Money markets data showed that traders &#8288;were fully pricing in a quarter-percentage-point rate increase after last week's data pointed to resilient economic growth and persistent inflation pressures. Meanwhile, online spending on Cyber Monday, traditionally the year's biggest online &#8288;shopping day, is expected to grow 7% to 10% &#8288;in 2026, according to Adobe Analytics, after Black Friday spending jumped 11% to a record $13.1 billion and exceeded the firm's forecast. Advancing issues outnumbered decliners by a 1.18-to-1 ratio on the NYSE, and by a 1.4-to-1 ratio on the Nasdaq. The S&P 500 posted four new 52-week highs and no new lows, while the Nasdaq Composite recorded 35…",
+   "sources": [
+    "https://www.devdiscourse.com/article/international/4014130-us-stocks-us-stocks-advance-as-ai-recovery-continues-after-choppy-run"
+   ],
+   "publishedAt": "2026-11-30T14:49:30Z",
+   "topic": "Markets",
+   "id": "067370541D79A80731FCF630998B0FB4",
+   "provider": "Bigdata.com",
+   "sentiment": 0.3
+  },
+  {
+   "title": "Jobs, Politics, AI on Tap for the Economy This Week",
+   "source": "US News & World Report",
+   "summary": "A steady job market goes a long way to keeping consumers happy.",
+   "body": "A steady job market goes a long way to keeping consumers happy. But so do declining oil prices. And Americans are getting an early Christmas present this season with oil prices on tap for their first monthly decline since June. That is the result of a lull in military activity between the U.S. and Iran. International oil prices are down about $20 a barrel from the $117 reached at the end of October, pushing average national gasoline prices to $3.50. The group of oil producing nations failed to agree on any production quotas over the weekend, and analysts now expect a surplus of oil in 2027, pending any disruption in the Middle East. That removes at least one headache from the economy…",
+   "sources": [
+    "https://www.usnews.com/news/national-news/articles/2026-11-30/jobs-politics-ai-on-tap-for-the-economy-this-week"
+   ],
+   "publishedAt": "2026-11-30T14:32:42Z",
+   "topic": "Energy",
+   "id": "668CC1C012572D06B744F82D1BEEACD0",
+   "provider": "Bigdata.com",
+   "sentiment": -0.39
+  },
+  {
+   "title": "Natural Gas Update: European Futures Rise Amid Cold Weather Forecasts, US Prices Edge Lower",
+   "source": "MT Newswires - Global Energy",
+   "summary": "This comes as the region grapples with low gas inventories, at just 65.51% of capacity, compared to 75.62% during the corresponding period a year ago, according to Gas Infrastructure Europe.",
+   "body": "This comes as the region grapples with low gas inventories, at just 65.51% of capacity, compared to 75.62% during the corresponding period a year ago, according to Gas Infrastructure Europe. Inventories were also significantly below the five-year average for this period, at 84.2%, according to the Swiss Federal Office of Energy. Meanwhile, two more vessels came under attack already this week, while transiting the Strait of Hormuz, as tensions in the region remained elevated, according to the UK's Maritime Trade Operations. Traffic along the strait dipped to just 10 transits on Sunday, according to ShipFinder, amid persistent attacks against commercial vessels in the region. US gas prices…",
+   "sources": [],
+   "publishedAt": "2026-11-30T14:07:09Z",
+   "topic": "Energy",
+   "id": "3E3110F11C7D92889A14F61A293FFE20",
+   "provider": "Bigdata.com",
+   "sentiment": -0.57
+  },
+  {
    "title": "The Waters That End Empires",
    "source": "The Intercept",
    "summary": "How Trump set off a chain reaction that accelerated U.S",
@@ -797,20 +851,6 @@
    "sentiment": -0.09
   },
   {
-   "title": "Prices of Gasoline, Diesel and Heating Oil to Drop Again From Tomorrow",
-   "source": "Ground News",
-   "summary": "You will now pay just under a euro less for 50 liters of gasoline than before.",
-   "body": "You will now pay just under a euro less for 50 liters of gasoline than before. And a good three euros less for 50 liters of diesel.",
-   "sources": [
-    "https://ground.news/article/new-fuel-price-cuts-expected"
-   ],
-   "publishedAt": "2026-11-30T12:43:30Z",
-   "topic": "Energy",
-   "id": "EAFF132319F255764E0221BA1866E662",
-   "provider": "Bigdata.com",
-   "sentiment": 0.29
-  },
-  {
    "title": "Earthquakes and weather alerts hit the U.S.",
    "source": "Yahoo! News",
    "summary": "Trump adviser on Huang President Trump's top economic adviser Kevin Hassett faced questions on Jensen Huang's reinstatement as Nvidia CEO in TV interviews Sunday.",
@@ -825,20 +865,6 @@
    "sentiment": -0.2
   },
   {
-   "title": "Natural Gas Engines Market Forecast to 2035, Driven by Power Generation and Marine Propulsion Demand",
-   "source": "IndexBox",
-   "summary": "Demand Drivers and Constraints Primary Demand Drivers Rising demand for cleaner power generation as natural gas displaces coal and diesel, supported by emissions regulations and energy transition policies.",
-   "body": "Demand Drivers and Constraints Primary Demand Drivers Rising demand for cleaner power generation as natural gas displaces coal and diesel, supported by emissions regulations and energy transition policies. Expansion of oil and gas compression and pipeline infrastructure, particularly in North America and the Middle East, driving demand for high-horsepower gas engines. Stringent marine emissions regulations, such as IMO 2020 and Emission Control Areas, accelerating the adoption of dual-fuel and gas engines in marine propulsion. Growth in cogeneration and combined heat and power (CHP) applications, driven by industrial energy efficiency needs and decentralized power trends. Increasing…",
-   "sources": [
-    "https://www.indexbox.io/blog/natural-gas-engines-market-forecast-to-2035-driven-by-power-generation-and-marine-propulsion-demand/"
-   ],
-   "publishedAt": "2026-11-30T12:22:12Z",
-   "topic": "Energy",
-   "id": "68618287C6CC66F0BFA8D8E6C8BC03B0",
-   "provider": "Bigdata.com",
-   "sentiment": -0.52
-  },
-  {
    "title": "Associated Press 100 Photos of 2026: AP photos that defined the year",
    "source": "Idaho Press",
    "summary": "No year is without tumult, but 2026 felt relentless.",
@@ -851,34 +877,6 @@
    "id": "B2F3092510D5EA3A08F8178C00C0A65E",
    "provider": "Bigdata.com",
    "sentiment": -0.65
-  },
-  {
-   "title": "Fuel prices to drop by as much as P3.90/liter",
-   "source": "BusinessWorld",
-   "summary": "THE DEPARTMENT of Energy (DoE) said its guidance on fuel prices at the pump points to de creases of between P1.50 and P3.90 per liter, granting greater flexibility for fuel retailers to determine their prices.",
-   "body": "THE DEPARTMENT of Energy (DoE) said its guidance on fuel prices at the pump points to de creases of between P1.50 and P3.90 per liter, granting greater flexibility for fuel retailers to determine their prices. In an advisory on Monday, the DoE said beginning Tuesday, Dec. 1, diesel prices may fall by between P1.60 and P3.10 per liter, while kerosene prices may decline by between P1.50 and P3 per liter. Seaoil Philippines, Inc. said it is set to implement price cuts at the lower end of the range prescribed by the DoE. \"Oil prices declined further as the market focused on improving supply fundamentals and growing expectations of a global oil surplus,\" the DoE said. The latest round of…",
-   "sources": [
-    "https://bworldonline.com/economy/2026/11/30/797653/fuel-prices-to-drop-by-as-much-as-p3-90-liter/"
-   ],
-   "publishedAt": "2026-11-30T12:04:09Z",
-   "topic": "Energy",
-   "id": "1FA92DECC17E32490317DF0AF3448C20",
-   "provider": "Bigdata.com",
-   "sentiment": -0.47
-  },
-  {
-   "title": "Gasoline Prices in Europe Plunge to 9-Month Low - Oversupply Pressures Refiners",
-   "source": "Ground News",
-   "summary": "Rising crude flows from the Persian Gulf and falling seasonal demand create a surplus of gasoline in the European market - Competition from the US and Nigeria, stockpiling and high profit margins in diesel and…",
-   "body": "Rising crude flows from the Persian Gulf and falling seasonal demand create a surplus of gasoline in the European market - Competition from the US and Nigeria, stockpiling and high profit margins in diesel and aviation fuels",
-   "sources": [
-    "https://ground.news/article/nine-weeks-of-declines-ease-the-price-of-fuels-in-europe"
-   ],
-   "publishedAt": "2026-11-30T12:02:35Z",
-   "topic": "Energy",
-   "id": "11A9A736F8A72A0B6AA07861FD06E615",
-   "provider": "Bigdata.com",
-   "sentiment": 0.21
   },
   {
    "title": "First Draft: Trump Undercut Iran Starlink Attack Denials – and Showed the Need to Rein in Musk",
