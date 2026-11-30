@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T14:02:04Z",
+ "updatedAt": "2026-11-30T14:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 58987.5703,
-   "changePct": -1.59,
+   "price": 58796.1992,
+   "changePct": -1.91,
    "prevClose": 59938.7891,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1634.89,
-   "changePct": -1.19,
+   "price": 1627.8,
+   "changePct": -1.61,
    "prevClose": 1654.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 84.31,
-   "changePct": 0.25,
+   "price": 84.44,
+   "changePct": 0.4,
    "prevClose": 84.1,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T13:10:46Z"
+   "asOf": "2026-11-30T14:10:45Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 89.17,
-   "changePct": -2.85,
+   "price": 89.28,
+   "changePct": -2.73,
    "prevClose": 91.79,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T13:10:46Z"
+   "asOf": "2026-11-30T14:10:45Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.05,
-   "changePct": -0.32,
+   "price": 36.69,
+   "changePct": -1.29,
    "prevClose": 37.17,
-   "note": "Gasoline 19.98 · Diesel 71.21",
+   "note": "Gasoline 19.57 · Diesel 70.91",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.403,
-   "changePct": -1.7,
+   "price": 3.373,
+   "changePct": -2.57,
    "prevClose": 3.462,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.483,
-   "changePct": 0.58,
+   "price": 2.4765,
+   "changePct": 0.32,
    "prevClose": 2.4686,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7028,
-   "changePct": -0.6,
+   "price": 3.6989,
+   "changePct": -0.7,
    "prevClose": 3.7251,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.75,
+   "price": 3.76,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T13:10:46Z"
+   "asOf": "2026-11-30T14:10:45Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T13:10:46Z"
+   "asOf": "2026-11-30T14:10:45Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T13:10:46Z"
+   "asOf": "2026-11-30T14:10:45Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.31,
    "note": "Week ago 3.6366 · Year ago 3.0048",
    "source": "AAA",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.24,
    "note": "Week ago 4.0135 · Year ago 3.134",
    "source": "AAA",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.44,
    "note": "Week ago 5.8182 · Year ago 3.7498",
    "source": "AAA",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,72 +252,72 @@
    "changePct": -0.29,
    "note": "Week ago 6.2472 · Year ago 3.9353",
    "source": "AAA",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3659.0,
-   "changePct": -1.13,
+   "price": 3643.3999,
+   "changePct": -1.55,
    "prevClose": 3700.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.59,
-   "changePct": -2.25,
+   "price": 43.255,
+   "changePct": -3.0,
    "prevClose": 44.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.5525,
-   "changePct": -1.48,
+   "price": 5.545,
+   "changePct": -1.61,
    "prevClose": 5.636,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 4.936,
-   "changePct": 0.0,
+   "price": 4.944,
+   "changePct": 0.16,
    "prevClose": 4.936,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.364,
-   "changePct": 0.25,
+   "price": 104.404,
+   "changePct": 0.29,
    "prevClose": 104.106,
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "VIX",
@@ -329,40 +329,31 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T14:02:04Z"
+   "asOf": "2026-11-30T14:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
    "name": "Fear & Greed",
    "group": "Macro",
-   "price": 24.9,
+   "price": 29.1,
    "changePct": null,
-   "note": "Extreme fear",
+   "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-11-30T13:10:46Z"
+   "asOf": "2026-11-30T14:10:45Z"
   }
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "rain",
-  "conditionText": "Light Rain Likely",
-  "temp": 52,
+  "conditionText": "Slight Chance Light Rain",
+  "temp": 53,
   "high": 59,
   "low": 32,
-  "humidity": 96,
+  "humidity": 100,
   "wind": 8,
   "summary": "Rain likely before 10am. Partly sunny. High near 59, with temperatures falling to around 50 in the afternoon. West wind 8 to 17 mph, with gusts as high as 39 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible. Mostly clear. Low around 32, with temperatures rising to around 34…",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-11-30T08:00:00-05:00",
-    "temp": 52,
-    "condition": "rain",
-    "conditionText": "Light Rain Likely",
-    "precipPct": 68,
-    "wind": 8,
-    "humidity": 96
-   },
    {
     "time": "2026-11-30T09:00:00-05:00",
     "temp": 53,
@@ -569,6 +560,15 @@
     "precipPct": 0,
     "wind": 5,
     "humidity": 78
+   },
+   {
+    "time": "2026-12-01T08:00:00-05:00",
+    "temp": 34,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 0,
+    "wind": 3,
+    "humidity": 75
    }
   ],
   "daily": [
@@ -713,6 +713,48 @@
    "topic": "Independent"
   },
   {
+   "title": "US futures rise as Nvidia's Jensen Huang heads to the Hill",
+   "source": "Los Angeles Daily News",
+   "summary": "Seven major oil-exporting countries said Sunday that they were concerned by \"attacks on energy infrastructure\" and other actions affecting the world's oil supply, including \"disruption of international maritime…",
+   "body": "Seven major oil-exporting countries said Sunday that they were concerned by \"attacks on energy infrastructure\" and other actions affecting the world's oil supply, including \"disruption of international maritime routes.\" They did not mention specific attacks. But the U.S. war with Iran, now in its 10th month, and Russia's drawn-out war with Ukraine have caused turmoil in global energy markets this year. Higher oil prices have directly cut into household budgets by fueling higher gasoline prices. Indirectly, higher diesel fuel prices boosted shipping costs globally. That is on top of trade conflicts between the U.S. and much of the world that have also made many goods more expensive.…",
+   "sources": [
+    "https://www.dailynews.com/2026/11/30/wall-street-jensen-huang-congress/"
+   ],
+   "publishedAt": "2026-11-30T13:48:32Z",
+   "topic": "Energy",
+   "id": "B94CA8F36CE68D7AA5C8E4CEEBC6076D",
+   "provider": "Bigdata.com",
+   "sentiment": -0.49
+  },
+  {
+   "title": "Trump's 'friend,' Ukraine's agony and America's shame",
+   "source": "Middle East Online",
+   "summary": "Congress Must Reassert America's Responsibilities The implications reach beyond Ukraine.",
+   "body": "Congress Must Reassert America's Responsibilities The implications reach beyond Ukraine. European leaders reacted with alarm to Trump's declaration of friendship. When an American president embraces the aggressor while pressuring the invaded country, allies have reason to question Washington's reliability, and adversaries will have every reason to test it. The message is deeply corrosive and morally indefensible: borders may be changed by force, endurance may outlast American resolve, and personal access to the president may matter more than the principles America claims to defend. The incoming Congress should reject that message through legislation, appropriations, and sustained…",
+   "sources": [
+    "https://www.middle-east-online.com/en/trump%E2%80%99s-%E2%80%98friend%E2%80%99-ukraine%E2%80%99s-agony-and-america%E2%80%99s-shame"
+   ],
+   "publishedAt": "2026-11-30T13:24:28Z",
+   "topic": "World",
+   "id": "B6EF94A561CD6D22F8B4623FD30DA249",
+   "provider": "Bigdata.com",
+   "sentiment": -0.43
+  },
+  {
+   "title": "Joe: Donald Trump wants to be a dictator",
+   "source": "Yahoo! News",
+   "summary": "Joe Scarborough and the Morning Joe panel discuss President Trump's repeated praise of Russian President Vladimir Putin and Chinese President Xi Jinping, and what it may suggest about his view of strongman rule.",
+   "body": "Joe Scarborough and the Morning Joe panel discuss President Trump's repeated praise of Russian President Vladimir Putin and Chinese President Xi Jinping, and what it may suggest about his view of strongman rule. The conversation turns to Putin's war against Ukraine and concerns about U.S. support for Kyiv and Europe. Joe also references Wall Street Journal reporting on Xi's government purges and the fear they can create among officials. The panel considers the risks when leaders are surrounded by people who tell them what they want to hear.",
+   "sources": [
+    "https://www.yahoo.com/news/videos/joe-donald-trump-wants-dictator-120334655.html"
+   ],
+   "publishedAt": "2026-11-30T13:10:58Z",
+   "topic": "World",
+   "id": "40984293F99A7971D0F25685ED8F594C",
+   "provider": "Bigdata.com",
+   "sentiment": -0.12
+  },
+  {
    "title": "5 Things You Need to Know About Monday's Markets",
    "source": "AOL.com",
    "summary": "Memory Stocks Rise Premarket Memory stocks are some of the morning's top gainers.",
@@ -808,7 +850,7 @@
    "topic": "World",
    "id": "B2F3092510D5EA3A08F8178C00C0A65E",
    "provider": "Bigdata.com",
-   "sentiment": -0.41
+   "sentiment": -0.65
   },
   {
    "title": "Fuel prices to drop by as much as P3.90/liter",
@@ -848,48 +890,6 @@
    ],
    "publishedAt": "2026-11-30T12:01:31Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Brent to test $100 in coming days, says Mirae Asset Sharekhan; here's why",
-   "source": "Hellenic Shipping News Worldwide",
-   "summary": "Independent media reports based on tanker tracking showed a 31 per cent drop in Hormuz traffic last week.",
-   "body": "Independent media reports based on tanker tracking showed a 31 per cent drop in Hormuz traffic last week. Gulf oil exports, crude and refined products, averaged about 17.1 million barrels a day for the week ending November 18, according to ship-tracker Kpler, roughly 6 million short of the 23.3 million a day that flowed before the war. Asian refiners under pressure amid correction in crack spread Product markets are not following crude higher. European diesel and gasoil cracks eased but held up better than gasoline. European gasoil cracks retreated from peaks near $90 a barrel in September to around $60, while Asian gasoil fell from roughly $87 to near $53. This reflects a partial…",
-   "sources": [
-    "https://www.hellenicshippingnews.com/brent-to-test-100-in-coming-days-says-mirae-asset-sharekhan-heres-why/"
-   ],
-   "publishedAt": "2026-11-30T11:18:45Z",
-   "topic": "Energy",
-   "id": "801230968C74CACF986296494FFE546A",
-   "provider": "Bigdata.com",
-   "sentiment": -0.54
-  },
-  {
-   "title": "Republican lawmakers rebel against Trump over tariffs",
-   "source": "MSN",
-   "summary": "Republican lawmakers who suffered a crushing defeat in the midterm elections have begun to openly rebel against U.S.",
-   "body": "Republican lawmakers who suffered a crushing defeat in the midterm elections have begun to openly rebel against U.S. President Donald Trump. Following their opposition to the return of NVIDIA CEO Jensen Huang, which Trump led, moves are also appearing to ally with Democrats to abolish tariffs, a key economic policy. Analysis suggests these are signs that Trump's grip on the Republican Party is weakening. The U.S. internet media outlet Axios reported on the 28th that Republican senators are collectively rebelling as the White House seeks to make some exceptions to the ban on sales of products containing the psychoactive component (THC) extracted from industrial hemp. This is because the…",
-   "sources": [
-    "https://www.msn.com/en-xl/news/other/republican-lawmakers-rebel-against-trump-over-tariffs/ar-AA2iuuh7"
-   ],
-   "publishedAt": "2026-11-30T11:18:42Z",
-   "topic": "World",
-   "id": "47A9A837937F49E7E2E5A82F4B3571AD",
-   "provider": "Bigdata.com",
-   "sentiment": -0.42
-  },
-  {
-   "title": "Putin's New Hostage Bank",
-   "source": "Foreign Affairs",
-   "summary": "For months, as the United States has pursued talks with Russia to end the war in Ukraine, Washington has made various concessions to Russian President Vladimir Putin and appeared to get nothing in return.",
-   "body": "For months, as the United States has pursued talks with Russia to end the war in Ukraine, Washington has made various concessions to Russian President Vladimir Putin and appeared to get nothing in return. Thus, in October, when U.S. President Donald Trump lifted sanctions on Russian diesel, he did not demand, and did not receive, anything from the Kremlin. Trump has also continued to pressure Ukraine to end long-range strikes on Russian energy infrastructure without asking for a reciprocal move by Russia. In November, when Russian officials met with U.S. and European counterparts, Moscow continued to stick to maximalist demands, and even added new ones, including a broader pullback of…",
-   "sources": [
-    "https://www.foreignaffairs.com/russia/putins-new-hostage-bank"
-   ],
-   "publishedAt": "2026-11-30T10:05:37Z",
-   "topic": "World",
-   "id": "0B11FFB373B760DC4F0E6DF35B05E502",
-   "provider": "Bigdata.com",
-   "sentiment": -0.47
   },
   {
    "title": "Trump Pick for EEOC Was a National Leader of Controversial Far-Right Youth Group",
