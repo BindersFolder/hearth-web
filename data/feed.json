@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T11:02:04Z",
+ "updatedAt": "2026-11-30T11:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59581.8281,
-   "changePct": -0.6,
+   "price": 59663.0781,
+   "changePct": -0.46,
    "prevClose": 59938.7891,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1662.05,
-   "changePct": 0.46,
+   "price": 1663.3101,
+   "changePct": 0.53,
    "prevClose": 1654.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T03:10:45Z"
+   "asOf": "2026-11-30T11:10:24Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 88.64,
-   "changePct": -3.43,
+   "price": 88.78,
+   "changePct": -3.28,
    "prevClose": 91.79,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T03:10:45Z"
+   "asOf": "2026-11-30T11:10:24Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.18,
-   "changePct": 0.03,
+   "price": 37.37,
+   "changePct": 0.54,
    "prevClose": 37.17,
-   "note": "Gasoline 19.40 · Diesel 72.73",
+   "note": "Gasoline 19.61 · Diesel 72.87",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.454,
-   "changePct": -0.23,
+   "price": 3.459,
+   "changePct": -0.09,
    "prevClose": 3.462,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4588,
-   "changePct": -0.4,
+   "price": 2.4639,
+   "changePct": -0.19,
    "prevClose": 2.4686,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7286,
-   "changePct": 0.09,
+   "price": 3.7319,
+   "changePct": 0.18,
    "prevClose": 3.7251,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.75,
+   "price": 3.74,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T03:10:45Z"
+   "asOf": "2026-11-30T11:10:24Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T03:10:45Z"
+   "asOf": "2026-11-30T11:10:24Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T03:10:45Z"
+   "asOf": "2026-11-30T11:10:24Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.31,
    "note": "Week ago 3.6366 · Year ago 3.0048",
    "source": "AAA",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.24,
    "note": "Week ago 4.0135 · Year ago 3.134",
    "source": "AAA",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.44,
    "note": "Week ago 5.8182 · Year ago 3.7498",
    "source": "AAA",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.29,
    "note": "Week ago 6.2472 · Year ago 3.9353",
    "source": "AAA",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3687.1001,
-   "changePct": -0.37,
+   "price": 3692.1001,
+   "changePct": -0.23,
    "prevClose": 3700.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.31,
-   "changePct": -0.64,
+   "price": 44.255,
+   "changePct": -0.76,
    "prevClose": 44.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.5985,
-   "changePct": -0.67,
+   "price": 5.596,
+   "changePct": -0.71,
    "prevClose": 5.636,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.3,
-   "changePct": 0.19,
+   "price": 104.295,
+   "changePct": 0.18,
    "prevClose": 104.106,
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 23.42,
+   "price": 23.43,
    "changePct": null,
    "prevClose": 23.81,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T11:02:04Z"
+   "asOf": "2026-11-30T11:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-11-30T03:10:45Z"
+   "asOf": "2026-11-30T11:10:24Z"
   }
  ],
  "weather": {
@@ -695,6 +695,76 @@
  },
  "news": [
   {
+   "title": "Trump, 80, Spirals in Erratic Truth Social Posting Spree",
+   "source": "Yahoo! News",
+   "summary": "Donald Trump has gone on a deranged social media posting spree, covering topics ranging from Spain's general election and fawning videos to his legal battles.",
+   "body": "Donald Trump has gone on a deranged social media posting spree, covering topics ranging from Spain's general election and fawning videos to his legal battles. The 80-year-old, who spends an extraordinary amount of time scrolling through social media as president, published more than a dozen posts on Sunday night, with the final one sent at 10:19 p.m. ET. Many of Trump's posts focused on Sunday's election results in Spain, where the center-right People's Party and far-right Vox are poised to oust Socialist Prime Minister Pedro Sánchez. \"Spain has a chance to be great again. Liberal 'leadership' under Sanchez, a DISASTER, has been soundly defeated. Congratulations to Alberto Núñez Feijoo,…",
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/trump-80-spirals-erratic-truth-093431293.html"
+   ],
+   "publishedAt": "2026-11-30T10:45:29Z",
+   "topic": "World",
+   "id": "76E8A817E74C30AD3B6CD73DF291E023",
+   "provider": "Bigdata.com",
+   "sentiment": -0.46
+  },
+  {
+   "title": "Gas prices drop 26 cents in Akron, 24 cents in Cleveland: What GasBuddy is saying",
+   "source": "WKYC News (US)",
+   "summary": "\"Gasoline prices fell in nearly every state over the last week, with 8 states seeing declines of more than 20 cents per gallon, while diesel fell in every state, with 17 dropping more than 20 cents,\" said Patrick De…",
+   "body": "\"Gasoline prices fell in nearly every state over the last week, with 8 states seeing declines of more than 20 cents per gallon, while diesel fell in every state, with 17 dropping more than 20 cents,\" said Patrick De Haan, head of petroleum analysis at GasBuddy. \"Gasoline prices are likely to bottom out soon unless significant new developments emerge, while diesel could still fall another 20 to 50 cents per gallon over the next few weeks. In California, we're watching refinery flaring reported after seismic activity, which could temporarily cause localized price impacts. Overall, some of the lowest gas prices since March should hold, though some states may see a return to more normal…",
+   "sources": [
+    "https://www.wkyc.com/article/traffic/gas-prices/gas-prices-down-akron-cleveland-gasbuddy-northeast-ohio/95-d5d4682f-1d19-4d94-9625-de606d6fd130"
+   ],
+   "publishedAt": "2026-11-30T10:42:35Z",
+   "topic": "Energy",
+   "id": "3F569FCD3FCDFAD11C4F76315733983D",
+   "provider": "Bigdata.com",
+   "sentiment": -0.36
+  },
+  {
+   "title": "Gas prices in Grand Rapids rise 4 cents per gallon to $3.58 average",
+   "source": "WZZM-TV",
+   "summary": "Nearby, Kalamazoo averaged $3.57 per gallon (up nearly 25 cents from last week) and Lansing averaged $3.68 (up about 24 cents).",
+   "body": "Nearby, Kalamazoo averaged $3.57 per gallon (up nearly 25 cents from last week) and Lansing averaged $3.68 (up about 24 cents). South Bend, Indiana, was the outlier, averaging $2.81 per gallon - down nearly 19 cents from the week before. Nationally, gas prices fell 13.2 cents over the past week to a $3.43 average. Diesel dropped even more sharply, falling 19 cents nationally to $5.618 per gallon. Patrick De Haan, head of petroleum analysis at GasBuddy, said the downward trend may not last much longer for gasoline. \"Gasoline prices are likely to bottom out soon unless significant new developments emerge, while diesel could still fall another 20 to 50 cents per gallon over the next few…",
+   "sources": [
+    "https://www.wzzm13.com/article/traffic/gas-prices/gas-prices-in-grand-rapids-rise-4-cents-per-gallon-to-358-average/69-7e16a013-2289-4de7-95c5-edc5ef48b64b"
+   ],
+   "publishedAt": "2026-11-30T10:21:47Z",
+   "topic": "Energy",
+   "id": "B1354F2C910354B83D392B912C4B0E3A",
+   "provider": "Bigdata.com",
+   "sentiment": -0.62
+  },
+  {
+   "title": "Russia pledges to import more fuel as shortages worsen",
+   "source": "Yahoo! News",
+   "summary": "Russian President Vladimir Putin chairs a meeting of the Presidential Commission for Strategic Development of the Fuel and Energy Sector and Environmental Security at the Kremlin in Moscow, Russia, November 24, 2026.",
+   "body": "Russian President Vladimir Putin chairs a meeting of the Presidential Commission for Strategic Development of the Fuel and Energy Sector and Environmental Security at the Kremlin in Moscow, Russia, November 24, 2026. Sputnik/Vyacheslav Prokofiev/Pool via REUTERS MOSCOW, Nov 30 (Reuters) - Russia, once the world's largest exporter of seaborne diesel, has pledged to boost fuel imports and delay maintenance work on oil refineries amid signs of deepening fuel shortages after Ukrainian drone attacks on fuel-producing plants. President Vladimir Putin said last week that while the situation in the Russian domestic fuel market remained difficult, gasoline prices had stabilised after peaking in…",
+   "sources": [
+    "https://malaysia.news.yahoo.com/russia-pledges-import-more-fuel-095908352.html"
+   ],
+   "publishedAt": "2026-11-30T10:10:20Z",
+   "topic": "Energy",
+   "id": "30AA14686213178AA756221999A4E6B0",
+   "provider": "Bigdata.com",
+   "sentiment": -0.25
+  },
+  {
+   "title": "Putin's New Hostage Bank",
+   "source": "Foreign Affairs",
+   "summary": "For months, as the United States has pursued talks with Russia to end the war in Ukraine, Washington has made various concessions to Russian President Vladimir Putin and appeared to get nothing in return.",
+   "body": "For months, as the United States has pursued talks with Russia to end the war in Ukraine, Washington has made various concessions to Russian President Vladimir Putin and appeared to get nothing in return. Thus, in October, when U.S. President Donald Trump lifted sanctions on Russian diesel, he did not demand, and did not receive, anything from the Kremlin. Trump has also continued to pressure Ukraine to end long-range strikes on Russian energy infrastructure without asking for a reciprocal move by Russia. In November, when Russian officials met with U.S. and European counterparts, Moscow continued to stick to maximalist demands, and even added new ones, including a broader pullback of…",
+   "sources": [
+    "https://www.foreignaffairs.com/russia/putins-new-hostage-bank"
+   ],
+   "publishedAt": "2026-11-30T10:05:37Z",
+   "topic": "World",
+   "id": "0B11FFB373B760DC4F0E6DF35B05E502",
+   "provider": "Bigdata.com",
+   "sentiment": -0.47
+  },
+  {
    "title": "Trump Pick for EEOC Was a National Leader of Controversial Far-Right Youth Group",
    "source": "The Intercept",
    "summary": "Former Young Americans for Freedom leader Matt Zandi could be the coup de grace in Trump’s takeover of the EEOC.",
@@ -704,20 +774,6 @@
    ],
    "publishedAt": "2026-11-30T10:00:00Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Trump, 80, Spirals in Erratic Truth Social Spree",
-   "source": "The Daily Beast",
-   "summary": "Donald Trump has gone on a deranged social media posting spree, covering topics ranging from Spain's general election and fawning videos to his legal battles.",
-   "body": "Donald Trump has gone on a deranged social media posting spree, covering topics ranging from Spain's general election and fawning videos to his legal battles. The 80-year-old, who spends an extraordinary amount of time scrolling through social media as president, published more than a dozen posts on Sunday night, with the final one sent at 10:19 p.m. ET. Many of Trump's posts focused on Sunday's election results in Spain, where the center-right People's Party and far-right Vox are poised to oust Socialist Prime Minister Pedro Sánchez. \"Spain has a chance to be great again. Liberal 'leadership' under Sanchez, a DISASTER, has been soundly defeated. Congratulations to Alberto Núñez Feijoo,…",
-   "sources": [
-    "https://www.thedailybeast.com/trump-80-spirals-in-erratic-truth-social-spree"
-   ],
-   "publishedAt": "2026-11-30T09:36:38Z",
-   "topic": "World",
-   "id": "D26E44E0FA2F0B64AE802D8A94EEAABF",
-   "provider": "Bigdata.com",
-   "sentiment": -0.46
   },
   {
    "title": "Fuel prices drop for fourth week in series, easing costs for motorists, households",
@@ -732,20 +788,6 @@
    "id": "1741C12BCDF4737EC59AA8E0A8E7775C",
    "provider": "Bigdata.com",
    "sentiment": 0.17
-  },
-  {
-   "title": "Petrol landing cost drops to N958.52 as motorists pay up to N1,320 per litre",
-   "source": "Legit.ng",
-   "summary": "Meanwhile, spot prices at the Apapa depots of ASPM and NPSC dropped to N932.62 and N931.62 per litre, respectively.",
-   "body": "Meanwhile, spot prices at the Apapa depots of ASPM and NPSC dropped to N932.62 and N931.62 per litre, respectively. The Dangote Petroleum Refinery's coastal price stood at N964.09 per litre, while its gantry price was N1,015.36 per litre. The figures highlight the growing price disparity between wholesale supply benchmarks and what consumers pay at filling stations. Filling stations release different petrol prices Checks conducted on Sunday, November 29, along the Kubwa Expressway in Abuja revealed significant differences in retail petrol prices among major marketers. NNPC and AP filling stations sold petrol at N1,240 per litre, while Afdin dispensed the product at N1,280. Read also MRS…",
-   "sources": [
-    "https://www.legit.ng/business-economy/energy/1743955-petrol-landing-cost-drops-n95852-motorists-pay-n1320-litre/"
-   ],
-   "publishedAt": "2026-11-30T09:17:34Z",
-   "topic": "Energy",
-   "id": "CA3A4771562C4E373CAA749BEF01997F",
-   "provider": "Bigdata.com",
-   "sentiment": -0.56
   },
   {
    "title": "The Changing Nature of Power: Is America Fighting Yesterday's Wars?",
@@ -790,34 +832,6 @@
    "sentiment": -0.7
   },
   {
-   "title": "Oil glut fuels December pump price cuts",
-   "source": "Daily Tribune - Philippines",
-   "summary": "Also read Metro Manila gas prices seen as low as P60.20 Demand remains sluggish as earlier fuel price spikes and slower consumption growth in major economies weigh on global oil purchases.",
-   "body": "Also read Metro Manila gas prices seen as low as P60.20 Demand remains sluggish as earlier fuel price spikes and slower consumption growth in major economies weigh on global oil purchases. Even continued attacks on shipping and infrastructure in the Middle East are having less influence on prices as supply disruptions remain manageable. \"The geopolitical risk premium remains present but is no longer the dominant price driver. Supply-and-demand fundamentals are currently having a greater influence on prices,\" the DOE said. The Philippines also enters December with enough gasoline and diesel inventories to cover more than seven weeks of consumption. As of 27 November, domestic gasoline…",
-   "sources": [
-    "https://tribune.net.ph/2026/11/30/oil-glut-fuels-december-pump-price-cuts"
-   ],
-   "publishedAt": "2026-11-30T07:15:49Z",
-   "topic": "Energy",
-   "id": "3F73726E1EB457F58B89BD60DA778B07",
-   "provider": "Bigdata.com",
-   "sentiment": -0.52
-  },
-  {
-   "title": "Gasoline pump prices down for 4th straight week Tuesday; diesel and kerosene for 5th",
-   "source": "GMA News Online",
-   "summary": "Motorists will be greeted with cheaper pump prices of petroleum products again this week, as retailers on Monday announced another round of rollbacks, marking the fourth straight week of downward adjustments for…",
-   "body": "Motorists will be greeted with cheaper pump prices of petroleum products again this week, as retailers on Monday announced another round of rollbacks, marking the fourth straight week of downward adjustments for gasoline and the fifth for both diesel and kerosene. Below are the announcements so far this week: Seaoil Philippines Corp. Gasoline: - P2.40 per liter Diesel: - P1.60 per liter Kerosene: - P1.50 per liter Shell Pilipinas Corp. Gasoline: - P2.40 per liter Diesel: - P1.60 per liter Kerosene: - P2.80 per liter The adjustments will take effect at 6 a.m. on Tuesday, December 1. Other firms have yet to make similar announcements for the week. The latest announcements align with…",
-   "sources": [
-    "https://www.gmanetwork.com/news/money/economy/1011195/gasoline-pump-prices-down-for-4th-straight-week-tuesday-diesel-and-kerosene-for-5th/story/"
-   ],
-   "publishedAt": "2026-11-30T07:05:32Z",
-   "topic": "Energy",
-   "id": "02D9D10355517DE85E16C68F3EAD04F1",
-   "provider": "Bigdata.com",
-   "sentiment": -0.28
-  },
-  {
    "title": "Here are 5 events to expect in 2027",
    "source": "MSN",
    "summary": "Things are set to heat up in 2027.",
@@ -858,20 +872,6 @@
    "id": "BC70FF4905ADCAE626D32524812B7666",
    "provider": "Bigdata.com",
    "sentiment": 0.1
-  },
-  {
-   "title": "Xi Jinping Has Made His Government Afraid to Govern",
-   "source": "Hindustan Times",
-   "summary": "Beijing's official account of the meeting stated the two sides had agreed to sign a memorandum of understanding \"as soon as possible\" on military-to-military crisis communication-except the White House had agreed to…",
-   "body": "Beijing's official account of the meeting stated the two sides had agreed to sign a memorandum of understanding \"as soon as possible\" on military-to-military crisis communication-except the White House had agreed to no such thing. China severed most military channels with the U.S. in 2022 after then-House Speaker Nancy Pelosi visited Taiwan, the self-ruling democracy Beijing claims as its own. While some communication has resumed, gaps between the two sides remain about how to talk to one another in a standoff. U.S. officials interpreted the discrepancy as the work of subordinates so eager to please Xi that they invented a deliverable rather than return empty-handed. In other cases, the…",
-   "sources": [
-    "https://www.hindustantimes.com/world-news/xi-jinping-has-made-his-government-afraid-to-govern-101796008294935.html"
-   ],
-   "publishedAt": "2026-11-30T04:04:20Z",
-   "topic": "World",
-   "id": "08797624A47BAF4533CE7162F5BF5B35",
-   "provider": "Bigdata.com",
-   "sentiment": -0.54
   },
   {
    "title": "‘Some’ Say the New York Times Has a Genocidal Pro-Israel Bias",
