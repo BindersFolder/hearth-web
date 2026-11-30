@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T04:02:04Z",
+ "updatedAt": "2026-11-30T04:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 60402.9297,
-   "changePct": 0.77,
+   "price": 60296.4609,
+   "changePct": 0.6,
    "prevClose": 59938.7891,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1674.34,
-   "changePct": 1.2,
+   "price": 1673.33,
+   "changePct": 1.14,
    "prevClose": 1654.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 84.14,
-   "changePct": 1.32,
+   "price": 84.01,
+   "changePct": 1.17,
    "prevClose": 83.04,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T03:10:41Z"
+   "asOf": "2026-11-30T03:10:45Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 91.88,
-   "changePct": 1.59,
+   "price": 91.73,
+   "changePct": 1.43,
    "prevClose": 90.44,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T03:10:41Z"
+   "asOf": "2026-11-30T03:10:45Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.06,
-   "changePct": 2.55,
+   "price": 37.01,
+   "changePct": 2.41,
    "prevClose": 36.14,
-   "note": "Gasoline 19.40 · Diesel 72.37",
+   "note": "Gasoline 19.46 · Diesel 72.10",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.45,
-   "changePct": -1.4,
+   "price": 3.451,
+   "changePct": -1.37,
    "prevClose": 3.499,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4653,
-   "changePct": 1.47,
+   "price": 2.4636,
+   "changePct": 1.4,
    "prevClose": 2.4297,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7264,
-   "changePct": 1.99,
+   "price": 3.7168,
+   "changePct": 1.72,
    "prevClose": 3.6538,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.75,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T03:10:41Z"
+   "asOf": "2026-11-30T03:10:45Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T03:10:41Z"
+   "asOf": "2026-11-30T03:10:45Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T03:10:41Z"
+   "asOf": "2026-11-30T03:10:45Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.37,
    "note": "Week ago 3.6448 · Year ago 3.0119",
    "source": "AAA",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.23,
    "note": "Week ago 4.0228 · Year ago 3.1376",
    "source": "AAA",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.16,
    "note": "Week ago 5.8445 · Year ago 3.7537",
    "source": "AAA",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.18,
    "note": "Week ago 6.2545 · Year ago 3.9409",
    "source": "AAA",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3691.3,
-   "changePct": 0.62,
+   "price": 3698.6001,
+   "changePct": 0.82,
    "prevClose": 3668.5,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.51,
-   "changePct": 1.85,
+   "price": 44.605,
+   "changePct": 2.07,
    "prevClose": 43.702,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.6265,
-   "changePct": 0.46,
+   "price": 5.632,
+   "changePct": 0.56,
    "prevClose": 5.6005,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.158,
+   "price": 104.156,
    "changePct": 0.1,
    "prevClose": 104.049,
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T04:02:04Z"
+   "asOf": "2026-11-30T04:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-11-30T03:10:41Z"
+   "asOf": "2026-11-30T03:10:45Z"
   }
  ],
  "weather": {
@@ -351,7 +351,7 @@
   "low": 45,
   "humidity": 79,
   "wind": 3,
-  "summary": "Rain after 1am. Cloudy. Low around 45, with temperatures rising to around 51 overnight. Southeast wind 3 to 12 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible. Rain after 1am. Cloudy. Low around 45, with temperatures rising to around 51 overnight. Southeast wind 3 to…",
+  "summary": "Rain after 1am. Mostly cloudy. Low around 45, with temperatures rising to around 51 overnight. Southeast wind 3 to 12 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible. Rain after 1am. Mostly cloudy. Low around 45, with temperatures rising to around 51 overnight.…",
   "alerts": [],
   "hourly": [
    {
@@ -578,14 +578,14 @@
     "night": {
      "low": 45,
      "condition": "rain",
-     "conditionText": "Cloudy then Rain",
-     "summary": "Rain after 1am. Cloudy. Low around 45, with temperatures rising to around 51 overnight. Southeast wind 3 to 12 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+     "conditionText": "Mostly Cloudy then Rain",
+     "summary": "Rain after 1am. Mostly cloudy. Low around 45, with temperatures rising to around 51 overnight. Southeast wind 3 to 12 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
      "precipPct": 100
     },
     "high": 45,
-    "conditionText": "Cloudy then Rain",
+    "conditionText": "Mostly Cloudy then Rain",
     "condition": "rain",
-    "summary": "Rain after 1am. Cloudy. Low around 45, with temperatures rising to around 51 overnight. Southeast wind 3 to 12 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+    "summary": "Rain after 1am. Mostly cloudy. Low around 45, with temperatures rising to around 51 overnight. Southeast wind 3 to 12 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
     "precipPct": 100
    },
    {
@@ -699,6 +699,34 @@
   ]
  },
  "news": [
+  {
+   "title": "Xi Jinping Has Made His Government Afraid to Govern",
+   "source": "Hindustan Times",
+   "summary": "Beijing's official account of the meeting stated the two sides had agreed to sign a memorandum of understanding \"as soon as possible\" on military-to-military crisis communication-except the White House had agreed to…",
+   "body": "Beijing's official account of the meeting stated the two sides had agreed to sign a memorandum of understanding \"as soon as possible\" on military-to-military crisis communication-except the White House had agreed to no such thing. China severed most military channels with the U.S. in 2022 after then-House Speaker Nancy Pelosi visited Taiwan, the self-ruling democracy Beijing claims as its own. While some communication has resumed, gaps between the two sides remain about how to talk to one another in a standoff. U.S. officials interpreted the discrepancy as the work of subordinates so eager to please Xi that they invented a deliverable rather than return empty-handed. In other cases, the…",
+   "sources": [
+    "https://www.hindustantimes.com/world-news/xi-jinping-has-made-his-government-afraid-to-govern-101796008294935.html"
+   ],
+   "publishedAt": "2026-11-30T04:04:20Z",
+   "topic": "World",
+   "id": "08797624A47BAF4533CE7162F5BF5B35",
+   "provider": "Bigdata.com",
+   "sentiment": -0.54
+  },
+  {
+   "title": "Stock Market LIVE Updates, Sensex Today: Markets Likely To Open In Green, Tata Shares In Focus",
+   "source": "NDTV",
+   "summary": "Stock Market, Sensex, Share, Nifty LIVE Updates: Brent Crude Falls Near $95 A Barrel, Slumps 20% In November; OPEC+ Delays 2027 Output Decision.",
+   "body": "Stock Market, Sensex, Share, Nifty LIVE Updates: Brent Crude Falls Near $95 A Barrel, Slumps 20% In November; OPEC+ Delays 2027 Output Decision. LIVE Updates of Stock Market, Sensex Today, Nifty, Share Market",
+   "sources": [
+    "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-30-november-tata-shares-oil-price-12394553"
+   ],
+   "publishedAt": "2026-11-30T03:25:16Z",
+   "topic": "Energy",
+   "id": "FD7F53AA5EB3E651D5FD3B983458B039",
+   "provider": "Bigdata.com",
+   "sentiment": -0.21
+  },
   {
    "title": "Spheres Of Influence: And A Self-Reliant Africa - OpEd",
    "source": "EUROPE SAYS",
@@ -849,34 +877,6 @@
    ],
    "publishedAt": "2026-11-29T20:23:15Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Is AIPAC losing power in the US? | UpFront",
-   "source": "Al Jazeera Youtube",
-   "summary": "Is AIPAC losing power in the US?",
-   "body": "Is AIPAC losing power in the US? UpFront For decades, the American Israel Public Affairs Committee (AIPAC) has been one of the most powerful forces in United States politics. But the recent US midterm elections exposed growing cracks in its influence, as millions spent backing pro-Israel candidates failed to deliver key victories. Amid growing backlash over Israel's genocidal war in Gaza, AIPAC funding has increasingly become a political liability. So is the lobby's power beginning to wane? This week on UpFront, Marc Lamont Hill speaks with Eli Clifton, the author of Israel's Lobby: America in the Grip of a Foreign Power, about the midterms and AIPAC's diminishing power in US…",
-   "sources": [
-    "https://www.youtube.com/watch?v=Re_hyWdVtQw"
-   ],
-   "publishedAt": "2026-11-29T20:00:09Z",
-   "topic": "World",
-   "id": "3E9C5ACAF798EDE8F074F9802FB4C42A",
-   "provider": "Bigdata.com",
-   "sentiment": -0.33
-  },
-  {
-   "title": "CPC, Formosa maintain fuel prices for 11th week",
-   "source": "Taipei Times Online",
-   "summary": "It is the 11th consecutive week that CPC Corp, Taiwan (CPC, &#21488;&#28771;&#20013;&#27833;) and Formosa Petrochemical Corp (&#21488;&#22609;&#30707;&#21270;) have maintained domestic gasoline and diesel prices at…",
-   "body": "It is the 11th consecutive week that CPC Corp, Taiwan (CPC, &#21488;&#28771;&#20013;&#27833;) and Formosa Petrochemical Corp (&#21488;&#22609;&#30707;&#21270;) have maintained domestic gasoline and diesel prices at the same level to keep a lid on inflation and to comply with the government's pricing mechanism of keeping fuel prices lower than in neighboring markets. It comes as continued attacks on Middle East shipping routes and Saudi Arabia energy facilities raised regional supply concerns, causing international oil prices to fluctuate. Front-month Brent crude oil futures - a global benchmark - last week rose 3.1 percent to settle at US$95.44 per barrel on the Intercontinental Exchange…",
-   "sources": [
-    "https://www.taipeitimes.com/News/biz/archives/2026/11/30/2003868602"
-   ],
-   "publishedAt": "2026-11-29T19:45:21Z",
-   "topic": "Energy",
-   "id": "E11ED796D754A75C59F8EE6C5D00E0D1",
-   "provider": "Bigdata.com",
-   "sentiment": -0.56
   },
   {
    "title": "One of AIPAC’s Biggest Supporters Is Set To Be House Speaker. Zeteo’s New Film Exposes the Pro-Israel Lobby’s Influence.",
