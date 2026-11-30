@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T13:02:05Z",
+ "updatedAt": "2026-11-30T13:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59452.6484,
-   "changePct": -0.81,
+   "price": 59544.9102,
+   "changePct": -0.66,
    "prevClose": 59938.7891,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1654.95,
-   "changePct": 0.03,
+   "price": 1657.14,
+   "changePct": 0.16,
    "prevClose": 1654.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.8,
-   "changePct": -0.36,
+   "price": 83.86,
+   "changePct": -0.29,
    "prevClose": 84.1,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T12:10:41Z"
+   "asOf": "2026-11-30T13:10:46Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 88.9,
-   "changePct": -3.15,
+   "price": 88.91,
+   "changePct": -3.14,
    "prevClose": 91.79,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T12:10:41Z"
+   "asOf": "2026-11-30T13:10:46Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.48,
-   "changePct": 0.83,
+   "price": 37.45,
+   "changePct": 0.75,
    "prevClose": 37.17,
-   "note": "Gasoline 20.37 · Diesel 71.69",
+   "note": "Gasoline 20.39 · Diesel 71.57",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.399,
-   "changePct": -1.82,
+   "price": 3.411,
+   "changePct": -1.47,
    "prevClose": 3.462,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4803,
-   "changePct": 0.47,
+   "price": 2.4822,
+   "changePct": 0.55,
    "prevClose": 2.4686,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7021,
-   "changePct": -0.62,
+   "price": 3.7008,
+   "changePct": -0.65,
    "prevClose": 3.7251,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.74,
-   "changePct": null,
+   "price": 3.75,
+   "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T12:10:41Z"
+   "asOf": "2026-11-30T13:10:46Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T12:10:41Z"
+   "asOf": "2026-11-30T13:10:46Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T12:10:41Z"
+   "asOf": "2026-11-30T13:10:46Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.31,
    "note": "Week ago 3.6366 · Year ago 3.0048",
    "source": "AAA",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.24,
    "note": "Week ago 4.0135 · Year ago 3.134",
    "source": "AAA",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.44,
    "note": "Week ago 5.8182 · Year ago 3.7498",
    "source": "AAA",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.29,
    "note": "Week ago 6.2472 · Year ago 3.9353",
    "source": "AAA",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3678.8,
-   "changePct": -0.59,
+   "price": 3672.2,
+   "changePct": -0.77,
    "prevClose": 3700.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.045,
-   "changePct": -1.23,
+   "price": 43.755,
+   "changePct": -1.88,
    "prevClose": 44.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.5745,
-   "changePct": -1.09,
+   "price": 5.5655,
+   "changePct": -1.25,
    "prevClose": 5.636,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.283,
-   "changePct": 0.17,
+   "price": 104.343,
+   "changePct": 0.23,
    "prevClose": 104.106,
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 23.63,
+   "price": 23.53,
    "changePct": null,
    "prevClose": 23.81,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T13:02:05Z"
+   "asOf": "2026-11-30T13:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,30 +339,21 @@
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-11-30T12:10:41Z"
+   "asOf": "2026-11-30T13:10:46Z"
   }
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "rain",
-  "conditionText": "Light Rain",
+  "conditionText": "Light Rain Likely",
   "temp": 52,
   "high": 59,
   "low": 32,
-  "humidity": 93,
-  "wind": 9,
-  "summary": "Rain before 10am. Partly sunny. High near 59, with temperatures falling to around 50 in the afternoon. Southwest wind 8 to 17 mph, with gusts as high as 39 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible. Mostly clear. Low around 32, with temperatures rising to around 34…",
+  "humidity": 96,
+  "wind": 8,
+  "summary": "Rain likely before 10am. Partly sunny. High near 59, with temperatures falling to around 50 in the afternoon. West wind 8 to 17 mph, with gusts as high as 39 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible. Mostly clear. Low around 32, with temperatures rising to around 34…",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-11-30T07:00:00-05:00",
-    "temp": 52,
-    "condition": "rain",
-    "conditionText": "Light Rain",
-    "precipPct": 86,
-    "wind": 9,
-    "humidity": 93
-   },
    {
     "time": "2026-11-30T08:00:00-05:00",
     "temp": 52,
@@ -569,6 +560,15 @@
     "precipPct": 0,
     "wind": 5,
     "humidity": 72
+   },
+   {
+    "time": "2026-12-01T07:00:00-05:00",
+    "temp": 32,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 0,
+    "wind": 5,
+    "humidity": 78
    }
   ],
   "daily": [
@@ -576,11 +576,11 @@
     "date": "2026-11-30",
     "high": 59,
     "condition": "rain",
-    "conditionText": "Light Rain then Partly Sunny",
-    "precipPct": 86,
+    "conditionText": "Light Rain Likely then Partly Sunny",
+    "precipPct": 68,
     "wind": 17,
-    "windText": "SW 8 to 17 mph",
-    "summary": "Rain before 10am. Partly sunny. High near 59, with temperatures falling to around 50 in the afternoon. Southwest wind 8 to 17 mph, with gusts as high as 39 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible.",
+    "windText": "W 8 to 17 mph",
+    "summary": "Rain likely before 10am. Partly sunny. High near 59, with temperatures falling to around 50 in the afternoon. West wind 8 to 17 mph, with gusts as high as 39 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
     "low": 32,
     "night": {
      "low": 32,
@@ -702,6 +702,104 @@
  },
  "news": [
   {
+   "title": "5 Things You Need to Know About Monday's Markets",
+   "source": "AOL.com",
+   "summary": "Memory Stocks Rise Premarket Memory stocks are some of the morning's top gainers.",
+   "body": "Memory Stocks Rise Premarket Memory stocks are some of the morning's top gainers. Shares of Sandisk (SNDK) were recently up about 7%, while Western Digital (WDC) was more than 6% higher. The move reflects a view held by some investors that the companies, which have been massive beneficiaries of the AI buildout, have seen their shares punished too harshly in recent weeks. The Roundhill Memory ETF (DRAM) was up more than 6% premarket, while the iShares Semiconductor ETF (SOXX) was more than 2% higher. Treasury Yields Retreat as Fed Meeting Nears Treasury yields were ticking lower this morning, with the benchmark 10-year yield recently down slightly to 4.923%. That's generally within range…",
+   "sources": [
+    "https://www.aol.com/articles/5-things-know-monday-markets-123709000.html"
+   ],
+   "publishedAt": "2026-11-30T12:58:53Z",
+   "topic": "Markets",
+   "id": "0D6850CE690E9B78863AA82CA6047AB9",
+   "provider": "Bigdata.com",
+   "sentiment": 0.09
+  },
+  {
+   "title": "MPLX Raised Its Payout 12.5% After Jim Cramer Pointed to One Strength",
+   "source": "Yahoo! Finance",
+   "summary": "We just published the list of 10 Energy Stocks Jim Cramer Likes, and MPLX LP (NYSE:MPLX) ranked 10th on this list.",
+   "body": "We just published the list of 10 Energy Stocks Jim Cramer Likes, and MPLX LP (NYSE:MPLX) ranked 10th on this list. Oil prices climbed sharply in 2026 as the war in Iran disrupted supplies from the Persian Gulf. By October, Gulf exports were recovering faster than demand, and global oil inventories rose by 52 million barrels during the month, according to the International Energy Agency. In its November outlook, the U.S. Energy Information Administration projected that Brent crude would average $97 a barrel in 2026, up from $69 in 2025, then ease to $86 in 2027 as more Middle Eastern oil reaches the market and inventories rebuild. U.S. natural gas presents a different picture. The EIA…",
+   "sources": [
+    "https://finance.yahoo.com/energy/articles/mplx-raised-payout-12-5-123744125.html"
+   ],
+   "publishedAt": "2026-11-30T12:51:07Z",
+   "topic": "Energy",
+   "id": "880177DDCFBE1538B0ADEB8B984D4561",
+   "provider": "Bigdata.com",
+   "sentiment": 0.32
+  },
+  {
+   "title": "FOREX-Dollar nears 20-month peak; US data, stocks in focus",
+   "source": "Devdiscourse",
+   "summary": "\"Pricing of back-to-back Fed hikes will probably survive the week,\" Chris Turner, global head of markets at ING, said.",
+   "body": "\"Pricing of back-to-back Fed hikes will probably survive the week,\" Chris Turner, global head of markets at ING, said. \"And the whisper number for Friday's report already stands at a 115K increase. The jobs &#8288;data should be backed up with solid ISM manufacturing &#8288;and services data on Tuesday and Thursday,\" he said. Some market participants remained cautious about the US rate outlook. During stock selloffs, investors balance the dollar's safe-haven appeal against expectations that weaker growth could prompt a more &#8288;accommodative Fed. \"We see parallels of the current monetary policy with the 2018 cycle, when the Fed turned dovish in response to lower equities and…",
+   "sources": [
+    "https://www.devdiscourse.com/article/international/4014041-forex-dollar-nears-20-month-peak-us-data-stocks-in-focus"
+   ],
+   "publishedAt": "2026-11-30T12:49:26Z",
+   "topic": "Markets",
+   "id": "3E37C7580E45F2D4CB2DBAD3B07CFA31",
+   "provider": "Bigdata.com",
+   "sentiment": -0.09
+  },
+  {
+   "title": "Prices of Gasoline, Diesel and Heating Oil to Drop Again From Tomorrow",
+   "source": "Ground News",
+   "summary": "You will now pay just under a euro less for 50 liters of gasoline than before.",
+   "body": "You will now pay just under a euro less for 50 liters of gasoline than before. And a good three euros less for 50 liters of diesel.",
+   "sources": [
+    "https://ground.news/article/new-fuel-price-cuts-expected"
+   ],
+   "publishedAt": "2026-11-30T12:43:30Z",
+   "topic": "Energy",
+   "id": "EAFF132319F255764E0221BA1866E662",
+   "provider": "Bigdata.com",
+   "sentiment": 0.29
+  },
+  {
+   "title": "Earthquakes and weather alerts hit the U.S.",
+   "source": "Yahoo! News",
+   "summary": "Trump adviser on Huang President Trump's top economic adviser Kevin Hassett faced questions on Jensen Huang's reinstatement as Nvidia CEO in TV interviews Sunday.",
+   "body": "Trump adviser on Huang President Trump's top economic adviser Kevin Hassett faced questions on Jensen Huang's reinstatement as Nvidia CEO in TV interviews Sunday. Huang will have closed-door interviews with three House committees and a public Senate Banking Committee hearing this week. Iran economic warning Iran's top security official has warned Tehran will hit U.S.-linked AI data centers in the region if the U.S. restarts the conflict with the Islamic Republic. \"The greatest economic crisis of the century will then begin in the U.S.,\" Mohsen Rezaei told CNN. QB injury Browns quarterback Deshaun Watson was carted off the field during Sunday night's game against the Raiders. Watson took…",
+   "sources": [
+    "https://www.yahoo.com/news/weather-news/article/earthquakes-weather-alerts-hit-u-121704274.html"
+   ],
+   "publishedAt": "2026-11-30T12:24:31Z",
+   "topic": "World",
+   "id": "9AB6874D1B361D31714D20EE07B603C3",
+   "provider": "Bigdata.com",
+   "sentiment": -0.2
+  },
+  {
+   "title": "Natural Gas Engines Market Forecast to 2035, Driven by Power Generation and Marine Propulsion Demand",
+   "source": "IndexBox",
+   "summary": "Demand Drivers and Constraints Primary Demand Drivers Rising demand for cleaner power generation as natural gas displaces coal and diesel, supported by emissions regulations and energy transition policies.",
+   "body": "Demand Drivers and Constraints Primary Demand Drivers Rising demand for cleaner power generation as natural gas displaces coal and diesel, supported by emissions regulations and energy transition policies. Expansion of oil and gas compression and pipeline infrastructure, particularly in North America and the Middle East, driving demand for high-horsepower gas engines. Stringent marine emissions regulations, such as IMO 2020 and Emission Control Areas, accelerating the adoption of dual-fuel and gas engines in marine propulsion. Growth in cogeneration and combined heat and power (CHP) applications, driven by industrial energy efficiency needs and decentralized power trends. Increasing…",
+   "sources": [
+    "https://www.indexbox.io/blog/natural-gas-engines-market-forecast-to-2035-driven-by-power-generation-and-marine-propulsion-demand/"
+   ],
+   "publishedAt": "2026-11-30T12:22:12Z",
+   "topic": "Energy",
+   "id": "68618287C6CC66F0BFA8D8E6C8BC03B0",
+   "provider": "Bigdata.com",
+   "sentiment": -0.52
+  },
+  {
+   "title": "Associated Press 100 Photos of 2026: AP photos that defined the year",
+   "source": "Idaho Press",
+   "summary": "No year is without tumult, but 2026 felt relentless.",
+   "body": "No year is without tumult, but 2026 felt relentless. The year was three days old when U.S. President Donald Trump bombed Venezuela and seized its leader, a stunning display of military force that spooked even America's allies. Three weeks later, in the frozen streets of Minneapolis, protests against the Trump administration's campaign of immigration raids swelled into a much larger struggle over the limits of federal power. The U.S. and Israel launched a war on Iran that American presidents had avoided for decades, killing its supreme leader. Iran struck more than a dozen countries and took the world economy hostage by seizing the Strait of Hormuz. Nine months later, the theocracy…",
+   "sources": [
+    "https://www.idahopress.com/ap_news/us/associated-press-100-photos-of-2026-ap-photos-that-defined-the-year/article_3ac52992-1d98-53d8-8166-29beeae087a9.html"
+   ],
+   "publishedAt": "2026-11-30T12:19:38Z",
+   "topic": "World",
+   "id": "B2F3092510D5EA3A08F8178C00C0A65E",
+   "provider": "Bigdata.com",
+   "sentiment": -0.41
+  },
+  {
    "title": "Fuel prices to drop by as much as P3.90/liter",
    "source": "BusinessWorld",
    "summary": "THE DEPARTMENT of Energy (DoE) said its guidance on fuel prices at the pump points to de creases of between P1.50 and P3.90 per liter, granting greater flexibility for fuel retailers to determine their prices.",
@@ -769,76 +867,6 @@
    "sentiment": -0.42
   },
   {
-   "title": "Mike Shedlock: World Liberty Crypto Token linked to U.S. President Donald Trump drops 50 percent to record low",
-   "source": "Traders Union",
-   "summary": "Mike Shedlock: World Liberty Crypto Token linked to U.S.",
-   "body": "Mike Shedlock: World Liberty Crypto Token linked to U.S. President Donald Trump drops 50 percent to record low",
-   "sources": [
-    "https://tradersunion.com/news/market-voices/show/4468886-trump-crypto-token-falls/"
-   ],
-   "publishedAt": "2026-11-30T11:16:45Z",
-   "topic": "World",
-   "id": "FDDC396F10A07BB5C2CEF798DC9D7146",
-   "provider": "Bigdata.com",
-   "sentiment": -0.74
-  },
-  {
-   "title": "Trump, 80, Spirals in Erratic Truth Social Posting Spree",
-   "source": "Yahoo! News",
-   "summary": "Donald Trump has gone on a deranged social media posting spree, covering topics ranging from Spain's general election and fawning videos to his legal battles.",
-   "body": "Donald Trump has gone on a deranged social media posting spree, covering topics ranging from Spain's general election and fawning videos to his legal battles. The 80-year-old, who spends an extraordinary amount of time scrolling through social media as president, published more than a dozen posts on Sunday night, with the final one sent at 10:19 p.m. ET. Many of Trump's posts focused on Sunday's election results in Spain, where the center-right People's Party and far-right Vox are poised to oust Socialist Prime Minister Pedro Sánchez. \"Spain has a chance to be great again. Liberal 'leadership' under Sanchez, a DISASTER, has been soundly defeated. Congratulations to Alberto Núñez Feijoo,…",
-   "sources": [
-    "https://www.yahoo.com/news/politics/articles/trump-80-spirals-erratic-truth-093431293.html"
-   ],
-   "publishedAt": "2026-11-30T10:45:29Z",
-   "topic": "World",
-   "id": "76E8A817E74C30AD3B6CD73DF291E023",
-   "provider": "Bigdata.com",
-   "sentiment": -0.46
-  },
-  {
-   "title": "Gas prices drop 26 cents in Akron, 24 cents in Cleveland: What GasBuddy is saying",
-   "source": "WKYC News (US)",
-   "summary": "\"Gasoline prices fell in nearly every state over the last week, with 8 states seeing declines of more than 20 cents per gallon, while diesel fell in every state, with 17 dropping more than 20 cents,\" said Patrick De…",
-   "body": "\"Gasoline prices fell in nearly every state over the last week, with 8 states seeing declines of more than 20 cents per gallon, while diesel fell in every state, with 17 dropping more than 20 cents,\" said Patrick De Haan, head of petroleum analysis at GasBuddy. \"Gasoline prices are likely to bottom out soon unless significant new developments emerge, while diesel could still fall another 20 to 50 cents per gallon over the next few weeks. In California, we're watching refinery flaring reported after seismic activity, which could temporarily cause localized price impacts. Overall, some of the lowest gas prices since March should hold, though some states may see a return to more normal…",
-   "sources": [
-    "https://www.wkyc.com/article/traffic/gas-prices/gas-prices-down-akron-cleveland-gasbuddy-northeast-ohio/95-d5d4682f-1d19-4d94-9625-de606d6fd130"
-   ],
-   "publishedAt": "2026-11-30T10:42:35Z",
-   "topic": "Energy",
-   "id": "3F569FCD3FCDFAD11C4F76315733983D",
-   "provider": "Bigdata.com",
-   "sentiment": -0.36
-  },
-  {
-   "title": "Gas prices in Grand Rapids rise 4 cents per gallon to $3.58 average",
-   "source": "WZZM-TV",
-   "summary": "Nearby, Kalamazoo averaged $3.57 per gallon (up nearly 25 cents from last week) and Lansing averaged $3.68 (up about 24 cents).",
-   "body": "Nearby, Kalamazoo averaged $3.57 per gallon (up nearly 25 cents from last week) and Lansing averaged $3.68 (up about 24 cents). South Bend, Indiana, was the outlier, averaging $2.81 per gallon - down nearly 19 cents from the week before. Nationally, gas prices fell 13.2 cents over the past week to a $3.43 average. Diesel dropped even more sharply, falling 19 cents nationally to $5.618 per gallon. Patrick De Haan, head of petroleum analysis at GasBuddy, said the downward trend may not last much longer for gasoline. \"Gasoline prices are likely to bottom out soon unless significant new developments emerge, while diesel could still fall another 20 to 50 cents per gallon over the next few…",
-   "sources": [
-    "https://www.wzzm13.com/article/traffic/gas-prices/gas-prices-in-grand-rapids-rise-4-cents-per-gallon-to-358-average/69-7e16a013-2289-4de7-95c5-edc5ef48b64b"
-   ],
-   "publishedAt": "2026-11-30T10:21:47Z",
-   "topic": "Energy",
-   "id": "B1354F2C910354B83D392B912C4B0E3A",
-   "provider": "Bigdata.com",
-   "sentiment": -0.62
-  },
-  {
-   "title": "Russia pledges to import more fuel as shortages worsen",
-   "source": "Yahoo! News",
-   "summary": "Russian President Vladimir Putin chairs a meeting of the Presidential Commission for Strategic Development of the Fuel and Energy Sector and Environmental Security at the Kremlin in Moscow, Russia, November 24, 2026.",
-   "body": "Russian President Vladimir Putin chairs a meeting of the Presidential Commission for Strategic Development of the Fuel and Energy Sector and Environmental Security at the Kremlin in Moscow, Russia, November 24, 2026. Sputnik/Vyacheslav Prokofiev/Pool via REUTERS MOSCOW, Nov 30 (Reuters) - Russia, once the world's largest exporter of seaborne diesel, has pledged to boost fuel imports and delay maintenance work on oil refineries amid signs of deepening fuel shortages after Ukrainian drone attacks on fuel-producing plants. President Vladimir Putin said last week that while the situation in the Russian domestic fuel market remained difficult, gasoline prices had stabilised after peaking in…",
-   "sources": [
-    "https://malaysia.news.yahoo.com/russia-pledges-import-more-fuel-095908352.html"
-   ],
-   "publishedAt": "2026-11-30T10:10:20Z",
-   "topic": "Energy",
-   "id": "30AA14686213178AA756221999A4E6B0",
-   "provider": "Bigdata.com",
-   "sentiment": -0.25
-  },
-  {
    "title": "Putin's New Hostage Bank",
    "source": "Foreign Affairs",
    "summary": "For months, as the United States has pursued talks with Russia to end the war in Ukraine, Washington has made various concessions to Russian President Vladimir Putin and appeared to get nothing in return.",
@@ -862,34 +890,6 @@
    ],
    "publishedAt": "2026-11-30T10:00:00Z",
    "topic": "Independent"
-  },
-  {
-   "title": "The Changing Nature of Power: Is America Fighting Yesterday's Wars?",
-   "source": "AlahedNews",
-   "summary": "In this new era of warfare, an adversary no longer needs long-range strategic bombers, aircraft carriers or intercontinental missiles to inflict considerable damage on a country thousands of kilometers away.",
-   "body": "In this new era of warfare, an adversary no longer needs long-range strategic bombers, aircraft carriers or intercontinental missiles to inflict considerable damage on a country thousands of kilometers away. The United States exemplifies this emerging strategic reality. Despite spending more on its military than any other country, the United States remains vulnerable to threats capable of circumventing its sophisticated military equipment. America Under Cyber Attack The succession of technological disruptions and reported cyber intrusions across the United States during November raises serious questions about America's domestic security. Between November 12 and 17, reported disruptions…",
-   "sources": [
-    "https://english.alahednews.news/90172/269"
-   ],
-   "publishedAt": "2026-11-30T08:52:00Z",
-   "topic": "World",
-   "id": "AE2885DD373B6C3119C6BF016C472D1F",
-   "provider": "Bigdata.com",
-   "sentiment": -0.85
-  },
-  {
-   "title": "Here are 5 events to expect in 2027",
-   "source": "MSN",
-   "summary": "Things are set to heat up in 2027.",
-   "body": "Things are set to heat up in 2027. From rising temperatures to Democratic control of the U.S. Congress to another total solar eclipse, here are five events to look out for in the coming year. El Nino in a hotter world With an El Nino cycle among the strongest ever observed, 2027 could break new global temperature records. El Nino is a naturally occurring weather phenomenon that emerges from the Pacific approximately every two to seven years. It shifts global rain patterns and brings higher temperatures to much of the planet, exacerbating rising temperatures caused by climate change. This year's El Nino has already impacted maize in central America, fishery catches in Peru and sugar and…",
-   "sources": [
-    "https://www.msn.com/en-xl/weather/climate-change/here-are-5-events-to-expect-in-2027/ar-AA2iuZuf"
-   ],
-   "publishedAt": "2026-11-30T06:18:54Z",
-   "topic": "World",
-   "id": "E4E829ED7E73E5A47E0C47018CCD7500",
-   "provider": "Bigdata.com",
-   "sentiment": -0.6
   },
   {
    "title": "‘Some’ Say the New York Times Has a Genocidal Pro-Israel Bias",
