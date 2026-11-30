@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T07:02:04Z",
+ "updatedAt": "2026-11-30T07:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59914.8789,
-   "changePct": -0.04,
+   "price": 59941.5,
+   "changePct": 0.0,
    "prevClose": 59938.7891,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1669.74,
-   "changePct": 0.92,
+   "price": 1670.6899,
+   "changePct": 0.98,
    "prevClose": 1654.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 84.37,
-   "changePct": 0.67,
+   "price": 84.33,
+   "changePct": 0.62,
    "prevClose": 83.81,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 92.18,
-   "changePct": 0.78,
+   "price": 92.14,
+   "changePct": 0.73,
    "prevClose": 91.47,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.23,
-   "changePct": 0.87,
+   "price": 37.36,
+   "changePct": 1.22,
    "prevClose": 36.91,
-   "note": "Gasoline 19.65 · Diesel 72.39",
+   "note": "Gasoline 19.78 · Diesel 72.51",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.43,
-   "changePct": -0.41,
+   "price": 3.448,
+   "changePct": 0.12,
    "prevClose": 3.444,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4766,
-   "changePct": 0.85,
+   "price": 2.4788,
+   "changePct": 0.94,
    "prevClose": 2.4558,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7325,
-   "changePct": 0.57,
+   "price": 3.7343,
+   "changePct": 0.62,
    "prevClose": 3.7112,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.37,
    "note": "Week ago 3.6448 · Year ago 3.0119",
    "source": "AAA",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.23,
    "note": "Week ago 4.0228 · Year ago 3.1376",
    "source": "AAA",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.16,
    "note": "Week ago 5.8445 · Year ago 3.7537",
    "source": "AAA",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.18,
    "note": "Week ago 6.2545 · Year ago 3.9409",
    "source": "AAA",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3686.3999,
-   "changePct": -0.24,
+   "price": 3687.3999,
+   "changePct": -0.21,
    "prevClose": 3695.3,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.51,
-   "changePct": 0.16,
+   "price": 44.425,
+   "changePct": -0.03,
    "prevClose": 44.44,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.6425,
-   "changePct": 0.52,
+   "price": 5.629,
+   "changePct": 0.28,
    "prevClose": 5.6135,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.21,
-   "changePct": 0.04,
+   "price": 104.197,
+   "changePct": 0.03,
    "prevClose": 104.168,
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T07:02:04Z"
+   "asOf": "2026-11-30T07:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -695,6 +695,62 @@
  },
  "news": [
   {
+   "title": "Gasoline Prices Fell in November, Diesel Prices Did Not",
+   "source": "Ground News",
+   "summary": "Gasoline Prices Fell in November, Diesel Prices Did Not",
+   "body": "Gasoline Prices Fell in November, Diesel Prices Did Not",
+   "sources": [
+    "https://ground.news/article/gasoline-and-diesel-have-added-dramatically-to-the-cost-gas-station-prices-on-november-30-2026"
+   ],
+   "publishedAt": "2026-11-30T06:54:57Z",
+   "topic": "Energy",
+   "id": "49F800BA8B4F01F08FD327AE2BC40D85",
+   "provider": "Bigdata.com",
+   "sentiment": 0.04
+  },
+  {
+   "title": "Sensex Surges 863 Points; Nifty Near 25,860 on Strong Asia",
+   "source": "EUROPE SAYS",
+   "summary": "RBI Decision This Week Devarsh Vakil said, \"Despite the weekly decline, foreign institutional investors remained net buyers in November, though caution ahead of the Reserve Bank of India's policy decision and global…",
+   "body": "RBI Decision This Week Devarsh Vakil said, \"Despite the weekly decline, foreign institutional investors remained net buyers in November, though caution ahead of the Reserve Bank of India's policy decision and global macro concerns weighed on sentiment. The Reserve Bank of India's policy decision is on Friday, where economists expect a 25-basis-point rate increase.\" Oil Prices Brent crude rose 0.15 per cent, or 14 cents, to USD 95.58 a barrel, while WTI gained 0.37 per cent, or 31 cents, to USD 83.39, according to OilPrice.com data. Murban crude was at USD 89.93, up 1.41 per cent as of November 27, and heating oil rose 0.84 per cent to USD 3.746. Natural gas fell 1.52 per cent to USD…",
+   "sources": [
+    "https://www.europesays.com/3410626/"
+   ],
+   "publishedAt": "2026-11-30T06:34:22Z",
+   "topic": "Energy",
+   "id": "F27ADCB63B974511DBA6F98B7A419DE6",
+   "provider": "Bigdata.com",
+   "sentiment": -0.11
+  },
+  {
+   "title": "Here are 5 events to expect in 2027",
+   "source": "MSN",
+   "summary": "Things are set to heat up in 2027.",
+   "body": "Things are set to heat up in 2027. From rising temperatures to Democratic control of the U.S. Congress to another total solar eclipse, here are five events to look out for in the coming year. El Nino in a hotter world With an El Nino cycle among the strongest ever observed, 2027 could break new global temperature records. El Nino is a naturally occurring weather phenomenon that emerges from the Pacific approximately every two to seven years. It shifts global rain patterns and brings higher temperatures to much of the planet, exacerbating rising temperatures caused by climate change. This year's El Nino has already impacted maize in central America, fishery catches in Peru and sugar and…",
+   "sources": [
+    "https://www.msn.com/en-xl/weather/climate-change/here-are-5-events-to-expect-in-2027/ar-AA2iuZuf"
+   ],
+   "publishedAt": "2026-11-30T06:18:54Z",
+   "topic": "World",
+   "id": "E4E829ED7E73E5A47E0C47018CCD7500",
+   "provider": "Bigdata.com",
+   "sentiment": -0.6
+  },
+  {
+   "title": "Stock Market Open Report November 30, 2026: Sensex, Nifty Rebound Sharply as Asia, Wall Street Rally and FII Buying Lift Sentiment Ahead of RBI Policy",
+   "source": "HDFC Sky",
+   "summary": "RBI Decision This Week Devarsh Vakil said, \"Despite the weekly decline, foreign institutional investors remained net buyers in November, though caution ahead of the Reserve Bank of India's policy decision and global…",
+   "body": "RBI Decision This Week Devarsh Vakil said, \"Despite the weekly decline, foreign institutional investors remained net buyers in November, though caution ahead of the Reserve Bank of India's policy decision and global macro concerns weighed on sentiment. The Reserve Bank of India's policy decision is on Friday, where economists expect a 25-basis-point rate increase.\" Oil Prices Brent crude rose 0.15 per cent, or 14 cents, to USD 95.58 a barrel, while WTI gained 0.37 per cent, or 31 cents, to USD 83.39, according to OilPrice.com data. Murban crude was at USD 89.93, up 1.41 per cent as of November 27, and heating oil rose 0.84 per cent to USD 3.746. Natural gas fell 1.52 per cent to USD…",
+   "sources": [
+    "https://hdfcsky.com/news/bse-nse-sensex-november-30-2026-open-report-sensex-nifty-rebound-sharply-as-asia-wall-street-rally-and-fii-buying-lift-sentiment-ahead-of-rbi-policy"
+   ],
+   "publishedAt": "2026-11-30T06:11:54Z",
+   "topic": "Energy",
+   "id": "E424ABC8337E7811C5BDC22FFDE03FDF",
+   "provider": "Bigdata.com",
+   "sentiment": -0.11
+  },
+  {
    "title": "America's Post-Election Trauma Runs Deeper Than Politics",
    "source": "The Fulcrum",
    "summary": "Trust in government is even worse.",
@@ -735,20 +791,6 @@
    "id": "6EEAEEDC185BF0A46E92FE5BF1794EC9",
    "provider": "Bigdata.com",
    "sentiment": -0.36
-  },
-  {
-   "title": "Britons are stockpiling tinned food and cash. The government asked them to",
-   "source": "Yahoo! News",
-   "summary": "In addition, NATO airspace has been violated, drones have threatened airports and military bases, cyberattacks have hit European governments, and disinformation campaigns have sought to influence elections.",
-   "body": "In addition, NATO airspace has been violated, drones have threatened airports and military bases, cyberattacks have hit European governments, and disinformation campaigns have sought to influence elections. As Russia's war in Ukraine continues to stall, experts have warned that President Vladimir Putin could get increasingly desperate and escalate from hybrid war to full-blown war. Last year, the Danish Defense Intelligence Service assessed the risk from Russia once its Ukraine war stops or freezes in place. Russia could launch a local war against a bordering country within six months, a regional war in the Baltics within two years, and a large-scale attack on Europe within five years if…",
-   "sources": [
-    "https://sg.yahoo.com/finance/news/british-households-hoarding-emergency-supplies-165536569.html"
-   ],
-   "publishedAt": "2026-11-30T05:13:24Z",
-   "topic": "World",
-   "id": "CA941DAE6C67C0BDAA03C776F7AD6C2D",
-   "provider": "Bigdata.com",
-   "sentiment": -0.68
   },
   {
    "title": "United States Dollar Index extends recovery to near 104.25 at start of US data-packed week",
@@ -819,48 +861,6 @@
    "id": "37798DCEE867EE3E5B36FC97F359CEF1",
    "provider": "Bigdata.com",
    "sentiment": -0.55
-  },
-  {
-   "title": "A Glance of China Oil Market 20261130",
-   "source": "Mysteel",
-   "summary": "On the demand end, the gasoline consumption is likely to hold stable for lack of holiday support, while reduced retail prices should keep consumption flat.",
-   "body": "On the demand end, the gasoline consumption is likely to hold stable for lack of holiday support, while reduced retail prices should keep consumption flat. The gasoil demand is projected to gradually weaken when temperature falls in winter.",
-   "sources": [
-    "https://www.mysteel.net/news/5150984-a-glance-of-china-oil-market-20261130"
-   ],
-   "publishedAt": "2026-11-30T00:44:00Z",
-   "topic": "Energy",
-   "id": "CCB4E78C9008B9CAE37B512ED6F14324",
-   "provider": "Bigdata.com",
-   "sentiment": -0.39
-  },
-  {
-   "title": "Gradually, then suddenly: in geopolitics, decades can happen in weeks",
-   "source": "EUROPE SAYS",
-   "summary": "What will happen in the seas of the Western Pacific, especially around Japan, Taiwan and The Philippines?",
-   "body": "What will happen in the seas of the Western Pacific, especially around Japan, Taiwan and The Philippines? Or in the next phase of US-China strategic competition? What of China's calculations about its objectives and timelines, especially given the return of Donald Trump to the White House? Will China's economic and social fragility combine with internal political tensions to shake Xi Jinping's hold on power? Will Trump's second term dramatically transform the role of the US in the world? In the grey space between peace and war, will we see an acceleration of cyber attacks, sabotage (including against undersea infrastructure), covert disinformation and propaganda campaigns, and other…",
-   "sources": [
-    "https://www.europesays.com/3410064/"
-   ],
-   "publishedAt": "2026-11-30T00:34:09Z",
-   "topic": "World",
-   "id": "F6DA34359060FD2FD938D9DCDF514DFE",
-   "provider": "Bigdata.com",
-   "sentiment": -0.41
-  },
-  {
-   "title": "Airlines Sell Their Own Jets to Survive the Fuel Shock",
-   "source": "Yahoo! Finance",
-   "summary": "Oil prices have pulled back considerably from recent highs, with U.S.",
-   "body": "Oil prices have pulled back considerably from recent highs, with U.S. restraint from escalating military action in the Middle East after the midterm elections easing fears of wider conflict and helping unwind some geopolitical risk premiums. Brent crude was trading at $95.00 per barrel at 2:50 p.m. ET on Friday, sharply lower from ~$115/bbl just 30 days ago, while WTI crude, at $82.96, has declined by a comparable margin. Not surprisingly, motorists are now enjoying some reprieve at the pump, with gasoline prices averaging $3.54 per gallon across the country, down from $4.26 a month ago, while diesel prices have come down to $5.70/gallon from $6.35. Unfortunately, airline operators are…",
-   "sources": [
-    "https://au.finance.yahoo.com/news/airlines-sell-own-jets-survive-230000549.html"
-   ],
-   "publishedAt": "2026-11-30T00:04:55Z",
-   "topic": "Energy",
-   "id": "AF5E0387F68405C784E6471B0B59C3BF",
-   "provider": "Bigdata.com",
-   "sentiment": -0.47
   },
   {
    "title": "‘Some’ Say the New York Times Has a Genocidal Pro-Israel Bias",
