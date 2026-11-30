@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T12:02:04Z",
+ "updatedAt": "2026-11-30T12:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59211.7383,
-   "changePct": -1.21,
+   "price": 59202.1016,
+   "changePct": -1.23,
    "prevClose": 59938.7891,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1651.13,
-   "changePct": -0.2,
+   "price": 1648.8,
+   "changePct": -0.34,
    "prevClose": 1654.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.66,
-   "changePct": -0.52,
+   "price": 83.44,
+   "changePct": -0.78,
    "prevClose": 84.1,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T11:10:24Z"
+   "asOf": "2026-11-30T12:10:41Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 88.73,
-   "changePct": -3.33,
+   "price": 88.6,
+   "changePct": -3.48,
    "prevClose": 91.79,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T11:10:24Z"
+   "asOf": "2026-11-30T12:10:41Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.44,
-   "changePct": 0.73,
+   "price": 37.43,
+   "changePct": 0.7,
    "prevClose": 37.17,
-   "note": "Gasoline 19.74 · Diesel 72.83",
+   "note": "Gasoline 19.95 · Diesel 72.38",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.448,
-   "changePct": -0.4,
+   "price": 3.437,
+   "changePct": -0.72,
    "prevClose": 3.462,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4619,
-   "changePct": -0.27,
+   "price": 2.4617,
+   "changePct": -0.28,
    "prevClose": 2.4686,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.726,
-   "changePct": 0.02,
+   "price": 3.7101,
+   "changePct": -0.4,
    "prevClose": 3.7251,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.74,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T11:10:24Z"
+   "asOf": "2026-11-30T12:10:41Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T11:10:24Z"
+   "asOf": "2026-11-30T12:10:41Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T11:10:24Z"
+   "asOf": "2026-11-30T12:10:41Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.31,
    "note": "Week ago 3.6366 · Year ago 3.0048",
    "source": "AAA",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.24,
    "note": "Week ago 4.0135 · Year ago 3.134",
    "source": "AAA",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.44,
    "note": "Week ago 5.8182 · Year ago 3.7498",
    "source": "AAA",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.29,
    "note": "Week ago 6.2472 · Year ago 3.9353",
    "source": "AAA",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3682.6001,
-   "changePct": -0.49,
+   "price": 3674.8,
+   "changePct": -0.7,
    "prevClose": 3700.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.11,
-   "changePct": -1.09,
+   "price": 43.91,
+   "changePct": -1.54,
    "prevClose": 44.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.5795,
-   "changePct": -1.0,
+   "price": 5.567,
+   "changePct": -1.22,
    "prevClose": 5.636,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.267,
+   "price": 104.265,
    "changePct": 0.15,
    "prevClose": 104.106,
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 23.62,
+   "price": 23.86,
    "changePct": null,
    "prevClose": 23.81,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T12:02:04Z"
+   "asOf": "2026-11-30T12:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,21 +339,30 @@
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-11-30T11:10:24Z"
+   "asOf": "2026-11-30T12:10:41Z"
   }
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "rain",
-  "conditionText": "Light Rain",
-  "temp": 52,
+  "conditionText": "Rain",
+  "temp": 51,
   "high": 59,
   "low": 32,
-  "humidity": 93,
-  "wind": 9,
+  "humidity": 89,
+  "wind": 10,
   "summary": "Rain before 10am. Partly sunny. High near 59, with temperatures falling to around 50 in the afternoon. Southwest wind 8 to 17 mph, with gusts as high as 39 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible. Mostly clear. Low around 32, with temperatures rising to around 34…",
   "alerts": [],
   "hourly": [
+   {
+    "time": "2026-11-30T06:00:00-05:00",
+    "temp": 51,
+    "condition": "rain",
+    "conditionText": "Rain",
+    "precipPct": 97,
+    "wind": 10,
+    "humidity": 89
+   },
    {
     "time": "2026-11-30T07:00:00-05:00",
     "temp": 52,
@@ -560,15 +569,6 @@
     "precipPct": 0,
     "wind": 6,
     "humidity": 72
-   },
-   {
-    "time": "2026-12-01T06:00:00-05:00",
-    "temp": 34,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 5,
-    "humidity": 72
    }
   ],
   "daily": [
@@ -702,6 +702,87 @@
  },
  "news": [
   {
+   "title": "Fuel prices to drop by as much as P3.90/liter",
+   "source": "BusinessWorld",
+   "summary": "THE DEPARTMENT of Energy (DoE) said its guidance on fuel prices at the pump points to de creases of between P1.50 and P3.90 per liter, granting greater flexibility for fuel retailers to determine their prices.",
+   "body": "THE DEPARTMENT of Energy (DoE) said its guidance on fuel prices at the pump points to de creases of between P1.50 and P3.90 per liter, granting greater flexibility for fuel retailers to determine their prices. In an advisory on Monday, the DoE said beginning Tuesday, Dec. 1, diesel prices may fall by between P1.60 and P3.10 per liter, while kerosene prices may decline by between P1.50 and P3 per liter. Seaoil Philippines, Inc. said it is set to implement price cuts at the lower end of the range prescribed by the DoE. \"Oil prices declined further as the market focused on improving supply fundamentals and growing expectations of a global oil surplus,\" the DoE said. The latest round of…",
+   "sources": [
+    "https://bworldonline.com/economy/2026/11/30/797653/fuel-prices-to-drop-by-as-much-as-p3-90-liter/"
+   ],
+   "publishedAt": "2026-11-30T12:04:09Z",
+   "topic": "Energy",
+   "id": "1FA92DECC17E32490317DF0AF3448C20",
+   "provider": "Bigdata.com",
+   "sentiment": -0.47
+  },
+  {
+   "title": "Gasoline Prices in Europe Plunge to 9-Month Low - Oversupply Pressures Refiners",
+   "source": "Ground News",
+   "summary": "Rising crude flows from the Persian Gulf and falling seasonal demand create a surplus of gasoline in the European market - Competition from the US and Nigeria, stockpiling and high profit margins in diesel and…",
+   "body": "Rising crude flows from the Persian Gulf and falling seasonal demand create a surplus of gasoline in the European market - Competition from the US and Nigeria, stockpiling and high profit margins in diesel and aviation fuels",
+   "sources": [
+    "https://ground.news/article/nine-weeks-of-declines-ease-the-price-of-fuels-in-europe"
+   ],
+   "publishedAt": "2026-11-30T12:02:35Z",
+   "topic": "Energy",
+   "id": "11A9A736F8A72A0B6AA07861FD06E615",
+   "provider": "Bigdata.com",
+   "sentiment": 0.21
+  },
+  {
+   "title": "Trump Undercut Iran Starlink Attack Denials – and Showed the Need to Rein in Musk",
+   "source": "Zeteo",
+   "summary": "The president’s blithe reaction to a startling scoop was a stark contrast to Pentagon and SpaceX fury as Dems demanded action",
+   "body": "The president’s blithe reaction to a startling scoop was a stark contrast to Pentagon and SpaceX fury as Dems demanded action. In the Senate, Chris Van Hollen and Chuck Schumer headed for a decision.",
+   "sources": [
+    "https://zeteo.com/p/trump-undercut-iran-starlink-attack"
+   ],
+   "publishedAt": "2026-11-30T12:01:31Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "Brent to test $100 in coming days, says Mirae Asset Sharekhan; here's why",
+   "source": "Hellenic Shipping News Worldwide",
+   "summary": "Independent media reports based on tanker tracking showed a 31 per cent drop in Hormuz traffic last week.",
+   "body": "Independent media reports based on tanker tracking showed a 31 per cent drop in Hormuz traffic last week. Gulf oil exports, crude and refined products, averaged about 17.1 million barrels a day for the week ending November 18, according to ship-tracker Kpler, roughly 6 million short of the 23.3 million a day that flowed before the war. Asian refiners under pressure amid correction in crack spread Product markets are not following crude higher. European diesel and gasoil cracks eased but held up better than gasoline. European gasoil cracks retreated from peaks near $90 a barrel in September to around $60, while Asian gasoil fell from roughly $87 to near $53. This reflects a partial…",
+   "sources": [
+    "https://www.hellenicshippingnews.com/brent-to-test-100-in-coming-days-says-mirae-asset-sharekhan-heres-why/"
+   ],
+   "publishedAt": "2026-11-30T11:18:45Z",
+   "topic": "Energy",
+   "id": "801230968C74CACF986296494FFE546A",
+   "provider": "Bigdata.com",
+   "sentiment": -0.54
+  },
+  {
+   "title": "Republican lawmakers rebel against Trump over tariffs",
+   "source": "MSN",
+   "summary": "Republican lawmakers who suffered a crushing defeat in the midterm elections have begun to openly rebel against U.S.",
+   "body": "Republican lawmakers who suffered a crushing defeat in the midterm elections have begun to openly rebel against U.S. President Donald Trump. Following their opposition to the return of NVIDIA CEO Jensen Huang, which Trump led, moves are also appearing to ally with Democrats to abolish tariffs, a key economic policy. Analysis suggests these are signs that Trump's grip on the Republican Party is weakening. The U.S. internet media outlet Axios reported on the 28th that Republican senators are collectively rebelling as the White House seeks to make some exceptions to the ban on sales of products containing the psychoactive component (THC) extracted from industrial hemp. This is because the…",
+   "sources": [
+    "https://www.msn.com/en-xl/news/other/republican-lawmakers-rebel-against-trump-over-tariffs/ar-AA2iuuh7"
+   ],
+   "publishedAt": "2026-11-30T11:18:42Z",
+   "topic": "World",
+   "id": "47A9A837937F49E7E2E5A82F4B3571AD",
+   "provider": "Bigdata.com",
+   "sentiment": -0.42
+  },
+  {
+   "title": "Mike Shedlock: World Liberty Crypto Token linked to U.S. President Donald Trump drops 50 percent to record low",
+   "source": "Traders Union",
+   "summary": "Mike Shedlock: World Liberty Crypto Token linked to U.S.",
+   "body": "Mike Shedlock: World Liberty Crypto Token linked to U.S. President Donald Trump drops 50 percent to record low",
+   "sources": [
+    "https://tradersunion.com/news/market-voices/show/4468886-trump-crypto-token-falls/"
+   ],
+   "publishedAt": "2026-11-30T11:16:45Z",
+   "topic": "World",
+   "id": "FDDC396F10A07BB5C2CEF798DC9D7146",
+   "provider": "Bigdata.com",
+   "sentiment": -0.74
+  },
+  {
    "title": "Trump, 80, Spirals in Erratic Truth Social Posting Spree",
    "source": "Yahoo! News",
    "summary": "Donald Trump has gone on a deranged social media posting spree, covering topics ranging from Spain's general election and fawning videos to his legal battles.",
@@ -783,20 +864,6 @@
    "topic": "Independent"
   },
   {
-   "title": "Fuel prices drop for fourth week in series, easing costs for motorists, households",
-   "source": "Context.ph",
-   "summary": "Energy officials attributed the downward trend to a faster-than-expected recovery in global oil supplies.",
-   "body": "Energy officials attributed the downward trend to a faster-than-expected recovery in global oil supplies. According to the DOE, international oil supply has outpaced demand for the first time since the Iran conflict began, driven by recovering Gulf exports, rising crude inventories in the United States, and weaker global demand expectations. A decision by the Organization of the Petroleum Exporting Countries and its allies (OPEC+) to keep production targets unchanged for the first quarter of 2027 has also helped keep international prices down, with the International Energy Agency projecting a global oil surplus stretching into next year. On the domestic front, the DOE reported that the…",
-   "sources": [
-    "https://context.ph/2026/11/30/fuel-prices-drop-for-fourth-week-in-series-easing-costs-for-motorists-households/"
-   ],
-   "publishedAt": "2026-11-30T09:30:42Z",
-   "topic": "Energy",
-   "id": "1741C12BCDF4737EC59AA8E0A8E7775C",
-   "provider": "Bigdata.com",
-   "sentiment": 0.17
-  },
-  {
    "title": "The Changing Nature of Power: Is America Fighting Yesterday's Wars?",
    "source": "AlahedNews",
    "summary": "In this new era of warfare, an adversary no longer needs long-range strategic bombers, aircraft carriers or intercontinental missiles to inflict considerable damage on a country thousands of kilometers away.",
@@ -809,34 +876,6 @@
    "id": "AE2885DD373B6C3119C6BF016C472D1F",
    "provider": "Bigdata.com",
    "sentiment": -0.85
-  },
-  {
-   "title": "Operation Peklo-3: Ukraine destroys hidden Russian rail-fed fuel depot in Luhansk, releases video",
-   "source": "MSN",
-   "summary": "Russia's deepening fuel squeeze The strike lands at a brutal moment for Russian logistics.",
-   "body": "Russia's deepening fuel squeeze The strike lands at a brutal moment for Russian logistics. Ukrainian drones hit 15 Russian refineries in November, Euromaidan Press reported, driving daily refining volumes down to en estimated about 2.7 million barrels, roughly half of Russia's 5.5 million barrel capacity. Gasoline output has been running at 60 to 65 percent of what the Russian market absorbed in past Novembers. Those shortages have already reached the trenches. Russian frontline soldiers have been issued as little as 20 liters a day, with some units abandoning military vehicles after they run dry, United24 Media reported earlier this year. Striking a rear depot that still fed units by…",
-   "sources": [
-    "https://www.msn.com/en-in/news/other/operation-peklo-3-ukraine-destroys-hidden-russian-rail-fed-fuel-depot-in-luhansk-releases-video/ar-AA2iwJJO?ocid=Peregrine"
-   ],
-   "publishedAt": "2026-11-30T07:39:32Z",
-   "topic": "Energy",
-   "id": "5BBEEA4744F8C6D22BCF6A26889DA856",
-   "provider": "Bigdata.com",
-   "sentiment": -0.69
-  },
-  {
-   "title": "Europe Hits Russian Refineries With Sanctions",
-   "source": "EUROPE SAYS",
-   "summary": "Potential Impact According to the latest risk analysis by legal firm Steptoe: \"The adopted energy listings extend pressure on companies that refine Russian oil and organize its export.",
-   "body": "Potential Impact According to the latest risk analysis by legal firm Steptoe: \"The adopted energy listings extend pressure on companies that refine Russian oil and organize its export. They could also compound the damage from Ukrainian strikes, which have increasingly targeted complex refinery units used to produce gasoline, diesel and jet fuel. Russian refinery output in June was roughly 30% below the year earlier. Serious damage to these units can take six to eight months to repair, while existing Western sanctions restrict access to some replacement-equipment suppliers. Additional EU listings could prolong these losses if they disrupt damaged refineries' remaining equipment or…",
-   "sources": [
-    "https://www.europesays.com/3410698/"
-   ],
-   "publishedAt": "2026-11-30T07:24:01Z",
-   "topic": "Energy",
-   "id": "2809211B1D4D9551CA7BD3A129491D9D",
-   "provider": "Bigdata.com",
-   "sentiment": -0.7
   },
   {
    "title": "Here are 5 events to expect in 2027",
@@ -853,34 +892,6 @@
    "sentiment": -0.6
   },
   {
-   "title": "America's Post-Election Trauma Runs Deeper Than Politics",
-   "source": "The Fulcrum",
-   "summary": "Trust in government is even worse.",
-   "body": "Trust in government is even worse. In September 2025, only 17 percent of Americans said they trusted the federal government to do what is right always or most of the time. Our politics works against both kinds of trust. We have organized a country of more than 340 million people into two enormous political coalitions that increasingly define themselves against each other. Red America fears Blue America and vice versa. Each presidential election determines which side gets the power to make national policy on guns, abortion, immigration, religion, education, environmental regulation, policing and other questions millions of Americans regard as fundamental. Cable news and social media…",
-   "sources": [
-    "https://thefulcrum.us/bridging-common-ground/political-election-trauma"
-   ],
-   "publishedAt": "2026-11-30T05:40:35Z",
-   "topic": "World",
-   "id": "1ABED1AD17EA29C0E68FE2F38D0E4303",
-   "provider": "Bigdata.com",
-   "sentiment": -0.49
-  },
-  {
-   "title": "United States Dollar Index extends recovery to near 104.25 at start of US data-packed week",
-   "source": "Fxstreet",
-   "summary": "The US Dollar (USD) trades higher against its major currency peers, except the Japanese Yen (JPY), at the start of the week.",
-   "body": "The US Dollar (USD) trades higher against its major currency peers, except the Japanese Yen (JPY), at the start of the week. In the Asian trade, the US Dollar Index (DXY), which gauges the Greenback's value against six major currencies, trades 0.2% higher at around 102.25. The DXY corrected last week after posting a fresh 20-month high at 104.57, but resumed the upside trend after attracting bids near 103.50. US Dollar Price Today The table below shows the percentage change of US Dollar (USD) against listed major currencies today. US Dollar was the strongest against the New Zealand Dollar. Improved AI demand lent strength to US Dollar Nvidia CEO Jensen Huang's reinstatement-led recovery…",
-   "sources": [
-    "https://www.fxstreet.com/news/united-states-dollar-index-extends-recovery-to-near-10425-at-start-of-us-data-packed-week-202611300407"
-   ],
-   "publishedAt": "2026-11-30T04:08:40Z",
-   "topic": "Markets",
-   "id": "BC70FF4905ADCAE626D32524812B7666",
-   "provider": "Bigdata.com",
-   "sentiment": 0.1
-  },
-  {
    "title": "‘Some’ Say the New York Times Has a Genocidal Pro-Israel Bias",
    "source": "Zeteo",
    "summary": "The NYT propagated false claims of antisemitism, seemingly justifying NBC’s decision to censor an ad about Israel’s genocide in Gaza.",
@@ -889,17 +900,6 @@
     "https://zeteo.com/p/some-say-the-new-york-times-has-a"
    ],
    "publishedAt": "2026-11-29T20:23:15Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "One of AIPAC’s Biggest Supporters Is Set To Be House Speaker. Zeteo’s New Film Exposes the Pro-Israel Lobby’s Influence.",
-   "source": "Zeteo",
-   "summary": "Watch Zeteo’s groundbreaking new investigative documentary, ‘Night Flower: Inside AIPAC’s Fight for Influence,’ which pulls back the curtain on one of the biggest lobbying groups in the country.",
-   "body": "Watch Zeteo’s groundbreaking new investigative documentary, ‘Night Flower: Inside AIPAC’s Fight for Influence,’ which pulls back the curtain on one of the biggest lobbying groups in the country.",
-   "sources": [
-    "https://zeteo.com/p/one-of-aipacs-biggest-supporters"
-   ],
-   "publishedAt": "2026-11-29T15:03:24Z",
    "topic": "Independent"
   },
   {
