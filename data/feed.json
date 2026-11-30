@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T05:02:04Z",
+ "updatedAt": "2026-11-30T05:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 60334.7188,
-   "changePct": 0.66,
+   "price": 60300.8398,
+   "changePct": 0.6,
    "prevClose": 59938.7891,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1680.0601,
-   "changePct": 1.54,
+   "price": 1679.5,
+   "changePct": 1.51,
    "prevClose": 1654.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 84.07,
-   "changePct": 1.24,
-   "prevClose": 83.04,
+   "price": 84.22,
+   "changePct": 0.49,
+   "prevClose": 83.81,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 91.8,
-   "changePct": 1.5,
-   "prevClose": 90.44,
+   "price": 91.91,
+   "changePct": 0.48,
+   "prevClose": 91.47,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -125,11 +125,11 @@
    "group": "Energy",
    "unit": "$/bbl",
    "price": 37.14,
-   "changePct": 2.77,
-   "prevClose": 36.14,
-   "note": "Gasoline 19.59 · Diesel 72.24",
+   "changePct": 0.62,
+   "prevClose": 36.91,
+   "note": "Gasoline 19.54 · Diesel 72.34",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.462,
-   "changePct": -1.06,
-   "prevClose": 3.499,
+   "price": 3.463,
+   "changePct": 0.55,
+   "prevClose": 3.444,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.468,
-   "changePct": 1.58,
-   "prevClose": 2.4297,
+   "price": 2.4704,
+   "changePct": 0.59,
+   "prevClose": 2.4558,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7216,
-   "changePct": 1.86,
-   "prevClose": 3.6538,
+   "price": 3.7275,
+   "changePct": 0.44,
+   "prevClose": 3.7112,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.37,
    "note": "Week ago 3.6448 · Year ago 3.0119",
    "source": "AAA",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.23,
    "note": "Week ago 4.0228 · Year ago 3.1376",
    "source": "AAA",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.16,
    "note": "Week ago 5.8445 · Year ago 3.7537",
    "source": "AAA",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.18,
    "note": "Week ago 6.2545 · Year ago 3.9409",
    "source": "AAA",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3701.2,
-   "changePct": 0.89,
-   "prevClose": 3668.5,
+   "price": 3703.0,
+   "changePct": 0.21,
+   "prevClose": 3695.3,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.6,
-   "changePct": 2.05,
-   "prevClose": 43.702,
+   "price": 44.655,
+   "changePct": 0.48,
+   "prevClose": 44.44,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.634,
-   "changePct": 0.6,
-   "prevClose": 5.6005,
+   "price": 5.639,
+   "changePct": 0.45,
+   "prevClose": 5.6135,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.121,
-   "changePct": 0.07,
-   "prevClose": 104.049,
+   "price": 104.123,
+   "changePct": -0.04,
+   "prevClose": 104.168,
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-11-30T05:02:04Z"
+   "asOf": "2026-11-30T05:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -347,11 +347,11 @@
   "condition": "cloud",
   "conditionText": "Cloudy",
   "temp": 45,
-  "high": 61,
-  "low": 33,
+  "high": 45,
+  "low": 45,
   "humidity": 82,
   "wind": 5,
-  "summary": "Rain before 10am. Partly sunny. High near 61, with temperatures falling to around 50 in the afternoon. Southwest wind 8 to 18 mph, with gusts as high as 36 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible. Mostly clear. Low around 33, with temperatures rising to…",
+  "summary": "Rain after 1am. Mostly cloudy. Low around 45, with temperatures rising to around 51 overnight. Southeast wind 3 to 12 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible. Rain after 1am. Mostly cloudy. Low around 45, with temperatures rising to around 51 overnight.…",
   "alerts": [],
   "hourly": [
    {
@@ -573,7 +573,30 @@
   ],
   "daily": [
    {
+    "date": "2026-11-29",
+    "low": 45,
+    "night": {
+     "low": 45,
+     "condition": "rain",
+     "conditionText": "Mostly Cloudy then Rain",
+     "summary": "Rain after 1am. Mostly cloudy. Low around 45, with temperatures rising to around 51 overnight. Southeast wind 3 to 12 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+     "precipPct": 100
+    },
+    "high": 45,
+    "conditionText": "Mostly Cloudy then Rain",
+    "condition": "rain",
+    "summary": "Rain after 1am. Mostly cloudy. Low around 45, with temperatures rising to around 51 overnight. Southeast wind 3 to 12 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+    "precipPct": 100
+   },
+   {
     "date": "2026-11-30",
+    "high": 61,
+    "condition": "rain",
+    "conditionText": "Rain then Partly Sunny",
+    "precipPct": 100,
+    "wind": 18,
+    "windText": "SW 8 to 18 mph",
+    "summary": "Rain before 10am. Partly sunny. High near 61, with temperatures falling to around 50 in the afternoon. Southwest wind 8 to 18 mph, with gusts as high as 36 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
     "low": 33,
     "night": {
      "low": 33,
@@ -581,14 +604,7 @@
      "conditionText": "Mostly Clear",
      "summary": "Mostly clear. Low around 33, with temperatures rising to around 35 overnight. Northwest wind 7 to 17 mph, with gusts as high as 31 mph.",
      "precipPct": 0
-    },
-    "high": 61,
-    "condition": "rain",
-    "conditionText": "Rain then Partly Sunny",
-    "precipPct": 100,
-    "wind": 18,
-    "windText": "SW 8 to 18 mph",
-    "summary": "Rain before 10am. Partly sunny. High near 61, with temperatures falling to around 50 in the afternoon. Southwest wind 8 to 18 mph, with gusts as high as 36 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
+    }
    },
    {
     "date": "2026-12-01",
@@ -679,21 +695,38 @@
      "summary": "Partly cloudy, with a low around 33.",
      "precipPct": 13
     }
-   },
-   {
-    "date": "2026-12-06",
-    "high": 48,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 5,
-    "wind": 7,
-    "windText": "NW 3 to 7 mph",
-    "summary": "Sunny, with a high near 48.",
-    "low": null
    }
   ]
  },
  "news": [
+  {
+   "title": "OPEC+ Sets No Targets as Brazil Aids Diesel",
+   "source": "The Rio Times",
+   "summary": "That release also set the next meeting for 29 November 2026.",
+   "body": "That release also set the next meeting for 29 November 2026. No 2027 numbers were reported, so oil buyers do not yet know what the group will allow next year. Latin America Power Index · November 2026 edition Brazil ranks 1st of 14 with 74.2 points. Strongest pillar: military means (100); weakest: state capacity & security (56). Alignment group: Hedging. WatchRating below investment grade (BB); public debt at 93% of GDP. See the full index, the business lens and the data -> A review of members' production capacity was meant to help set the 2027 targets. Iraq challenged the assessment of its own capacity as too low, according to reports of the talks. The United Arab Emirates, once a major…",
+   "sources": [
+    "https://www.riotimesonline.com/opec-plus-no-2027-targets-brazil-diesel/"
+   ],
+   "publishedAt": "2026-11-30T04:18:32Z",
+   "topic": "Energy",
+   "id": "7412C11F78C90AADAADC2FC5E1DBCAF9",
+   "provider": "Bigdata.com",
+   "sentiment": -0.56
+  },
+  {
+   "title": "United States Dollar Index extends recovery to near 104.25 at start of US data-packed week",
+   "source": "Fxstreet",
+   "summary": "The US Dollar (USD) trades higher against its major currency peers, except the Japanese Yen (JPY), at the start of the week.",
+   "body": "The US Dollar (USD) trades higher against its major currency peers, except the Japanese Yen (JPY), at the start of the week. In the Asian trade, the US Dollar Index (DXY), which gauges the Greenback's value against six major currencies, trades 0.2% higher at around 102.25. The DXY corrected last week after posting a fresh 20-month high at 104.57, but resumed the upside trend after attracting bids near 103.50. US Dollar Price Today The table below shows the percentage change of US Dollar (USD) against listed major currencies today. US Dollar was the strongest against the New Zealand Dollar. Improved AI demand lent strength to US Dollar Nvidia CEO Jensen Huang's reinstatement-led recovery…",
+   "sources": [
+    "https://www.fxstreet.com/news/united-states-dollar-index-extends-recovery-to-near-10425-at-start-of-us-data-packed-week-202611300407"
+   ],
+   "publishedAt": "2026-11-30T04:08:40Z",
+   "topic": "Markets",
+   "id": "BC70FF4905ADCAE626D32524812B7666",
+   "provider": "Bigdata.com",
+   "sentiment": 0.1
+  },
   {
    "title": "Xi Jinping Has Made His Government Afraid to Govern",
    "source": "Hindustan Times",
@@ -761,20 +794,6 @@
    "publishedAt": "2026-11-30T01:42:44Z",
    "topic": "Energy",
    "id": "A30F56CCFE2814A258B0DC532DA0B12E",
-   "provider": "Bigdata.com",
-   "sentiment": -0.14
-  },
-  {
-   "title": "Oil Prices Today: Brent Crude Falls Near $95 A Barrel, Slumps 20% In November; OPEC+ Delays 2027 Output Decision",
-   "source": "BQ Prime",
-   "summary": "The slowdown followed a surge in shipments from the Persian Gulf by Saudi Arabia and other regional producers last month.",
-   "body": "The slowdown followed a surge in shipments from the Persian Gulf by Saudi Arabia and other regional producers last month. It also came after an increase in attacks on tankers crossing the Strait of Hormuz, which connects the gulf to the open seas, and on other targets in Saudi Arabia. No satellite images were captured on Wednesday or Thursday, leaving open the possibility that tankers arrived or departed during that period without being observed. Historical vessel-tracking data show that loading a very large crude carrier at Ras Tanura's single-point moorings takes about 36 hours, with loading at the sea island berths taking at least as long. Essential Business Intelligence, Sharp Market…",
-   "sources": [
-    "https://www.ndtvprofit.com/markets/oil-prices-today-brent-crude-falls-near-95-a-barrel-slumps-20-in-november-opec-delays-2027-output-decision-12394305"
-   ],
-   "publishedAt": "2026-11-30T01:19:32Z",
-   "topic": "Energy",
-   "id": "5A628917BB843E10CF5A00894A525C79",
    "provider": "Bigdata.com",
    "sentiment": -0.14
   },
@@ -847,20 +866,6 @@
    "id": "AAD9762EF8FCE6E6B39B1669042CF38B",
    "provider": "Bigdata.com",
    "sentiment": -0.34
-  },
-  {
-   "title": "OPEC+ Leaves 2027 Quotas Unpublished as Capacity Talks Continue",
-   "source": "The Financial",
-   "summary": "For the United States, the agency reported commercial crude inventories of 410 million barrels at the end of October, the lowest end-of-October level since 2014.",
-   "body": "For the United States, the agency reported commercial crude inventories of 410 million barrels at the end of October, the lowest end-of-October level since 2014. It forecast American crude output reaching 14.3 million barrels a day in 2027. It also projected average U.S. retail diesel and gasoline prices of $5.03 and $3.73 a gallon, respectively, next year, with petroleum-product supply constraints continuing through 2027. Those are forecasts issued November 10 with model inputs finalized November 5. They predate Sunday's OPEC+ discussions and do not represent a market-price response to the meeting. The agency's forecast distinguishes expected crude supply recovery from the continuing…",
-   "sources": [
-    "https://finchannel.com/opec-leaves-2027-quotas-unpublished-as-capacity-talks-continue/143342/world-2/2026/11/"
-   ],
-   "publishedAt": "2026-11-29T20:58:14Z",
-   "topic": "Energy",
-   "id": "CC05B2AA86B2854B267A4679091D8467",
-   "provider": "Bigdata.com",
-   "sentiment": -0.16
   },
   {
    "title": "‘Some’ Say the New York Times Has a Genocidal Pro-Israel Bias",
