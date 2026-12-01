@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T04:02:05Z",
+ "updatedAt": "2026-12-01T04:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 60446.3281,
-   "changePct": 1.32,
+   "price": 60436.4414,
+   "changePct": 1.31,
    "prevClose": 59656.6484,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1702.8,
-   "changePct": 2.24,
+   "price": 1699.45,
+   "changePct": 2.04,
    "prevClose": 1665.48,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.77,
-   "changePct": -0.39,
+   "price": 83.68,
+   "changePct": -0.5,
    "prevClose": 84.1,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T03:10:53Z"
+   "asOf": "2026-12-01T03:10:57Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 89.32,
-   "changePct": -2.69,
+   "price": 89.24,
+   "changePct": -2.78,
    "prevClose": 91.79,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T03:10:53Z"
+   "asOf": "2026-12-01T03:10:57Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 35.98,
-   "changePct": -3.2,
+   "price": 36.05,
+   "changePct": -3.01,
    "prevClose": 37.17,
-   "note": "Gasoline 19.43 · Diesel 69.08",
+   "note": "Gasoline 19.53 · Diesel 69.10",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.405,
-   "changePct": -1.65,
+   "price": 3.406,
+   "changePct": -1.62,
    "prevClose": 3.462,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4572,
-   "changePct": -0.46,
+   "price": 2.4574,
+   "changePct": -0.45,
    "prevClose": 2.4686,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.6393,
-   "changePct": -2.3,
+   "price": 3.6377,
+   "changePct": -2.35,
    "prevClose": 3.7251,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.65,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T03:10:53Z"
+   "asOf": "2026-12-01T03:10:57Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T03:10:53Z"
+   "asOf": "2026-12-01T03:10:57Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T03:10:53Z"
+   "asOf": "2026-12-01T03:10:57Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.31,
    "note": "Week ago 3.6366 · Year ago 3.0048",
    "source": "AAA",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.24,
    "note": "Week ago 4.0135 · Year ago 3.134",
    "source": "AAA",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.44,
    "note": "Week ago 5.8182 · Year ago 3.7498",
    "source": "AAA",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.29,
    "note": "Week ago 6.2472 · Year ago 3.9353",
    "source": "AAA",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3656.3,
-   "changePct": -1.2,
+   "price": 3660.1001,
+   "changePct": -1.1,
    "prevClose": 3700.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.65,
-   "changePct": -2.12,
+   "price": 43.715,
+   "changePct": -1.97,
    "prevClose": 44.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.5865,
-   "changePct": -0.88,
+   "price": 5.586,
+   "changePct": -0.89,
    "prevClose": 5.636,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.339,
-   "changePct": 0.22,
+   "price": 104.354,
+   "changePct": 0.24,
    "prevClose": 104.106,
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T04:02:05Z"
+   "asOf": "2026-12-01T04:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,30 +339,21 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-01T03:10:53Z"
+   "asOf": "2026-12-01T03:10:57Z"
   }
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "clearNight",
   "conditionText": "Clear",
-  "temp": 40,
-  "high": 40,
+  "temp": 39,
+  "high": 39,
   "low": 33,
-  "humidity": 59,
+  "humidity": 62,
   "wind": 9,
   "summary": "Clear, with a low around 33. West wind 6 to 9 mph. Clear, with a low around 33. West wind 6 to 9 mph. Sunny. High near 46, with temperatures falling to around 42 in the afternoon. Northwest wind around 5 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-11-30T22:00:00-05:00",
-    "temp": 40,
-    "condition": "clearNight",
-    "conditionText": "Clear",
-    "precipPct": 0,
-    "wind": 9,
-    "humidity": 59
-   },
    {
     "time": "2026-11-30T23:00:00-05:00",
     "temp": 39,
@@ -569,6 +560,15 @@
     "precipPct": 0,
     "wind": 0,
     "humidity": 72
+   },
+   {
+    "time": "2026-12-01T22:00:00-05:00",
+    "temp": 35,
+    "condition": "cloud",
+    "conditionText": "Mostly Cloudy",
+    "precipPct": 0,
+    "wind": 0,
+    "humidity": 75
    }
   ],
   "daily": [
@@ -582,7 +582,7 @@
      "summary": "Clear, with a low around 33. West wind 6 to 9 mph.",
      "precipPct": 0
     },
-    "high": 40,
+    "high": 39,
     "conditionText": "Clear",
     "condition": "clearNight",
     "summary": "Clear, with a low around 33. West wind 6 to 9 mph.",
@@ -700,6 +700,48 @@
  },
  "news": [
   {
+   "title": "CityWatch LA - Trump's \"Friend,\" Ukraine's Agony, and America's Shame",
+   "source": "EUROPE SAYS",
+   "summary": "Congress Must Reassert America's Responsibilities The implications reach beyond Ukraine.",
+   "body": "Congress Must Reassert America's Responsibilities The implications reach beyond Ukraine. European leaders reacted with alarm to Trump's declaration of friendship. When an American president embraces the aggressor while pressuring the invaded country, allies have reason to question Washington's reliability-and adversaries will have every reason to test it. The message is deeply corrosive and morally indefensible: borders may be changed by force, endurance may outlast American resolve, and personal access to the president may matter more than the principles America claims to defend. The incoming Congress should reject that message through legislation, appropriations, and sustained…",
+   "sources": [
+    "https://www.europesays.com/ukraine/78324/"
+   ],
+   "publishedAt": "2026-12-01T04:00:41Z",
+   "topic": "World",
+   "id": "38B5C0C25C1A3A1F200E709121ABD55B",
+   "provider": "Bigdata.com",
+   "sentiment": -0.42
+  },
+  {
+   "title": "Five things to expect in 2027",
+   "source": "Independent Online",
+   "summary": "From rising temperatures to Democratic control of the US Congress to another total solar eclipse, here are five events to look out for in the coming year.",
+   "body": "From rising temperatures to Democratic control of the US Congress to another total solar eclipse, here are five events to look out for in the coming year. El Nino in a hotter world With an El Nino cycle among the strongest ever observed, 2027 could break new global temperature records. El Nino is a naturally occurring weather phenomenon that emerges from the Pacific approximately every two to seven years. READ MORE: Powerful El Niño threatens global growth as food prices and energy costs face fresh pressure READ MORE: KZN warned of heatwaves and drought risk as El Niño looms It shifts global rain patterns and brings higher temperatures to much of the planet, exacerbating rising…",
+   "sources": [
+    "https://iol.co.za/news/world/2026-12-01-five-things-to-expect-in-2027/"
+   ],
+   "publishedAt": "2026-12-01T03:55:27Z",
+   "topic": "World",
+   "id": "B781153B6EFF0ABE82F61A062330D9AA",
+   "provider": "Bigdata.com",
+   "sentiment": -0.67
+  },
+  {
+   "title": "Van Hollen says he wants to reform 'anti-democratic' filibuster as Senate Democrats prepare to elect majority leader - live",
+   "source": "Msn",
+   "summary": "Ahead of Melania Trump's event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady's Christmas decorations.",
+   "body": "Ahead of Melania Trump's event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady's Christmas decorations. This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee hive the first lady unveiled earlier this year. Nvidia announces new export controls ahead of CEO's grilling on Capitol Hill Advanced chip maker Nvidia has announced expanded export controls ahead of Jensen Huang's testimony on Capitol Hill this week . Huang, who was reinstalled as the company's CEO last week after he was ousted following a relationship with an alleged Chinese…",
+   "sources": [
+    "https://www.msn.com/en-gb/news/other/van-hollen-says-he-wants-to-reform-anti-democratic-filibuster-as-senate-democrats-prepare-to-elect-majority-leader-live/ar-AA2iwW57"
+   ],
+   "publishedAt": "2026-12-01T03:47:46Z",
+   "topic": "World",
+   "id": "0DC9A922108790EAD3BD5AEB5CA61D7D",
+   "provider": "Bigdata.com",
+   "sentiment": -0.12
+  },
+  {
    "title": "Trump is trying to dismantle the International Criminal Court. What can the rest of the world do?",
    "source": "Yahoo! News",
    "summary": "Washington is demonstrating serious intent to wreck an international court - of which it is not even a member.",
@@ -723,20 +765,6 @@
    ],
    "publishedAt": "2026-12-01T02:42:26Z",
    "topic": "Independent"
-  },
-  {
-   "title": "'Out to lunch': Fears mount over Trump's 'declining' grip",
-   "source": "AlterNet",
-   "summary": "President Donald Trump's mental health has long been the source of intense speculation, yet according to a recent observation by an expert analyst, he may be \"completely out to lunch\" when it comes to recent threats…",
-   "body": "President Donald Trump's mental health has long been the source of intense speculation, yet according to a recent observation by an expert analyst, he may be \"completely out to lunch\" when it comes to recent threats to America. \"On the Daily Beast Podcast, Daily Beast Chief Global Affairs Columnist David Rothkopf looks ahead to Trump's next two years, which he warns will be \"extremely dangerous\" as the president will be inclined to turn a blind eye to emerging threats,\" reported The Daily Beast's William Vaillancourt & The Daily Beast Podcast on Monday. Rothkopf was then quoted as saying, \"I think we need to underscore that the period of the next two years where Donald Trump is…",
-   "sources": [
-    "https://www.alternet.org/trump-losing-grip-2678578550/"
-   ],
-   "publishedAt": "2026-12-01T02:24:08Z",
-   "topic": "World",
-   "id": "CD8D1485C86AF650D30ED13A11132820",
-   "provider": "Bigdata.com",
-   "sentiment": -0.38
   },
   {
    "title": "Supply Risks Lift Crude Oil Prices",
@@ -778,34 +806,6 @@
    "topic": "Independent"
   },
   {
-   "title": "Latest Upstream Oil And Gas Market Research By TBRC, Highlights Future Industry Trends And Forecasts",
-   "source": "EIN Presswire",
-   "summary": "Emerging Regional Hubs in the Upstream Oil and Gas Market As of 2025, the Asia-Pacific region held the largest share of the upstream oil and gas market.",
-   "body": "Emerging Regional Hubs in the Upstream Oil and Gas Market As of 2025, the Asia-Pacific region held the largest share of the upstream oil and gas market. However, North America is predicted to be the fastest-growing region throughout the forecast period. The market analysis encompasses key areas including Asia-Pacific, Southeast Asia, Western and Eastern Europe, North America, South America, the Middle East, and Africa, providing a comprehensive view of global market dynamics. Prominent Industry Leaders Influencing Market Competition The competitive landscape of the upstream oil and gas market is dominated by several major organizations, such as Saudi Arabian Oil Company, China Petroleum…",
-   "sources": [
-    "https://www.einpresswire.com/article/959142385/latest-upstream-oil-and-gas-market-research-by-tbrc-highlights-future-industry-trends-and-forecasts"
-   ],
-   "publishedAt": "2026-11-30T21:16:50Z",
-   "topic": "Energy",
-   "id": "D28025116C6A3977486E1CC4FF80BD55",
-   "provider": "Bigdata.com",
-   "sentiment": 0.03
-  },
-  {
-   "title": "Gas Prices Are Tumbling In RI And Could Fall Even More",
-   "source": "Patch.com",
-   "summary": "\"Gasoline prices are likely to bottom out soon unless significant new developments emerge, while diesel could still fall another 20 to 50 cents.",
-   "body": "\"Gasoline prices are likely to bottom out soon unless significant new developments emerge, while diesel could still fall another 20 to 50 cents. per gallon over the next few weeks,\" De Haan said. \"In California, we're watching refinery flaring reported after seismic activity, which could temporarily cause localized price impacts. Overall, some of the lowest gas prices since March should hold, though some states may see a return to more normal price cycling.\" Georgia and North Carolina are likely to see prices rise this week as their gas tax suspensions end at midnight Monday, and Indiana could see the same as soon as Dec. 5. Illinois froze its motor fuel tax at the existing rate through…",
-   "sources": [
-    "https://patch.com/rhode-island/across-ri/gas-prices-are-tumbling-ri-could-fall-even-more"
-   ],
-   "publishedAt": "2026-11-30T21:14:39Z",
-   "topic": "Energy",
-   "id": "84AC4BEF2FCCD667841633BCB11ABA37",
-   "provider": "Bigdata.com",
-   "sentiment": -0.44
-  },
-  {
    "title": "Sector Update: Energy Stocks Advance Late Afternoon",
    "source": "Fidelity",
    "summary": "03:58 PM EST (MT Newswires) -- Energy stocks were higher late Monday afternoon, with the NYSE Energy Sector Index rising 1.3% and the State Street Energy Select Sector SPDR ETF (XLE) adding 1.1%.",
@@ -834,6 +834,34 @@
    "sentiment": -0.51
   },
   {
+   "title": "Crude Oil Slides Amid Reports On Iraq-Saudi Arabia Dispute While Gulf Crude Exports Increase",
+   "source": "Nasdaq",
+   "summary": "Escalation between Saudi Arabia and Iran-linked Houthis operating in Yemen increased over the weekend.",
+   "body": "Escalation between Saudi Arabia and Iran-linked Houthis operating in Yemen increased over the weekend. The Houthis claimed attacking the port of Jeddah and two gas facilities in oil-producing Saudi Arabian province. A recent report by the Energy Information Administration projected U.S. crude output at nearly 13.90 million barrels per day in 2026 and 14.30 million bpd in 2027. Venezuela's production has gone higher to 1.16 million bpd. Indicating a slide from last month, today, the national average price of gasoline hovered around $3.5065, according to the American Automobile Association. The U.S. dollar index was last seen trading at 104.38, up by 0.37 (or 0.36%) today. Overall, the…",
+   "sources": [
+    "https://www.nasdaq.com/articles/crude-oil-slides-amid-reports-iraq-saudi-arabia-dispute-while-gulf-crude-exports-increase"
+   ],
+   "publishedAt": "2026-11-30T20:06:37Z",
+   "topic": "Energy",
+   "id": "EAAE618B31386983D0BD909ECF273075",
+   "provider": "Bigdata.com",
+   "sentiment": -0.5
+  },
+  {
+   "title": "Gas, diesel prices continue to plummet, GasBuddy reports",
+   "source": "AOL.com",
+   "summary": "\"Gasoline prices are likely to bottom out soon unless significant new developments emerge, while diesel could still fall another 20 to 50 cents per gallon over the next few weeks.",
+   "body": "\"Gasoline prices are likely to bottom out soon unless significant new developments emerge, while diesel could still fall another 20 to 50 cents per gallon over the next few weeks. In California, we're watching refinery flaring reported after seismic activity, which could temporarily cause localized price impacts,\" De Haan said. \"Overall, some of the lowest gas prices since March should hold, though some states may see a return to more normal price cycling. Georgia and North Carolina are likely to see prices rise this week as their gas tax suspensions end tonight, and Indiana could see the same as soon as December 5.\" The nationwide average price of gasoline fell by 13 cents over the past…",
+   "sources": [
+    "https://www.aol.com/articles/gas-diesel-prices-continue-plummet-185231000.html"
+   ],
+   "publishedAt": "2026-11-30T19:44:55Z",
+   "topic": "Energy",
+   "id": "3DBD6138C13D194D1284310C85F13DA9",
+   "provider": "Bigdata.com",
+   "sentiment": -0.36
+  },
+  {
    "title": "3 ETFs Flashing Recession Warning Signs Right Now",
    "source": "Petersen Custom Farming",
    "summary": "Analysts flagging caveats in the recent growth data point out that consumer spending has outpaced real inflation-adjusted income.",
@@ -846,29 +874,6 @@
    "id": "7BE6E5DD2A37400209F3FDFF429406E7",
    "provider": "Bigdata.com",
    "sentiment": -0.5
-  },
-  {
-   "title": "Town Hall Q&A: An Insider’s Look at Israel’s Violence Against Palestinians",
-   "source": "Zeteo",
-   "summary": "Prem speaks with two experts about Israel’s different tactics for making life unbearable for Palestinians.",
-   "body": "Prem speaks with two experts about Israel’s different tactics for making life unbearable for Palestinians.",
-   "sources": [
-    "https://zeteo.com/p/town-hall-q-and-a-an-insiders-look"
-   ],
-   "publishedAt": "2026-11-30T19:17:51Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Update: Communication Services, Technology Help Lift US Equity Indexes While Treasury Yields Advance With Dollar",
-   "source": "MT Newswires",
-   "summary": "01:24 PM EST, 11/30/2026 (MT Newswires) -- (Updates with index/price moves, macroeconomic data, and company news from the first paragraph.) US equity indexes rose, with communication services and technology sectors…",
-   "body": "01:24 PM EST, 11/30/2026 (MT Newswires) -- (Updates with index/price moves, macroeconomic data, and company news from the first paragraph.) US equity indexes rose, with communication services and technology sectors among the biggest outperformers on a day government bond yields jumped and the dollar touched its highest in more than 18 months. The Nasdaq Composite rose 1.5% to 24,503.1, the S&P 500 advanced 0.9% to 7,364.5, and the Dow Jones Industrial Average climbed 0.4% to 50,980.7 after midday Monday. The energy sector was one of the top gainers, while consumer staples and health led the decliners. The CBOE Volatility Index, VIX, dropped 6.6% to 22.25. Of the 20 top-performing stocks…",
-   "sources": [],
-   "publishedAt": "2026-11-30T18:24:04Z",
-   "topic": "Markets",
-   "id": "00E3B1C55129E7C9A3E8165BAAA27697",
-   "provider": "Bigdata.com",
-   "sentiment": 0.2
   },
   {
    "title": "Exclusive: Pro-Palestine PAC Won’t Spend in Dem Presidential Primary — If AIPAC and Crypto Play By the Rules",
