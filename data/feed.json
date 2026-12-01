@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T02:47:04Z",
+ "updatedAt": "2026-12-01T03:02:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 60242.8594,
-   "changePct": 0.98,
+   "price": 60206.8398,
+   "changePct": 0.92,
    "prevClose": 59656.6484,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1689.15,
-   "changePct": 1.42,
+   "price": 1688.27,
+   "changePct": 1.37,
    "prevClose": 1665.48,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 82.91,
-   "changePct": -1.41,
+   "price": 83.04,
+   "changePct": -1.26,
    "prevClose": 84.1,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 88.54,
-   "changePct": -3.54,
+   "price": 88.57,
+   "changePct": -3.51,
    "prevClose": 91.79,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 35.87,
-   "changePct": -3.5,
+   "price": 35.83,
+   "changePct": -3.61,
    "prevClose": 37.17,
-   "note": "Gasoline 19.52 · Diesel 68.57",
+   "note": "Gasoline 19.54 · Diesel 68.41",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.399,
-   "changePct": -1.82,
+   "price": 3.406,
+   "changePct": -1.62,
    "prevClose": 3.462,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4388,
-   "changePct": -1.21,
+   "price": 2.4423,
+   "changePct": -1.07,
    "prevClose": 2.4686,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.6067,
-   "changePct": -3.18,
+   "price": 3.606,
+   "changePct": -3.2,
    "prevClose": 3.7251,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.31,
    "note": "Week ago 3.6366 · Year ago 3.0048",
    "source": "AAA",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.24,
    "note": "Week ago 4.0135 · Year ago 3.134",
    "source": "AAA",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.44,
    "note": "Week ago 5.8182 · Year ago 3.7498",
    "source": "AAA",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.29,
    "note": "Week ago 6.2472 · Year ago 3.9353",
    "source": "AAA",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3637.5,
-   "changePct": -1.71,
+   "price": 3647.0,
+   "changePct": -1.45,
    "prevClose": 3700.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.355,
-   "changePct": -2.78,
+   "price": 43.54,
+   "changePct": -2.37,
    "prevClose": 44.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.581,
-   "changePct": -0.98,
+   "price": 5.5785,
+   "changePct": -1.02,
    "prevClose": 5.636,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.368,
-   "changePct": 0.25,
+   "price": 104.372,
+   "changePct": 0.26,
    "prevClose": 104.106,
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T02:47:04Z"
+   "asOf": "2026-12-01T03:02:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -346,23 +346,14 @@
   "location": "Cornwall-on-Hudson, NY",
   "condition": "clearNight",
   "conditionText": "Clear",
-  "temp": 41,
-  "high": 41,
+  "temp": 40,
+  "high": 40,
   "low": 33,
   "humidity": 59,
-  "wind": 10,
-  "summary": "Clear, with a low around 33. Northwest wind 6 to 10 mph, with gusts as high as 23 mph. Clear, with a low around 33. Northwest wind 6 to 10 mph, with gusts as high as 23 mph. Sunny. High near 46, with temperatures falling to around 42 in the afternoon. Northwest wind around 5 mph.",
+  "wind": 9,
+  "summary": "Clear, with a low around 33. West wind 6 to 9 mph. Clear, with a low around 33. West wind 6 to 9 mph. Sunny. High near 46, with temperatures falling to around 42 in the afternoon. Northwest wind around 5 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-11-30T21:00:00-05:00",
-    "temp": 41,
-    "condition": "clearNight",
-    "conditionText": "Clear",
-    "precipPct": 0,
-    "wind": 10,
-    "humidity": 59
-   },
    {
     "time": "2026-11-30T22:00:00-05:00",
     "temp": 40,
@@ -569,6 +560,15 @@
     "precipPct": 0,
     "wind": 0,
     "humidity": 70
+   },
+   {
+    "time": "2026-12-01T21:00:00-05:00",
+    "temp": 36,
+    "condition": "cloud",
+    "conditionText": "Mostly Cloudy",
+    "precipPct": 0,
+    "wind": 0,
+    "humidity": 72
    }
   ],
   "daily": [
@@ -579,13 +579,13 @@
      "low": 33,
      "condition": "clearNight",
      "conditionText": "Clear",
-     "summary": "Clear, with a low around 33. Northwest wind 6 to 10 mph, with gusts as high as 23 mph.",
+     "summary": "Clear, with a low around 33. West wind 6 to 9 mph.",
      "precipPct": 0
     },
-    "high": 41,
+    "high": 40,
     "conditionText": "Clear",
     "condition": "clearNight",
-    "summary": "Clear, with a low around 33. Northwest wind 6 to 10 mph, with gusts as high as 23 mph.",
+    "summary": "Clear, with a low around 33. West wind 6 to 9 mph.",
     "precipPct": 0
    },
    {
@@ -711,32 +711,70 @@
    "topic": "Independent"
   },
   {
-   "title": "Supply Risks Lift Crude Oil Prices",
-   "source": "Yahoo! Finance",
-   "summary": "January WTI crude oil (CLF27) is up +0.83 (+1.01%) today, and January RBOB gasoline (RBF27) is up +0.0291 (+1.10%).",
-   "body": "January WTI crude oil (CLF27) is up +0.83 (+1.01%) today, and January RBOB gasoline (RBF27) is up +0.0291 (+1.10%). Crude oil and gasoline prices are moving higher today as ongoing attacks by Iran on tankers in the Strait of Hormuz and Houthi attacks on Saudi Arabian oil infrastructure are boosting the risks of energy supply disruptions from the Middle East. Also, Ukraine continues to ramp up attacks on Russian energy infrastructure, limiting Russia's export and refining capacity. Dollar strength today is limiting the upside in crude prices. Gains in crude oil are also limited after Reuters reported today that Iraq is considering suspending its OPEC membership or exiting the group…",
+   "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+   "source": "BBC",
+   "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+   "body": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
    "sources": [
-    "https://finance.yahoo.com/energy/articles/supply-risks-lift-crude-oil-162854870.html"
+    "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
    ],
-   "publishedAt": "2026-11-30T23:00:42Z",
-   "topic": "Energy",
-   "id": "F4137BA6985253B1321604CC992E43E2",
-   "provider": "Bigdata.com",
-   "sentiment": -0.6
+   "publishedAt": "2026-12-01T02:05:08Z",
+   "topic": "World"
   },
   {
-   "title": "Why are gasoline and diesel still so expensive?",
-   "source": "Brookings Institution",
-   "summary": "Average retail gasoline prices are also up, but to a lesser degree.",
-   "body": "Average retail gasoline prices are also up, but to a lesser degree. Regular gasoline peaked at $4.50 per gallon in May 2026, compared to a 2025 average of $3.10, about a 49% increase. The average price for regular gasoline dropped below $4 per gallon on November 9, according to the U.S. Energy Information Administration, and is likely to decline further over the coming weeks. However, part of this decline is seasonal rather than a result of changes in the underlying market. Gasoline blends change seasonally, and winter gasoline is cheaper to make than summer gasoline. Furthermore, gasoline demand typically declines as the winter grows closer, moderating the price. Fuel prices include…",
+   "title": "North Korea's Kim Jong Un heads to China for first state visit",
+   "source": "NPR",
+   "summary": "It's Kim's second visit to China in a month",
+   "body": "It's Kim's second visit to China in a month. Observers say Kim's train was expected to arrive in Beijing on Tuesday.",
    "sources": [
-    "https://www.brookings.edu/articles/why-are-gasoline-and-diesel-still-so-expensive/"
+    "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
    ],
-   "publishedAt": "2026-11-30T22:32:32Z",
-   "topic": "Energy",
-   "id": "00FDF491B8DECC81E1E9B36CD8EDC619",
-   "provider": "Bigdata.com",
-   "sentiment": -0.3
+   "publishedAt": "2026-12-01T01:47:24Z",
+   "topic": "News"
+  },
+  {
+   "title": "Eight people arrested for allegedly assisting fugitive who gunned down police",
+   "source": "BBC",
+   "summary": "Eight people have been arrested across three Australian states for assisting fugitive murderer Dezi Freeman.",
+   "body": "Eight people have been arrested across three Australian states for assisting fugitive murderer Dezi Freeman.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-01T00:28:30Z",
+   "topic": "World"
+  },
+  {
+   "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+   "source": "BBC",
+   "summary": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others.",
+   "body": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-01T00:21:48Z",
+   "topic": "World"
+  },
+  {
+   "title": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
+   "source": "NPR",
+   "summary": "The U.S",
+   "body": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.",
+   "sources": [
+    "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan"
+   ],
+   "publishedAt": "2026-11-30T22:12:15Z",
+   "topic": "News"
+  },
+  {
+   "title": "Estonia's border shutdown with Russia poses dilemma for families",
+   "source": "BBC",
+   "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+   "body": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-11-30T22:03:24Z",
+   "topic": "World"
   },
   {
    "title": "Is God Making a Comeback on the Left?",
@@ -750,88 +788,48 @@
    "topic": "Independent"
   },
   {
-   "title": "Sector Update: Energy Stocks Advance Late Afternoon",
-   "source": "Fidelity",
-   "summary": "03:58 PM EST (MT Newswires) -- Energy stocks were higher late Monday afternoon, with the NYSE Energy Sector Index rising 1.3% and the State Street Energy Select Sector SPDR ETF (XLE) adding 1.1%.",
-   "body": "03:58 PM EST (MT Newswires) -- Energy stocks were higher late Monday afternoon, with the NYSE Energy Sector Index rising 1.3% and the State Street Energy Select Sector SPDR ETF (XLE) adding 1.1%. The Philadelphia Oil Service Sector Index increased 0.3%, and the Dow Jones US Utilities Index declined 0.3%. Front-month West Texas Intermediate crude oil decreased 0.4% to a barrel, and the global benchmark Brent crude contract was slightly higher at a barrel. Henry Hub natural gas futures fell 2.9% to per 1 million BTU. In sector news, the US-Iran war is expected to be \"considerably more consequential\" for the oil market in the near term than decisions by the Organization of the Petroleum…",
+   "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+   "source": "NPR",
+   "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
+   "body": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
    "sources": [
-    "https://www.fidelity.com/news/article/us-markets/202611301558MIDNIGHTUSEQUITY_A3762389"
+    "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice"
    ],
-   "publishedAt": "2026-11-30T21:09:21Z",
-   "topic": "Energy",
-   "id": "348D1C69594761F7FD8F86E5E6DF0CB1",
-   "provider": "Bigdata.com",
-   "sentiment": -0.39
+   "publishedAt": "2026-11-30T20:46:16Z",
+   "topic": "News"
   },
   {
-   "title": "Divest In Violence! Invest in People and the Planet!",
-   "source": "Institute for Policy Studies",
-   "summary": "We are collectively facing environmental breakdown.",
-   "body": "We are collectively facing environmental breakdown. If you're reading this, you're likely well aware that we're living through a climate emergency - a triple planetary crisis of global warming, biodiversity loss, and pollution. The human toll is heartbreaking, and it's growing worse. The single most urgent action we can take to stop this crisis from escalating is to divest from fossil fuels. War and weapons drive and enable fossil fuel use, and fossil fuel use drives the war machine. The U.S. military is the largest institutional emitter of greenhouse gas emissions on the planet. Its emissions are greater than those of entire nations like Sweden, Denmark, and Portugal. Wars are fought…",
+   "title": "These identical twins are making history, with one replacing the other in Congress",
+   "source": "NPR",
+   "summary": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep",
+   "body": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.",
    "sources": [
-    "https://ips-dc.org/divest-in-violence-invest-in-people-and-the-planet/"
+    "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins"
    ],
-   "publishedAt": "2026-11-30T20:43:11Z",
-   "topic": "World",
-   "id": "C9C394B1CADE6F99058B79336B8061AA",
-   "provider": "Bigdata.com",
-   "sentiment": -0.71
+   "publishedAt": "2026-11-30T20:45:23Z",
+   "topic": "News"
   },
   {
-   "title": "Global conflicts could spill over into one big World War 3 under Trump's watch, experts warn",
-   "source": "AOL.com",
-   "summary": "A series of overlapping armed global conflicts, mass casualties, charges of genocide and asymmetrical attacks disrupting critical infrastructure and banking in our increasingly connected world appears to suggest a…",
-   "body": "A series of overlapping armed global conflicts, mass casualties, charges of genocide and asymmetrical attacks disrupting critical infrastructure and banking in our increasingly connected world appears to suggest a world at war, if not a third world war. A question posed in a headline at (\"Are We Closer Than We Think to World War III?\" echoes discussion and debate that has played out in opinion columns and think tank research papers for decades. But the question resurged in the aftermath of Russia's invasion of Ukraine, Israel's war in Gaza, and Donald Trump's war with Iran. The image of a world under threat of nuclear annihilation, despite countless deaths among several nuclear powers…",
+   "title": "Anthropic has found a theoretical way to crack advanced encryption",
+   "source": "NPR",
+   "summary": "Experts say the attack poses no immediate risk to the public, and may never be truly useable.",
+   "body": "Experts say the attack poses no immediate risk to the public, and may never be truly useable.",
    "sources": [
-    "https://www.aol.com/articles/global-conflicts-could-spill-over-201354000.html"
+    "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
    ],
-   "publishedAt": "2026-11-30T20:22:28Z",
-   "topic": "World",
-   "id": "74BC61944C1DFED6BFD81961E858224A",
-   "provider": "Bigdata.com",
-   "sentiment": -0.51
+   "publishedAt": "2026-11-30T20:10:35Z",
+   "topic": "News"
   },
   {
-   "title": "Crude Oil Slides Amid Reports On Iraq-Saudi Arabia Dispute While Gulf Crude Exports Increase",
-   "source": "Nasdaq",
-   "summary": "Escalation between Saudi Arabia and Iran-linked Houthis operating in Yemen increased over the weekend.",
-   "body": "Escalation between Saudi Arabia and Iran-linked Houthis operating in Yemen increased over the weekend. The Houthis claimed attacking the port of Jeddah and two gas facilities in oil-producing Saudi Arabian province. A recent report by the Energy Information Administration projected U.S. crude output at nearly 13.90 million barrels per day in 2026 and 14.30 million bpd in 2027. Venezuela's production has gone higher to 1.16 million bpd. Indicating a slide from last month, today, the national average price of gasoline hovered around $3.5065, according to the American Automobile Association. The U.S. dollar index was last seen trading at 104.38, up by 0.37 (or 0.36%) today. Overall, the…",
+   "title": "What Spain's election means for Europe",
+   "source": "BBC",
+   "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+   "body": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
    "sources": [
-    "https://www.nasdaq.com/articles/crude-oil-slides-amid-reports-iraq-saudi-arabia-dispute-while-gulf-crude-exports-increase"
+    "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
    ],
-   "publishedAt": "2026-11-30T20:06:37Z",
-   "topic": "Energy",
-   "id": "EAAE618B31386983D0BD909ECF273075",
-   "provider": "Bigdata.com",
-   "sentiment": -0.5
-  },
-  {
-   "title": "Gas, diesel prices continue to plummet, GasBuddy reports",
-   "source": "AOL.com",
-   "summary": "\"Gasoline prices are likely to bottom out soon unless significant new developments emerge, while diesel could still fall another 20 to 50 cents per gallon over the next few weeks.",
-   "body": "\"Gasoline prices are likely to bottom out soon unless significant new developments emerge, while diesel could still fall another 20 to 50 cents per gallon over the next few weeks. In California, we're watching refinery flaring reported after seismic activity, which could temporarily cause localized price impacts,\" De Haan said. \"Overall, some of the lowest gas prices since March should hold, though some states may see a return to more normal price cycling. Georgia and North Carolina are likely to see prices rise this week as their gas tax suspensions end tonight, and Indiana could see the same as soon as December 5.\" The nationwide average price of gasoline fell by 13 cents over the past…",
-   "sources": [
-    "https://www.aol.com/articles/gas-diesel-prices-continue-plummet-185231000.html"
-   ],
-   "publishedAt": "2026-11-30T19:44:55Z",
-   "topic": "Energy",
-   "id": "3DBD6138C13D194D1284310C85F13DA9",
-   "provider": "Bigdata.com",
-   "sentiment": -0.36
-  },
-  {
-   "title": "3 ETFs Flashing Recession Warning Signs Right Now",
-   "source": "Petersen Custom Farming",
-   "summary": "Analysts flagging caveats in the recent growth data point out that consumer spending has outpaced real inflation-adjusted income.",
-   "body": "Analysts flagging caveats in the recent growth data point out that consumer spending has outpaced real inflation-adjusted income. That's another way of saying that people are leaning on lower savings or credit to keep the buying binge going. That while a stronger U.S. dollar (trading near a 20-month high) and trade headwinds weigh on exports. Last week's tariff additions certainly didn't help. U.S. Bank's forecast maintains a 25% probability of recession over the next 12 months, citing persistent inflation, elevated borrowing costs, and further monetary tightening. I believe that probability is likely two to three times higher. In addition, I'm seeing indications that long bond rates are…",
-   "sources": [
-    "https://petersencustomfarming.ca/news/story/9062535/3-etfs-flashing-recession-warning-signs-right-now"
-   ],
-   "publishedAt": "2026-11-30T19:40:22Z",
-   "topic": "Markets",
-   "id": "7BE6E5DD2A37400209F3FDFF429406E7",
-   "provider": "Bigdata.com",
-   "sentiment": -0.5
+   "publishedAt": "2026-11-30T19:23:04Z",
+   "topic": "World"
   },
   {
    "title": "Town Hall Q&A: An Insider’s Look at Israel’s Violence Against Palestinians",
@@ -843,32 +841,6 @@
    ],
    "publishedAt": "2026-11-30T19:17:51Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Update: Communication Services, Technology Help Lift US Equity Indexes While Treasury Yields Advance With Dollar",
-   "source": "MT Newswires",
-   "summary": "01:24 PM EST, 11/30/2026 (MT Newswires) -- (Updates with index/price moves, macroeconomic data, and company news from the first paragraph.) US equity indexes rose, with communication services and technology sectors…",
-   "body": "01:24 PM EST, 11/30/2026 (MT Newswires) -- (Updates with index/price moves, macroeconomic data, and company news from the first paragraph.) US equity indexes rose, with communication services and technology sectors among the biggest outperformers on a day government bond yields jumped and the dollar touched its highest in more than 18 months. The Nasdaq Composite rose 1.5% to 24,503.1, the S&P 500 advanced 0.9% to 7,364.5, and the Dow Jones Industrial Average climbed 0.4% to 50,980.7 after midday Monday. The energy sector was one of the top gainers, while consumer staples and health led the decliners. The CBOE Volatility Index, VIX, dropped 6.6% to 22.25. Of the 20 top-performing stocks…",
-   "sources": [],
-   "publishedAt": "2026-11-30T18:24:04Z",
-   "topic": "Markets",
-   "id": "00E3B1C55129E7C9A3E8165BAAA27697",
-   "provider": "Bigdata.com",
-   "sentiment": 0.2
-  },
-  {
-   "title": "Egan-Jones Says Midterm Shift Won't Quickly End U.S. Exposure to Wars",
-   "source": "EconoTimes.com",
-   "summary": "Egan-Jones said Democrats' takeover of Congress could intensify pressure on President Donald Trump over Iran and Ukraine without quickly easing the United States' exposure to three wars.",
-   "body": "Egan-Jones said Democrats' takeover of Congress could intensify pressure on President Donald Trump over Iran and Ukraine without quickly easing the United States' exposure to three wars. The Associated Press reported Nov. 30 that Democrats won control of the House and Senate in the Nov. 3 midterm elections. In a Nov. 30 release about its Nov. 16 commentary, Egan-Jones said its Risk Commentary No. 230 examined the Saudi-Houthi war over the Red Sea, the Iran war and Russia's war in Ukraine. The firm linked the conflicts to pressure on inflation, trade flows, commodity prices, asset values and geopolitical stability. It also said the change in congressional control could alter political…",
-   "sources": [
-    "https://www.econotimes.com/Egan-Jones-Says-Midterm-Shift-Won-t-Quickly-End-U-S-Exposure-to-Wars-1781832"
-   ],
-   "publishedAt": "2026-11-30T18:23:42Z",
-   "topic": "World",
-   "id": "4CAC47E1E7A8F5A21BFED3184E76738A",
-   "provider": "Bigdata.com",
-   "sentiment": -0.55
   },
   {
    "title": "Exclusive: Pro-Palestine PAC Won’t Spend in Dem Presidential Primary — If AIPAC and Crypto Play By the Rules",
