@@ -1,90 +1,90 @@
 {
- "updatedAt": "2026-12-01T15:02:05Z",
+ "updatedAt": "2026-12-01T15:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 737.33,
-   "changePct": 0.39,
+   "price": 734.05,
+   "changePct": -0.05,
    "prevClose": 734.43,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 664.27,
-   "changePct": 0.6,
+   "price": 660.98,
+   "changePct": 0.1,
    "prevClose": 660.3,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 508.685,
-   "changePct": -0.02,
+   "price": 506.9,
+   "changePct": -0.37,
    "prevClose": 508.78,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 274.03,
-   "changePct": -0.11,
+   "price": 272.54,
+   "changePct": -0.65,
    "prevClose": 274.32,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 60753.3594,
-   "changePct": 2.04,
+   "price": 60433.0586,
+   "changePct": 1.5,
    "prevClose": 59539.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1698.79,
-   "changePct": 2.12,
+   "price": 1687.1,
+   "changePct": 1.42,
    "prevClose": 1663.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 86.21,
-   "changePct": 2.93,
+   "price": 86.69,
+   "changePct": 3.5,
    "prevClose": 83.76,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T14:10:50Z"
+   "asOf": "2026-12-01T15:10:51Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 91.78,
-   "changePct": 2.71,
+   "price": 92.23,
+   "changePct": 3.21,
    "prevClose": 89.36,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T14:10:50Z"
+   "asOf": "2026-12-01T15:10:51Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 36.8,
-   "changePct": 2.14,
+   "price": 36.42,
+   "changePct": 1.08,
    "prevClose": 36.03,
-   "note": "Gasoline 19.53 · Diesel 71.34",
+   "note": "Gasoline 19.36 · Diesel 70.56",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.557,
-   "changePct": 4.28,
+   "price": 3.565,
+   "changePct": 4.51,
    "prevClose": 3.411,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5177,
-   "changePct": 2.42,
+   "price": 2.5249,
+   "changePct": 2.71,
    "prevClose": 2.4583,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7512,
-   "changePct": 3.06,
+   "price": 3.7441,
+   "changePct": 2.87,
    "prevClose": 3.6397,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.69,
-   "changePct": 0.8,
+   "price": 3.75,
+   "changePct": 2.5,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T14:10:50Z"
+   "asOf": "2026-12-01T15:10:51Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T14:10:50Z"
+   "asOf": "2026-12-01T15:10:51Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T14:10:50Z"
+   "asOf": "2026-12-01T15:10:51Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.5,
    "note": "Week ago 3.6149 · Year ago 3.0007",
    "source": "AAA",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.38,
    "note": "Week ago 3.9938 · Year ago 3.1314",
    "source": "AAA",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.3,
    "note": "Week ago 5.7982 · Year ago 3.7394",
    "source": "AAA",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,84 +252,84 @@
    "changePct": -0.18,
    "note": "Week ago 6.224 · Year ago 3.9364",
    "source": "AAA",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3668.7,
-   "changePct": 0.0,
+   "price": 3655.8999,
+   "changePct": -0.35,
    "prevClose": 3668.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.965,
-   "changePct": 0.3,
+   "price": 43.605,
+   "changePct": -0.52,
    "prevClose": 43.835,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.621,
-   "changePct": 0.61,
+   "price": 5.607,
+   "changePct": 0.36,
    "prevClose": 5.587,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 4.994,
-   "changePct": 1.44,
+   "price": 5.016,
+   "changePct": 1.89,
    "prevClose": 4.923,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.448,
-   "changePct": 0.07,
+   "price": 104.684,
+   "changePct": 0.3,
    "prevClose": 104.376,
    "high52": 104.59,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 20.46,
+   "price": 20.27,
    "changePct": null,
    "prevClose": 21.93,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:02:05Z"
+   "asOf": "2026-12-01T15:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-01T14:10:50Z"
+   "asOf": "2026-12-01T15:10:51Z"
   }
  ],
  "weather": {
@@ -702,6 +702,20 @@
  },
  "news": [
   {
+   "title": "Why Crude Keeps Stalling at the 100 Day and What Nat Gas Is Doing at Its Channel Midline",
+   "source": "Doon Elevator Co. Corporate Website",
+   "summary": "Top 3 Things to Watch into the Energy Close Crude at the 100 day ($84.44): January stalled at $84.40 this morning, just under it.",
+   "body": "Top 3 Things to Watch into the Energy Close Crude at the 100 day ($84.44): January stalled at $84.40 this morning, just under it. A settlement above it could open the $85.20 area, where the 20 day now meets the late September lows. A failure keeps Monday's $82.40 settle and the November 25 low at $80.13 in play. Nat gas at the middle of the channel ($3.45): January's bounce stalled right there. A settlement above it could open the 20 day at $3.57, while a settlement below the $3.31 contract low could open the lower edge of the channel near $3.16. The dollar and the Fed: A stronger dollar and rising rate hike expectations are weighing on the demand outlook. Any easing could help crude…",
+   "sources": [
+    "https://doonelevator.com/news/story/9079100/why-crude-keeps-stalling-at-the-100-day-and-what-nat-gas-is-doing-at-its-channel-midline"
+   ],
+   "publishedAt": "2026-12-01T14:56:04Z",
+   "topic": "Energy",
+   "id": "1BCB31FABC7D6B3D97D0910933F67923",
+   "provider": "Bigdata.com",
+   "sentiment": -0.58
+  },
+  {
    "title": "Tried as Terrorists for Trying to Free Mink From a Fur Farm",
    "source": "The Intercept",
    "summary": "The “green scare” lives: Thanks to draconian ecoterrorism laws, two animal rights activists are facing 100 years in prison each.",
@@ -724,6 +738,32 @@
    "topic": "Independent"
   },
   {
+   "title": "Market Analysis - Tuesday, Dec. 1",
+   "source": "TalkMarkets",
+   "summary": "Crude oil rose to 85.00 this morning as the new Master Cycle gains momentum.",
+   "body": "Crude oil rose to 85.00 this morning as the new Master Cycle gains momentum. Crude may remain somnolent for the next couple of weeks, as it consolidated beneath the 200-day Moving Average at 88.69. Buyers may start piling in after exceeding the 200-day, increasing Trending Strength through the end of December. ZeroHedge remarks, \"The national average for regular gasoline fell 71 cents in a month to $3.53 a gallon, according to AAA, extending a slide that took hold as voters went to the polls for the midterm elections.\" Related: Silver Price Forecast - Silver Continues To Struggle With Momentum · Markets Weighing The Path Beyond December · Stocks Extend Gains: Is A New Uptrend Emerging?",
+   "sources": [
+    "https://talkmarkets.com/article/market-analysis-tuesday-dec-1"
+   ],
+   "publishedAt": "2026-12-01T14:30:46Z",
+   "topic": "Energy",
+   "id": "B753D638AC854BEA9D551F13CA6D10C7",
+   "provider": "Bigdata.com",
+   "sentiment": -0.07
+  },
+  {
+   "title": "Sector Update: Energy Stocks Advance Pre-Bell Tuesday",
+   "source": "MT Newswires",
+   "summary": "09:23 AM EST, 12/01/2026 (MT Newswires) -- Energy stocks were advancing pre-bell Tuesday, with the State Street Energy Select Sector SPDR ETF (XLE) up 1.6%.",
+   "body": "09:23 AM EST, 12/01/2026 (MT Newswires) -- Energy stocks were advancing pre-bell Tuesday, with the State Street Energy Select Sector SPDR ETF (XLE) up 1.6%. The United States Oil Fund (USO) was 3.9% higher and the United States Natural Gas Fund (UNG) was up 3.7%. Front-month US West Texas Intermediate crude oil was 3.3% higher at $85.15 per barrel at the New York Mercantile Exchange. Global benchmark North Sea Brent crude oil rose 3.6% to $93.65 per barrel, and natural gas futures were up 4.1% at $3.52 per 1 million British Thermal Units. Exxon Mobil (XOM) and QatarEnergy's Golden Pass LNG project is unlikely to achieve mechanical completion of its second liquefaction train until Q1,…",
+   "sources": [],
+   "publishedAt": "2026-12-01T14:23:22Z",
+   "topic": "Energy",
+   "id": "CDB0BE158008F033917938A9F4262A78",
+   "provider": "Bigdata.com",
+   "sentiment": 0.33
+  },
+  {
    "title": "Gasoline drops below $3.50 a gallon",
    "source": "Transport Topics (United States)",
    "summary": "Gasoline surged above $4.50 a gallon in May after the U.S.",
@@ -735,7 +775,7 @@
    "topic": "Energy",
    "id": "029BD144F2302E56931F46AEB6556ECC",
    "provider": "Bigdata.com",
-   "sentiment": 0.06
+   "sentiment": 0.23
   },
   {
    "title": "As War Rages in Yemen, African Migrants Are Forced to Sleep on the Sidewalks",
@@ -814,20 +854,6 @@
    "sentiment": -0.63
   },
   {
-   "title": "Brent and WTI Crude Rise 1.1% as Strait of Hormuz Shipping Incidents Offset Global Oil Surplus Expectations",
-   "source": "Yahoo! Finance",
-   "summary": "Saudi Arabia's crude oil exports through Persian Gulf terminals have also shown indications of improvement following a period of reduced activity.",
-   "body": "Saudi Arabia's crude oil exports through Persian Gulf terminals have also shown indications of improvement following a period of reduced activity. Satellite imagery indicated that three tankers loaded crude at the kingdom's principal eastern export facilities over the weekend, after activity had fallen to its lowest level in almost three months. The recovery in Saudi export activity, alongside elevated Russian shipments, remains a factor supporting expectations of increased global oil availability. US Gasoline Consumption Declines 3% Amid Higher Fuel Prices On the demand side, US gasoline consumption weakened during the peak summer driving season as higher fuel prices associated with the…",
-   "sources": [
-    "https://finance.yahoo.com/energy/articles/brent-wti-crude-rise-1-102123969.html"
-   ],
-   "publishedAt": "2026-12-01T10:51:05Z",
-   "topic": "Energy",
-   "id": "EBB765AC914340305B8D1048C6CEB207",
-   "provider": "Bigdata.com",
-   "sentiment": -0.35
-  },
-  {
    "title": "Macron warns Trump not to interfere in French elections",
    "source": "MSN (International)",
    "summary": "Emmanuel Macron has warned Donald Trump to stay out of France's upcoming presidential election, insisting foreign leaders owe each other the respect not to meddle in domestic votes.",
@@ -854,34 +880,6 @@
    "id": "4308230298D75ABA1C19CB0741D95C73",
    "provider": "Bigdata.com",
    "sentiment": -0.1
-  },
-  {
-   "title": "'He Deserves To Lose': Donald Trump Celebrates Spain PM Pedro Sánchez's Election Defeat",
-   "source": "AOL.com",
-   "summary": "Donald Trump welcomed a major setback for Spanish Prime Minister Pedro Sánchez.",
-   "body": "Donald Trump welcomed a major setback for Spanish Prime Minister Pedro Sánchez. The U.S. president praised the right's gains and took a swipe at the leader he has repeatedly criticized. Trump's reaction followed a parliamentary vote that left Sánchez's Socialist party trailing the center-right People's Party. Donald Trump reacts to Spain PM Pedro Sánchez's election setback Donald Trump learned of Sánchez's defeat while speaking to reporters outside the White House. After asking for the result, he appeared surprised when a reporter confirmed the prime minister had lost. \"He did a terrible job. He deserves to lose,\" Trump said, before adding, \"That's great news\" (via The Independent).…",
-   "sources": [
-    "https://www.aol.com/articles/deserves-lose-donald-trump-celebrates-094742000.html"
-   ],
-   "publishedAt": "2026-12-01T10:34:48Z",
-   "topic": "World",
-   "id": "86CA0329BC30E8931F384D733724496B",
-   "provider": "Bigdata.com",
-   "sentiment": -0.45
-  },
-  {
-   "title": "Are we closer than we think to World War III?",
-   "source": "West Hawaii Today",
-   "summary": "While marking the fourth anniversary this year of the Russian invasion, President Volodymyr Zelenskyy of Ukraine said that his counterpart in the Kremlin had \"already started\" World War III.",
-   "body": "While marking the fourth anniversary this year of the Russian invasion, President Volodymyr Zelenskyy of Ukraine said that his counterpart in the Kremlin had \"already started\" World War III. Given that World War III has long been shorthand for a nuclear holocaust, that idea seemed like hyperbole. But in the ensuing months, the war in Ukraine has repeatedly spilled into places well beyond the country's borders, while the United States and Israel ignited a war with Iran that has spread across the Middle East. Missile and drone barrages by the Iranian-backed Houthi militia in Yemen have rained death and destruction on Saudi cities, including an attack last week that Saudi officials said…",
-   "sources": [
-    "https://www.westhawaiitoday.com/2026/12/01/nation-world-news/are-we-closer-than-we-think-to-world-war-iii/"
-   ],
-   "publishedAt": "2026-12-01T10:32:59Z",
-   "topic": "World",
-   "id": "F8B412BE2027CD738E01FCA655047084",
-   "provider": "Bigdata.com",
-   "sentiment": -0.49
   },
   {
    "title": "Exclusive: Pro-Palestine PAC Won’t Spend in Dem Presidential Primary — If AIPAC and Crypto Play By the Rules",
