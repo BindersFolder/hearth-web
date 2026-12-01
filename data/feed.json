@@ -1,90 +1,90 @@
 {
- "updatedAt": "2026-12-01T20:02:06Z",
+ "updatedAt": "2026-12-01T20:17:06Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 739.46,
-   "changePct": 0.68,
+   "price": 739.38,
+   "changePct": 0.67,
    "prevClose": 734.43,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 670.11,
-   "changePct": 1.49,
+   "price": 669.78,
+   "changePct": 1.44,
    "prevClose": 660.3,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 509.23,
+   "price": 509.2401,
    "changePct": 0.09,
    "prevClose": 508.78,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 275.99,
-   "changePct": 0.61,
+   "price": 276.03,
+   "changePct": 0.62,
    "prevClose": 274.32,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 60569.0898,
-   "changePct": 1.73,
+   "price": 60447.8906,
+   "changePct": 1.53,
    "prevClose": 59539.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1687.37,
-   "changePct": 1.43,
+   "price": 1684.66,
+   "changePct": 1.27,
    "prevClose": 1663.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 86.35,
-   "changePct": 3.09,
+   "price": 86.23,
+   "changePct": 2.95,
    "prevClose": 83.76,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T19:10:32Z"
+   "asOf": "2026-12-01T20:10:22Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 92.13,
-   "changePct": 3.1,
+   "price": 91.99,
+   "changePct": 2.94,
    "prevClose": 89.36,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T19:10:32Z"
+   "asOf": "2026-12-01T20:10:22Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.2,
-   "changePct": 3.25,
+   "price": 37.17,
+   "changePct": 3.16,
    "prevClose": 36.03,
-   "note": "Gasoline 20.23 · Diesel 71.14",
+   "note": "Gasoline 20.27 · Diesel 70.98",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.497,
-   "changePct": 2.52,
+   "price": 3.5,
+   "changePct": 2.61,
    "prevClose": 3.411,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5375,
-   "changePct": 3.22,
+   "price": 2.5357,
+   "changePct": 3.15,
    "prevClose": 2.4583,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7497,
-   "changePct": 3.02,
+   "price": 3.7431,
+   "changePct": 2.84,
    "prevClose": 3.6397,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.76,
+   "price": 3.75,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T19:10:32Z"
+   "asOf": "2026-12-01T20:10:22Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T19:10:32Z"
+   "asOf": "2026-12-01T20:10:22Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T19:10:32Z"
+   "asOf": "2026-12-01T20:10:22Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.5,
    "note": "Week ago 3.6149 · Year ago 3.0007",
    "source": "AAA",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.38,
    "note": "Week ago 3.9938 · Year ago 3.1314",
    "source": "AAA",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.3,
    "note": "Week ago 5.7982 · Year ago 3.7394",
    "source": "AAA",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,117 +252,108 @@
    "changePct": -0.18,
    "note": "Week ago 6.224 · Year ago 3.9364",
    "source": "AAA",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3637.3,
-   "changePct": -0.86,
+   "price": 3642.5,
+   "changePct": -0.71,
    "prevClose": 3668.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.48,
-   "changePct": -0.81,
+   "price": 43.58,
+   "changePct": -0.58,
    "prevClose": 43.835,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.5955,
-   "changePct": 0.15,
+   "price": 5.594,
+   "changePct": 0.13,
    "prevClose": 5.587,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 5.056,
-   "changePct": 2.7,
+   "price": 5.054,
+   "changePct": 2.66,
    "prevClose": 4.923,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.728,
-   "changePct": 0.34,
+   "price": 104.694,
+   "changePct": 0.3,
    "prevClose": 104.376,
    "high52": 104.59,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 19.31,
+   "price": 19.27,
    "changePct": null,
    "prevClose": 21.93,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T20:02:06Z"
+   "asOf": "2026-12-01T20:17:06Z"
   },
   {
    "symbol": "FEAR_GREED",
    "name": "Fear & Greed",
    "group": "Macro",
-   "price": 34.9,
+   "price": 35.2,
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-01T19:10:32Z"
+   "asOf": "2026-12-01T20:10:22Z"
   }
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "sun",
   "conditionText": "Sunny",
-  "temp": 47,
+  "temp": 46,
   "high": 47,
   "low": 29,
-  "humidity": 44,
+  "humidity": 47,
   "wind": 6,
   "summary": "Mostly sunny. High near 47, with temperatures falling to around 43 in the afternoon. Northwest wind around 6 mph. Mostly cloudy, with a low around 29. Northwest wind around 2 mph. Patchy fog before 8am. Sunny. High near 48, with temperatures falling to around 44 in the afternoon. Southwest wind 0 to 3 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-01T14:00:00-05:00",
-    "temp": 47,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 6,
-    "humidity": 44
-   },
    {
     "time": "2026-12-01T15:00:00-05:00",
     "temp": 46,
@@ -569,6 +560,15 @@
     "precipPct": 0,
     "wind": 3,
     "humidity": 49
+   },
+   {
+    "time": "2026-12-02T14:00:00-05:00",
+    "temp": 48,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 0,
+    "wind": 3,
+    "humidity": 49
    }
   ],
   "daily": [
@@ -702,6 +702,48 @@
  },
  "news": [
   {
+   "title": "Ukrainian drone kills three on bus in Russian-held Ukraine",
+   "source": "Yahoo! News",
+   "summary": "US House advances sweeping energy and infrastructure permitting bill WASHINGTON, Dec 1 () - The US House of Representatives on Tuesday advanced legislation to overhaul federal permitting of big energy and…",
+   "body": "US House advances sweeping energy and infrastructure permitting bill WASHINGTON, Dec 1 () - The US House of Representatives on Tuesday advanced legislation to overhaul federal permitting of big energy and infrastructure projects, putting the sweeping bill a step closer to becoming law. House lawmakers voted 213-210 to open debate on the Bipartisan American Affordability and Jobs Act, a procedural step that paves the way for a vote on final passage as soon as late Tuesday. Lebanese soldier dies after vehicle runs him over on airport road BEIRUT, Dec 1 (Reuters) - A Lebanese soldier died on Tuesday after being run over by a vehicle while an army unit was carrying out security measures in…",
+   "sources": [
+    "https://malaysia.news.yahoo.com/ukrainian-drone-kills-three-bus-193404313.html"
+   ],
+   "publishedAt": "2026-12-01T19:40:08Z",
+   "topic": "World",
+   "id": "1369C0272E7A7FA4BE4E4121C332B9D8",
+   "provider": "Bigdata.com",
+   "sentiment": -0.46
+  },
+  {
+   "title": "Tiger Woods Makes First Public Comments Since DUI Arrest",
+   "source": "Yahoo! News",
+   "summary": "\"I'm very thankful for all the people that have been a part of my life, who I care deeply about, and [whom] I've learned have really cared deeply about me and have got me to this point.\" Woods' latest incident marked…",
+   "body": "\"I'm very thankful for all the people that have been a part of my life, who I care deeply about, and [whom] I've learned have really cared deeply about me and have got me to this point.\" Woods' latest incident marked the second time the athlete has been arrested for a DUI - not as a result of the influence of alcohol - since 2017. Woods was also involved in other auto-related incidents, including crashing his SUV into a fire hydrant in 2009 and a single-car rollover crash in February 2021. Trump says Huang statement to Congress sounded 'very truthful' US President Donald Trump said Tuesday that he believed Jensen Huang's statement to Congress in which the Nvidia chief insisted he never…",
+   "sources": [
+    "https://malaysia.news.yahoo.com/tiger-woods-makes-first-public-192051764.html"
+   ],
+   "publishedAt": "2026-12-01T19:40:05Z",
+   "topic": "World",
+   "id": "D949E127A24483118694023D5A7C007C",
+   "provider": "Bigdata.com",
+   "sentiment": -0.5
+  },
+  {
+   "title": "Lebanese soldier dies after vehicle runs him over on airport road",
+   "source": "Yahoo! News",
+   "summary": "(Reporting by Menna Alaa El Din and Maya GebeilyEditing by Nick Zieminski) AdvertisementUS House advances sweeping energy and infrastructure permitting bill WASHINGTON, Dec 1 () - The US House of Representatives on…",
+   "body": "(Reporting by Menna Alaa El Din and Maya GebeilyEditing by Nick Zieminski) AdvertisementUS House advances sweeping energy and infrastructure permitting bill WASHINGTON, Dec 1 () - The US House of Representatives on Tuesday advanced legislation to overhaul federal permitting of big energy and infrastructure projects, putting the sweeping bill a step closer to becoming law. House lawmakers voted 213-210 to open debate on the Bipartisan American Affordability and Jobs Act, a procedural step that paves the way for a vote on final passage as soon as late Tuesday. Trump says Turkey agreed to get rid of Russian S-400 defenses By Steve Holland and Humeyra Pamuk WASHINGTON, Dec 1 (Reuters) - US…",
+   "sources": [
+    "https://malaysia.news.yahoo.com/lebanese-soldier-dies-vehicle-runs-192636907.html"
+   ],
+   "publishedAt": "2026-12-01T19:35:05Z",
+   "topic": "World",
+   "id": "B2392EA2C56B389DA2961CC489D33F1D",
+   "provider": "Bigdata.com",
+   "sentiment": -0.3
+  },
+  {
    "title": "House Clears BAAJA Hurdle. Progressives Warn It Will Get Harder to Stop ICE Detention Centers.",
    "source": "The Intercept",
    "summary": "The new bill to speed up permitting could imperil lawsuits and future efforts to prevent detention center development.",
@@ -711,6 +753,20 @@
    ],
    "publishedAt": "2026-12-01T19:13:43Z",
    "topic": "Independent"
+  },
+  {
+   "title": "Nvidia, other AI stocks rise and help Wall Street recover more of its sell-off",
+   "source": "Anchorage Daily News",
+   "summary": "The cost of living across the United States continues to rise much faster than anyone would like, and that has much of Wall Street expecting the Federal Reserve will resume its hikes to interest rates when it meets…",
+   "body": "The cost of living across the United States continues to rise much faster than anyone would like, and that has much of Wall Street expecting the Federal Reserve will resume its hikes to interest rates when it meets next week. Higher rates can keep a lid on inflation, but they do so by making it more expensive to borrow money and slowing the economy. Higher rates also push downward on prices for stocks and other investments. Two reports on the U.S. economy came in stronger than economists expected on Tuesday, and that could give the Fed more leeway to raise interest rates. One said that growth in U.S. manufacturing is better than expected, while another said employers were advertising…",
+   "sources": [
+    "https://www.adn.com/business-economy/2026/12/01/nvidia-other-ai-stocks-rise-and-help-wall-street-recover-more-of-its-sell-off/"
+   ],
+   "publishedAt": "2026-12-01T19:06:18Z",
+   "topic": "Markets",
+   "id": "2E652B7B297C0F2597F28D5744AB742B",
+   "provider": "Bigdata.com",
+   "sentiment": -0.2
   },
   {
    "title": "Gasoline Price Predictions: Why Experts Are Betting That Prices at the Pump Will Bottom Soon",
@@ -752,20 +808,6 @@
    "sentiment": -0.38
   },
   {
-   "title": "Nvidia, other AI stocks rise and help Wall Street recover more of its sell-off",
-   "source": "EUROPE SAYS",
-   "summary": "The cost of living across the United States continues to rise much faster than anyone would like, and that has much of Wall Street expecting the Federal Reserve will resume its hikes to interest rates when it meets…",
-   "body": "The cost of living across the United States continues to rise much faster than anyone would like, and that has much of Wall Street expecting the Federal Reserve will resume its hikes to interest rates when it meets next week. Higher rates can keep a lid on inflation, but they do so by making it more expensive to borrow money and slowing the economy. Higher rates also push downward on prices for stocks and other investments. Two reports on the U.S. economy came in stronger than economists expected on Tuesday, and that could give the Fed more leeway to raise interest rates. One said that growth in U.S. manufacturing is better than expected, while another said employers were advertising…",
-   "sources": [
-    "https://www.europesays.com/3414125/"
-   ],
-   "publishedAt": "2026-12-01T18:14:06Z",
-   "topic": "Markets",
-   "id": "A7527ED69FC1FE814BABD318687E3A3B",
-   "provider": "Bigdata.com",
-   "sentiment": -0.2
-  },
-  {
    "title": "Tom Brady Comes In Hot With 'Heated Rivalry' Reference During NFL Broadcast",
    "source": "Yahoo! News",
    "summary": "\"Maybe Brady isn't a ****** robot,\" one fan wrote on X.",
@@ -778,20 +820,6 @@
    "id": "FDF709999624E89813AF02E5E20B382C",
    "provider": "Bigdata.com",
    "sentiment": -0.21
-  },
-  {
-   "title": "Holiday gas price relief is here. But beware spectacular spike in 2027.",
-   "source": "Yahoo! Finance",
-   "summary": "Big Bottom: With apologies to the \"Spinal Tap\" song, gasoline futures and wholesale prices tend to carve out a seasonal bottom this time of year.",
-   "body": "Big Bottom: With apologies to the \"Spinal Tap\" song, gasoline futures and wholesale prices tend to carve out a seasonal bottom this time of year. More than 40 years of trading history finds an average ebb tide arriving right around Thanksgiving Day. The five-year average bottom for wholesale costs is November 27; the 10-year average is Nov. 22; and the 30-year average is Nov. 21. New Jersey legend Yogi Berra's \"it's getting late early out there\" is an appropriate summation of these cycles. Supply: November and December are \"shoulder\" months for oil demand. Accordingly, some of the largest inventory accumulations for gasoline, diesel and jet fuel tend to take place in the final 60 days of…",
-   "sources": [
-    "https://finance.yahoo.com/energy/articles/holiday-gas-price-relief-beware-162921046.html"
-   ],
-   "publishedAt": "2026-12-01T17:53:17Z",
-   "topic": "Energy",
-   "id": "35C5D50FE8F7F90A9F4E908167424F3E",
-   "provider": "Bigdata.com",
-   "sentiment": -0.41
   },
   {
    "title": "From election parties to a soaring soccer fan, AP photos captured the many sides of US life in 2026",
@@ -831,34 +859,6 @@
    "id": "BF3D8EBFF2C2D642EC89FFCEE767983B",
    "provider": "Bigdata.com",
    "sentiment": -0.28
-  },
-  {
-   "title": "Fill-Ups, Jet Fuel and Heating Oil: $90,000 Across These 3 Oil Majors Pays More Than $2,500 a Year",
-   "source": "Yahoo! Finance",
-   "summary": "Quick Read Chevron's 3.36% yield tops Exxon Mobil's 3%, turning $30,000 into about $1,008 a year as U.S.",
-   "body": "Quick Read Chevron's 3.36% yield tops Exxon Mobil's 3%, turning $30,000 into about $1,008 a year as U.S. refineries hit record output. Chevron pays the highest yield of the three at about 3%, generating roughly $1,008 a year from a $30,000 stake. Exxon Mobil has raised its dividend 44 consecutive years, while crude or refining margin declines would narrow its wide payout coverage. Read More: Learn 7 ways to generate income with a $1,000,000+ portfolio (sponsor) Every gallon of gasoline at a pump, every load of jet fuel on a runway, and every heating oil delivery this winter starts as crude taken from the ground and run through a refinery. The U.S. Energy Information Administration's…",
-   "sources": [
-    "https://finance.yahoo.com/energy/articles/fill-ups-jet-fuel-heating-172310046.html"
-   ],
-   "publishedAt": "2026-12-01T17:34:09Z",
-   "topic": "Energy",
-   "id": "3AAF3751B92A18427097FCDE371C8CF4",
-   "provider": "Bigdata.com",
-   "sentiment": 0.15
-  },
-  {
-   "title": "Oil Markets Have Become Dangerously Comfortable With Tanker Attacks",
-   "source": "Yahoo! Finance",
-   "summary": "OPEC+ postponed its year-long capacity audit into the first half of 2027 after Iraq rejected its 4.9 million b/d capacity assessment as too low, delaying a deal on revised quotas until at least June, further…",
-   "body": "OPEC+ postponed its year-long capacity audit into the first half of 2027 after Iraq rejected its 4.9 million b/d capacity assessment as too low, delaying a deal on revised quotas until at least June, further complicating production planning for next year. Mexico's state oil firm Pemex temporarily shut most units at its 330,000 b/d Salina Cruz refinery after a magnitude 6.8 earthquake struck Chiapas this week; however, the Mexican NOC reported no infrastructure damage and expected runs to resume soon. Nationwide US gasoline prices fell below $3.5 per gallon for the first time since March, dropping to $3.489 per gallon on the first day of December, as rising stocks, cheaper crude and…",
-   "sources": [
-    "https://finance.yahoo.com/energy/articles/oil-markets-become-dangerously-comfortable-161500348.html"
-   ],
-   "publishedAt": "2026-12-01T17:11:12Z",
-   "topic": "Energy",
-   "id": "09471AC8AB0C68DD4D8481C8576836DF",
-   "provider": "Bigdata.com",
-   "sentiment": -0.74
   },
   {
    "title": "BREAKING: Dems Pick Chuck Schumer as Party Leader Despite Vast Unpopularity",
