@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T06:02:05Z",
+ "updatedAt": "2026-12-01T06:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 60364.0898,
-   "changePct": 1.39,
+   "price": 60331.4297,
+   "changePct": 1.33,
    "prevClose": 59539.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1694.71,
-   "changePct": 1.88,
+   "price": 1696.55,
+   "changePct": 1.99,
    "prevClose": 1663.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.57,
-   "changePct": -0.05,
+   "price": 83.84,
+   "changePct": 0.28,
    "prevClose": 83.61,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 89.17,
-   "changePct": 0.02,
+   "price": 89.53,
+   "changePct": 0.43,
    "prevClose": 89.15,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 36.1,
-   "changePct": 0.64,
+   "price": 36.22,
+   "changePct": 0.98,
    "prevClose": 35.87,
-   "note": "Gasoline 19.63 · Diesel 69.03",
+   "note": "Gasoline 19.58 · Diesel 69.51",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.419,
-   "changePct": 0.47,
+   "price": 3.421,
+   "changePct": 0.53,
    "prevClose": 3.403,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4571,
-   "changePct": 0.16,
+   "price": 2.4623,
+   "changePct": 0.37,
    "prevClose": 2.4532,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.6334,
-   "changePct": 0.15,
+   "price": 3.6512,
+   "changePct": 0.65,
    "prevClose": 3.6278,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.31,
    "note": "Week ago 3.6366 · Year ago 3.0048",
    "source": "AAA",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.24,
    "note": "Week ago 4.0135 · Year ago 3.134",
    "source": "AAA",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.44,
    "note": "Week ago 5.8182 · Year ago 3.7498",
    "source": "AAA",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.29,
    "note": "Week ago 6.2472 · Year ago 3.9353",
    "source": "AAA",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3657.5,
-   "changePct": -0.19,
+   "price": 3655.7,
+   "changePct": -0.23,
    "prevClose": 3664.3,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.705,
-   "changePct": 0.06,
+   "price": 43.62,
+   "changePct": -0.14,
    "prevClose": 43.68,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.591,
-   "changePct": 0.25,
+   "price": 5.583,
+   "changePct": 0.11,
    "prevClose": 5.577,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.387,
-   "changePct": 0.02,
+   "price": 104.415,
+   "changePct": 0.05,
    "prevClose": 104.365,
    "high52": 104.59,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T06:02:05Z"
+   "asOf": "2026-12-01T06:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -700,18 +700,32 @@
  },
  "news": [
   {
-   "title": "CityWatch LA - Trump's \"Friend,\" Ukraine's Agony, and America's Shame",
-   "source": "EUROPE SAYS",
-   "summary": "Congress Must Reassert America's Responsibilities The implications reach beyond Ukraine.",
-   "body": "Congress Must Reassert America's Responsibilities The implications reach beyond Ukraine. European leaders reacted with alarm to Trump's declaration of friendship. When an American president embraces the aggressor while pressuring the invaded country, allies have reason to question Washington's reliability-and adversaries will have every reason to test it. The message is deeply corrosive and morally indefensible: borders may be changed by force, endurance may outlast American resolve, and personal access to the president may matter more than the principles America claims to defend. The incoming Congress should reject that message through legislation, appropriations, and sustained…",
+   "title": "From election parties to a soaring soccer fan, AP photos captured the many sides of US life in 2026",
+   "source": "AOL.com",
+   "summary": "A bedazzled woman at an election watch party.",
+   "body": "A bedazzled woman at an election watch party. A handcuffed man running from immigration officers. A jubilant World Cup fan tossed into the air. Amid the tumult of 2026, Associated Press photographers captured images of chaos and destruction, solitude and reflection - and unexpected moments of wonder across the U.S.",
    "sources": [
-    "https://www.europesays.com/ukraine/78324/"
+    "https://www.aol.com/articles/election-parties-soaring-soccer-fan-052206000.html"
    ],
-   "publishedAt": "2026-12-01T04:00:41Z",
+   "publishedAt": "2026-12-01T05:48:40Z",
    "topic": "World",
-   "id": "38B5C0C25C1A3A1F200E709121ABD55B",
+   "id": "650E2A4371819D4D43EC5C31E390E910",
    "provider": "Bigdata.com",
-   "sentiment": -0.42
+   "sentiment": -0.08
+  },
+  {
+   "title": "Macron urges Trump to not interfere in French election campaign",
+   "source": "Yahoo! News",
+   "summary": "French President Emmanuel Macron has warned the United States against interfering in France's election campaign, with around four and a half months to go before the presidential vote.",
+   "body": "French President Emmanuel Macron has warned the United States against interfering in France's election campaign, with around four and a half months to go before the presidential vote. Asked by US news outlet Politico whether US President Donald Trump should stay out of the campaign, Macron said: \"I never interfered in US politics, and I think it's part of the respect we owe to each other and to people.\" \"I think it's much better not to interfere in the elections of others,\" the president, who is barred from seeking a third term, added in comments published on Monday. Trump has repeatedly spoken favourably of French presidential candidate Marine Le Pen, praising her views on immigration,…",
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/macron-urges-trump-not-interfere-050343352.html"
+   ],
+   "publishedAt": "2026-12-01T05:10:40Z",
+   "topic": "World",
+   "id": "FAF981C46DFA9998F70B6E9D34B52FD7",
+   "provider": "Bigdata.com",
+   "sentiment": -0.27
   },
   {
    "title": "Five things to expect in 2027",
@@ -740,20 +754,6 @@
    "id": "0DC9A922108790EAD3BD5AEB5CA61D7D",
    "provider": "Bigdata.com",
    "sentiment": -0.12
-  },
-  {
-   "title": "Editor's Log: Elections and pipelines",
-   "source": "Underground Construction",
-   "summary": "How President Trump's final two years in office play out is yet to be decided.",
-   "body": "How President Trump's final two years in office play out is yet to be decided. Most pundits expect Democrats to immediately resume the same type of anti-oil/gas platforms from when President Biden was in office. But a lot has changed since then. The environmental panic mode has substantially cooled back to reality and the need for power - particularly natural gas - remains an accepted part of the U.S. economy. Tariffs have come and gone, been successful yet painful. But Trump has fundamentally changed the relationship of the U.S. with its trading partners, and the U.S. economy at its core remains very strong. Now, as the dust settles and political rhetoric takes a brief respite,…",
-   "sources": [
-    "https://undergroundinfrastructure.com/magazine/2026/november-2026-vol-81-no-11/editors-log/editors-log-elections-and-pipelines"
-   ],
-   "publishedAt": "2026-12-01T03:47:09Z",
-   "topic": "World",
-   "id": "AE92EA6FE93FFEC0EBB5AD2AD1AA34F3",
-   "provider": "Bigdata.com",
-   "sentiment": -0.34
   },
   {
    "title": "Trump is trying to dismantle the International Criminal Court. What can the rest of the world do?",
