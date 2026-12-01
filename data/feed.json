@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T08:02:04Z",
+ "updatedAt": "2026-12-01T08:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 60666.5586,
-   "changePct": 1.89,
+   "price": 60585.6914,
+   "changePct": 1.76,
    "prevClose": 59539.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1702.33,
-   "changePct": 2.33,
+   "price": 1698.6801,
+   "changePct": 2.11,
    "prevClose": 1663.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.62,
-   "changePct": 0.01,
+   "price": 83.71,
+   "changePct": 0.12,
    "prevClose": 83.61,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 89.23,
-   "changePct": 0.09,
+   "price": 89.29,
+   "changePct": 0.16,
    "prevClose": 89.15,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 36.49,
-   "changePct": 1.73,
+   "price": 36.65,
+   "changePct": 2.17,
    "prevClose": 35.87,
-   "note": "Gasoline 20.03 · Diesel 69.39",
+   "note": "Gasoline 20.21 · Diesel 69.55",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.431,
-   "changePct": 0.82,
+   "price": 3.436,
+   "changePct": 0.97,
    "prevClose": 3.403,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4679,
-   "changePct": 0.6,
+   "price": 2.4742,
+   "changePct": 0.86,
    "prevClose": 2.4532,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.6432,
-   "changePct": 0.42,
+   "price": 3.649,
+   "changePct": 0.58,
    "prevClose": 3.6278,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.31,
    "note": "Week ago 3.6366 · Year ago 3.0048",
    "source": "AAA",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.24,
    "note": "Week ago 4.0135 · Year ago 3.134",
    "source": "AAA",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.44,
    "note": "Week ago 5.8182 · Year ago 3.7498",
    "source": "AAA",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.29,
    "note": "Week ago 6.2472 · Year ago 3.9353",
    "source": "AAA",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3674.0,
-   "changePct": 0.26,
+   "price": 3670.7,
+   "changePct": 0.17,
    "prevClose": 3664.3,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.065,
-   "changePct": 0.88,
+   "price": 43.98,
+   "changePct": 0.69,
    "prevClose": 43.68,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.6125,
-   "changePct": 0.64,
+   "price": 5.6225,
+   "changePct": 0.82,
    "prevClose": 5.577,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.249,
-   "changePct": -0.11,
+   "price": 104.208,
+   "changePct": -0.15,
    "prevClose": 104.365,
    "high52": 104.59,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T08:02:04Z"
+   "asOf": "2026-12-01T08:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -695,6 +695,20 @@
  },
  "news": [
   {
+   "title": "GBP/USD Signal: US Dollar Momentum Continues Ahead of Jobs Data",
+   "source": "DailyForex",
+   "summary": "However, the bond market suggests that the Fed will cut interest rates next year.",
+   "body": "However, the bond market suggests that the Fed will cut interest rates next year. The ten-year yield has dropped to 4.93%, while the five-year has fallen to 4.76%. These yields have fallen because of the falling gasoline and diesel prices. Brent and the West Texas Intermediate (WTI) have fallen to $90.8 and $82.7, respectively. The next GBP/USD news to watch this week will be the US house price index data from Nationwide. Economists expect the report to show that the index dropped by 0.2% in November, continuing a trend that has been going on in the past few months. S&P will publish the latest manufacturing PMI report later today. The other important data will be the upcoming ADP private…",
+   "sources": [
+    "https://www.dailyforex.com/forex-technical-analysis/2026/12/gbpusd-signal-1-december-2026/252356"
+   ],
+   "publishedAt": "2026-12-01T07:59:10Z",
+   "topic": "Markets",
+   "id": "4234AB0FECB5D3EB979FC1516EE4F255",
+   "provider": "Bigdata.com",
+   "sentiment": -0.01
+  },
+  {
    "title": "Midterms Didn't Stop America's Decline",
    "source": "Courier Journal",
    "summary": "Sports stuff and disingenuous political campaign stuff, streaming and tech dreaming, relationship seeking and gold-digging, \"blockbuster\" movie releases and pardon releases take up what little is left of people's…",
@@ -855,20 +869,6 @@
    "id": "3DBD6138C13D194D1284310C85F13DA9",
    "provider": "Bigdata.com",
    "sentiment": -0.36
-  },
-  {
-   "title": "3 ETFs Flashing Recession Warning Signs Right Now",
-   "source": "Petersen Custom Farming",
-   "summary": "Analysts flagging caveats in the recent growth data point out that consumer spending has outpaced real inflation-adjusted income.",
-   "body": "Analysts flagging caveats in the recent growth data point out that consumer spending has outpaced real inflation-adjusted income. That's another way of saying that people are leaning on lower savings or credit to keep the buying binge going. That while a stronger U.S. dollar (trading near a 20-month high) and trade headwinds weigh on exports. Last week's tariff additions certainly didn't help. U.S. Bank's forecast maintains a 25% probability of recession over the next 12 months, citing persistent inflation, elevated borrowing costs, and further monetary tightening. I believe that probability is likely two to three times higher. In addition, I'm seeing indications that long bond rates are…",
-   "sources": [
-    "https://petersencustomfarming.ca/news/story/9062535/3-etfs-flashing-recession-warning-signs-right-now"
-   ],
-   "publishedAt": "2026-11-30T19:40:22Z",
-   "topic": "Markets",
-   "id": "7BE6E5DD2A37400209F3FDFF429406E7",
-   "provider": "Bigdata.com",
-   "sentiment": -0.5
   },
   {
    "title": "Exclusive: Pro-Palestine PAC Won’t Spend in Dem Presidential Primary — If AIPAC and Crypto Play By the Rules",
