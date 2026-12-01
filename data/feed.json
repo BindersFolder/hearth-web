@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T03:02:05Z",
+ "updatedAt": "2026-12-01T03:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 60206.8398,
-   "changePct": 0.92,
+   "price": 60154.8711,
+   "changePct": 0.84,
    "prevClose": 59656.6484,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1688.27,
-   "changePct": 1.37,
+   "price": 1690.96,
+   "changePct": 1.53,
    "prevClose": 1665.48,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.04,
-   "changePct": -1.26,
+   "price": 83.06,
+   "changePct": -1.24,
    "prevClose": 84.1,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T02:10:43Z"
+   "asOf": "2026-12-01T03:10:53Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 88.57,
-   "changePct": -3.51,
+   "price": 88.63,
+   "changePct": -3.44,
    "prevClose": 91.79,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T02:10:43Z"
+   "asOf": "2026-12-01T03:10:53Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 35.83,
-   "changePct": -3.61,
+   "price": 35.97,
+   "changePct": -3.23,
    "prevClose": 37.17,
-   "note": "Gasoline 19.54 · Diesel 68.41",
+   "note": "Gasoline 19.61 · Diesel 68.69",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4423,
-   "changePct": -1.07,
+   "price": 2.4446,
+   "changePct": -0.97,
    "prevClose": 2.4686,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.606,
-   "changePct": -3.2,
+   "price": 3.6132,
+   "changePct": -3.0,
    "prevClose": 3.7251,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.65,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T02:10:43Z"
+   "asOf": "2026-12-01T03:10:53Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T02:10:43Z"
+   "asOf": "2026-12-01T03:10:53Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T02:10:43Z"
+   "asOf": "2026-12-01T03:10:53Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.31,
    "note": "Week ago 3.6366 · Year ago 3.0048",
    "source": "AAA",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.24,
    "note": "Week ago 4.0135 · Year ago 3.134",
    "source": "AAA",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.44,
    "note": "Week ago 5.8182 · Year ago 3.7498",
    "source": "AAA",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.29,
    "note": "Week ago 6.2472 · Year ago 3.9353",
    "source": "AAA",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3647.0,
-   "changePct": -1.45,
+   "price": 3645.8,
+   "changePct": -1.48,
    "prevClose": 3700.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.54,
-   "changePct": -2.37,
+   "price": 43.555,
+   "changePct": -2.33,
    "prevClose": 44.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.5785,
-   "changePct": -1.02,
+   "price": 5.583,
+   "changePct": -0.94,
    "prevClose": 5.636,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.372,
-   "changePct": 0.26,
+   "price": 104.363,
+   "changePct": 0.25,
    "prevClose": 104.106,
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T03:02:05Z"
+   "asOf": "2026-12-01T03:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-01T02:10:43Z"
+   "asOf": "2026-12-01T03:10:53Z"
   }
  ],
  "weather": {
@@ -700,6 +700,20 @@
  },
  "news": [
   {
+   "title": "Trump is trying to dismantle the International Criminal Court. What can the rest of the world do?",
+   "source": "Yahoo! News",
+   "summary": "Washington is demonstrating serious intent to wreck an international court - of which it is not even a member.",
+   "body": "Washington is demonstrating serious intent to wreck an international court - of which it is not even a member. America's campaign against the ICC The US has had a chequered history with the ICC. It played a constructive role during the negotiations in the 1990s that led to the creation of the court. But it never signed the Rome Statute - the treaty establishing the court. Successive US administrations have held varying views as to the threat ICC investigations and potential prosecutions posed to Americans, especially US military personnel. Until now, however, it has never actively sought to undermine the court. Since 2025, the Trump administration has become increasingly critical of the…",
+   "sources": [
+    "https://au.news.yahoo.com/trump-trying-dismantle-international-criminal-012121279.html"
+   ],
+   "publishedAt": "2026-12-01T02:55:29Z",
+   "topic": "World",
+   "id": "3230A11C64D9687A1B49495E99752525",
+   "provider": "Bigdata.com",
+   "sentiment": -0.59
+  },
+  {
    "title": "‘Zero Daylight’: Rubio Owns Trump’s Nvidia Scandal as Much as Anyone",
    "source": "Zeteo",
    "summary": "Marco Rubio isn’t some truth teller about Jensen Huang’s suspected spy tie or Team Trump’s Nvidia mess",
@@ -711,70 +725,46 @@
    "topic": "Independent"
   },
   {
-   "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-   "source": "BBC",
-   "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-   "body": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+   "title": "'Out to lunch': Fears mount over Trump's 'declining' grip",
+   "source": "AlterNet",
+   "summary": "President Donald Trump's mental health has long been the source of intense speculation, yet according to a recent observation by an expert analyst, he may be \"completely out to lunch\" when it comes to recent threats…",
+   "body": "President Donald Trump's mental health has long been the source of intense speculation, yet according to a recent observation by an expert analyst, he may be \"completely out to lunch\" when it comes to recent threats to America. \"On the Daily Beast Podcast, Daily Beast Chief Global Affairs Columnist David Rothkopf looks ahead to Trump's next two years, which he warns will be \"extremely dangerous\" as the president will be inclined to turn a blind eye to emerging threats,\" reported The Daily Beast's William Vaillancourt & The Daily Beast Podcast on Monday. Rothkopf was then quoted as saying, \"I think we need to underscore that the period of the next two years where Donald Trump is…",
    "sources": [
-    "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+    "https://www.alternet.org/trump-losing-grip-2678578550/"
    ],
-   "publishedAt": "2026-12-01T02:05:08Z",
-   "topic": "World"
+   "publishedAt": "2026-12-01T02:24:08Z",
+   "topic": "World",
+   "id": "CD8D1485C86AF650D30ED13A11132820",
+   "provider": "Bigdata.com",
+   "sentiment": -0.38
   },
   {
-   "title": "North Korea's Kim Jong Un heads to China for first state visit",
-   "source": "NPR",
-   "summary": "It's Kim's second visit to China in a month",
-   "body": "It's Kim's second visit to China in a month. Observers say Kim's train was expected to arrive in Beijing on Tuesday.",
+   "title": "Supply Risks Lift Crude Oil Prices",
+   "source": "Yahoo! Finance",
+   "summary": "January WTI crude oil (CLF27) is up +0.83 (+1.01%) today, and January RBOB gasoline (RBF27) is up +0.0291 (+1.10%).",
+   "body": "January WTI crude oil (CLF27) is up +0.83 (+1.01%) today, and January RBOB gasoline (RBF27) is up +0.0291 (+1.10%). Crude oil and gasoline prices are moving higher today as ongoing attacks by Iran on tankers in the Strait of Hormuz and Houthi attacks on Saudi Arabian oil infrastructure are boosting the risks of energy supply disruptions from the Middle East. Also, Ukraine continues to ramp up attacks on Russian energy infrastructure, limiting Russia's export and refining capacity. Dollar strength today is limiting the upside in crude prices. Gains in crude oil are also limited after Reuters reported today that Iraq is considering suspending its OPEC membership or exiting the group…",
    "sources": [
-    "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
+    "https://finance.yahoo.com/energy/articles/supply-risks-lift-crude-oil-162854870.html"
    ],
-   "publishedAt": "2026-12-01T01:47:24Z",
-   "topic": "News"
+   "publishedAt": "2026-11-30T23:00:42Z",
+   "topic": "Energy",
+   "id": "F4137BA6985253B1321604CC992E43E2",
+   "provider": "Bigdata.com",
+   "sentiment": -0.6
   },
   {
-   "title": "Eight people arrested for allegedly assisting fugitive who gunned down police",
-   "source": "BBC",
-   "summary": "Eight people have been arrested across three Australian states for assisting fugitive murderer Dezi Freeman.",
-   "body": "Eight people have been arrested across three Australian states for assisting fugitive murderer Dezi Freeman.",
+   "title": "Why are gasoline and diesel still so expensive?",
+   "source": "Brookings Institution",
+   "summary": "Average retail gasoline prices are also up, but to a lesser degree.",
+   "body": "Average retail gasoline prices are also up, but to a lesser degree. Regular gasoline peaked at $4.50 per gallon in May 2026, compared to a 2025 average of $3.10, about a 49% increase. The average price for regular gasoline dropped below $4 per gallon on November 9, according to the U.S. Energy Information Administration, and is likely to decline further over the coming weeks. However, part of this decline is seasonal rather than a result of changes in the underlying market. Gasoline blends change seasonally, and winter gasoline is cheaper to make than summer gasoline. Furthermore, gasoline demand typically declines as the winter grows closer, moderating the price. Fuel prices include…",
    "sources": [
-    "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss"
+    "https://www.brookings.edu/articles/why-are-gasoline-and-diesel-still-so-expensive/"
    ],
-   "publishedAt": "2026-12-01T00:28:30Z",
-   "topic": "World"
-  },
-  {
-   "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-   "source": "BBC",
-   "summary": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others.",
-   "body": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-01T00:21:48Z",
-   "topic": "World"
-  },
-  {
-   "title": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
-   "source": "NPR",
-   "summary": "The U.S",
-   "body": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.",
-   "sources": [
-    "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan"
-   ],
-   "publishedAt": "2026-11-30T22:12:15Z",
-   "topic": "News"
-  },
-  {
-   "title": "Estonia's border shutdown with Russia poses dilemma for families",
-   "source": "BBC",
-   "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-   "body": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-11-30T22:03:24Z",
-   "topic": "World"
+   "publishedAt": "2026-11-30T22:32:32Z",
+   "topic": "Energy",
+   "id": "00FDF491B8DECC81E1E9B36CD8EDC619",
+   "provider": "Bigdata.com",
+   "sentiment": -0.3
   },
   {
    "title": "Is God Making a Comeback on the Left?",
@@ -788,48 +778,74 @@
    "topic": "Independent"
   },
   {
-   "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
-   "source": "NPR",
-   "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
-   "body": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
+   "title": "Latest Upstream Oil And Gas Market Research By TBRC, Highlights Future Industry Trends And Forecasts",
+   "source": "EIN Presswire",
+   "summary": "Emerging Regional Hubs in the Upstream Oil and Gas Market As of 2025, the Asia-Pacific region held the largest share of the upstream oil and gas market.",
+   "body": "Emerging Regional Hubs in the Upstream Oil and Gas Market As of 2025, the Asia-Pacific region held the largest share of the upstream oil and gas market. However, North America is predicted to be the fastest-growing region throughout the forecast period. The market analysis encompasses key areas including Asia-Pacific, Southeast Asia, Western and Eastern Europe, North America, South America, the Middle East, and Africa, providing a comprehensive view of global market dynamics. Prominent Industry Leaders Influencing Market Competition The competitive landscape of the upstream oil and gas market is dominated by several major organizations, such as Saudi Arabian Oil Company, China Petroleum…",
    "sources": [
-    "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice"
+    "https://www.einpresswire.com/article/959142385/latest-upstream-oil-and-gas-market-research-by-tbrc-highlights-future-industry-trends-and-forecasts"
    ],
-   "publishedAt": "2026-11-30T20:46:16Z",
-   "topic": "News"
+   "publishedAt": "2026-11-30T21:16:50Z",
+   "topic": "Energy",
+   "id": "D28025116C6A3977486E1CC4FF80BD55",
+   "provider": "Bigdata.com",
+   "sentiment": 0.03
   },
   {
-   "title": "These identical twins are making history, with one replacing the other in Congress",
-   "source": "NPR",
-   "summary": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep",
-   "body": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.",
+   "title": "Gas Prices Are Tumbling In RI And Could Fall Even More",
+   "source": "Patch.com",
+   "summary": "\"Gasoline prices are likely to bottom out soon unless significant new developments emerge, while diesel could still fall another 20 to 50 cents.",
+   "body": "\"Gasoline prices are likely to bottom out soon unless significant new developments emerge, while diesel could still fall another 20 to 50 cents. per gallon over the next few weeks,\" De Haan said. \"In California, we're watching refinery flaring reported after seismic activity, which could temporarily cause localized price impacts. Overall, some of the lowest gas prices since March should hold, though some states may see a return to more normal price cycling.\" Georgia and North Carolina are likely to see prices rise this week as their gas tax suspensions end at midnight Monday, and Indiana could see the same as soon as Dec. 5. Illinois froze its motor fuel tax at the existing rate through…",
    "sources": [
-    "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins"
+    "https://patch.com/rhode-island/across-ri/gas-prices-are-tumbling-ri-could-fall-even-more"
    ],
-   "publishedAt": "2026-11-30T20:45:23Z",
-   "topic": "News"
+   "publishedAt": "2026-11-30T21:14:39Z",
+   "topic": "Energy",
+   "id": "84AC4BEF2FCCD667841633BCB11ABA37",
+   "provider": "Bigdata.com",
+   "sentiment": -0.44
   },
   {
-   "title": "Anthropic has found a theoretical way to crack advanced encryption",
-   "source": "NPR",
-   "summary": "Experts say the attack poses no immediate risk to the public, and may never be truly useable.",
-   "body": "Experts say the attack poses no immediate risk to the public, and may never be truly useable.",
+   "title": "Sector Update: Energy Stocks Advance Late Afternoon",
+   "source": "Fidelity",
+   "summary": "03:58 PM EST (MT Newswires) -- Energy stocks were higher late Monday afternoon, with the NYSE Energy Sector Index rising 1.3% and the State Street Energy Select Sector SPDR ETF (XLE) adding 1.1%.",
+   "body": "03:58 PM EST (MT Newswires) -- Energy stocks were higher late Monday afternoon, with the NYSE Energy Sector Index rising 1.3% and the State Street Energy Select Sector SPDR ETF (XLE) adding 1.1%. The Philadelphia Oil Service Sector Index increased 0.3%, and the Dow Jones US Utilities Index declined 0.3%. Front-month West Texas Intermediate crude oil decreased 0.4% to a barrel, and the global benchmark Brent crude contract was slightly higher at a barrel. Henry Hub natural gas futures fell 2.9% to per 1 million BTU. In sector news, the US-Iran war is expected to be \"considerably more consequential\" for the oil market in the near term than decisions by the Organization of the Petroleum…",
    "sources": [
-    "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+    "https://www.fidelity.com/news/article/us-markets/202611301558MIDNIGHTUSEQUITY_A3762389"
    ],
-   "publishedAt": "2026-11-30T20:10:35Z",
-   "topic": "News"
+   "publishedAt": "2026-11-30T21:09:21Z",
+   "topic": "Energy",
+   "id": "348D1C69594761F7FD8F86E5E6DF0CB1",
+   "provider": "Bigdata.com",
+   "sentiment": -0.39
   },
   {
-   "title": "What Spain's election means for Europe",
-   "source": "BBC",
-   "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-   "body": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+   "title": "Global conflicts could spill over into one big World War 3 under Trump's watch, experts warn",
+   "source": "AOL.com",
+   "summary": "A series of overlapping armed global conflicts, mass casualties, charges of genocide and asymmetrical attacks disrupting critical infrastructure and banking in our increasingly connected world appears to suggest a…",
+   "body": "A series of overlapping armed global conflicts, mass casualties, charges of genocide and asymmetrical attacks disrupting critical infrastructure and banking in our increasingly connected world appears to suggest a world at war, if not a third world war. A question posed in a headline at (\"Are We Closer Than We Think to World War III?\" echoes discussion and debate that has played out in opinion columns and think tank research papers for decades. But the question resurged in the aftermath of Russia's invasion of Ukraine, Israel's war in Gaza, and Donald Trump's war with Iran. The image of a world under threat of nuclear annihilation, despite countless deaths among several nuclear powers…",
    "sources": [
-    "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
+    "https://www.aol.com/articles/global-conflicts-could-spill-over-201354000.html"
    ],
-   "publishedAt": "2026-11-30T19:23:04Z",
-   "topic": "World"
+   "publishedAt": "2026-11-30T20:22:28Z",
+   "topic": "World",
+   "id": "74BC61944C1DFED6BFD81961E858224A",
+   "provider": "Bigdata.com",
+   "sentiment": -0.51
+  },
+  {
+   "title": "3 ETFs Flashing Recession Warning Signs Right Now",
+   "source": "Petersen Custom Farming",
+   "summary": "Analysts flagging caveats in the recent growth data point out that consumer spending has outpaced real inflation-adjusted income.",
+   "body": "Analysts flagging caveats in the recent growth data point out that consumer spending has outpaced real inflation-adjusted income. That's another way of saying that people are leaning on lower savings or credit to keep the buying binge going. That while a stronger U.S. dollar (trading near a 20-month high) and trade headwinds weigh on exports. Last week's tariff additions certainly didn't help. U.S. Bank's forecast maintains a 25% probability of recession over the next 12 months, citing persistent inflation, elevated borrowing costs, and further monetary tightening. I believe that probability is likely two to three times higher. In addition, I'm seeing indications that long bond rates are…",
+   "sources": [
+    "https://petersencustomfarming.ca/news/story/9062535/3-etfs-flashing-recession-warning-signs-right-now"
+   ],
+   "publishedAt": "2026-11-30T19:40:22Z",
+   "topic": "Markets",
+   "id": "7BE6E5DD2A37400209F3FDFF429406E7",
+   "provider": "Bigdata.com",
+   "sentiment": -0.5
   },
   {
    "title": "Town Hall Q&A: An Insider’s Look at Israel’s Violence Against Palestinians",
@@ -841,6 +857,18 @@
    ],
    "publishedAt": "2026-11-30T19:17:51Z",
    "topic": "Independent"
+  },
+  {
+   "title": "Update: Communication Services, Technology Help Lift US Equity Indexes While Treasury Yields Advance With Dollar",
+   "source": "MT Newswires",
+   "summary": "01:24 PM EST, 11/30/2026 (MT Newswires) -- (Updates with index/price moves, macroeconomic data, and company news from the first paragraph.) US equity indexes rose, with communication services and technology sectors…",
+   "body": "01:24 PM EST, 11/30/2026 (MT Newswires) -- (Updates with index/price moves, macroeconomic data, and company news from the first paragraph.) US equity indexes rose, with communication services and technology sectors among the biggest outperformers on a day government bond yields jumped and the dollar touched its highest in more than 18 months. The Nasdaq Composite rose 1.5% to 24,503.1, the S&P 500 advanced 0.9% to 7,364.5, and the Dow Jones Industrial Average climbed 0.4% to 50,980.7 after midday Monday. The energy sector was one of the top gainers, while consumer staples and health led the decliners. The CBOE Volatility Index, VIX, dropped 6.6% to 22.25. Of the 20 top-performing stocks…",
+   "sources": [],
+   "publishedAt": "2026-11-30T18:24:04Z",
+   "topic": "Markets",
+   "id": "00E3B1C55129E7C9A3E8165BAAA27697",
+   "provider": "Bigdata.com",
+   "sentiment": 0.2
   },
   {
    "title": "Exclusive: Pro-Palestine PAC Won’t Spend in Dem Presidential Primary — If AIPAC and Crypto Play By the Rules",
