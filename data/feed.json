@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T13:32:05Z",
+ "updatedAt": "2026-12-01T13:47:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 60825.1484,
-   "changePct": 2.16,
+   "price": 60649.0391,
+   "changePct": 1.86,
    "prevClose": 59539.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1706.22,
-   "changePct": 2.57,
+   "price": 1702.72,
+   "changePct": 2.36,
    "prevClose": 1663.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 84.65,
-   "changePct": 1.06,
+   "price": 84.91,
+   "changePct": 1.37,
    "prevClose": 83.76,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 90.57,
-   "changePct": 1.35,
+   "price": 90.81,
+   "changePct": 1.62,
    "prevClose": 89.36,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.15,
-   "changePct": 3.11,
+   "price": 36.48,
+   "changePct": 1.25,
    "prevClose": 36.03,
-   "note": "Gasoline 20.36 · Diesel 70.72",
+   "note": "Gasoline 19.90 · Diesel 69.65",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.473,
-   "changePct": 1.82,
+   "price": 3.5,
+   "changePct": 2.61,
    "prevClose": 3.411,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5003,
-   "changePct": 1.71,
+   "price": 2.4955,
+   "changePct": 1.51,
    "prevClose": 2.4583,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.6993,
-   "changePct": 1.64,
+   "price": 3.6799,
+   "changePct": 1.1,
    "prevClose": 3.6397,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.5,
    "note": "Week ago 3.6149 · Year ago 3.0007",
    "source": "AAA",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.38,
    "note": "Week ago 3.9938 · Year ago 3.1314",
    "source": "AAA",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.3,
    "note": "Week ago 5.7982 · Year ago 3.7394",
    "source": "AAA",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,84 +252,84 @@
    "changePct": -0.18,
    "note": "Week ago 6.224 · Year ago 3.9364",
    "source": "AAA",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3680.8,
-   "changePct": 0.33,
+   "price": 3674.8,
+   "changePct": 0.17,
    "prevClose": 3668.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.295,
-   "changePct": 1.05,
+   "price": 44.11,
+   "changePct": 0.63,
    "prevClose": 43.835,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.6305,
-   "changePct": 0.78,
+   "price": 5.621,
+   "changePct": 0.61,
    "prevClose": 5.587,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 4.923,
-   "changePct": -0.26,
-   "prevClose": 4.936,
+   "price": 5.006,
+   "changePct": 1.69,
+   "prevClose": 4.923,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.28,
-   "changePct": -0.09,
+   "price": 104.365,
+   "changePct": -0.01,
    "prevClose": 104.376,
    "high52": 104.59,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 21.0,
+   "price": 20.98,
    "changePct": null,
    "prevClose": 21.93,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:32:05Z"
+   "asOf": "2026-12-01T13:47:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -702,6 +702,17 @@
  },
  "news": [
   {
+   "title": "As War Rages in Yemen, African Migrants Are Forced to Sleep on the Sidewalks",
+   "source": "Drop Site News",
+   "summary": "“What kind of life is this?”—Thousands of African migrants arriving in Yemen in the hopes of making it to Gulf countries for work find themselves stranded by the war without any support.",
+   "body": "“What kind of life is this?”—Thousands of African migrants arriving in Yemen in the hopes of making it to Gulf countries for work find themselves stranded by the war without any support.",
+   "sources": [
+    "https://www.dropsitenews.com/p/yemen-aden-african-migrants-saudi-war-displacement"
+   ],
+   "publishedAt": "2026-12-01T13:32:34Z",
+   "topic": "Independent"
+  },
+  {
    "title": "US Dollar Consolidates, Mostly In Yesterday's Ranges",
    "source": "TalkMarkets",
    "summary": "Other Markets Equities have begun the new week on upbeat.",
@@ -849,20 +860,6 @@
    "id": "F8B412BE2027CD738E01FCA655047084",
    "provider": "Bigdata.com",
    "sentiment": -0.49
-  },
-  {
-   "title": "Oil rises as Mideast disruptions counter supply glut concern",
-   "source": "The Globe And Mail",
-   "summary": "Brent crude futures were up 63 US cents, or 0.7 per cent, at US$91.07 a barrel by 4:15 a.m.",
-   "body": "Brent crude futures were up 63 US cents, or 0.7 per cent, at US$91.07 a barrel by 4:15 a.m. ET. US West Texas Intermediate crude futures gained 66 US cents, or 0.8 per cent, to US$83.06 a barrel. Both contracts earlier rose as much as US$2 a barrel, after posting monthly losses in November. \"Despite some improvement in inventories and product availability, the oil market remains under severe strain.\" Two tankers exploded after hitting naval mines while attempting to leave the Strait of Hormuz through a southern route that Iran considers unauthorized, Iran's Revolutionary Guards Navy said on Tuesday, according to the semi-official Tasnim news agency. Yemen's Iran-aligned Houthis have also…",
-   "sources": [
-    "https://www.theglobeandmail.com/investing/article-oil-rises-as-mideast-disruptions-counter-supply-glut-concern/"
-   ],
-   "publishedAt": "2026-12-01T10:13:02Z",
-   "topic": "Energy",
-   "id": "CD542A9970A7CA62B666BBF6E1A44B03",
-   "provider": "Bigdata.com",
-   "sentiment": -0.68
   },
   {
    "title": "‘Zero Daylight’: Rubio Owns Trump’s Nvidia Scandal as Much as Anyone",
