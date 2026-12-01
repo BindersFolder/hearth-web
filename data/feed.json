@@ -1,90 +1,90 @@
 {
- "updatedAt": "2026-12-01T19:08:43Z",
+ "updatedAt": "2026-12-01T19:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 739.07,
-   "changePct": 0.63,
+   "price": 738.81,
+   "changePct": 0.6,
    "prevClose": 734.43,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 668.68,
-   "changePct": 1.27,
+   "price": 668.639,
+   "changePct": 1.26,
    "prevClose": 660.3,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 509.8,
-   "changePct": 0.2,
+   "price": 509.615,
+   "changePct": 0.16,
    "prevClose": 508.78,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 276.01,
-   "changePct": 0.62,
+   "price": 275.68,
+   "changePct": 0.5,
    "prevClose": 274.32,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 60710.4102,
-   "changePct": 1.97,
+   "price": 60747.9297,
+   "changePct": 2.03,
    "prevClose": 59539.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1690.03,
-   "changePct": 1.59,
+   "price": 1690.25,
+   "changePct": 1.61,
    "prevClose": 1663.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 86.4,
-   "changePct": 3.15,
+   "price": 86.41,
+   "changePct": 3.16,
    "prevClose": 83.76,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T15:10:55Z"
+   "asOf": "2026-12-01T19:10:32Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 92.1,
-   "changePct": 3.07,
+   "price": 92.13,
+   "changePct": 3.1,
    "prevClose": 89.36,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T15:10:55Z"
+   "asOf": "2026-12-01T19:10:32Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.19,
-   "changePct": 3.22,
+   "price": 37.16,
+   "changePct": 3.14,
    "prevClose": 36.03,
-   "note": "Gasoline 19.91 · Diesel 71.76",
+   "note": "Gasoline 19.89 · Diesel 71.71",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5312,
-   "changePct": 2.97,
+   "price": 2.531,
+   "changePct": 2.96,
    "prevClose": 2.4583,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7656,
-   "changePct": 3.46,
+   "price": 3.7647,
+   "changePct": 3.43,
    "prevClose": 3.6397,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.75,
-   "changePct": 2.5,
+   "price": 3.76,
+   "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T15:10:55Z"
+   "asOf": "2026-12-01T19:10:32Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T15:10:55Z"
+   "asOf": "2026-12-01T19:10:32Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T15:10:55Z"
+   "asOf": "2026-12-01T19:10:32Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.5,
    "note": "Week ago 3.6149 · Year ago 3.0007",
    "source": "AAA",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.38,
    "note": "Week ago 3.9938 · Year ago 3.1314",
    "source": "AAA",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.3,
    "note": "Week ago 5.7982 · Year ago 3.7394",
    "source": "AAA",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,94 +252,94 @@
    "changePct": -0.18,
    "note": "Week ago 6.224 · Year ago 3.9364",
    "source": "AAA",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3632.6001,
-   "changePct": -0.98,
+   "price": 3633.6001,
+   "changePct": -0.96,
    "prevClose": 3668.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.415,
-   "changePct": -0.96,
+   "price": 43.41,
+   "changePct": -0.97,
    "prevClose": 43.835,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.5855,
-   "changePct": -0.03,
+   "price": 5.589,
+   "changePct": 0.04,
    "prevClose": 5.587,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 5.054,
-   "changePct": 2.66,
+   "price": 5.056,
+   "changePct": 2.7,
    "prevClose": 4.923,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.706,
-   "changePct": 0.32,
+   "price": 104.704,
+   "changePct": 0.31,
    "prevClose": 104.376,
    "high52": 104.59,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 19.37,
+   "price": 19.38,
    "changePct": null,
    "prevClose": 21.93,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T19:08:43Z"
+   "asOf": "2026-12-01T19:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
    "name": "Fear & Greed",
    "group": "Macro",
-   "price": 30.1,
+   "price": 34.9,
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-01T15:10:55Z"
+   "asOf": "2026-12-01T19:10:32Z"
   }
  ],
  "weather": {
@@ -702,6 +702,17 @@
  },
  "news": [
   {
+   "title": "House Clears BAAJA Hurdle. Progressives Warn It Will Get Harder to Stop ICE Detention Centers.",
+   "source": "The Intercept",
+   "summary": "The new bill to speed up permitting could imperil lawsuits and future efforts to prevent detention center development.",
+   "body": "The new bill to speed up permitting could imperil lawsuits and future efforts to prevent detention center development.",
+   "sources": [
+    "https://theintercept.com/2026/12/01/baaja-house-vote-ice-detention-centers/"
+   ],
+   "publishedAt": "2026-12-01T19:13:43Z",
+   "topic": "Independent"
+  },
+  {
    "title": "Gasoline Price Predictions: Why Experts Are Betting That Prices at the Pump Will Bottom Soon",
    "source": "Schramm Feedlot Inc.",
    "summary": "\"Gasoline prices fell in nearly every state over the last week, with 8 states seeing declines of more than 20 cents per gallon,\" said Patrick De Haan, head of petroleum analysis at GasBuddy.",
@@ -869,17 +880,6 @@
     "https://www.dropsitenews.com/p/chuck-schumer-senate-majority-leader-israel-palestinian-death-row-boat-strike-carribean"
    ],
    "publishedAt": "2026-12-01T16:11:39Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Tried as Terrorists for Trying to Free Mink From a Fur Farm",
-   "source": "The Intercept",
-   "summary": "The “green scare” lives: Thanks to draconian ecoterrorism laws, two animal rights activists are facing 100 years in prison each.",
-   "body": "The “green scare” lives: Thanks to draconian ecoterrorism laws, two animal rights activists are facing 100 years in prison each.",
-   "sources": [
-    "https://theintercept.com/2026/12/01/ecoterrorism-terrorists-mink-animal-rights/"
-   ],
-   "publishedAt": "2026-12-01T14:43:33Z",
    "topic": "Independent"
   },
   {
