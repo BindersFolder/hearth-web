@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T00:02:04Z",
+ "updatedAt": "2026-12-01T00:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59420.7188,
-   "changePct": -0.4,
+   "price": 59431.1289,
+   "changePct": -0.38,
    "prevClose": 59656.6484,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1660.65,
-   "changePct": -0.29,
+   "price": 1658.99,
+   "changePct": -0.39,
    "prevClose": 1665.48,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 82.36,
-   "changePct": -2.07,
+   "price": 82.49,
+   "changePct": -1.91,
    "prevClose": 84.1,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,7 +94,7 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T23:10:20Z"
+   "asOf": "2026-12-01T00:10:37Z"
   },
   {
    "symbol": "BRENT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T23:10:20Z"
+   "asOf": "2026-12-01T00:10:37Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 35.56,
-   "changePct": -4.33,
+   "price": 35.5,
+   "changePct": -4.49,
    "prevClose": 37.17,
-   "note": "Gasoline 19.21 · Diesel 68.27",
+   "note": "Gasoline 19.14 · Diesel 68.23",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.407,
-   "changePct": -1.59,
+   "price": 3.406,
+   "changePct": -1.62,
    "prevClose": 3.462,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4183,
-   "changePct": -2.04,
+   "price": 2.4198,
+   "changePct": -1.98,
    "prevClose": 2.4686,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.5865,
-   "changePct": -3.72,
+   "price": 3.5886,
+   "changePct": -3.66,
    "prevClose": 3.7251,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.63,
+   "price": 3.65,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T23:10:20Z"
+   "asOf": "2026-12-01T00:10:37Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T23:10:20Z"
+   "asOf": "2026-12-01T00:10:37Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-11-30T23:10:20Z"
+   "asOf": "2026-12-01T00:10:37Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.31,
    "note": "Week ago 3.6366 · Year ago 3.0048",
    "source": "AAA",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.24,
    "note": "Week ago 4.0135 · Year ago 3.134",
    "source": "AAA",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.44,
    "note": "Week ago 5.8182 · Year ago 3.7498",
    "source": "AAA",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.29,
    "note": "Week ago 6.2472 · Year ago 3.9353",
    "source": "AAA",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3649.8999,
-   "changePct": -1.37,
+   "price": 3641.7,
+   "changePct": -1.59,
    "prevClose": 3700.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.175,
-   "changePct": -3.18,
+   "price": 43.125,
+   "changePct": -3.3,
    "prevClose": 44.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.565,
-   "changePct": -1.26,
+   "price": 5.5605,
+   "changePct": -1.34,
    "prevClose": 5.636,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 104.53,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T00:02:04Z"
+   "asOf": "2026-12-01T00:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-11-30T23:10:20Z"
+   "asOf": "2026-12-01T00:10:37Z"
   }
  ],
  "weather": {
@@ -716,8 +716,8 @@
   {
    "title": "Why are gasoline and diesel still so expensive?",
    "source": "Brookings Institution",
-   "summary": "Despite the large supply disruption, crude oil prices never reached the extreme levels some analysts expected.",
-   "body": "Despite the large supply disruption, crude oil prices never reached the extreme levels some analysts expected. Releases from global stockpiles helped moderate prices-the International Energy Agency coordinated the largest release of strategic stocks in its history. Global oil demand is also expected to fall by around 2.7 mbd in 2026. The graph below shows spot prices for Brent crude, an international benchmark and a good indicator of market sentiment at a specific time. The prices reflect a combination of supply conditions and market sentiment about the future of the Iran conflict. Sentiment drove a steep price increase after the MOU expired, amid off-and-on threats from U.S. President…",
+   "summary": "Average retail gasoline prices are also up, but to a lesser degree.",
+   "body": "Average retail gasoline prices are also up, but to a lesser degree. Regular gasoline peaked at $4.50 per gallon in May 2026, compared to a 2025 average of $3.10, about a 49% increase. The average price for regular gasoline dropped below $4 per gallon on November 9, according to the U.S. Energy Information Administration, and is likely to decline further over the coming weeks. However, part of this decline is seasonal rather than a result of changes in the underlying market. Gasoline blends change seasonally, and winter gasoline is cheaper to make than summer gasoline. Furthermore, gasoline demand typically declines as the winter grows closer, moderating the price. Fuel prices include…",
    "sources": [
     "https://www.brookings.edu/articles/why-are-gasoline-and-diesel-still-so-expensive/"
    ],
@@ -725,7 +725,7 @@
    "topic": "Energy",
    "id": "00FDF491B8DECC81E1E9B36CD8EDC619",
    "provider": "Bigdata.com",
-   "sentiment": -0.22
+   "sentiment": -0.3
   },
   {
    "title": "Is God Making a Comeback on the Left?",
@@ -751,18 +751,6 @@
    "id": "348D1C69594761F7FD8F86E5E6DF0CB1",
    "provider": "Bigdata.com",
    "sentiment": -0.39
-  },
-  {
-   "title": "Sector Update: Financial Stocks Ease Late Afternoon",
-   "source": "MT Newswires",
-   "summary": "03:57 PM EST, 11/30/2026 (MT Newswires) -- Financial stocks edged lower in late Monday afternoon trading, with the NYSE Financial Index and the State Street Financial Select Sector SPDR ETF (XLF) each decreasing 0.1%.",
-   "body": "03:57 PM EST, 11/30/2026 (MT Newswires) -- Financial stocks edged lower in late Monday afternoon trading, with the NYSE Financial Index and the State Street Financial Select Sector SPDR ETF (XLF) each decreasing 0.1%. The Philadelphia Housing Index was falling 2%, and the State Street Real Estate Select Sector SPDR ETF (XLRE) shed 0.2%. Bitcoin (BTC-USD) was declining 3.3% to $57,954, and the yield for 10-year US Treasuries fell 1.3 basis points to 4.923%. In economic news, the Institute for Supply Management's Chicago PMI rose to 57.4 in November from 55.3 in October, versus the 55.0 expected in a Bloomberg-compiled survey. The Dallas Fed's monthly manufacturing index fell to 6.8 in…",
-   "sources": [],
-   "publishedAt": "2026-11-30T20:57:41Z",
-   "topic": "Markets",
-   "id": "B40F528EE5F7EA8390432E3F946A4F15",
-   "provider": "Bigdata.com",
-   "sentiment": -0.34
   },
   {
    "title": "Divest In Violence! Invest in People and the Planet!",
@@ -807,16 +795,18 @@
    "sentiment": -0.5
   },
   {
-   "title": "US Gasoline Prices Fall 13 Cents Over the Week as Pump Relief Spreads, GasBuddy Says",
-   "source": "MT Newswires - Global Energy",
-   "summary": "02:45 PM EST, 11/30/2026 (MT Newswires) -- Drivers saw broad relief at the pump last week, as gasoline prices fell in nearly every state and the national average dropped 13.2 cents, GasBuddy said Monday.",
-   "body": "02:45 PM EST, 11/30/2026 (MT Newswires) -- Drivers saw broad relief at the pump last week, as gasoline prices fell in nearly every state and the national average dropped 13.2 cents, GasBuddy said Monday. The national gasoline average reached $3.43 per gallon, while diesel fell 19 cents to $5.62/gal. GasBuddy compiled the figures from more than 12 million price reports covering over 150,000 stations. GasBuddy expects gasoline prices to bottom out soon unless major developments emerge, while diesel could fall another 20 to 50 cents a gallon in the next few weeks. California refinery flaring could cause localized price increases, while prices in Georgia and North Carolina may rise as gas…",
-   "sources": [],
-   "publishedAt": "2026-11-30T19:45:15Z",
+   "title": "Gas, diesel prices continue to plummet, GasBuddy reports",
+   "source": "AOL.com",
+   "summary": "\"Gasoline prices are likely to bottom out soon unless significant new developments emerge, while diesel could still fall another 20 to 50 cents per gallon over the next few weeks.",
+   "body": "\"Gasoline prices are likely to bottom out soon unless significant new developments emerge, while diesel could still fall another 20 to 50 cents per gallon over the next few weeks. In California, we're watching refinery flaring reported after seismic activity, which could temporarily cause localized price impacts,\" De Haan said. \"Overall, some of the lowest gas prices since March should hold, though some states may see a return to more normal price cycling. Georgia and North Carolina are likely to see prices rise this week as their gas tax suspensions end tonight, and Indiana could see the same as soon as December 5.\" The nationwide average price of gasoline fell by 13 cents over the past…",
+   "sources": [
+    "https://www.aol.com/articles/gas-diesel-prices-continue-plummet-185231000.html"
+   ],
+   "publishedAt": "2026-11-30T19:44:55Z",
    "topic": "Energy",
-   "id": "D4DC271EF3A42F04B5752585F0B509F4",
+   "id": "3DBD6138C13D194D1284310C85F13DA9",
    "provider": "Bigdata.com",
-   "sentiment": -0.22
+   "sentiment": -0.36
   },
   {
    "title": "3 ETFs Flashing Recession Warning Signs Right Now",
@@ -844,20 +834,6 @@
    "topic": "Independent"
   },
   {
-   "title": "Melania Trump unveils White House Christmas decorations for 2026",
-   "source": "NBC Dallas",
-   "summary": "Create profile / Log in Local Lone Star Politics Wake Up to Something Good Carter In The Classroom Texas News U.S.",
-   "body": "Create profile / Log in Local Lone Star Politics Wake Up to Something Good Carter In The Classroom Texas News U.S. & World Weather Weather Connection Weather Alerts Traffic Sports Connection Investigations NBC 5 Responds Submit a consumer complaint Video Entertainment Texas Today NBC 5 TV Schedule Submit Photos or Videos Community",
-   "sources": [
-    "https://www.nbcdfw.com/video/news/national-international/melania-trump-unveils-white-house-christmas-decor-2026/4112001/"
-   ],
-   "publishedAt": "2026-11-30T19:04:13Z",
-   "topic": "World",
-   "id": "A6CEDBA42E0BB300277312EF7DDC7A7E",
-   "provider": "Bigdata.com",
-   "sentiment": -0.01
-  },
-  {
    "title": "Beijing Sees Signals of U.S. Decline in Midterm Elections",
    "source": "The Jamestown Foundation",
    "summary": "During this two-year window, state-affiliated researchers expect Congress to force through some anti-PRC initiatives-particularly on Taiwan-without undermining Trump's policy of \"strategic stability.\" [5] Analysts…",
@@ -870,6 +846,32 @@
    "id": "C1891FF662EF80137CE4F649A8C329E6",
    "provider": "Bigdata.com",
    "sentiment": -0.26
+  },
+  {
+   "title": "Update: Communication Services, Technology Help Lift US Equity Indexes While Treasury Yields Advance With Dollar",
+   "source": "MT Newswires",
+   "summary": "01:24 PM EST, 11/30/2026 (MT Newswires) -- (Updates with index/price moves, macroeconomic data, and company news from the first paragraph.) US equity indexes rose, with communication services and technology sectors…",
+   "body": "01:24 PM EST, 11/30/2026 (MT Newswires) -- (Updates with index/price moves, macroeconomic data, and company news from the first paragraph.) US equity indexes rose, with communication services and technology sectors among the biggest outperformers on a day government bond yields jumped and the dollar touched its highest in more than 18 months. The Nasdaq Composite rose 1.5% to 24,503.1, the S&P 500 advanced 0.9% to 7,364.5, and the Dow Jones Industrial Average climbed 0.4% to 50,980.7 after midday Monday. The energy sector was one of the top gainers, while consumer staples and health led the decliners. The CBOE Volatility Index, VIX, dropped 6.6% to 22.25. Of the 20 top-performing stocks…",
+   "sources": [],
+   "publishedAt": "2026-11-30T18:24:04Z",
+   "topic": "Markets",
+   "id": "00E3B1C55129E7C9A3E8165BAAA27697",
+   "provider": "Bigdata.com",
+   "sentiment": 0.2
+  },
+  {
+   "title": "Egan-Jones Says Midterm Shift Won't Quickly End U.S. Exposure to Wars",
+   "source": "EconoTimes.com",
+   "summary": "Egan-Jones said Democrats' takeover of Congress could intensify pressure on President Donald Trump over Iran and Ukraine without quickly easing the United States' exposure to three wars.",
+   "body": "Egan-Jones said Democrats' takeover of Congress could intensify pressure on President Donald Trump over Iran and Ukraine without quickly easing the United States' exposure to three wars. The Associated Press reported Nov. 30 that Democrats won control of the House and Senate in the Nov. 3 midterm elections. In a Nov. 30 release about its Nov. 16 commentary, Egan-Jones said its Risk Commentary No. 230 examined the Saudi-Houthi war over the Red Sea, the Iran war and Russia's war in Ukraine. The firm linked the conflicts to pressure on inflation, trade flows, commodity prices, asset values and geopolitical stability. It also said the change in congressional control could alter political…",
+   "sources": [
+    "https://www.econotimes.com/Egan-Jones-Says-Midterm-Shift-Won-t-Quickly-End-U-S-Exposure-to-Wars-1781832"
+   ],
+   "publishedAt": "2026-11-30T18:23:42Z",
+   "topic": "World",
+   "id": "4CAC47E1E7A8F5A21BFED3184E76738A",
+   "provider": "Bigdata.com",
+   "sentiment": -0.55
   },
   {
    "title": "Exclusive: Pro-Palestine PAC Won’t Spend in Dem Presidential Primary — If AIPAC and Crypto Play By the Rules",
