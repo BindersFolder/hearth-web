@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T13:02:05Z",
+ "updatedAt": "2026-12-01T13:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 61117.6992,
-   "changePct": 2.65,
+   "price": 60963.0195,
+   "changePct": 2.39,
    "prevClose": 59539.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1715.87,
-   "changePct": 3.15,
+   "price": 1711.8,
+   "changePct": 2.9,
    "prevClose": 1663.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 84.13,
-   "changePct": 0.44,
+   "price": 84.34,
+   "changePct": 0.69,
    "prevClose": 83.76,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T12:11:05Z"
+   "asOf": "2026-12-01T13:10:45Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 90.11,
-   "changePct": 0.84,
+   "price": 90.37,
+   "changePct": 1.13,
    "prevClose": 89.36,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T12:11:05Z"
+   "asOf": "2026-12-01T13:10:45Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.23,
-   "changePct": 3.33,
+   "price": 37.39,
+   "changePct": 3.77,
    "prevClose": 36.03,
-   "note": "Gasoline 20.56 · Diesel 70.57",
+   "note": "Gasoline 20.68 · Diesel 70.80",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.447,
-   "changePct": 1.06,
+   "price": 3.476,
+   "changePct": 1.91,
    "prevClose": 3.411,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4925,
-   "changePct": 1.39,
+   "price": 2.5005,
+   "changePct": 1.72,
    "prevClose": 2.4583,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.6833,
-   "changePct": 1.2,
+   "price": 3.6937,
+   "changePct": 1.48,
    "prevClose": 3.6397,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.64,
-   "changePct": -0.3,
+   "price": 3.68,
+   "changePct": 0.8,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T12:11:05Z"
+   "asOf": "2026-12-01T13:10:45Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T12:11:05Z"
+   "asOf": "2026-12-01T13:10:45Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T12:11:05Z"
+   "asOf": "2026-12-01T13:10:45Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.5,
    "note": "Week ago 3.6149 · Year ago 3.0007",
    "source": "AAA",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.38,
    "note": "Week ago 3.9938 · Year ago 3.1314",
    "source": "AAA",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.3,
    "note": "Week ago 5.7982 · Year ago 3.7394",
    "source": "AAA",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.18,
    "note": "Week ago 6.224 · Year ago 3.9364",
    "source": "AAA",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3693.8999,
-   "changePct": 0.69,
+   "price": 3693.3999,
+   "changePct": 0.67,
    "prevClose": 3668.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.5,
-   "changePct": 1.52,
+   "price": 44.48,
+   "changePct": 1.47,
    "prevClose": 43.835,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.6185,
-   "changePct": 0.56,
+   "price": 5.631,
+   "changePct": 0.79,
    "prevClose": 5.587,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.234,
-   "changePct": -0.14,
+   "price": 104.299,
+   "changePct": -0.07,
    "prevClose": 104.376,
    "high52": 104.59,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 20.66,
+   "price": 20.61,
    "changePct": null,
    "prevClose": 21.93,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T13:02:05Z"
+   "asOf": "2026-12-01T13:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-01T12:11:05Z"
+   "asOf": "2026-12-01T13:10:45Z"
   }
  ],
  "weather": {
@@ -702,6 +702,46 @@
  },
  "news": [
   {
+   "title": "US Dollar Consolidates, Mostly In Yesterday's Ranges",
+   "source": "TalkMarkets",
+   "summary": "Other Markets Equities have begun the new week on upbeat.",
+   "body": "Other Markets Equities have begun the new week on upbeat. After rallies in the Asia Pacific region and Europe yesterday, the S&P 500 gapped slightly higher (for the second consecutive session) and approached the 200-day moving average (~7360 today). The Nasdaq Composite also gapped higher for the second consecutive session but its 200-day moving average is further away (~25200). The index futures enjoy a firmer bias today. The large markets were mixed in the Asia Pacific region today: China, Hong Kong, and India were lower. Taiwan and South Korea rose 1.0%-1.2%). Europe's Stoxx 600 is up for the fourth consecutive session. Benchmark 10-year yields were mixed yesterday. Lower in Europe…",
+   "sources": [
+    "https://talkmarkets.com/article/us-dollar-consolidates-mostly-in-yesterdays-ranges"
+   ],
+   "publishedAt": "2026-12-01T13:01:36Z",
+   "topic": "Markets",
+   "id": "1CA490742D0DDEB5D75F1D15CE087342",
+   "provider": "Bigdata.com",
+   "sentiment": 0.07
+  },
+  {
+   "title": "Ringgit ends lower against US dollar ahead of key US economic data",
+   "source": "Klse I3investor.com",
+   "summary": "KUALA LUMPUR: The ringgit ended lower against the US dollar today as market participants remained cautious ahead of key United States (US) economic data releases and the final Federal Open Market Committee (FOMC)…",
+   "body": "KUALA LUMPUR: The ringgit ended lower against the US dollar today as market participants remained cautious ahead of key United States (US) economic data releases and the final Federal Open Market Committee (FOMC) meeting of the year. At 6pm, the local currency was traded at 4.1320/1360 versus the greenback compared with Monday's close of 4.1230/1280. Bank Muamalat Malaysia Bhd chief economist Dr Mohd Afzanizam Abdul Rashid said other Asian currencies traded mixed against the US dollar amid expectations of a possible 25-basis-point interest rate increase by the US Federal Reserve (Fed) at its Dec 8-9 meeting. \"Tonight, market attention would be on the US Institute for Supply Management…",
+   "sources": [
+    "https://klse.i3investor.com/web/news/detail/255195"
+   ],
+   "publishedAt": "2026-12-01T12:50:59Z",
+   "topic": "Markets",
+   "id": "220AC4535D89B62AD64D2291D1077EDA",
+   "provider": "Bigdata.com",
+   "sentiment": -0.02
+  },
+  {
+   "title": "US Gasoline Prices Below $3.50 a Gallon for First Time Since March",
+   "source": "MT Newswires - Global Energy",
+   "summary": "07:48 AM EST, 12/01/2026 (MT Newswires) -- US nationwide average gasoline prices dipped under $3.50 per gallon for the first time since March on Tuesday, according to data from the American Automobile Association or AAA.",
+   "body": "07:48 AM EST, 12/01/2026 (MT Newswires) -- US nationwide average gasoline prices dipped under $3.50 per gallon for the first time since March on Tuesday, according to data from the American Automobile Association or AAA. Prices were significantly below averages from a month ago at $4.17 per gallon, but are still above year-ago levels at $3.00, the roadside assistance service reported. The decline was attributed to expanding domestic stockpiles and gasoline is now the product experiencing the fastest normalization in prices in recent months, within the US oil complex as crude gets cheaper and refiners ramp up output, Bloomberg reported on Tuesday. Prices could resume their upward…",
+   "sources": [],
+   "publishedAt": "2026-12-01T12:48:27Z",
+   "topic": "Energy",
+   "id": "32F054D93371EAFFA3B61E2B05E9B10D",
+   "provider": "Bigdata.com",
+   "sentiment": -0.3
+  },
+  {
    "title": "Will the Dems Dump Chuck Today?",
    "source": "Zeteo",
    "summary": "Later this morning, Senate Democrats will decide whether to replace their deeply unpopular leader, and Prem speaks with Abdul El-Sayed at a vigil for Palestinians on Capitol Hill.",
@@ -739,20 +779,6 @@
    "id": "8297644FA0ABFB932B789E3BBF394B30",
    "provider": "Bigdata.com",
    "sentiment": -0.63
-  },
-  {
-   "title": "Ringgit ends lower against US dollar ahead of key US economic data",
-   "source": "The Star Online",
-   "summary": "KUALA LUMPUR: The ringgit ended lower against the US dollar today as market participants remained cautious ahead of key United States (US) economic data releases and the final Federal Open Market Committee (FOMC)…",
-   "body": "KUALA LUMPUR: The ringgit ended lower against the US dollar today as market participants remained cautious ahead of key United States (US) economic data releases and the final Federal Open Market Committee (FOMC) meeting of the year. At 6 pm, the local currency was traded at 4.1320/1360 versus the greenback compared with Monday's close of 4.1230/1280. Bank Muamalat Malaysia Bhd chief economist Dr Mohd Afzanizam Abdul Rashid said other Asian currencies traded mixed against the US dollar amid expectations of a possible 25-basis-point interest rate increase by the US Federal Reserve (Fed) at its Dec 8-9 meeting. \"Tonight, market attention would be on the US Institute for Supply Management…",
-   "sources": [
-    "https://www.thestar.com.my/business/business-news/2026/12/01/ringgit-ends-lower-against-us-dollar-ahead-of-key-us-economic-data"
-   ],
-   "publishedAt": "2026-12-01T11:08:29Z",
-   "topic": "Markets",
-   "id": "2A83DD7834035825F6D321CE7E706282",
-   "provider": "Bigdata.com",
-   "sentiment": -0.01
   },
   {
    "title": "Brent and WTI Crude Rise 1.1% as Strait of Hormuz Shipping Incidents Offset Global Oil Surplus Expectations",
@@ -837,34 +863,6 @@
    "id": "CD542A9970A7CA62B666BBF6E1A44B03",
    "provider": "Bigdata.com",
    "sentiment": -0.68
-  },
-  {
-   "title": "| 12/01/2026 09:34:21 GMT USD continues to rise in the FX market",
-   "source": "Fxstreet",
-   "summary": "The USD remained strong in the FX market, reaching levels not seen since early March 2025 yesterday.",
-   "body": "The USD remained strong in the FX market, reaching levels not seen since early March 2025 yesterday. Today we note the release of the US ISM manufacturing PMI figure for November, and a rise in the indicator's reading could take the market by surprise, providing some support for the USD as it would imply a faster expansion of economic activity in the sector. In tomorrow's Asian session, we highlight the release of Australia's GDP rate for Q3 and a possible acceleration of the rate could support the Aussie. US equities continue to gain US equities started the week on an optimistic note, as Dow Jones, S&P 500 and Nasdaq ended their day in the green. Nike and Lululemon are reported to be…",
-   "sources": [
-    "https://www.fxstreet.com/analysis/usd-continues-to-rise-in-the-fx-market-202612010934"
-   ],
-   "publishedAt": "2026-12-01T09:55:10Z",
-   "topic": "Markets",
-   "id": "452327ED1E2D50A6F3E99A7A3BD9E53C",
-   "provider": "Bigdata.com",
-   "sentiment": 0.04
-  },
-  {
-   "title": "US Gasoline Drops Below $3.50 Gallon as Pump-Price Relief Builds",
-   "source": "Yahoo! Finance",
-   "summary": "(Bloomberg) -- US gasoline prices dipped under $3.50 a gallon for the first time since March as domestic stockpiles expanded, offering consumers further relief at the pump.",
-   "body": "(Bloomberg) -- US gasoline prices dipped under $3.50 a gallon for the first time since March as domestic stockpiles expanded, offering consumers further relief at the pump. Most Read from Bloomberg The nationwide average retail price for regular gasoline slipped to $3.489 a gallon on Tuesday, according to data from AAA. The drop extends a decline that began in September. Gasoline surged above $4.50 a gallon in May after the US and Israel launched military strikes on Iran, but it has been the fastest part of the US oil complex to normalize in recent months, helped by cheaper crude and an all-out push by refiners to make as much fuel as possible. Prices also tend to dip ahead of winter as…",
-   "sources": [
-    "https://uk.finance.yahoo.com/news/us-gasoline-drops-below-3-084031187.html"
-   ],
-   "publishedAt": "2026-12-01T09:48:20Z",
-   "topic": "Energy",
-   "id": "E3894D65B7EC8FA64DF1CC83BC254E5D",
-   "provider": "Bigdata.com",
-   "sentiment": 0.11
   },
   {
    "title": "‘Zero Daylight’: Rubio Owns Trump’s Nvidia Scandal as Much as Anyone",
