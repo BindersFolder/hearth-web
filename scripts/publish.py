@@ -168,6 +168,11 @@ def main():
     media = feed.get("media") if isinstance(feed.get("media"), dict) else None
 
     packages = feed.get("packages") if isinstance(feed.get("packages"), dict) else None
+    # Live tracking (carrier links, latest scan) is for the signed-in owner only: the box puts it
+    # straight into their account. It never goes into the shared passphrase tier.
+    if packages and isinstance(packages.get("items"), list):
+        packages = {**packages, "items": [{k: v for k, v in it.items() if k not in ("link", "scan")}
+                                           if isinstance(it, dict) else it for it in packages["items"]]}
 
     public = {k: v for k, v in feed.items() if k in PUBLIC_FIELDS and k != "highlights"}
     if "highlights" in feed:

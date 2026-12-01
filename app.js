@@ -519,6 +519,21 @@
       : eta.toLocaleDateString([], { weekday: days < 7 ? 'long' : 'short', month: days < 7 ? undefined : 'short', day: days < 7 ? undefined : 'numeric' });
     return (status === 'out' ? 'Out for delivery · ' : '') + word + (str(p.window) ? ' · ' + str(p.window) : '');
   }
+  // Live tracking: the title opens the carrier's own tracking page (only the hosts the box links to),
+  // and the latest carrier scan shows under the delivery day when the box has one.
+  const TRACK_HOSTS = ['www.amazon.com', 'tools.usps.com', 'www.ups.com'];
+  function packageTitle(p) {
+    const url = safeUrl(p.link);
+    return url && url.protocol === 'https:' && TRACK_HOSTS.includes(url.hostname)
+      ? el('a', { href: url.href, target: '_blank', rel: 'noopener noreferrer' }, str(p.title), el('span', { class: 'visually-hidden', text: ' (opens tracking in new tab)' }))
+      : str(p.title);
+  }
+  function packageScan(p) {
+    const s = obj(p.scan);
+    if (!s || !str(s.text)) return '';
+    const at = s.at ? new Date(s.at) : null;
+    return [str(s.text), str(s.place), at && !isNaN(at) ? relTime(at) : ''].filter(Boolean).join(' · ');
+  }
   // GLP-1 watch (personal tier only): FDA approvals the box watcher found, what is still
   // waiting on the FDA, and the latest headlines. Hidden when the account has no watch.
   function renderGlp1() {
@@ -580,11 +595,13 @@
     }
     for (const p of items) {
       const soon = str(p.status) === 'out' || str(p.eta) === todayISO;
+      const main = el('div', { class: 'exp-main' },
+        el('div', { class: 'hl-title' }, packageTitle(p)),
+        el('div', { class: 'hl-detail', text: packageWhen(p) }));
+      const scan = packageScan(p);
+      if (scan) main.append(el('div', { class: 'hl-detail pk-scan', text: scan }));
       list.append(el('div', { class: 'card hl-item' + (soon ? ' pk-soon' : '') + (str(p.status) === 'delivered' ? ' pk-done' : '') },
-        el('span', { class: 'hl-icon' }, svg(KIND.package)),
-        el('div', { class: 'exp-main' },
-          el('div', { class: 'hl-title', text: str(p.title) }),
-          el('div', { class: 'hl-detail', text: packageWhen(p) }))));
+        el('span', { class: 'hl-icon' }, svg(KIND.package)), main));
     }
     if (!list.childNodes.length) list.append(el('p', { class: 'empty', text: signedIn() ? 'No packages on the way.' : 'Nothing on the way.' }));
     return [el('h3', { class: 'section-label', text: 'Packages' }), list];

@@ -146,6 +146,7 @@ button { cursor: pointer; }
 .hl-title { font-weight: 600; }
 .hl-detail { color: var(--text-2); font-size: 0.94rem; }
 .pk-soon .hl-detail { color: var(--accent); font-weight: 600; }
+.pk-soon .hl-detail.pk-scan { color: var(--text-2); font-weight: 400; }
 .pk-done { opacity: 0.6; }
 .hl-title a { color: inherit; }
 .glp-news { list-style: none; margin: 10px 2px 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.94rem; }
