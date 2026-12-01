@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T12:02:05Z",
+ "updatedAt": "2026-12-01T12:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 61178.4219,
-   "changePct": 2.75,
+   "price": 61225.9688,
+   "changePct": 2.83,
    "prevClose": 59539.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1708.1,
-   "changePct": 2.68,
+   "price": 1710.45,
+   "changePct": 2.82,
    "prevClose": 1663.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.63,
-   "changePct": -0.16,
+   "price": 83.75,
+   "changePct": -0.01,
    "prevClose": 83.76,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T11:10:20Z"
+   "asOf": "2026-12-01T12:11:05Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 89.62,
-   "changePct": 0.29,
+   "price": 89.78,
+   "changePct": 0.47,
    "prevClose": 89.36,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T11:10:20Z"
+   "asOf": "2026-12-01T12:11:05Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 36.87,
-   "changePct": 2.33,
+   "price": 37.06,
+   "changePct": 2.86,
    "prevClose": 36.03,
-   "note": "Gasoline 20.50 · Diesel 69.61",
+   "note": "Gasoline 20.60 · Diesel 69.97",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.445,
-   "changePct": 1.0,
+   "price": 3.45,
+   "changePct": 1.14,
    "prevClose": 3.411,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4792,
-   "changePct": 0.85,
+   "price": 2.4845,
+   "changePct": 1.07,
    "prevClose": 2.4583,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.6486,
-   "changePct": 0.24,
+   "price": 3.66,
+   "changePct": 0.56,
    "prevClose": 3.6397,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.63,
-   "changePct": -0.6,
+   "price": 3.64,
+   "changePct": -0.3,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T11:10:20Z"
+   "asOf": "2026-12-01T12:11:05Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T11:10:20Z"
+   "asOf": "2026-12-01T12:11:05Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-01T11:10:20Z"
+   "asOf": "2026-12-01T12:11:05Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.5,
    "note": "Week ago 3.6149 · Year ago 3.0007",
    "source": "AAA",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.38,
    "note": "Week ago 3.9938 · Year ago 3.1314",
    "source": "AAA",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.3,
    "note": "Week ago 5.7982 · Year ago 3.7394",
    "source": "AAA",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.18,
    "note": "Week ago 6.224 · Year ago 3.9364",
    "source": "AAA",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3686.8999,
-   "changePct": 0.5,
+   "price": 3683.6001,
+   "changePct": 0.41,
    "prevClose": 3668.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.475,
-   "changePct": 1.46,
+   "price": 44.415,
+   "changePct": 1.32,
    "prevClose": 43.835,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.631,
-   "changePct": 0.79,
+   "price": 5.6205,
+   "changePct": 0.6,
    "prevClose": 5.587,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.193,
-   "changePct": -0.18,
+   "price": 104.182,
+   "changePct": -0.19,
    "prevClose": 104.376,
    "high52": 104.59,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 20.34,
+   "price": 20.69,
    "changePct": null,
    "prevClose": 21.93,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T12:02:05Z"
+   "asOf": "2026-12-01T12:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-01T11:10:20Z"
+   "asOf": "2026-12-01T12:11:05Z"
   }
  ],
  "weather": {
@@ -351,7 +351,7 @@
   "low": 30,
   "humidity": 60,
   "wind": 7,
-  "summary": "Mostly sunny. High near 47, with temperatures falling to around 43 in the afternoon. Northwest wind 3 to 8 mph. Mostly cloudy, with a low around 30. Northwest wind around 2 mph. Sunny. High near 49, with temperatures falling to around 44 in the afternoon. Southwest wind around 3 mph.",
+  "summary": "Sunny. High near 47, with temperatures falling to around 43 in the afternoon. Northwest wind 3 to 8 mph. Mostly cloudy, with a low around 30. Northwest wind around 2 mph. Sunny. High near 49, with temperatures falling to around 44 in the afternoon. Southwest wind around 3 mph.",
   "alerts": [],
   "hourly": [
    {
@@ -576,11 +576,11 @@
     "date": "2026-12-01",
     "high": 47,
     "condition": "sun",
-    "conditionText": "Mostly Sunny",
+    "conditionText": "Sunny",
     "precipPct": 0,
     "wind": 8,
     "windText": "NW 3 to 8 mph",
-    "summary": "Mostly sunny. High near 47, with temperatures falling to around 43 in the afternoon. Northwest wind 3 to 8 mph.",
+    "summary": "Sunny. High near 47, with temperatures falling to around 43 in the afternoon. Northwest wind 3 to 8 mph.",
     "low": 30,
     "night": {
      "low": 30,
@@ -702,6 +702,59 @@
  },
  "news": [
   {
+   "title": "Will the Dems Dump Chuck Today?",
+   "source": "Zeteo",
+   "summary": "Later this morning, Senate Democrats will decide whether to replace their deeply unpopular leader, and Prem speaks with Abdul El-Sayed at a vigil for Palestinians on Capitol Hill.",
+   "body": "Later this morning, Senate Democrats will decide whether to replace their deeply unpopular leader, and Prem speaks with Abdul El-Sayed at a vigil for Palestinians on Capitol Hill.",
+   "sources": [
+    "https://zeteo.com/p/will-the-dems-dump-chuck-today"
+   ],
+   "publishedAt": "2026-12-01T12:12:35Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "US gasoline prices drop below $3.50 for first time since March",
+   "source": "ABC.az",
+   "summary": "Rising domestic inventories have pushed US gasoline prices below $3.50 per gallon for the first time since March.",
+   "body": "Rising domestic inventories have pushed US gasoline prices below $3.50 per gallon for the first time since March. According to the American Automobile Association (AAA), the national average retail price for regular gasoline fell to $3.489 per gallon on Tuesday. Having surged past $4.50 in May following US and Israeli strikes on Iran, prices have been on a downward trend since September. The decline has been driven by cheaper crude oil, ramped-up refinery output, softer seasonal demand, and steady commercial inventory builds since mid-October. Still, prices remain above the five-year seasonal average and could rebound, while retail diesel prices continue to hover at a seasonal record…",
+   "sources": [
+    "https://abc.az/en/news/221159/us-gasoline-prices-drop-below-350-for-first-time-since-march"
+   ],
+   "publishedAt": "2026-12-01T11:41:24Z",
+   "topic": "Energy",
+   "id": "AE17C62ED0B47D79BF0165161E7A0F8C",
+   "provider": "Bigdata.com",
+   "sentiment": -0.47
+  },
+  {
+   "title": "Turkey eyes end to F-35 spat as defence chief visits US",
+   "source": "Yahoo! News",
+   "summary": "Dec 1 (Reuters) - Russian missile and drone strikes on Kyiv killed four people and wounded 32 on Tuesday, the city's mayor said, while attacks were reported in other regions across Ukraine.",
+   "body": "Dec 1 (Reuters) - Russian missile and drone strikes on Kyiv killed four people and wounded 32 on Tuesday, the city's mayor said, while attacks were reported in other regions across Ukraine. Schumer faces verdict in US Senate Democratic leadership election By David Morgan WASHINGTON, Dec 1 (Reuters) - US Senate Democrats will decide whether to keep Senator Chuck Schumer as their party leader on Tuesday, less than a month after they stormed to victory in Analysis-Sky-high borrowing costs push Russia towards debt trap By Darya Korsunskaya MOSCOW, Dec 1 (Reuters) - Russian President Vladimir Putin and other top officials have long lauded their country's low national debt as a sign of its…",
+   "sources": [
+    "https://malaysia.news.yahoo.com/turkey-eyes-end-f-35-111825723.html"
+   ],
+   "publishedAt": "2026-12-01T11:30:10Z",
+   "topic": "World",
+   "id": "8297644FA0ABFB932B789E3BBF394B30",
+   "provider": "Bigdata.com",
+   "sentiment": -0.63
+  },
+  {
+   "title": "Ringgit ends lower against US dollar ahead of key US economic data",
+   "source": "The Star Online",
+   "summary": "KUALA LUMPUR: The ringgit ended lower against the US dollar today as market participants remained cautious ahead of key United States (US) economic data releases and the final Federal Open Market Committee (FOMC)…",
+   "body": "KUALA LUMPUR: The ringgit ended lower against the US dollar today as market participants remained cautious ahead of key United States (US) economic data releases and the final Federal Open Market Committee (FOMC) meeting of the year. At 6 pm, the local currency was traded at 4.1320/1360 versus the greenback compared with Monday's close of 4.1230/1280. Bank Muamalat Malaysia Bhd chief economist Dr Mohd Afzanizam Abdul Rashid said other Asian currencies traded mixed against the US dollar amid expectations of a possible 25-basis-point interest rate increase by the US Federal Reserve (Fed) at its Dec 8-9 meeting. \"Tonight, market attention would be on the US Institute for Supply Management…",
+   "sources": [
+    "https://www.thestar.com.my/business/business-news/2026/12/01/ringgit-ends-lower-against-us-dollar-ahead-of-key-us-economic-data"
+   ],
+   "publishedAt": "2026-12-01T11:08:29Z",
+   "topic": "Markets",
+   "id": "2A83DD7834035825F6D321CE7E706282",
+   "provider": "Bigdata.com",
+   "sentiment": -0.01
+  },
+  {
    "title": "Brent and WTI Crude Rise 1.1% as Strait of Hormuz Shipping Incidents Offset Global Oil Surplus Expectations",
    "source": "Yahoo! Finance",
    "summary": "Saudi Arabia's crude oil exports through Persian Gulf terminals have also shown indications of improvement following a period of reduced activity.",
@@ -717,7 +770,7 @@
   },
   {
    "title": "Macron warns Trump not to interfere in French elections",
-   "source": "MSN",
+   "source": "MSN (International)",
    "summary": "Emmanuel Macron has warned Donald Trump to stay out of France's upcoming presidential election, insisting foreign leaders owe each other the respect not to meddle in domestic votes.",
    "body": "Emmanuel Macron has warned Donald Trump to stay out of France's upcoming presidential election, insisting foreign leaders owe each other the respect not to meddle in domestic votes. Speaking in an interview with Politico's Decoded podcast on Tuesday, the French president said he had deliberately avoided taking sides in American elections and expected the White House to show the same restraint before France goes to the polls in April. \"I never interfered in US politics, and I think it's part of the respect we owe to each other and to people,\" Mr Macron said. \"So, I think it's much better not to interfere in the elections of others.\" Mr Macron, who defeated Marine Le Pen in both 2017 and…",
    "sources": [
@@ -814,48 +867,6 @@
    "sentiment": 0.11
   },
   {
-   "title": "Gasoline and Diesel Prices Stay High as War Strains Refining Capacity",
-   "source": "EconoTimes.com",
-   "summary": "High fuel prices are likely to persist for some time as war disrupts gasoline and diesel supplies, according to an analysis.",
-   "body": "High fuel prices are likely to persist for some time as war disrupts gasoline and diesel supplies, according to an analysis. In a report titled \"Why Are Gasoline and Diesel Prices Still So High?\" released on Nov. 30 local time, the Brookings Institution said fuel shortages and high prices stemmed from Russia's war in Ukraine and the U.S.-Israeli conflict with Iran. U.S. oil industry executives also expect high oil prices to persist. In a survey conducted by the Federal Reserve Bank of Dallas in mid-September 2026, the largest group of respondents expected the gap between crude oil and fuel prices to remain above 2025 levels for more than a year. ExxonMobil Chief Executive Darren Woods…",
-   "sources": [
-    "https://www.econotimes.com/Gasoline-and-Diesel-Prices-Stay-High-as-War-Strains-Refining-Capacity-1782057"
-   ],
-   "publishedAt": "2026-12-01T09:18:41Z",
-   "topic": "Energy",
-   "id": "B54230D23338795D60FA45361861173A",
-   "provider": "Bigdata.com",
-   "sentiment": -0.49
-  },
-  {
-   "title": "GBP/USD Signal: US Dollar Momentum Continues Ahead of Jobs Data",
-   "source": "DailyForex",
-   "summary": "However, the bond market suggests that the Fed will cut interest rates next year.",
-   "body": "However, the bond market suggests that the Fed will cut interest rates next year. The ten-year yield has dropped to 4.93%, while the five-year has fallen to 4.76%. These yields have fallen because of the falling gasoline and diesel prices. Brent and the West Texas Intermediate (WTI) have fallen to $90.8 and $82.7, respectively. The next GBP/USD news to watch this week will be the US house price index data from Nationwide. Economists expect the report to show that the index dropped by 0.2% in November, continuing a trend that has been going on in the past few months. S&P will publish the latest manufacturing PMI report later today. The other important data will be the upcoming ADP private…",
-   "sources": [
-    "https://www.dailyforex.com/forex-technical-analysis/2026/12/gbpusd-signal-1-december-2026/252356"
-   ],
-   "publishedAt": "2026-12-01T07:59:10Z",
-   "topic": "Markets",
-   "id": "4234AB0FECB5D3EB979FC1516EE4F255",
-   "provider": "Bigdata.com",
-   "sentiment": -0.01
-  },
-  {
-   "title": "Midterms Didn't Stop America's Decline",
-   "source": "Courier Journal",
-   "summary": "Sports stuff and disingenuous political campaign stuff, streaming and tech dreaming, relationship seeking and gold-digging, \"blockbuster\" movie releases and pardon releases take up what little is left of people's…",
-   "body": "Sports stuff and disingenuous political campaign stuff, streaming and tech dreaming, relationship seeking and gold-digging, \"blockbuster\" movie releases and pardon releases take up what little is left of people's lives today. Continuing education about what really makes the world turn is absent from the scene. Newscasters believe they are filling the void, and they are. They are filling the void with nonsense. We learn about airplane disasters, celebrity hookups, sports figures turned models, mansions for sale, and flat facts about political and economic conditions without any analytical depth to the reporting. America is drowning in gossipy irrelevance while the ship of state sinks in…",
-   "sources": [
-    "https://www.courierjournal.net/letters_to_editor/article_3fad7585-4789-4cb8-a5f5-aaad285fe068.html"
-   ],
-   "publishedAt": "2026-12-01T06:42:42Z",
-   "topic": "World",
-   "id": "640455147DB499D29509D8A13547037C",
-   "provider": "Bigdata.com",
-   "sentiment": -0.31
-  },
-  {
    "title": "‘Zero Daylight’: Rubio Owns Trump’s Nvidia Scandal as Much as Anyone",
    "source": "Zeteo",
    "summary": "Marco Rubio isn’t some truth teller about Jensen Huang’s suspected spy tie or Team Trump’s Nvidia mess",
@@ -864,17 +875,6 @@
     "https://zeteo.com/p/rubio-owns-trumps-nvidia-scandal"
    ],
    "publishedAt": "2026-12-01T02:42:26Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Is God Making a Comeback on the Left?",
-   "source": "Zeteo",
-   "summary": "From progressive pontif to anti-capitalist astrology to hadith-citing mayors, spiritualism and socialism are seen as increasingly compatible.",
-   "body": "From progressive pontif to anti-capitalist astrology to hadith-citing mayors, spiritualism and socialism are seen as increasingly compatible. Could AI have anything to do with it?",
-   "sources": [
-    "https://zeteo.com/p/is-god-making-a-comeback-on-the-left"
-   ],
-   "publishedAt": "2026-11-30T21:30:37Z",
    "topic": "Independent"
   },
   {
