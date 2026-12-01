@@ -1,90 +1,90 @@
 {
- "updatedAt": "2026-12-01T15:19:27Z",
+ "updatedAt": "2026-12-01T19:08:43Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 734.65,
-   "changePct": 0.03,
+   "price": 739.07,
+   "changePct": 0.63,
    "prevClose": 734.43,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 661.52,
-   "changePct": 0.18,
+   "price": 668.68,
+   "changePct": 1.27,
    "prevClose": 660.3,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 507.2601,
-   "changePct": -0.3,
+   "price": 509.8,
+   "changePct": 0.2,
    "prevClose": 508.78,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 272.65,
-   "changePct": -0.61,
+   "price": 276.01,
+   "changePct": 0.62,
    "prevClose": 274.32,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 60568.5703,
-   "changePct": 1.73,
-   "prevClose": 59538.0195,
+   "price": 60710.4102,
+   "changePct": 1.97,
+   "prevClose": 59539.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1689.78,
-   "changePct": 1.57,
-   "prevClose": 1663.66,
+   "price": 1690.03,
+   "changePct": 1.59,
+   "prevClose": 1663.5,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 86.45,
-   "changePct": 3.21,
+   "price": 86.4,
+   "changePct": 3.15,
    "prevClose": 83.76,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 92.01,
-   "changePct": 2.97,
+   "price": 92.1,
+   "changePct": 3.07,
    "prevClose": 89.36,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 36.51,
-   "changePct": 1.33,
+   "price": 37.19,
+   "changePct": 3.22,
    "prevClose": 36.03,
-   "note": "Gasoline 19.41 · Diesel 70.71",
+   "note": "Gasoline 19.91 · Diesel 71.76",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.566,
-   "changePct": 4.54,
+   "price": 3.504,
+   "changePct": 2.73,
    "prevClose": 3.411,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5204,
-   "changePct": 2.53,
+   "price": 2.5312,
+   "changePct": 2.97,
    "prevClose": 2.4583,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7419,
-   "changePct": 2.81,
+   "price": 3.7656,
+   "changePct": 3.46,
    "prevClose": 3.6397,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.5,
    "note": "Week ago 3.6149 · Year ago 3.0007",
    "source": "AAA",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.38,
    "note": "Week ago 3.9938 · Year ago 3.1314",
    "source": "AAA",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.3,
    "note": "Week ago 5.7982 · Year ago 3.7394",
    "source": "AAA",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,84 +252,84 @@
    "changePct": -0.18,
    "note": "Week ago 6.224 · Year ago 3.9364",
    "source": "AAA",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3644.8999,
-   "changePct": -0.65,
+   "price": 3632.6001,
+   "changePct": -0.98,
    "prevClose": 3668.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.39,
-   "changePct": -1.02,
+   "price": 43.415,
+   "changePct": -0.96,
    "prevClose": 43.835,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.599,
-   "changePct": 0.21,
+   "price": 5.5855,
+   "changePct": -0.03,
    "prevClose": 5.587,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 5.02,
-   "changePct": 1.97,
+   "price": 5.054,
+   "changePct": 2.66,
    "prevClose": 4.923,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.713,
+   "price": 104.706,
    "changePct": 0.32,
    "prevClose": 104.376,
    "high52": 104.59,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 20.46,
+   "price": 19.37,
    "changePct": null,
    "prevClose": 21.93,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-01T15:19:27Z"
+   "asOf": "2026-12-01T19:08:43Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -345,59 +345,23 @@
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "sun",
-  "conditionText": "Mostly Sunny",
-  "temp": 43,
+  "conditionText": "Sunny",
+  "temp": 47,
   "high": 47,
-  "low": 30,
-  "humidity": 49,
-  "wind": 8,
-  "summary": "Sunny. High near 47, with temperatures falling to around 43 in the afternoon. Northwest wind 3 to 8 mph. Mostly cloudy, with a low around 30. Northwest wind around 2 mph. Sunny. High near 49, with temperatures falling to around 44 in the afternoon. Southwest wind around 3 mph.",
+  "low": 29,
+  "humidity": 44,
+  "wind": 6,
+  "summary": "Mostly sunny. High near 47, with temperatures falling to around 43 in the afternoon. Northwest wind around 6 mph. Mostly cloudy, with a low around 29. Northwest wind around 2 mph. Patchy fog before 8am. Sunny. High near 48, with temperatures falling to around 44 in the afternoon. Southwest wind 0 to 3 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-01T10:00:00-05:00",
-    "temp": 43,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
-    "precipPct": 0,
-    "wind": 8,
-    "humidity": 49
-   },
-   {
-    "time": "2026-12-01T11:00:00-05:00",
-    "temp": 45,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 7,
-    "humidity": 47
-   },
-   {
-    "time": "2026-12-01T12:00:00-05:00",
-    "temp": 47,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 5,
-    "humidity": 45
-   },
-   {
-    "time": "2026-12-01T13:00:00-05:00",
-    "temp": 47,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 5,
-    "humidity": 47
-   },
    {
     "time": "2026-12-01T14:00:00-05:00",
     "temp": 47,
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 0,
-    "wind": 5,
-    "humidity": 45
+    "wind": 6,
+    "humidity": 44
    },
    {
     "time": "2026-12-01T15:00:00-05:00",
@@ -405,23 +369,23 @@
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 0,
+    "wind": 6,
+    "humidity": 47
+   },
+   {
+    "time": "2026-12-01T16:00:00-05:00",
+    "temp": 45,
+    "condition": "sun",
+    "conditionText": "Mostly Sunny",
+    "precipPct": 0,
     "wind": 5,
     "humidity": 49
    },
    {
-    "time": "2026-12-01T16:00:00-05:00",
-    "temp": 46,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 3,
-    "humidity": 47
-   },
-   {
     "time": "2026-12-01T17:00:00-05:00",
     "temp": 43,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
     "precipPct": 0,
     "wind": 3,
     "humidity": 55
@@ -429,20 +393,20 @@
    {
     "time": "2026-12-01T18:00:00-05:00",
     "temp": 41,
-    "condition": "clearNight",
-    "conditionText": "Partly Cloudy",
+    "condition": "cloud",
+    "conditionText": "Mostly Cloudy",
     "precipPct": 0,
     "wind": 2,
     "humidity": 59
    },
    {
     "time": "2026-12-01T19:00:00-05:00",
-    "temp": 40,
+    "temp": 38,
     "condition": "cloud",
     "conditionText": "Mostly Cloudy",
     "precipPct": 0,
-    "wind": 2,
-    "humidity": 62
+    "wind": 1,
+    "humidity": 67
    },
    {
     "time": "2026-12-01T20:00:00-05:00",
@@ -450,125 +414,161 @@
     "condition": "cloud",
     "conditionText": "Mostly Cloudy",
     "precipPct": 0,
-    "wind": 2,
+    "wind": 0,
     "humidity": 70
    },
    {
     "time": "2026-12-01T21:00:00-05:00",
-    "temp": 37,
-    "condition": "cloud",
-    "conditionText": "Cloudy",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 70
-   },
-   {
-    "time": "2026-12-01T22:00:00-05:00",
     "temp": 36,
     "condition": "cloud",
     "conditionText": "Mostly Cloudy",
     "precipPct": 0,
-    "wind": 2,
-    "humidity": 72
+    "wind": 0,
+    "humidity": 69
    },
    {
-    "time": "2026-12-01T23:00:00-05:00",
+    "time": "2026-12-01T22:00:00-05:00",
     "temp": 35,
     "condition": "cloud",
     "conditionText": "Mostly Cloudy",
     "precipPct": 0,
-    "wind": 2,
-    "humidity": 75
+    "wind": 0,
+    "humidity": 72
    },
    {
-    "time": "2026-12-02T00:00:00-05:00",
+    "time": "2026-12-01T23:00:00-05:00",
     "temp": 34,
     "condition": "cloud",
     "conditionText": "Mostly Cloudy",
     "precipPct": 0,
-    "wind": 2,
+    "wind": 0,
     "humidity": 75
    },
    {
-    "time": "2026-12-02T01:00:00-05:00",
+    "time": "2026-12-02T00:00:00-05:00",
     "temp": 33,
     "condition": "cloud",
     "conditionText": "Mostly Cloudy",
     "precipPct": 0,
-    "wind": 2,
-    "humidity": 82
+    "wind": 0,
+    "humidity": 78
+   },
+   {
+    "time": "2026-12-02T01:00:00-05:00",
+    "temp": 32,
+    "condition": "cloud",
+    "conditionText": "Cloudy",
+    "precipPct": 0,
+    "wind": 0,
+    "humidity": 85
    },
    {
     "time": "2026-12-02T02:00:00-05:00",
-    "temp": 33,
+    "temp": 32,
     "condition": "cloud",
     "conditionText": "Mostly Cloudy",
     "precipPct": 0,
-    "wind": 2,
-    "humidity": 82
+    "wind": 0,
+    "humidity": 85
    },
    {
     "time": "2026-12-02T03:00:00-05:00",
-    "temp": 32,
+    "temp": 31,
     "condition": "cloud",
     "conditionText": "Mostly Cloudy",
     "precipPct": 0,
-    "wind": 2,
-    "humidity": 85
+    "wind": 0,
+    "humidity": 88
    },
    {
     "time": "2026-12-02T04:00:00-05:00",
-    "temp": 31,
-    "condition": "clearNight",
-    "conditionText": "Partly Cloudy",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 85
-   },
-   {
-    "time": "2026-12-02T05:00:00-05:00",
-    "temp": 31,
+    "temp": 30,
     "condition": "cloud",
     "conditionText": "Mostly Cloudy",
     "precipPct": 0,
-    "wind": 2,
-    "humidity": 85
+    "wind": 0,
+    "humidity": 92
+   },
+   {
+    "time": "2026-12-02T05:00:00-05:00",
+    "temp": 30,
+    "condition": "cloud",
+    "conditionText": "Mostly Cloudy",
+    "precipPct": 0,
+    "wind": 0,
+    "humidity": 92
    },
    {
     "time": "2026-12-02T06:00:00-05:00",
-    "temp": 30,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
+    "temp": 29,
+    "condition": "fog",
+    "conditionText": "Patchy Fog",
     "precipPct": 0,
-    "wind": 2,
-    "humidity": 88
+    "wind": 0,
+    "humidity": 96
    },
    {
     "time": "2026-12-02T07:00:00-05:00",
-    "temp": 30,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 88
+    "temp": 29,
+    "condition": "fog",
+    "conditionText": "Patchy Fog",
+    "precipPct": 1,
+    "wind": 0,
+    "humidity": 96
    },
    {
     "time": "2026-12-02T08:00:00-05:00",
-    "temp": 32,
+    "temp": 31,
     "condition": "sun",
     "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 89
+    "precipPct": 1,
+    "wind": 0,
+    "humidity": 88
    },
    {
     "time": "2026-12-02T09:00:00-05:00",
-    "temp": 37,
+    "temp": 36,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 1,
+    "wind": 0,
+    "humidity": 75
+   },
+   {
+    "time": "2026-12-02T10:00:00-05:00",
+    "temp": 41,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 1,
+    "wind": 0,
+    "humidity": 65
+   },
+   {
+    "time": "2026-12-02T11:00:00-05:00",
+    "temp": 43,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 1,
+    "wind": 1,
+    "humidity": 60
+   },
+   {
+    "time": "2026-12-02T12:00:00-05:00",
+    "temp": 46,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 1,
+    "wind": 2,
+    "humidity": 53
+   },
+   {
+    "time": "2026-12-02T13:00:00-05:00",
+    "temp": 48,
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 0,
-    "wind": 2,
-    "humidity": 79
+    "wind": 3,
+    "humidity": 49
    }
   ],
   "daily": [
@@ -576,47 +576,47 @@
     "date": "2026-12-01",
     "high": 47,
     "condition": "sun",
-    "conditionText": "Sunny",
+    "conditionText": "Mostly Sunny",
     "precipPct": 0,
-    "wind": 8,
-    "windText": "NW 3 to 8 mph",
-    "summary": "Sunny. High near 47, with temperatures falling to around 43 in the afternoon. Northwest wind 3 to 8 mph.",
-    "low": 30,
+    "wind": 6,
+    "windText": "NW 6 mph",
+    "summary": "Mostly sunny. High near 47, with temperatures falling to around 43 in the afternoon. Northwest wind around 6 mph.",
+    "low": 29,
     "night": {
-     "low": 30,
+     "low": 29,
      "condition": "cloud",
      "conditionText": "Mostly Cloudy",
-     "summary": "Mostly cloudy, with a low around 30. Northwest wind around 2 mph.",
+     "summary": "Mostly cloudy, with a low around 29. Northwest wind around 2 mph.",
      "precipPct": 0
     }
    },
    {
     "date": "2026-12-02",
-    "high": 49,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
+    "high": 48,
+    "condition": "fog",
+    "conditionText": "Patchy Fog then Sunny",
+    "precipPct": 1,
     "wind": 3,
-    "windText": "SW 3 mph",
-    "summary": "Sunny. High near 49, with temperatures falling to around 44 in the afternoon. Southwest wind around 3 mph.",
-    "low": 32,
+    "windText": "SW 0 to 3 mph",
+    "summary": "Patchy fog before 8am. Sunny. High near 48, with temperatures falling to around 44 in the afternoon. Southwest wind 0 to 3 mph.",
+    "low": 31,
     "night": {
-     "low": 32,
-     "condition": "clearNight",
-     "conditionText": "Mostly Clear",
-     "summary": "Mostly clear, with a low around 32. Southwest wind around 2 mph.",
+     "low": 31,
+     "condition": "fog",
+     "conditionText": "Partly Cloudy then Patchy Fog",
+     "summary": "Patchy fog after 1am. Partly cloudy, with a low around 31. Southwest wind around 2 mph.",
      "precipPct": 0
     }
    },
    {
     "date": "2026-12-03",
-    "high": 59,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
+    "high": 57,
+    "condition": "fog",
+    "conditionText": "Patchy Fog then Mostly Sunny",
     "precipPct": 0,
     "wind": 7,
-    "windText": "SW 2 to 7 mph",
-    "summary": "Mostly sunny. High near 59, with temperatures falling to around 54 in the afternoon. Southwest wind 2 to 7 mph.",
+    "windText": "SW 1 to 7 mph",
+    "summary": "Patchy fog before 8am. Mostly sunny. High near 57, with temperatures falling to around 53 in the afternoon. Southwest wind 1 to 7 mph.",
     "low": 40,
     "night": {
      "low": 40,
@@ -628,92 +628,248 @@
    },
    {
     "date": "2026-12-04",
-    "high": 61,
+    "high": 57,
     "condition": "rain",
-    "conditionText": "Partly Sunny then Slight Chance Light Rain",
-    "precipPct": 22,
+    "conditionText": "Partly Sunny then Chance Light Rain",
+    "precipPct": 28,
     "wind": 2,
     "windText": "NE 2 mph",
-    "summary": "A slight chance of rain after 4pm. Partly sunny, with a high near 61.",
+    "summary": "A chance of rain after 1pm. Partly sunny, with a high near 57. Chance of precipitation is 30%.",
     "low": 47,
     "night": {
      "low": 47,
      "condition": "rain",
      "conditionText": "Light Rain",
      "summary": "Rain. Cloudy, with a low around 47. Chance of precipitation is 100%.",
-     "precipPct": 96
+     "precipPct": 98
     }
    },
    {
     "date": "2026-12-05",
-    "high": 62,
+    "high": 61,
     "condition": "rain",
-    "conditionText": "Light Rain Likely then Partly Sunny",
-    "precipPct": 57,
-    "wind": 10,
-    "windText": "W 2 to 10 mph",
-    "summary": "Rain likely before 7am. Partly sunny, with a high near 62. Chance of precipitation is 60%.",
-    "low": 38,
+    "conditionText": "Light Rain Likely",
+    "precipPct": 67,
+    "wind": 12,
+    "windText": "W 2 to 12 mph",
+    "summary": "Rain likely before 1pm. Mostly cloudy, with a high near 61. Chance of precipitation is 70%.",
+    "low": 36,
     "night": {
-     "low": 38,
+     "low": 36,
      "condition": "cloud",
      "conditionText": "Mostly Cloudy",
-     "summary": "Mostly cloudy, with a low around 38.",
+     "summary": "Mostly cloudy, with a low around 36.",
      "precipPct": 1
     }
    },
    {
     "date": "2026-12-06",
-    "high": 52,
+    "high": 49,
     "condition": "sun",
     "conditionText": "Mostly Sunny",
-    "precipPct": 7,
+    "precipPct": 2,
     "wind": 3,
     "windText": "NE 3 mph",
-    "summary": "Mostly sunny, with a high near 52.",
+    "summary": "Mostly sunny, with a high near 49.",
     "low": 40,
     "night": {
      "low": 40,
      "condition": "rain",
-     "conditionText": "Light Rain Likely",
-     "summary": "Rain likely after 7pm. Mostly cloudy, with a low around 40. Chance of precipitation is 60%.",
-     "precipPct": 64
+     "conditionText": "Light Rain",
+     "summary": "Rain after 7pm. Mostly cloudy, with a low around 40. Chance of precipitation is 80%.",
+     "precipPct": 75
     }
    },
    {
     "date": "2026-12-07",
     "high": 56,
     "condition": "rain",
-    "conditionText": "Light Rain Likely",
-    "precipPct": 72,
-    "wind": 10,
-    "windText": "SW 5 to 10 mph",
-    "summary": "Rain likely. Mostly cloudy, with a high near 56. Chance of precipitation is 70%.",
-    "low": 37,
+    "conditionText": "Light Rain",
+    "precipPct": 78,
+    "wind": 9,
+    "windText": "S 6 to 9 mph",
+    "summary": "Rain. Mostly cloudy, with a high near 56. Chance of precipitation is 80%.",
+    "low": 36,
     "night": {
-     "low": 37,
+     "low": 36,
      "condition": "rain",
      "conditionText": "Chance Light Rain",
-     "summary": "A chance of rain before 1am. Mostly cloudy, with a low around 37.",
-     "precipPct": 47
+     "summary": "A chance of rain before 1am. Mostly cloudy, with a low around 36.",
+     "precipPct": 53
     }
    }
   ]
  },
  "news": [
   {
-   "title": "Why Crude Keeps Stalling at the 100 Day and What Nat Gas Is Doing at Its Channel Midline",
-   "source": "Doon Elevator Co. Corporate Website",
-   "summary": "Top 3 Things to Watch into the Energy Close Crude at the 100 day ($84.44): January stalled at $84.40 this morning, just under it.",
-   "body": "Top 3 Things to Watch into the Energy Close Crude at the 100 day ($84.44): January stalled at $84.40 this morning, just under it. A settlement above it could open the $85.20 area, where the 20 day now meets the late September lows. A failure keeps Monday's $82.40 settle and the November 25 low at $80.13 in play. Nat gas at the middle of the channel ($3.45): January's bounce stalled right there. A settlement above it could open the 20 day at $3.57, while a settlement below the $3.31 contract low could open the lower edge of the channel near $3.16. The dollar and the Fed: A stronger dollar and rising rate hike expectations are weighing on the demand outlook. Any easing could help crude…",
+   "title": "Gasoline Price Predictions: Why Experts Are Betting That Prices at the Pump Will Bottom Soon",
+   "source": "Schramm Feedlot Inc.",
+   "summary": "\"Gasoline prices fell in nearly every state over the last week, with 8 states seeing declines of more than 20 cents per gallon,\" said Patrick De Haan, head of petroleum analysis at GasBuddy.",
+   "body": "\"Gasoline prices fell in nearly every state over the last week, with 8 states seeing declines of more than 20 cents per gallon,\" said Patrick De Haan, head of petroleum analysis at GasBuddy. However, as these tax holidays lapse, stations will quickly pass statutory levies back to drivers, reversing recent discounts across key regional markets regardless of broader wholesale trends. Crude Oil Market Stabilization Limits Further Downside Beyond local tax shifts, the underlying crude market is finding a floor after steep November losses. On Tuesday, Brent Crude futures (QAH27) rebounded above $91 per barrel. At the same time, West Texas Intermediate (CLF27) traded near $83.50, supported by…",
    "sources": [
-    "https://doonelevator.com/news/story/9079100/why-crude-keeps-stalling-at-the-100-day-and-what-nat-gas-is-doing-at-its-channel-midline"
+    "https://schrammfeedlot.net/news/story/9084731/gasoline-price-predictions-why-experts-are-betting-that-prices-at-the-pump-will-bottom-soon"
    ],
-   "publishedAt": "2026-12-01T14:56:04Z",
+   "publishedAt": "2026-12-01T19:03:50Z",
    "topic": "Energy",
-   "id": "1BCB31FABC7D6B3D97D0910933F67923",
+   "id": "2A55A71F2FB07FA159C5EB9CC0884446",
    "provider": "Bigdata.com",
-   "sentiment": -0.58
+   "sentiment": -0.13
+  },
+  {
+   "title": "Democratic Voters Said They Wanted Change. They’re Getting Chuck Schumer.",
+   "source": "The Intercept",
+   "summary": "Schumer comfortably won a vote for Senate majority leader — despite demands from voters saying they want a fresh face.",
+   "body": "Schumer comfortably won a vote for Senate majority leader — despite demands from voters saying they want a fresh face.",
+   "sources": [
+    "https://theintercept.com/2026/12/01/schumer-van-hollen-senate-leader-vote/"
+   ],
+   "publishedAt": "2026-12-01T18:33:53Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "Gas prices fall 13 cents as $2.99 becomes the most common price",
+   "source": "Consumer Affairs",
+   "summary": "Gasoline prices fell in nearly every state over the past week, and eight states saw declines of more than 20 cents a gallon, said Patrick De Haan, GasBuddys head of petroleum analysis.",
+   "body": "Gasoline prices fell in nearly every state over the past week, and eight states saw declines of more than 20 cents a gallon, said Patrick De Haan, GasBuddys head of petroleum analysis. The company based its update on more than 12 million price reports covering more than 150,000 stations. Gasoline prices are likely to bottom out soon unless significant new developments emerge, while diesel could still fall another 20 to 50 cents per gallon over the next few weeks, Patrick DeHaan, GasBuddys head of Petroleum Analysis, said in this weeks blog. In California, were watching refinery flaring reported after seismic activity, which could temporarily cause localized price impacts. Overall, some…",
+   "sources": [
+    "http://www.consumeraffairs.com/news/gas-prices-fall-13-cents-as-299-becomes-the-most-common-price-120126.html"
+   ],
+   "publishedAt": "2026-12-01T18:22:50Z",
+   "topic": "Energy",
+   "id": "E5F019EC7B9F41A4567B339215C823AF",
+   "provider": "Bigdata.com",
+   "sentiment": -0.38
+  },
+  {
+   "title": "Nvidia, other AI stocks rise and help Wall Street recover more of its sell-off",
+   "source": "EUROPE SAYS",
+   "summary": "The cost of living across the United States continues to rise much faster than anyone would like, and that has much of Wall Street expecting the Federal Reserve will resume its hikes to interest rates when it meets…",
+   "body": "The cost of living across the United States continues to rise much faster than anyone would like, and that has much of Wall Street expecting the Federal Reserve will resume its hikes to interest rates when it meets next week. Higher rates can keep a lid on inflation, but they do so by making it more expensive to borrow money and slowing the economy. Higher rates also push downward on prices for stocks and other investments. Two reports on the U.S. economy came in stronger than economists expected on Tuesday, and that could give the Fed more leeway to raise interest rates. One said that growth in U.S. manufacturing is better than expected, while another said employers were advertising…",
+   "sources": [
+    "https://www.europesays.com/3414125/"
+   ],
+   "publishedAt": "2026-12-01T18:14:06Z",
+   "topic": "Markets",
+   "id": "A7527ED69FC1FE814BABD318687E3A3B",
+   "provider": "Bigdata.com",
+   "sentiment": -0.2
+  },
+  {
+   "title": "Tom Brady Comes In Hot With 'Heated Rivalry' Reference During NFL Broadcast",
+   "source": "Yahoo! News",
+   "summary": "\"Maybe Brady isn't a ****** robot,\" one fan wrote on X.",
+   "body": "\"Maybe Brady isn't a ****** robot,\" one fan wrote on X. Politics: Trump Said He Won Ratings Game Over NFL. Here's The Real Final Score. \"This dude bouta be a hall of fame broadcaster too,\" another declared. Check out the aforementioned responses and more here: I am so sorry I doubted you, Tom. But I fear you may be the rare Two Time GOAT ð This dude bouta be a hall of fame broadcaster too ððð Keep independent journalism alive. Support HuffPost. Maybe Brady isn't a ****** robot Apple smith (@SlavaWildBoyz) November 30, 2026 lol they're electric! Brady is the GOAT of GOAT of GOATS marlins fan (@fanofmarlinsmlb) November 29, 2026 Hes **** good at this h/t Awful Announcing Oil rises over 4%…",
+   "sources": [
+    "https://malaysia.news.yahoo.com/tom-brady-comes-hot-heated-174322779.html"
+   ],
+   "publishedAt": "2026-12-01T18:00:12Z",
+   "topic": "World",
+   "id": "FDF709999624E89813AF02E5E20B382C",
+   "provider": "Bigdata.com",
+   "sentiment": -0.21
+  },
+  {
+   "title": "Holiday gas price relief is here. But beware spectacular spike in 2027.",
+   "source": "Yahoo! Finance",
+   "summary": "Big Bottom: With apologies to the \"Spinal Tap\" song, gasoline futures and wholesale prices tend to carve out a seasonal bottom this time of year.",
+   "body": "Big Bottom: With apologies to the \"Spinal Tap\" song, gasoline futures and wholesale prices tend to carve out a seasonal bottom this time of year. More than 40 years of trading history finds an average ebb tide arriving right around Thanksgiving Day. The five-year average bottom for wholesale costs is November 27; the 10-year average is Nov. 22; and the 30-year average is Nov. 21. New Jersey legend Yogi Berra's \"it's getting late early out there\" is an appropriate summation of these cycles. Supply: November and December are \"shoulder\" months for oil demand. Accordingly, some of the largest inventory accumulations for gasoline, diesel and jet fuel tend to take place in the final 60 days of…",
+   "sources": [
+    "https://finance.yahoo.com/energy/articles/holiday-gas-price-relief-beware-162921046.html"
+   ],
+   "publishedAt": "2026-12-01T17:53:17Z",
+   "topic": "Energy",
+   "id": "35C5D50FE8F7F90A9F4E908167424F3E",
+   "provider": "Bigdata.com",
+   "sentiment": -0.41
+  },
+  {
+   "title": "From election parties to a soaring soccer fan, AP photos captured the many sides of US life in 2026",
+   "source": "Post Register",
+   "summary": "Dr.",
+   "body": "Dr. Theopia Johnson Tate poses for a portrait at an election night watch party for Georgia Democratic gubernatorial candidate Keisha Lance Bottoms in Atlanta, Nov. 3, 2026. Waves from post-tropical cyclone Rachel crash into beachfront homes in Long Beach, Calif., Oct. 12, 2026. A handcuffed man takes off running to avoid being detained by federal immigration agents in Minneapolis, Jan. 27, 2026,. President Donald Trump tosses hats into the crowd during a campaign rally in Lubbock, Texas, Oct. 27, 2026. A plow clears snow in front of the U.S. Capitol in Washington, Jan. 25, 2026. First responders rescue a person after a building collapsed in the Brooklyn borough of New York, Nov. 11,…",
+   "sources": [
+    "https://www.postregister.com/news/from-election-parties-to-a-soaring-soccer-fan-ap-photos-captured-the-many-sides-of/article_6eec491b-7b7a-58ef-865c-f18a086447a2.html"
+   ],
+   "publishedAt": "2026-12-01T17:41:40Z",
+   "topic": "World",
+   "id": "B9937CF2027AF9C21B4721315C5C60B8",
+   "provider": "Bigdata.com",
+   "sentiment": -0.24
+  },
+  {
+   "title": "Living on Base Is Hard Enough Without Stephen Miller Next Door, Say Military Families",
+   "source": "The Intercept",
+   "summary": "The spouse of a Pentagon officer said having civilian officials like Miller and Pete Hegseth living on bases politicizes the military and risks their safety.",
+   "body": "The spouse of a Pentagon officer said having civilian officials like Miller and Pete Hegseth living on bases politicizes the military and risks their safety.",
+   "sources": [
+    "https://theintercept.com/2026/12/01/hegseth-miller-rubio-military-housing/"
+   ],
+   "publishedAt": "2026-12-01T17:41:32Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "Stock market today: Dow, S&P 500, Nasdaq rise as oil prices jump, Jensen Huang testifies in D.C.",
+   "source": "Yahoo! News",
+   "summary": "Good morning.",
+   "body": "Good morning. Here's what's happening today. Economic data: S&P Global US manufacturing PMI, November final reading (54.5 prior); ISM manufacturing, November (54.9 expected, 55.5 prior); ISM prices paid, November (75.2 prior); ISM new orders, November (55.5 prior); ISM employment, November (52.4 prior); JOLTS job openings, October (7.331 million expected, 7.523 million prior); JOLTS quits rate, October (+2.1% prior); JOLTS layoffs rate, October (+1% prior); Dallas Fed services activity, November (4 prior); Omdia total vehicle sales, November (15.8 million expected, 15.54 million prior) Earnings calendar: Marvell Technology (MRVL), Okta (OKTA), NetApp (NTAP), Copart (CPRT), MongoDB (MDB)…",
+   "sources": [
+    "https://sg.finance.yahoo.com/news/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+   ],
+   "publishedAt": "2026-12-01T17:39:25Z",
+   "topic": "Markets",
+   "id": "BF3D8EBFF2C2D642EC89FFCEE767983B",
+   "provider": "Bigdata.com",
+   "sentiment": -0.28
+  },
+  {
+   "title": "Fill-Ups, Jet Fuel and Heating Oil: $90,000 Across These 3 Oil Majors Pays More Than $2,500 a Year",
+   "source": "Yahoo! Finance",
+   "summary": "Quick Read Chevron's 3.36% yield tops Exxon Mobil's 3%, turning $30,000 into about $1,008 a year as U.S.",
+   "body": "Quick Read Chevron's 3.36% yield tops Exxon Mobil's 3%, turning $30,000 into about $1,008 a year as U.S. refineries hit record output. Chevron pays the highest yield of the three at about 3%, generating roughly $1,008 a year from a $30,000 stake. Exxon Mobil has raised its dividend 44 consecutive years, while crude or refining margin declines would narrow its wide payout coverage. Read More: Learn 7 ways to generate income with a $1,000,000+ portfolio (sponsor) Every gallon of gasoline at a pump, every load of jet fuel on a runway, and every heating oil delivery this winter starts as crude taken from the ground and run through a refinery. The U.S. Energy Information Administration's…",
+   "sources": [
+    "https://finance.yahoo.com/energy/articles/fill-ups-jet-fuel-heating-172310046.html"
+   ],
+   "publishedAt": "2026-12-01T17:34:09Z",
+   "topic": "Energy",
+   "id": "3AAF3751B92A18427097FCDE371C8CF4",
+   "provider": "Bigdata.com",
+   "sentiment": 0.15
+  },
+  {
+   "title": "Oil Markets Have Become Dangerously Comfortable With Tanker Attacks",
+   "source": "Yahoo! Finance",
+   "summary": "OPEC+ postponed its year-long capacity audit into the first half of 2027 after Iraq rejected its 4.9 million b/d capacity assessment as too low, delaying a deal on revised quotas until at least June, further…",
+   "body": "OPEC+ postponed its year-long capacity audit into the first half of 2027 after Iraq rejected its 4.9 million b/d capacity assessment as too low, delaying a deal on revised quotas until at least June, further complicating production planning for next year. Mexico's state oil firm Pemex temporarily shut most units at its 330,000 b/d Salina Cruz refinery after a magnitude 6.8 earthquake struck Chiapas this week; however, the Mexican NOC reported no infrastructure damage and expected runs to resume soon. Nationwide US gasoline prices fell below $3.5 per gallon for the first time since March, dropping to $3.489 per gallon on the first day of December, as rising stocks, cheaper crude and…",
+   "sources": [
+    "https://finance.yahoo.com/energy/articles/oil-markets-become-dangerously-comfortable-161500348.html"
+   ],
+   "publishedAt": "2026-12-01T17:11:12Z",
+   "topic": "Energy",
+   "id": "09471AC8AB0C68DD4D8481C8576836DF",
+   "provider": "Bigdata.com",
+   "sentiment": -0.74
+  },
+  {
+   "title": "BREAKING: Dems Pick Chuck Schumer as Party Leader Despite Vast Unpopularity",
+   "source": "Zeteo",
+   "summary": "In the face of polling data and mass mobilization behind Chris Van Hollen, the Democrats shunned calls for new leadership and rewarded one of the most pro-Israel senators.",
+   "body": "In the face of polling data and mass mobilization behind Chris Van Hollen, the Democrats shunned calls for new leadership and rewarded one of the most pro-Israel senators.",
+   "sources": [
+    "https://zeteo.com/p/breaking-dems-pick-chuck-schumer"
+   ],
+   "publishedAt": "2026-12-01T16:12:16Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "Chuck Schumer will be next Senate majority leader; Israel transfers first Palestinian prisoner to new death row facility; U.S. kills six in Caribbean boat strike",
+   "source": "Drop Site News",
+   "summary": "Drop Site Daily: December 1, 2026.",
+   "body": "Drop Site Daily: December 1, 2026",
+   "sources": [
+    "https://www.dropsitenews.com/p/chuck-schumer-senate-majority-leader-israel-palestinian-death-row-boat-strike-carribean"
+   ],
+   "publishedAt": "2026-12-01T16:11:39Z",
+   "topic": "Independent"
   },
   {
    "title": "Tried as Terrorists for Trying to Free Mink From a Fur Farm",
@@ -738,46 +894,6 @@
    "topic": "Independent"
   },
   {
-   "title": "Market Analysis - Tuesday, Dec. 1",
-   "source": "TalkMarkets",
-   "summary": "Crude oil rose to 85.00 this morning as the new Master Cycle gains momentum.",
-   "body": "Crude oil rose to 85.00 this morning as the new Master Cycle gains momentum. Crude may remain somnolent for the next couple of weeks, as it consolidated beneath the 200-day Moving Average at 88.69. Buyers may start piling in after exceeding the 200-day, increasing Trending Strength through the end of December. ZeroHedge remarks, \"The national average for regular gasoline fell 71 cents in a month to $3.53 a gallon, according to AAA, extending a slide that took hold as voters went to the polls for the midterm elections.\" Related: Silver Price Forecast - Silver Continues To Struggle With Momentum · Markets Weighing The Path Beyond December · Stocks Extend Gains: Is A New Uptrend Emerging?",
-   "sources": [
-    "https://talkmarkets.com/article/market-analysis-tuesday-dec-1"
-   ],
-   "publishedAt": "2026-12-01T14:30:46Z",
-   "topic": "Energy",
-   "id": "B753D638AC854BEA9D551F13CA6D10C7",
-   "provider": "Bigdata.com",
-   "sentiment": -0.07
-  },
-  {
-   "title": "Sector Update: Energy Stocks Advance Pre-Bell Tuesday",
-   "source": "MT Newswires",
-   "summary": "09:23 AM EST, 12/01/2026 (MT Newswires) -- Energy stocks were advancing pre-bell Tuesday, with the State Street Energy Select Sector SPDR ETF (XLE) up 1.6%.",
-   "body": "09:23 AM EST, 12/01/2026 (MT Newswires) -- Energy stocks were advancing pre-bell Tuesday, with the State Street Energy Select Sector SPDR ETF (XLE) up 1.6%. The United States Oil Fund (USO) was 3.9% higher and the United States Natural Gas Fund (UNG) was up 3.7%. Front-month US West Texas Intermediate crude oil was 3.3% higher at $85.15 per barrel at the New York Mercantile Exchange. Global benchmark North Sea Brent crude oil rose 3.6% to $93.65 per barrel, and natural gas futures were up 4.1% at $3.52 per 1 million British Thermal Units. Exxon Mobil (XOM) and QatarEnergy's Golden Pass LNG project is unlikely to achieve mechanical completion of its second liquefaction train until Q1,…",
-   "sources": [],
-   "publishedAt": "2026-12-01T14:23:22Z",
-   "topic": "Energy",
-   "id": "CDB0BE158008F033917938A9F4262A78",
-   "provider": "Bigdata.com",
-   "sentiment": 0.33
-  },
-  {
-   "title": "Gasoline drops below $3.50 a gallon",
-   "source": "Transport Topics (United States)",
-   "summary": "Gasoline surged above $4.50 a gallon in May after the U.S.",
-   "body": "Gasoline surged above $4.50 a gallon in May after the U.S. and Israel launched military strikes on Iran, but it has been the fastest part of the U.S. oil complex to normalize in recent months, helped by cheaper crude and an all-out push by refiners to make as much fuel as possible. Prices also tend to dip ahead of winter as seasonal demand weakens and blending requirements loosen, allowing refiners to sell cheaper fuel. The motor fuel plays a key role in U.S. inflation and consumer sentiment. Higher prices raised affordability concerns, which helped Democrats score a series of historic wins in November's midterm elections. Commercial inventories, meanwhile, have steadily climbed since…",
-   "sources": [
-    "https://www.ttnews.com/articles/gasoline-drops-below-350"
-   ],
-   "publishedAt": "2026-12-01T14:03:41Z",
-   "topic": "Energy",
-   "id": "029BD144F2302E56931F46AEB6556ECC",
-   "provider": "Bigdata.com",
-   "sentiment": 0.23
-  },
-  {
    "title": "As War Rages in Yemen, African Migrants Are Forced to Sleep on the Sidewalks",
    "source": "Drop Site News",
    "summary": "“What kind of life is this?”—Thousands of African migrants arriving in Yemen in the hopes of making it to Gulf countries for work find themselves stranded by the war without any support.",
@@ -786,121 +902,6 @@
     "https://www.dropsitenews.com/p/yemen-aden-african-migrants-saudi-war-displacement"
    ],
    "publishedAt": "2026-12-01T13:32:34Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "US Dollar Consolidates, Mostly In Yesterday's Ranges",
-   "source": "TalkMarkets",
-   "summary": "Other Markets Equities have begun the new week on upbeat.",
-   "body": "Other Markets Equities have begun the new week on upbeat. After rallies in the Asia Pacific region and Europe yesterday, the S&P 500 gapped slightly higher (for the second consecutive session) and approached the 200-day moving average (~7360 today). The Nasdaq Composite also gapped higher for the second consecutive session but its 200-day moving average is further away (~25200). The index futures enjoy a firmer bias today. The large markets were mixed in the Asia Pacific region today: China, Hong Kong, and India were lower. Taiwan and South Korea rose 1.0%-1.2%). Europe's Stoxx 600 is up for the fourth consecutive session. Benchmark 10-year yields were mixed yesterday. Lower in Europe…",
-   "sources": [
-    "https://talkmarkets.com/article/us-dollar-consolidates-mostly-in-yesterdays-ranges"
-   ],
-   "publishedAt": "2026-12-01T13:01:36Z",
-   "topic": "Markets",
-   "id": "1CA490742D0DDEB5D75F1D15CE087342",
-   "provider": "Bigdata.com",
-   "sentiment": 0.07
-  },
-  {
-   "title": "Ringgit ends lower against US dollar ahead of key US economic data",
-   "source": "Klse I3investor.com",
-   "summary": "KUALA LUMPUR: The ringgit ended lower against the US dollar today as market participants remained cautious ahead of key United States (US) economic data releases and the final Federal Open Market Committee (FOMC)…",
-   "body": "KUALA LUMPUR: The ringgit ended lower against the US dollar today as market participants remained cautious ahead of key United States (US) economic data releases and the final Federal Open Market Committee (FOMC) meeting of the year. At 6pm, the local currency was traded at 4.1320/1360 versus the greenback compared with Monday's close of 4.1230/1280. Bank Muamalat Malaysia Bhd chief economist Dr Mohd Afzanizam Abdul Rashid said other Asian currencies traded mixed against the US dollar amid expectations of a possible 25-basis-point interest rate increase by the US Federal Reserve (Fed) at its Dec 8-9 meeting. \"Tonight, market attention would be on the US Institute for Supply Management…",
-   "sources": [
-    "https://klse.i3investor.com/web/news/detail/255195"
-   ],
-   "publishedAt": "2026-12-01T12:50:59Z",
-   "topic": "Markets",
-   "id": "220AC4535D89B62AD64D2291D1077EDA",
-   "provider": "Bigdata.com",
-   "sentiment": -0.02
-  },
-  {
-   "title": "US Gasoline Prices Below $3.50 a Gallon for First Time Since March",
-   "source": "MT Newswires - Global Energy",
-   "summary": "07:48 AM EST, 12/01/2026 (MT Newswires) -- US nationwide average gasoline prices dipped under $3.50 per gallon for the first time since March on Tuesday, according to data from the American Automobile Association or AAA.",
-   "body": "07:48 AM EST, 12/01/2026 (MT Newswires) -- US nationwide average gasoline prices dipped under $3.50 per gallon for the first time since March on Tuesday, according to data from the American Automobile Association or AAA. Prices were significantly below averages from a month ago at $4.17 per gallon, but are still above year-ago levels at $3.00, the roadside assistance service reported. The decline was attributed to expanding domestic stockpiles and gasoline is now the product experiencing the fastest normalization in prices in recent months, within the US oil complex as crude gets cheaper and refiners ramp up output, Bloomberg reported on Tuesday. Prices could resume their upward…",
-   "sources": [],
-   "publishedAt": "2026-12-01T12:48:27Z",
-   "topic": "Energy",
-   "id": "32F054D93371EAFFA3B61E2B05E9B10D",
-   "provider": "Bigdata.com",
-   "sentiment": -0.3
-  },
-  {
-   "title": "Will the Dems Dump Chuck Today?",
-   "source": "Zeteo",
-   "summary": "Later this morning, Senate Democrats will decide whether to replace their deeply unpopular leader, and Prem speaks with Abdul El-Sayed at a vigil for Palestinians on Capitol Hill.",
-   "body": "Later this morning, Senate Democrats will decide whether to replace their deeply unpopular leader, and Prem speaks with Abdul El-Sayed at a vigil for Palestinians on Capitol Hill.",
-   "sources": [
-    "https://zeteo.com/p/will-the-dems-dump-chuck-today"
-   ],
-   "publishedAt": "2026-12-01T12:12:35Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Turkey eyes end to F-35 spat as defence chief visits US",
-   "source": "Yahoo! News",
-   "summary": "Dec 1 (Reuters) - Russian missile and drone strikes on Kyiv killed four people and wounded 32 on Tuesday, the city's mayor said, while attacks were reported in other regions across Ukraine.",
-   "body": "Dec 1 (Reuters) - Russian missile and drone strikes on Kyiv killed four people and wounded 32 on Tuesday, the city's mayor said, while attacks were reported in other regions across Ukraine. Schumer faces verdict in US Senate Democratic leadership election By David Morgan WASHINGTON, Dec 1 (Reuters) - US Senate Democrats will decide whether to keep Senator Chuck Schumer as their party leader on Tuesday, less than a month after they stormed to victory in Analysis-Sky-high borrowing costs push Russia towards debt trap By Darya Korsunskaya MOSCOW, Dec 1 (Reuters) - Russian President Vladimir Putin and other top officials have long lauded their country's low national debt as a sign of its…",
-   "sources": [
-    "https://malaysia.news.yahoo.com/turkey-eyes-end-f-35-111825723.html"
-   ],
-   "publishedAt": "2026-12-01T11:30:10Z",
-   "topic": "World",
-   "id": "8297644FA0ABFB932B789E3BBF394B30",
-   "provider": "Bigdata.com",
-   "sentiment": -0.63
-  },
-  {
-   "title": "Macron warns Trump not to interfere in French elections",
-   "source": "MSN (International)",
-   "summary": "Emmanuel Macron has warned Donald Trump to stay out of France's upcoming presidential election, insisting foreign leaders owe each other the respect not to meddle in domestic votes.",
-   "body": "Emmanuel Macron has warned Donald Trump to stay out of France's upcoming presidential election, insisting foreign leaders owe each other the respect not to meddle in domestic votes. Speaking in an interview with Politico's Decoded podcast on Tuesday, the French president said he had deliberately avoided taking sides in American elections and expected the White House to show the same restraint before France goes to the polls in April. \"I never interfered in US politics, and I think it's part of the respect we owe to each other and to people,\" Mr Macron said. \"So, I think it's much better not to interfere in the elections of others.\" Mr Macron, who defeated Marine Le Pen in both 2017 and…",
-   "sources": [
-    "https://www.msn.com/en-gb/news/other/macron-warns-trump-not-to-interfere-in-french-elections/ar-AA2iBCR3?ocid=social-peregrine"
-   ],
-   "publishedAt": "2026-12-01T10:51:00Z",
-   "topic": "World",
-   "id": "A1AD6ED2A6064A773E2B4287E09B21BC",
-   "provider": "Bigdata.com",
-   "sentiment": -0.46
-  },
-  {
-   "title": "US green energy booms, defying Trump rollbacks",
-   "source": "Deutsche Welle",
-   "summary": "This rise is being helped by the cancellation of more clean power projects than fossil projects under Trump, Villagrana added.",
-   "body": "This rise is being helped by the cancellation of more clean power projects than fossil projects under Trump, Villagrana added. Aging coal-fired power plants are therefore staying online longer to meet greater energy demand. While climate emissions have been falling in the US, which is the world's second-largest emitter, Villagrana said they could rise significantly by 2030-31 if the fossil energy buildout is realized. Much could yet depend on the impact of the US midterm election results, where the pro-renewables Democratic party won back the House and the Senate in a landslide, and on the upcoming 2028 presidential election. Michael Gerrard, the faculty director of the Sabin Center for…",
-   "sources": [
-    "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622"
-   ],
-   "publishedAt": "2026-12-01T10:46:00Z",
-   "topic": "World",
-   "id": "4308230298D75ABA1C19CB0741D95C73",
-   "provider": "Bigdata.com",
-   "sentiment": -0.1
-  },
-  {
-   "title": "Exclusive: Pro-Palestine PAC Won’t Spend in Dem Presidential Primary — If AIPAC and Crypto Play By the Rules",
-   "source": "The Intercept",
-   "summary": "“We are not going to unilaterally disarm,” said American Priorities, of a new DNC rule requiring candidates to reject super PACs.",
-   "body": "“We are not going to unilaterally disarm,” said American Priorities, of a new DNC rule requiring candidates to reject super PACs.",
-   "sources": [
-    "https://theintercept.com/2026/11/30/democratic-primary-rule-super-pac-spending-aipac/"
-   ],
-   "publishedAt": "2026-11-30T16:00:00Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Conservatives win Spanish election; Van Hollen gains on Schumer in Senate; Over 370,000 displaced in Yemen",
-   "source": "Drop Site News",
-   "summary": "Drop Site Daily: November 30, 2026.",
-   "body": "Drop Site Daily: November 30, 2026",
-   "sources": [
-    "https://www.dropsitenews.com/p/spain-elections-conservatives-van-hollen-schumer-senate-yemen-displacement"
-   ],
-   "publishedAt": "2026-11-30T15:25:42Z",
    "topic": "Independent"
   }
  ],
