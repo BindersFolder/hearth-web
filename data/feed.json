@@ -1,90 +1,90 @@
 {
- "updatedAt": "2026-12-02T16:02:04Z",
+ "updatedAt": "2026-12-02T16:16:41Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 738.82,
-   "changePct": 0.11,
+   "price": 740.115,
+   "changePct": 0.29,
    "prevClose": 738.0,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 665.2759,
-   "changePct": -0.36,
+   "price": 667.0,
+   "changePct": -0.11,
    "prevClose": 667.7053,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 512.95,
-   "changePct": 0.77,
+   "price": 513.78,
+   "changePct": 0.94,
    "prevClose": 509.02,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 276.4,
-   "changePct": 0.36,
+   "price": 276.79,
+   "changePct": 0.5,
    "prevClose": 275.4,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59588.8516,
-   "changePct": -0.07,
+   "price": 59747.0781,
+   "changePct": 0.19,
    "prevClose": 59631.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1665.26,
-   "changePct": 0.21,
+   "price": 1670.12,
+   "changePct": 0.5,
    "prevClose": 1661.84,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 87.52,
-   "changePct": 0.97,
+   "price": 86.96,
+   "changePct": 0.32,
    "prevClose": 86.68,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T15:10:49Z"
+   "asOf": "2026-12-02T16:10:53Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 93.04,
-   "changePct": 0.62,
+   "price": 92.52,
+   "changePct": 0.05,
    "prevClose": 92.47,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T15:10:49Z"
+   "asOf": "2026-12-02T16:10:53Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.3,
-   "changePct": -0.05,
+   "price": 37.08,
+   "changePct": -0.64,
    "prevClose": 37.32,
-   "note": "Gasoline 20.64 · Diesel 70.64",
+   "note": "Gasoline 20.60 · Diesel 70.05",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.489,
-   "changePct": -1.05,
+   "price": 3.502,
+   "changePct": -0.68,
    "prevClose": 3.526,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5752,
-   "changePct": 1.08,
+   "price": 2.5609,
+   "changePct": 0.52,
    "prevClose": 2.5476,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7656,
-   "changePct": 0.09,
+   "price": 3.7383,
+   "changePct": -0.64,
    "prevClose": 3.7623,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.81,
-   "changePct": 2.1,
+   "price": 3.77,
+   "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T15:10:49Z"
+   "asOf": "2026-12-02T16:10:53Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T15:10:49Z"
+   "asOf": "2026-12-02T16:10:53Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T15:10:49Z"
+   "asOf": "2026-12-02T16:10:53Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": 0.21,
    "note": "Week ago 3.5866 · Year ago 2.9975",
    "source": "AAA",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9698 · Year ago 3.132",
    "source": "AAA",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.35,
    "note": "Week ago 5.7645 · Year ago 3.7392",
    "source": "AAA",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,117 +252,108 @@
    "changePct": -0.23,
    "note": "Week ago 6.1897 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3672.0,
-   "changePct": 1.26,
+   "price": 3675.5,
+   "changePct": 1.36,
    "prevClose": 3626.2,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.47,
-   "changePct": 2.79,
+   "price": 44.525,
+   "changePct": 2.91,
    "prevClose": 43.265,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.647,
-   "changePct": 0.61,
+   "price": 5.644,
+   "changePct": 0.56,
    "prevClose": 5.6125,
    "high52": 6.83,
    "low52": 5.16,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 5.07,
-   "changePct": 0.32,
+   "price": 5.064,
+   "changePct": 0.2,
    "prevClose": 5.054,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.73,
-   "changePct": 0.06,
+   "price": 104.719,
+   "changePct": 0.05,
    "prevClose": 104.671,
    "high52": 104.77,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 19.12,
+   "price": 18.98,
    "changePct": null,
    "prevClose": 19.25,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T16:02:04Z"
+   "asOf": "2026-12-02T16:11:20Z"
   },
   {
    "symbol": "FEAR_GREED",
    "name": "Fear & Greed",
    "group": "Macro",
-   "price": 34.4,
+   "price": 32.8,
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-02T15:10:49Z"
+   "asOf": "2026-12-02T16:10:53Z"
   }
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "sun",
   "conditionText": "Sunny",
-  "temp": 41,
+  "temp": 45,
   "high": 49,
   "low": 31,
-  "humidity": 55,
+  "humidity": 48,
   "wind": 2,
   "summary": "Sunny. High near 49, with temperatures falling to around 43 in the afternoon. Southwest wind around 3 mph. Partly cloudy, with a low around 31. South wind around 2 mph. Mostly sunny. High near 57, with temperatures falling to around 53 in the afternoon. South wind 2 to 7 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-02T10:00:00-05:00",
-    "temp": 41,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 55
-   },
    {
     "time": "2026-12-02T11:00:00-05:00",
     "temp": 45,
@@ -569,6 +560,15 @@
     "precipPct": 0,
     "wind": 2,
     "humidity": 92
+   },
+   {
+    "time": "2026-12-03T10:00:00-05:00",
+    "temp": 44,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 0,
+    "wind": 3,
+    "humidity": 82
    }
   ],
   "daily": [
@@ -702,18 +702,42 @@
  },
  "news": [
   {
-   "title": "Diesel Price SHOCK: Futures Soar 16 Cents Amid Market Chaos",
-   "source": "FreightWaves",
-   "summary": "Looking into next year, two forecasts dominated the conversation: an oversupplied crude market and persistently constrained refining capacity.",
-   "body": "Looking into next year, two forecasts dominated the conversation: an oversupplied crude market and persistently constrained refining capacity. Attacks on Russian energy infrastructure have already taken significant refining capacity offline, and that capacity will take time to rebuild. The result, according to the discussion, is that the wide spread between crude prices and diesel or gasoline prices \"are probably going to continue into 2027\" - meaning consumers of diesel will keep seeing pump prices that don't fall as fast as crude. Weather is pushing the market in both directions. A warm Northeast U.S. winter driven by El Niño is expected to suppress heating oil demand - a bearish…",
-   "sources": [
-    "https://www.freightwaves.com/news/diesel-price-shock-futures-soar-16-cents-amid-market-chaos"
-   ],
-   "publishedAt": "2026-12-02T14:50:10Z",
+   "title": "Update: Weekly US Crude Inventories Rise By 3.3 Million Barrels, EIA Says",
+   "source": "MT Newswires - Global Energy",
+   "summary": "US commercial crude oil inventories increased by 3.3 million barrels to 422.2 mmbbls in the week ended Nov.",
+   "body": "US commercial crude oil inventories increased by 3.3 million barrels to 422.2 mmbbls in the week ended Nov. 27, the Energy Information Administration said in its weekly report released on Wednesday. Crude inventories are 2% below the five-year average, the EIA said. The build was larger than Macquarie's estimate of a 1-mmbbl build for the week ended Nov. 27. US Strategic Petroleum Reserve inventories dropped to 270.5 mmbbls in the week ended Nov. 27, down from 273.5 mmbbls a week earlier, marking a weekly decline of 3 million barrels, EIA data showed. Crude oil input to refineries rose by 58,000 barrels per day from the previous week, averaging about 17.4 mmb/d in the week ended Nov. 27.…",
+   "sources": [],
+   "publishedAt": "2026-12-02T15:49:32Z",
    "topic": "Energy",
-   "id": "31C49B79EE05475C40BBF895B22AC37C",
+   "id": "C65F921E628A16EC2747CAB1C8E6DDD3",
    "provider": "Bigdata.com",
-   "sentiment": -0.46
+   "sentiment": -0.21
+  },
+  {
+   "title": "US Total Crude Oil Stocks Rise in Week Ended Nov. 27",
+   "source": "MT Newswires",
+   "summary": "10:46 AM EST, 12/02/2026 (MT Newswires) -- US crude oil stocks, including those in the Strategic Petroleum Reserve, rose by 300,000 barrels in the week ended Nov.",
+   "body": "10:46 AM EST, 12/02/2026 (MT Newswires) -- US crude oil stocks, including those in the Strategic Petroleum Reserve, rose by 300,000 barrels in the week ended Nov. 27 following a decrease of 1.8 million barrels in the previous week. Excluding inventories in the SPR, commercial crude oil stocks increased by 3.3 million barrels after a 1.1-million-barrel increase in the previous week, a larger gain than the 1-million barrel increase expected in a survey compiled by Bloomberg. Stocks in the SPR fell by 3 million barrels in the week after falling by 2.9 million in the previous week. Overall crude oil stocks were roughly unchanged from the previous week but were down 17.5% from a year earlier.…",
+   "sources": [],
+   "publishedAt": "2026-12-02T15:46:30Z",
+   "topic": "Energy",
+   "id": "28E900E7C74C4CE55292873C58B462B4",
+   "provider": "Bigdata.com",
+   "sentiment": 0.02
+  },
+  {
+   "title": "US crude oil inventories (DOE) rose more than expected last week",
+   "source": "Finwire",
+   "summary": "US crude oil inventories, excluding strategic reserves, increased by 3,3 million barrels last week.",
+   "body": "US crude oil inventories, excluding strategic reserves, increased by 3,3 million barrels last week. According to Bloomberg, the market expected an increase of 0,7 million barrels. The previous week's figure was 1,1. Gasoline inventories increased by 1,1 million barrels. The market expected an increase of 1,9 million barrels. The previous week's figure was 1,7. Distillate inventories increased by 1,2 million barrels. The market expected an increase of 1,3 million barrels. The previous week's figure was 0,7. The statistics are presented by the US Department of Energy, DOE. |USA|Week 48|Consensus|Week 47| |---|---|---|---| |DOE crude oil inventories, change|3,3|0,7|1,1| |DOE gasoline…",
+   "sources": [
+    "http://media.finwire.com/media/FWE0103CEE-table-1"
+   ],
+   "publishedAt": "2026-12-02T15:31:16Z",
+   "topic": "Energy",
+   "id": "1B8CBFCB3E0031D7351D41FF93880432",
+   "provider": "Bigdata.com",
+   "sentiment": -0.04
   },
   {
    "title": "Global Catalytic Reforming Catalyst Market Report 2026-2030 | Capitalize on 6.4% CAGR as BASF, Honeywell, Clariant and Axens Advance Longer-Life Catalysts and Recycling",
@@ -845,34 +869,6 @@
    "id": "A16110270B3EDE611846937F119733E8",
    "provider": "Bigdata.com",
    "sentiment": -0.57
-  },
-  {
-   "title": "Russia-Ukraine war: Rubio warns conflict could widen; troop review findings may come soon",
-   "source": "MSN (International)",
-   "summary": "\"Our message to Russia and Ukraine both has been that the war should end,\" Rubio said, adding that efforts to find a path towards peace had so far yielded limited results.",
-   "body": "\"Our message to Russia and Ukraine both has been that the war should end,\" Rubio said, adding that efforts to find a path towards peace had so far yielded limited results. While prisoner exchanges and some other arrangements had been agreed upon, he said, a peace deal remained elusive. Rubio said Trump would continue to pursue a role in ending the conflict if an opportunity arose, but acknowledged that progress had been \"less than satisfying\". The secretary of state is also expected to press European countries to take on a greater share of the responsibility for their own defence, a longstanding demand of the Trump administration. The war has intensified in recent months, with increased…",
-   "sources": [
-    "https://www.msn.com/en-in/news/other/russia-ukraine-war-rubio-warns-conflict-could-widen-troop-review-findings-may-come-soon/ar-AA2iHtCg?ocid=Peregrine"
-   ],
-   "publishedAt": "2026-12-02T11:16:54Z",
-   "topic": "World",
-   "id": "F05A96B04B7E3EC6E26FBF451BBFB838",
-   "provider": "Bigdata.com",
-   "sentiment": -0.55
-  },
-  {
-   "title": "Transnational readings in the Trumpocene: Kim Stanley Robinson's New York 2140 and Chris Beckett's America City",
-   "source": "Open Research Europe",
-   "summary": "Introduction On the morning of 24 June 2016, the day after the Brexit vote, my English neighbor came down to our shared garden, his hair disheveled and his look genuinely puzzled, and exclaimed: \"What the [expletive]…",
-   "body": "Introduction On the morning of 24 June 2016, the day after the Brexit vote, my English neighbor came down to our shared garden, his hair disheveled and his look genuinely puzzled, and exclaimed: \"What the [expletive] just happened.... Four months later, in early November, a similar scene probably repeated itself across many households in the United States when Donald Trump upset the 2016 prognostications for the US presidential election with an unexpected-at least for those who were not really paying attention-victory over the Democratic candidate Hillary Clinton. It is worth remembering that back in 2016 and the years that followed, the Brexit vote and Trump's first election were read…",
-   "sources": [
-    "https://ore.eu/article/view/737"
-   ],
-   "publishedAt": "2026-12-02T09:14:29Z",
-   "topic": "World",
-   "id": "CD9A6C35E4606C732133F0925E89DD76",
-   "provider": "Bigdata.com",
-   "sentiment": -0.22
   },
   {
    "title": "Arabs Voted for Apartheid Over Terror in Latest Israeli Elections, Palestinian Lawyer Says",
