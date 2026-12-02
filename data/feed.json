@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T05:02:04Z",
+ "updatedAt": "2026-12-02T05:17:06Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 60123.5312,
-   "changePct": 0.83,
+   "price": 60034.3711,
+   "changePct": 0.68,
    "prevClose": 59631.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1673.0601,
-   "changePct": 0.68,
+   "price": 1670.99,
+   "changePct": 0.55,
    "prevClose": 1661.84,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 86.66,
-   "changePct": 3.46,
-   "prevClose": 83.76,
+   "price": 86.72,
+   "changePct": 0.63,
+   "prevClose": 86.18,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 92.47,
-   "changePct": 3.48,
-   "prevClose": 89.36,
+   "price": 92.49,
+   "changePct": 0.74,
+   "prevClose": 91.81,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.35,
-   "changePct": 3.66,
-   "prevClose": 36.03,
-   "note": "Gasoline 20.31 · Diesel 71.44",
+   "price": 37.37,
+   "changePct": 0.27,
+   "prevClose": 37.27,
+   "note": "Gasoline 20.34 · Diesel 71.42",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.521,
-   "changePct": 3.22,
-   "prevClose": 3.411,
+   "price": 3.53,
+   "changePct": 0.4,
+   "prevClose": 3.516,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5468,
-   "changePct": 3.6,
-   "prevClose": 2.4583,
+   "price": 2.549,
+   "changePct": 0.52,
+   "prevClose": 2.5359,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7643,
-   "changePct": 3.42,
-   "prevClose": 3.6397,
+   "price": 3.7653,
+   "changePct": 0.51,
+   "prevClose": 3.7461,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.5,
    "note": "Week ago 3.6149 · Year ago 3.0007",
    "source": "AAA",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.38,
    "note": "Week ago 3.9938 · Year ago 3.1314",
    "source": "AAA",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.3,
    "note": "Week ago 5.7982 · Year ago 3.7394",
    "source": "AAA",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.18,
    "note": "Week ago 6.224 · Year ago 3.9364",
    "source": "AAA",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3628.9,
-   "changePct": -1.08,
-   "prevClose": 3668.7,
+   "price": 3624.8999,
+   "changePct": 0.44,
+   "prevClose": 3609.0,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.36,
-   "changePct": -1.08,
-   "prevClose": 43.835,
+   "price": 43.245,
+   "changePct": 0.5,
+   "prevClose": 43.03,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.617,
-   "changePct": 0.54,
-   "prevClose": 5.587,
+   "price": 5.6095,
+   "changePct": 0.81,
+   "prevClose": 5.5645,
    "high52": 6.83,
    "low52": 5.16,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.693,
-   "changePct": 0.3,
-   "prevClose": 104.376,
+   "price": 104.67,
+   "changePct": -0.07,
+   "prevClose": 104.746,
    "high52": 104.77,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T05:02:04Z"
+   "asOf": "2026-12-02T05:17:06Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -700,6 +700,48 @@
  },
  "news": [
   {
+   "title": "Sensex plunges 1,000 points intraday, Nifty below 25,650: 5 reasons",
+   "source": "Business Standard",
+   "summary": "Since its last meeting in October, inflation has breached the RBI's upper tolerance band of 6 per cent.",
+   "body": "Since its last meeting in October, inflation has breached the RBI's upper tolerance band of 6 per cent. Notably, Nomura, Deutsche Bank, JP Morgan and State Bank of India have forecast aa 50 bps increase in the policy repo. READ MORE According to Vijayakumar, the macros of the US economy are robust with Q3 2026 GDP expanding at 4.3 per cent aided by strong manufacturing growth. With US inflation remaining stubborn at 3.8 per cent the Fed might sound hawkish in the upcoming policy announcement. This has pushed the dollar index to 104.7 and the US 10-year bond yield to 5.06 per cent. \"The near-term impact of these developments can be negative for the Indian equity markets,\" he added.…",
+   "sources": [
+    "https://www.business-standard.com/markets/news/sensex-plunges-1-000-points-intraday-nifty-below-25-650-5-reasons-126120200221_1.html"
+   ],
+   "publishedAt": "2026-12-02T04:45:12Z",
+   "topic": "Markets",
+   "id": "6313B618B2A303F46591BCF1A3BCF373",
+   "provider": "Bigdata.com",
+   "sentiment": -0.09
+  },
+  {
+   "title": "Japan's bond yields rise as oil prices and US rate-hike bets climb",
+   "source": "The Economic Times",
+   "summary": "(What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets.",
+   "body": "(What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets. Also, ETMarkets.com is now on Telegram. For fastest news alerts on financial markets, investment strategies and stocks alerts, subscribe to our Telegram feeds .) Subscribe to ET Prime and read the Economic Times ePaper Online.and Sensex Today. Top Trending Stocks: SBI Share Price, Axis Bank Share Price, HDFC Bank Share Price, Infosys Share Price, Wipro Share Price, NTPC Share Price",
+   "sources": [
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-bond-yields-rise-as-oil-prices-and-us-rate-hike-bets-climb/articleshow/136358153.cms"
+   ],
+   "publishedAt": "2026-12-02T04:24:12Z",
+   "topic": "Markets",
+   "id": "5274E2A575C12FFAA95D978AF273EE1E",
+   "provider": "Bigdata.com",
+   "sentiment": 0.1
+  },
+  {
+   "title": "Japan's 10-year bond yield jumps as US rate-hike bets, oil prices rise",
+   "source": "The Economic Times",
+   "summary": "(What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets.",
+   "body": "(What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets. Also, ETMarkets.com is now on Telegram. For fastest news alerts on financial markets, investment strategies and stocks alerts, subscribe to our Telegram feeds .) Subscribe to ET Prime and read the Economic Times ePaper Online.and Sensex Today. Top Trending Stocks: SBI Share Price, Axis Bank Share Price, HDFC Bank Share Price, Infosys Share Price, Wipro Share Price, NTPC Share Price",
+   "sources": [
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-10-year-bond-yield-jumps-as-us-rate-hike-bets-oil-prices-rise/articleshow/136358082.cms"
+   ],
+   "publishedAt": "2026-12-02T04:19:23Z",
+   "topic": "Markets",
+   "id": "9CEAFCEFAAADA39CB4ABFA0A7C97933F",
+   "provider": "Bigdata.com",
+   "sentiment": 0.1
+  },
+  {
    "title": "China fears being caught in the crossfire of American politics",
    "source": "Hindustan Times",
    "summary": "Accidental China-hawks with sharp beaks Alas for China, its relations with America are likely to remain fraught, even if ideological opposition becomes rarer.",
@@ -767,20 +809,6 @@
    "sentiment": 0.02
   },
   {
-   "title": "How We Defeat the Global Oligarchy That Is Taking Our Money and Stealing Our Future",
-   "source": "Portside.org",
-   "summary": "Today we're going to be talking about an issue of extraordinary importance that gets relatively little discussion for obvious reasons, and that is that the explosion of extreme wealth, not only in the United States…",
-   "body": "Today we're going to be talking about an issue of extraordinary importance that gets relatively little discussion for obvious reasons, and that is that the explosion of extreme wealth, not only in the United States but around the world, is, in my view, the major crisis facing our planet. We are at a pivotal moment in world history. Never before in our history have so few people held so much wealth and had so much power. And never before have we seen such an unprecedented level of greed, arrogance and irresponsibility on the part of the world's ruling class. Now here is the good news. Leaders from around the world are finally starting to wake up. Last week, elected officials and…",
-   "sources": [
-    "https://portside.org/2026-12-01/how-we-defeat-global-oligarchy-taking-our-money-and-stealing-our-future"
-   ],
-   "publishedAt": "2026-12-02T01:15:22Z",
-   "topic": "World",
-   "id": "810EE75B41BAB8316782EFB9874B191B",
-   "provider": "Bigdata.com",
-   "sentiment": -0.48
-  },
-  {
    "title": "Gasoline Price Predictions: Why Experts Are Betting That Prices at the Pump Will Bottom Soon",
    "source": "Yahoo! Finance",
    "summary": "\"Gasoline prices fell in nearly every state over the last week, with 8 states seeing declines of more than 20 cents per gallon,\" said Patrick De Haan, head of petroleum analysis at GasBuddy.",
@@ -832,34 +860,6 @@
    ],
    "publishedAt": "2026-12-01T23:02:21Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Crude Oil Prices Surge on Concerns Over Global Supply Disruptions",
-   "source": "Yahoo! Finance",
-   "summary": "January WTI crude oil (CLF27) is up +3.83 (+4.65%) today, and January RBOB gasoline (RBF27) is up +0.1012 (+4.18%).",
-   "body": "January WTI crude oil (CLF27) is up +3.83 (+4.65%) today, and January RBOB gasoline (RBF27) is up +0.1012 (+4.18%). Crude oil and gasoline are sharply higher today and posted 2-week highs. Global supply concerns are boosting crude oil prices today amid ongoing attacks on shipping and oil infrastructure in the Middle East. Also, Ukraine continues to ramp up attacks on Russian energy infrastructure, limiting Russia's export and refining capacity. Crude prices are soaring today as continued attacks in the Middle East threatened to disrupt a recovery in oil exports. Saudi-backed Yemeni forces intercepted drones and missiles targeting Saudi Arabia's eastern region and Riyadh area today, while…",
-   "sources": [
-    "https://finance.yahoo.com/energy/articles/crude-oil-prices-surge-concerns-163150319.html"
-   ],
-   "publishedAt": "2026-12-01T23:02:20Z",
-   "topic": "Energy",
-   "id": "51313A0E40A63393B76B216B1961A7A6",
-   "provider": "Bigdata.com",
-   "sentiment": -0.48
-  },
-  {
-   "title": "Oil Surges as Middle East Risks Intensify",
-   "source": "Rigzone",
-   "summary": "Already, US gasoline demand has weakened during the peak summer driving season as a spike in prices curbed consumption.",
-   "body": "Already, US gasoline demand has weakened during the peak summer driving season as a spike in prices curbed consumption. Demand fell 3% in May through September from a year earlier, according to the Energy Information Administration. Prices at the pump dipped under $3.50 a gallon on Tuesday for the first time since March as domestic stockpiles expanded, offering consumers some relief at the pump. Oil Prices WTI for January delivery rose 4.9% to settle at $86.41 a barrel in New York. Brent for February settlement climbed 4.8% to settle at $94.79 a barrel. What do you think? We'd love to hear from you, join the conversation on the Rigzone Energy Network. The Rigzone Energy Network is a new…",
-   "sources": [
-    "https://www.rigzone.com/news/wire/oil_surges_as_middle_east_risks_intensify-01-dec-2026-185213-article/?rss=true"
-   ],
-   "publishedAt": "2026-12-01T22:51:04Z",
-   "topic": "Energy",
-   "id": "DE15BC5406985392E96C3C7DAD4BE9B6",
-   "provider": "Bigdata.com",
-   "sentiment": -0.22
   },
   {
    "title": "Republicans Ram Anti-Protest “Buffer Zone” Bill Through Committee — Despite Objections on Free Speech Grounds",
