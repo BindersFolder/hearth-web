@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T23:02:04Z",
+ "updatedAt": "2026-12-02T23:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59070.5586,
-   "changePct": -0.94,
+   "price": 58951.0195,
+   "changePct": -1.14,
    "prevClose": 59631.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1651.9,
-   "changePct": -0.6,
+   "price": 1648.78,
+   "changePct": -0.79,
    "prevClose": 1661.84,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 87.44,
-   "changePct": 0.88,
+   "price": 87.41,
+   "changePct": 0.84,
    "prevClose": 86.68,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.28,
-   "changePct": -0.11,
+   "price": 37.23,
+   "changePct": -0.24,
    "prevClose": 37.32,
-   "note": "Gasoline 20.80 · Diesel 70.23",
+   "note": "Gasoline 20.74 · Diesel 70.19",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.512,
-   "changePct": -0.4,
+   "price": 3.514,
+   "changePct": -0.34,
    "prevClose": 3.526,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5771,
-   "changePct": 1.16,
+   "price": 2.575,
+   "changePct": 1.08,
    "prevClose": 2.5476,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7541,
-   "changePct": -0.22,
+   "price": 3.7525,
+   "changePct": -0.26,
    "prevClose": 3.7623,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.76,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T22:10:36Z"
+   "asOf": "2026-12-02T23:10:41Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T22:10:36Z"
+   "asOf": "2026-12-02T23:10:41Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T22:10:36Z"
+   "asOf": "2026-12-02T23:10:41Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": 0.21,
    "note": "Week ago 3.5866 · Year ago 2.9975",
    "source": "AAA",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9698 · Year ago 3.132",
    "source": "AAA",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.35,
    "note": "Week ago 5.7645 · Year ago 3.7392",
    "source": "AAA",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.23,
    "note": "Week ago 6.1897 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3686.1001,
-   "changePct": 1.65,
+   "price": 3685.3,
+   "changePct": 1.63,
    "prevClose": 3626.2,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.74,
-   "changePct": 3.41,
+   "price": 44.715,
+   "changePct": 3.35,
    "prevClose": 43.265,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.659,
-   "changePct": 0.83,
+   "price": 5.6545,
+   "changePct": 0.75,
    "prevClose": 5.6125,
    "high52": 6.83,
    "low52": 5.16,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.825,
-   "changePct": 0.15,
+   "price": 104.842,
+   "changePct": 0.16,
    "prevClose": 104.671,
    "high52": 104.77,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T23:02:04Z"
+   "asOf": "2026-12-02T23:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-02T22:10:36Z"
+   "asOf": "2026-12-02T23:10:41Z"
   }
  ],
  "weather": {
@@ -702,6 +702,48 @@
  },
  "news": [
   {
+   "title": "Letters for Dec. 3: Phasing out fossil fuels is hiking electricity costs",
+   "source": "The Virginian-Pilot",
+   "summary": "If this were truly to \"save the planet\" perhaps the cost of imports would be justified, but the carbon dioxide reduction from these policies would lower global temperatures by at most 0.001°C in 100 years.",
+   "body": "If this were truly to \"save the planet\" perhaps the cost of imports would be justified, but the carbon dioxide reduction from these policies would lower global temperatures by at most 0.001°C in 100 years. The preposterous assumption is that if Virginia destroys its economy and drives its citizens into poverty, China and India will follow suit. No one truly believes that, but these plans create huge mitigation and climate justice slush funds for politically powerful NGOs. Consequences Elections have consequences, and the impact of the Democrats' decisive wins in the midterms was especially apparent at President Donald Trump's recent meeting in China with the Chinese and Russian…",
+   "sources": [
+    "https://www.pilotonline.com/2026/12/02/letters-for-dec-3-phasing-out-fossil-fuels-is-hiking-electricity-costs/"
+   ],
+   "publishedAt": "2026-12-02T23:02:52Z",
+   "topic": "World",
+   "id": "D852D95E6195DADEBE66C27854C22A71",
+   "provider": "Bigdata.com",
+   "sentiment": -0.59
+  },
+  {
+   "title": "Gasoline prices fall below $3.50 a gallon for first time since March",
+   "source": "Yahoo! Finance",
+   "summary": "Key oil benchmarks have eased in recent weeks as the flow of crude through the Strait of Hormuz has remained stable despite attacks on vessels and ships have also started using alternative routes, like the Red Sea.",
+   "body": "Key oil benchmarks have eased in recent weeks as the flow of crude through the Strait of Hormuz has remained stable despite attacks on vessels and ships have also started using alternative routes, like the Red Sea. Brent crude oil rose 1.1% Wednesday to $95.82 a barrel - but the benchmark is down nearly 8% over the past month. US crude oil has also fallen to $87.49 a barrel, down from heights above $100 in October. Persian Gulf crude oil exports have rebounded to roughly 82% of pre-war levels, the International Energy Agency said in its November report. \"Supply now exceeds demand slightly, for the first time since the war began,\" Joe Adamski, managing director of ProcureAbility, a supply…",
+   "sources": [
+    "https://finance.yahoo.com/energy/articles/gasoline-prices-fall-below-3-221500483.html"
+   ],
+   "publishedAt": "2026-12-02T22:48:57Z",
+   "topic": "Energy",
+   "id": "79A01E4D306ADA14AAE16BA99BCB83EB",
+   "provider": "Bigdata.com",
+   "sentiment": -0.41
+  },
+  {
+   "title": "WTI Crude Oil futures top $87 despite 3.3M-barrel EIA build.",
+   "source": "CME Group",
+   "summary": "Jan WTI Crude Oil futures climbed over 1.4% to trade back above $87, extending Tuesday's nearly 5% gain as speculative flows and regional shipping disruptions supported prices.",
+   "body": "Jan WTI Crude Oil futures climbed over 1.4% to trade back above $87, extending Tuesday's nearly 5% gain as speculative flows and regional shipping disruptions supported prices. Meanwhile, the latest EIA report showed a weekly crude oil inventory build of 3.3 million barrels for the week of Nov. 27, bringing total stocks to 422.2 million barrels. That figure remains below the five-year average of 428.6 million barrels and more than 5 million barrels under year-ago levels. Refinery utilization reached 97.8%, while gasoline and distillate inventories posted builds of 1.1 million and 1.2 million barrels, respectively. In Natural Gas futures, the Jan contract edged down 0.2% to $3.47 as…",
+   "sources": [
+    "https://www.cmegroup.com/videos/2026/12/02/wti-crude-oil-futures-top-87-despite-3-3m-barrel-eia-build-12-.html"
+   ],
+   "publishedAt": "2026-12-02T22:37:02Z",
+   "topic": "Energy",
+   "id": "22799060CEE353DAC28094B19002ECEF",
+   "provider": "Bigdata.com",
+   "sentiment": -0.02
+  },
+  {
    "title": "How major US stock indexes fared Wednesday 12/2/2026",
    "source": "Yahoo! Finance",
    "summary": "Most of the U.S.",
@@ -809,34 +851,6 @@
    "sentiment": -0.23
   },
   {
-   "title": "Concerns Over Supply Disruptions Boost Crude Oil Prices",
-   "source": "Nasdaq",
-   "summary": "January WTI crude oil (CLF27) is up +0.57 (+0.66%) today, and January RBOB gasoline (RBF27) is up +0.0310 (+1.22%).",
-   "body": "January WTI crude oil (CLF27) is up +0.57 (+0.66%) today, and January RBOB gasoline (RBF27) is up +0.0310 (+1.22%). Crude oil and gasoline added to Tuesday's sharp gains today and posted new 2-week highs. Persistent geopolitical risk in the Middle East is underpinning crude prices. Today's rally in the dollar index ($DXY) to a 1.75-year high is limiting the upside in crude oil. Crude prices also faced pressure after today's weekly EIA report showed crude supplies rose more than expected and US crude production climbed to a new all-time high. Don't Miss a Day: From crude oil to coffee, sign up free for Barchart's best-in-class commodity analysis. Crude prices are rising today as recent…",
-   "sources": [
-    "https://www.nasdaq.com/articles/concerns-over-supply-disruptions-boost-crude-oil-prices"
-   ],
-   "publishedAt": "2026-12-02T18:28:55Z",
-   "topic": "Energy",
-   "id": "977B71227BA8F24F554543D0B4315271",
-   "provider": "Bigdata.com",
-   "sentiment": -0.4
-  },
-  {
-   "title": "US emergency oil stockpile plunges to lows not seen since 1982",
-   "source": "CNN",
-   "summary": "Plains All American oil storage tanks at the Cushing crude oil storage terminal in Cushing, Oklahoma, on June 18.",
-   "body": "Plains All American oil storage tanks at the Cushing crude oil storage terminal in Cushing, Oklahoma, on June 18. Economy Investing Oil & gas New York - America's rainy day fund of emergency oil is at historic lows. The amount of crude in the Strategic Petroleum Reserve (SPR) tumbled by another 3 million barrels last week to 270.458 million, according to federal data released Wednesday. That is virtually tied with the 270.455 million recorded in August 1982 when the US Energy Information Administration began publishing weekly records. The emergency stockpile has been whittled away by back-to-back wars that caused chaos in global energy markets. The Biden administration aggressively…",
-   "sources": [
-    "https://us.cnn.com/2026/12/02/economy/oil-reserves-trump-iran-war"
-   ],
-   "publishedAt": "2026-12-02T18:03:47Z",
-   "topic": "Energy",
-   "id": "ADFC7BCF1E0C443A86EAD6AF4590891B",
-   "provider": "Bigdata.com",
-   "sentiment": -0.54
-  },
-  {
    "title": "Here’s How Democrats in Congress Hold ‘King’ Trump Accountable",
    "source": "Zeteo",
    "summary": "The new Dem-led Congress must be strategic if voters are to see any meaningful accountability for the terror Trump and his cronies have wielded, constitutional law scholar Kim Wehle writes.",
@@ -846,20 +860,6 @@
    ],
    "publishedAt": "2026-12-02T18:01:34Z",
    "topic": "Independent"
-  },
-  {
-   "title": "US midterm elections are over! What now?",
-   "source": "The Times Of India",
-   "summary": "The Republicans lost control of both Senate and House Finally, long awaited US midterm elections are over.",
-   "body": "The Republicans lost control of both Senate and House Finally, long awaited US midterm elections are over. Now, the question is what would happen in the USA and the world. The short answer is not much. Democrats won 56 Senate seats as compared to 44 seats by Republicana and Democrats flipped 8 seats. In the House, Democrats won 259 and Republicans won 173 seats and thus flipped more than 20 seats. Thirty states would have Democratic governors and 20 Republican governors.2For the first time, there would be one Muslim Senator. There are six Indian Congressmen. Amit Shah and Pia Dandiya won in the conservative states of Arizona and Florida. Indian American Nitya Raman became the Mayor of…",
-   "sources": [
-    "https://timesofindia.indiatimes.com/toi-blogs/beyond-borders/us-midterm-elections-are-over-what-now/articleshow/136384626.cms"
-   ],
-   "publishedAt": "2026-12-02T17:10:03Z",
-   "topic": "World",
-   "id": "44A6FAA5ECD30279CBFD2A3CC657B3CD",
-   "provider": "Bigdata.com",
-   "sentiment": -0.36
   },
   {
    "title": "Winter storms flood Gaza; Trump expected to sign sweeping permitting bill; ICE plans to surveil “all social media”",
