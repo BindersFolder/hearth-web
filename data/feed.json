@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T11:02:04Z",
+ "updatedAt": "2026-12-02T11:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59608.8281,
-   "changePct": -0.04,
+   "price": 59679.8984,
+   "changePct": 0.08,
    "prevClose": 59631.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1664.51,
-   "changePct": 0.16,
+   "price": 1669.03,
+   "changePct": 0.43,
    "prevClose": 1661.84,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 87.65,
-   "changePct": 1.12,
+   "price": 87.6,
+   "changePct": 1.06,
    "prevClose": 86.68,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T03:10:28Z"
+   "asOf": "2026-12-02T11:10:35Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 96.27,
-   "changePct": 4.11,
+   "price": 96.2,
+   "changePct": 4.03,
    "prevClose": 92.47,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T03:10:28Z"
+   "asOf": "2026-12-02T11:10:35Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 38.16,
-   "changePct": 2.25,
+   "price": 38.01,
+   "changePct": 1.85,
    "prevClose": 37.32,
-   "note": "Gasoline 20.98 · Diesel 72.52",
+   "note": "Gasoline 20.91 · Diesel 72.19",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.526,
-   "changePct": 0.0,
+   "price": 3.524,
+   "changePct": -0.06,
    "prevClose": 3.526,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5864,
-   "changePct": 1.52,
+   "price": 2.5836,
+   "changePct": 1.41,
    "prevClose": 2.5476,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.8136,
-   "changePct": 1.36,
+   "price": 3.8046,
+   "changePct": 1.12,
    "prevClose": 3.7623,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.76,
-   "changePct": 0.3,
+   "price": 3.81,
+   "changePct": 1.6,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T03:10:28Z"
+   "asOf": "2026-12-02T11:10:35Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T03:10:28Z"
+   "asOf": "2026-12-02T11:10:35Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T03:10:28Z"
+   "asOf": "2026-12-02T11:10:35Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": 0.21,
    "note": "Week ago 3.5866 · Year ago 2.9975",
    "source": "AAA",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9698 · Year ago 3.132",
    "source": "AAA",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.35,
    "note": "Week ago 5.7645 · Year ago 3.7392",
    "source": "AAA",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.23,
    "note": "Week ago 6.1897 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3654.1001,
-   "changePct": 0.77,
+   "price": 3652.8,
+   "changePct": 0.73,
    "prevClose": 3626.2,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.975,
-   "changePct": 1.64,
+   "price": 43.92,
+   "changePct": 1.51,
    "prevClose": 43.265,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.6465,
-   "changePct": 0.61,
+   "price": 5.6575,
+   "changePct": 0.8,
    "prevClose": 5.6125,
    "high52": 6.83,
    "low52": 5.16,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.791,
+   "price": 104.79,
    "changePct": 0.11,
    "prevClose": 104.671,
    "high52": 104.77,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 19.74,
+   "price": 19.76,
    "changePct": null,
    "prevClose": 19.25,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T11:02:04Z"
+   "asOf": "2026-12-02T11:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-02T03:10:28Z"
+   "asOf": "2026-12-02T11:10:35Z"
   }
  ],
  "weather": {
@@ -702,6 +702,20 @@
  },
  "news": [
   {
+   "title": "Are we closer than we think to World War III? 10 MIN READ",
+   "source": "West Hawaii Today",
+   "summary": "While marking the fourth anniversary this year of the Russian invasion, President Volodymyr Zelenskyy of Ukraine said that his counterpart in the Kremlin had \"already started\" World War III.",
+   "body": "While marking the fourth anniversary this year of the Russian invasion, President Volodymyr Zelenskyy of Ukraine said that his counterpart in the Kremlin had \"already started\" World War III. Given that World War III has long been shorthand for a nuclear holocaust, that idea seemed like hyperbole. But in the ensuing months, the war in Ukraine has repeatedly spilled into places well beyond the country's borders, while the United States and Israel ignited a war with Iran that has spread across the Middle East. Missile and drone barrages by the Iranian-backed Houthi militia in Yemen have rained death and destruction on Saudi cities, including an attack last week that Saudi officials said…",
+   "sources": [
+    "https://www.westhawaiitoday.com/2026/12/01/nation-world-news/are-we-closer-than-we-think-to-world-war-iii/"
+   ],
+   "publishedAt": "2026-12-02T10:33:04Z",
+   "topic": "World",
+   "id": "4859166186561AADB6A2C92544C2B5F1",
+   "provider": "Bigdata.com",
+   "sentiment": -0.49
+  },
+  {
    "title": "Transnational readings in the Trumpocene: Kim Stanley Robinson's New York 2140 and Chris Beckett's America City",
    "source": "Open Research Europe",
    "summary": "Introduction On the morning of 24 June 2016, the day after the Brexit vote, my English neighbor came down to our shared garden, his hair disheveled and his look genuinely puzzled, and exclaimed: \"What the [expletive]…",
@@ -826,20 +840,6 @@
    "id": "9CEAFCEFAAADA39CB4ABFA0A7C97933F",
    "provider": "Bigdata.com",
    "sentiment": 0.1
-  },
-  {
-   "title": "Stay Cool Canada; Post-Midterms Washington is a Month Away",
-   "source": "EUROPE SAYS",
-   "summary": "The Canadian Embassy in Washingtron, across Pennsylvania Ave.",
-   "body": "The Canadian Embassy in Washingtron, across Pennsylvania Ave. from Capitol Hill/Shutterstock Since so much has already happened to obscure the remarkable US midterm results and their impact on Washington - from Jensen Huang's honeytrap to the Shenzhen triad - let's circle back and recap the takeaways. Across America last week - weird weather and debilitated air traffic control systems permitting - families gathered for Thanksgiving amid the country's radically changed, post-midterms political climate. Embracing national like-mindedness on the biggest issues may have helped reduce the political tensions that have made many Thanksgiving dinners a combat zone through the Trump years. That…",
-   "sources": [
-    "https://www.europesays.com/canada/317226/"
-   ],
-   "publishedAt": "2026-12-02T02:42:04Z",
-   "topic": "World",
-   "id": "0DBA427E9C0A75EBD1D95DE32B325E09",
-   "provider": "Bigdata.com",
-   "sentiment": -0.02
   },
   {
    "title": "Arabs Voted for Apartheid Over Terror in Latest Israeli Elections, Palestinian Lawyer Says",
