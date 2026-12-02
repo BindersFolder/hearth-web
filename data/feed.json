@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T01:02:04Z",
+ "updatedAt": "2026-12-02T01:17:06Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59746.8398,
-   "changePct": -1.4,
-   "prevClose": 60595.4805,
+   "price": 59681.6211,
+   "changePct": 0.08,
+   "prevClose": 59631.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1662.91,
-   "changePct": -1.46,
-   "prevClose": 1687.5601,
+   "price": 1659.77,
+   "changePct": -0.12,
+   "prevClose": 1661.84,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 86.16,
-   "changePct": 2.87,
+   "price": 86.64,
+   "changePct": 3.44,
    "prevClose": 83.76,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T00:10:22Z"
+   "asOf": "2026-12-02T01:10:37Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 91.82,
-   "changePct": 2.75,
+   "price": 92.37,
+   "changePct": 3.37,
    "prevClose": 89.36,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T00:10:22Z"
+   "asOf": "2026-12-02T01:10:37Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.27,
-   "changePct": 3.44,
+   "price": 37.16,
+   "changePct": 3.14,
    "prevClose": 36.03,
-   "note": "Gasoline 20.35 · Diesel 71.12",
+   "note": "Gasoline 20.20 · Diesel 71.10",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.52,
-   "changePct": 3.2,
+   "price": 3.524,
+   "changePct": 3.31,
    "prevClose": 3.411,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5359,
-   "changePct": 3.16,
+   "price": 2.5438,
+   "changePct": 3.48,
    "prevClose": 2.4583,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7448,
-   "changePct": 2.89,
+   "price": 3.7556,
+   "changePct": 3.18,
    "prevClose": 3.6397,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.75,
-   "changePct": 0.0,
+   "price": 3.74,
+   "changePct": -0.3,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T00:10:22Z"
+   "asOf": "2026-12-02T01:10:37Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T00:10:22Z"
+   "asOf": "2026-12-02T01:10:37Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T00:10:22Z"
+   "asOf": "2026-12-02T01:10:37Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": -0.5,
    "note": "Week ago 3.6149 · Year ago 3.0007",
    "source": "AAA",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.38,
    "note": "Week ago 3.9938 · Year ago 3.1314",
    "source": "AAA",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.3,
    "note": "Week ago 5.7982 · Year ago 3.7394",
    "source": "AAA",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.18,
    "note": "Week ago 6.224 · Year ago 3.9364",
    "source": "AAA",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3608.0,
-   "changePct": -1.65,
+   "price": 3606.0,
+   "changePct": -1.71,
    "prevClose": 3668.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 42.975,
-   "changePct": -1.96,
+   "price": 42.895,
+   "changePct": -2.14,
    "prevClose": 43.835,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.562,
-   "changePct": -0.45,
+   "price": 5.555,
+   "changePct": -0.57,
    "prevClose": 5.587,
    "high52": 6.83,
    "low52": 5.15,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.74,
-   "changePct": 0.35,
+   "price": 104.755,
+   "changePct": 0.36,
    "prevClose": 104.376,
    "high52": 104.59,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T01:02:04Z"
+   "asOf": "2026-12-02T01:17:06Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-02T00:10:22Z"
+   "asOf": "2026-12-02T01:10:37Z"
   }
  ],
  "weather": {
@@ -351,7 +351,7 @@
   "low": 29,
   "humidity": 70,
   "wind": 0,
-  "summary": "Mostly cloudy, with a low around 29. Wind around 0 mph. Mostly cloudy, with a low around 29. Wind around 0 mph. Patchy fog before 8am. Sunny. High near 48, with temperatures falling to around 44 in the afternoon. Southwest wind 0 to 3 mph.",
+  "summary": "Mostly cloudy, with a low around 29. Northwest wind around 1 mph. Mostly cloudy, with a low around 29. Northwest wind around 1 mph. Patchy fog before 8am. Sunny. High near 48, with temperatures falling to around 44 in the afternoon. Southwest wind 0 to 3 mph.",
   "alerts": [],
   "hourly": [
    {
@@ -579,13 +579,13 @@
      "low": 29,
      "condition": "cloud",
      "conditionText": "Mostly Cloudy",
-     "summary": "Mostly cloudy, with a low around 29. Wind around 0 mph.",
+     "summary": "Mostly cloudy, with a low around 29. Northwest wind around 1 mph.",
      "precipPct": 0
     },
     "high": 37,
     "conditionText": "Mostly Cloudy",
     "condition": "cloud",
-    "summary": "Mostly cloudy, with a low around 29. Wind around 0 mph.",
+    "summary": "Mostly cloudy, with a low around 29. Northwest wind around 1 mph.",
     "precipPct": 0
    },
    {
@@ -700,6 +700,48 @@
  },
  "news": [
   {
+   "title": "Gasoline Price Predictions: Why Experts Are Betting That Prices at the Pump Will Bottom Soon",
+   "source": "Yahoo! Finance",
+   "summary": "\"Gasoline prices fell in nearly every state over the last week, with 8 states seeing declines of more than 20 cents per gallon,\" said Patrick De Haan, head of petroleum analysis at GasBuddy.",
+   "body": "\"Gasoline prices fell in nearly every state over the last week, with 8 states seeing declines of more than 20 cents per gallon,\" said Patrick De Haan, head of petroleum analysis at GasBuddy. However, as these tax holidays lapse, stations will quickly pass statutory levies back to drivers, reversing recent discounts across key regional markets regardless of broader wholesale trends. Crude Oil Market Stabilization Limits Further Downside Beyond local tax shifts, the underlying crude market is finding a floor after steep November losses. On Tuesday, Brent Crude futures (QAH27) rebounded above $91 per barrel. At the same time, West Texas Intermediate (CLF27) traded near $83.50, supported by…",
+   "sources": [
+    "https://finance.yahoo.com/energy/articles/gasoline-price-predictions-why-experts-185237914.html"
+   ],
+   "publishedAt": "2026-12-02T01:02:14Z",
+   "topic": "Energy",
+   "id": "EEF5E1A9E2F7A48D8E3FF2E9ABA3228C",
+   "provider": "Bigdata.com",
+   "sentiment": -0.18
+  },
+  {
+   "title": "Best of: China's bigger bet on South Africa",
+   "source": "Channel NewsAsia",
+   "summary": "CNA Correspondent - Democrats hand Trump a stinging defeat.",
+   "body": "CNA Correspondent - Democrats hand Trump a stinging defeat. What's next? America has voted, but will anything really change for the rest of the world? From the Iran war and Trump's tariffs to the AI race with China, the US midterm elections have consequences far beyond Washington DC. Can a Democratic Party-controlled Congress rein in Donald Trump and the Republicans? Or will he still have a free hand to act overseas? Host Genevieve Woo and Senior Correspondent Simon Marks unpack the results, the political battles ahead and what they mean for Asia and the rest of the world.",
+   "sources": [
+    "https://www.channelnewsasia.com/listen/cna-correspondent/best-chinas-bigger-bet-south-africa-6597611"
+   ],
+   "publishedAt": "2026-12-02T00:32:28Z",
+   "topic": "World",
+   "id": "052436B22911A41D936E04A880D162A3",
+   "provider": "Bigdata.com",
+   "sentiment": -0.05
+  },
+  {
+   "title": "The House Passed BAAJA. Progressives Warn It Will Get Harder to Stop ICE Detention Centers.",
+   "source": "The Intercept",
+   "summary": "Yet far too many are still covering Trump's assault on democracy like politics as usual, with flattering headlines describing Trump as \"unconventional,\" \"testing the boundaries,\" and \"aggressively flexing power.\" The…",
+   "body": "Yet far too many are still covering Trump's assault on democracy like politics as usual, with flattering headlines describing Trump as \"unconventional,\" \"testing the boundaries,\" and \"aggressively flexing power.\" The Intercept has long covered authoritarian governments, billionaire oligarchs, and backsliding democracies around the world. We understand the challenge we face in Trump and the vital importance of press freedom in defending democracy. We're independent of corporate interests. Will you help us? IT'S BEEN A DEVASTATING year for journalism - the worst in modern U.S. history. We have a president with utter contempt for truth aggressively using the government's full powers to…",
+   "sources": [
+    "https://theintercept.com/2026/12/01/baaja-house-vote-ice-detention-centers/"
+   ],
+   "publishedAt": "2026-12-02T00:08:36Z",
+   "topic": "World",
+   "id": "ED36197F7913F167D15333736088F9F4",
+   "provider": "Bigdata.com",
+   "sentiment": -0.57
+  },
+  {
    "title": "Can You Believe What Israel’s Next Prime Minister Said About Gaza, Settlements, and Two States?",
    "source": "Zeteo",
    "summary": "Gadi Eisenkot, in his own words, doesn’t sound all that different from Benjamin Netanyahu",
@@ -753,20 +795,6 @@
    "sentiment": 0.27
   },
   {
-   "title": "Gas prices fall below $3.50 for the first time since early days of Iran war",
-   "source": "Yahoo! Finance",
-   "summary": "Patrick De Haan, head of petroleum analysis at GasBuddy, also pointed to increased oil flows through the strait, as well as alternative routes like the Red Sea.",
-   "body": "Patrick De Haan, head of petroleum analysis at GasBuddy, also pointed to increased oil flows through the strait, as well as alternative routes like the Red Sea. Combined with a lack of fresh regional escalations, those factors \"have helped the market find somewhat [of] a balance.\" Still, \"new escalations could again be game changers,\" he warned - a key risk as analysts and consumers weigh whether prices can continue to fall from here. \"It all depends on what happens in the Middle East,\" León said. \"The key variables to watch are flows through Hormuz, military escalation and diplomatic progress.\" Even if a diplomatic breakthrough were to happen, however, experts say it could take months…",
-   "sources": [
-    "https://finance.yahoo.com/energy/articles/gas-prices-fall-below-3-204216593.html"
-   ],
-   "publishedAt": "2026-12-01T22:49:19Z",
-   "topic": "Energy",
-   "id": "AA57690D27F532F4254870F003C72646",
-   "provider": "Bigdata.com",
-   "sentiment": -0.16
-  },
-  {
    "title": "US Gas Prices Slip Below $3.50 a Gallon as Oil Retreats and Winter Demand Cools",
    "source": "BigGo Finance",
    "summary": "The national average price of regular gasoline has fallen under $3.50 a gallon for the first time since the early weeks of the Iran war, according to AAA, as cheaper crude and the seasonal pullback in driving push…",
@@ -778,7 +806,7 @@
    "topic": "Energy",
    "id": "DCBAF50A3A15D697B57731CF44EF6820",
    "provider": "Bigdata.com",
-   "sentiment": -0.47
+   "sentiment": -0.48
   },
   {
    "title": "The Russian-Ukraine War Is Threatening To 'Metastasize'-And The World Is Out Of Missiles",
@@ -832,34 +860,6 @@
    "id": "3323A607351F70CB59D1213EAD8C705B",
    "provider": "Bigdata.com",
    "sentiment": -0.6
-  },
-  {
-   "title": "AI and Democracy: State-Level Impacts on the U.S. Political Process",
-   "source": "Carnegie Endowment for International Peace",
-   "summary": "Tension between states and Washington over election administration echoes the debate over who should regulate AI.",
-   "body": "Tension between states and Washington over election administration echoes the debate over who should regulate AI. Introduction Artificial intelligence (AI) technologies have burst onto the scene at a moment of significant risk for democracy, in the United States and around the world. With their dizzying capacity for pattern recognition, automation, and content creation, modern AI systems present numerous applications for democratic practice. With their rapid agglomeration of economic and political currency, AI companies present significant implications for public governance. And with their potential to disrupt markets, politics, and the geostrategic landscape. AI models pose questions…",
-   "sources": [
-    "https://carnegieendowment.org/research/2026/12/ai-and-democracy-state-level-impacts-on-the-us-political-process"
-   ],
-   "publishedAt": "2026-12-01T21:31:46Z",
-   "topic": "World",
-   "id": "D96BCA86983EBAA6FE42450C292E0A76",
-   "provider": "Bigdata.com",
-   "sentiment": -0.48
-  },
-  {
-   "title": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
-   "source": "Antigo Daily Journal",
-   "summary": "Two reports on the U.S.",
-   "body": "Two reports on the U.S. economy came in stronger than economists expected on Tuesday, which could give the Fed more leeway to raise interest rates. One said that growth in U.S. manufacturing is better than expected, while another said employers were advertising more job openings at the end of October. The stronger-than-expected economic data and rises in oil prices helped send the 10-year Treasury yield to 5.05% from 4.93% late Monday. That's a notable move for the bond market. One of the quickest ways that higher Treasury yields hit Americans is through higher rates for mortgages, and Tuesday's climb in yields hurt companies across the real estate industry. Homebuilders Lennar fell…",
-   "sources": [
-    "https://www.antigojournal.com/news/world/nvidia-and-other-ai-stocks-recover-more-of-their-losses-as-wall-streets-winning-streak/article_8514275d-c599-5d28-830b-f682135a4ffb.html"
-   ],
-   "publishedAt": "2026-12-01T21:15:31Z",
-   "topic": "Markets",
-   "id": "FB7A326736D4A297766478A7E065541D",
-   "provider": "Bigdata.com",
-   "sentiment": -0.14
   },
   {
    "title": "The House Passed BAAJA. Progressives Warn It Will Get Harder to Stop ICE Detention Centers.",
