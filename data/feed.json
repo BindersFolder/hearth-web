@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-02T21:02:06Z",
+ "updatedAt": "2026-12-02T21:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 738.82,
-   "changePct": 0.11,
+   "price": 738.86,
+   "changePct": 0.12,
    "prevClose": 738.0,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,68 +23,68 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 512.58,
-   "changePct": 0.7,
+   "price": 512.61,
+   "changePct": 0.71,
    "prevClose": 509.02,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 276.94,
-   "changePct": 0.56,
+   "price": 276.97,
+   "changePct": 0.57,
    "prevClose": 275.4,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59470.2188,
-   "changePct": -0.27,
+   "price": 59454.2617,
+   "changePct": -0.3,
    "prevClose": 59631.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1668.23,
-   "changePct": 0.38,
+   "price": 1666.9,
+   "changePct": 0.3,
    "prevClose": 1661.84,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 87.18,
-   "changePct": 0.58,
+   "price": 87.42,
+   "changePct": 0.85,
    "prevClose": 86.68,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T20:10:55Z"
+   "asOf": "2026-12-02T20:10:59Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 92.75,
-   "changePct": 0.3,
+   "price": 92.9,
+   "changePct": 0.47,
    "prevClose": 92.47,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T20:10:55Z"
+   "asOf": "2026-12-02T20:10:59Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.19,
-   "changePct": -0.35,
+   "price": 37.26,
+   "changePct": -0.16,
    "prevClose": 37.32,
-   "note": "Gasoline 20.78 · Diesel 70.02",
+   "note": "Gasoline 20.72 · Diesel 70.34",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.523,
-   "changePct": -0.09,
+   "price": 3.519,
+   "changePct": -0.2,
    "prevClose": 3.526,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5704,
-   "changePct": 0.89,
+   "price": 2.5747,
+   "changePct": 1.06,
    "prevClose": 2.5476,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7429,
-   "changePct": -0.52,
+   "price": 3.7562,
+   "changePct": -0.16,
    "prevClose": 3.7623,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.75,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T20:10:55Z"
+   "asOf": "2026-12-02T21:10:57Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T20:10:55Z"
+   "asOf": "2026-12-02T21:10:57Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T20:10:55Z"
+   "asOf": "2026-12-02T21:10:57Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": 0.21,
    "note": "Week ago 3.5866 · Year ago 2.9975",
    "source": "AAA",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9698 · Year ago 3.132",
    "source": "AAA",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.35,
    "note": "Week ago 5.7645 · Year ago 3.7392",
    "source": "AAA",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.23,
    "note": "Week ago 6.1897 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3691.8,
-   "changePct": 1.81,
+   "price": 3686.2,
+   "changePct": 1.65,
    "prevClose": 3626.2,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.915,
-   "changePct": 3.81,
+   "price": 44.75,
+   "changePct": 3.43,
    "prevClose": 43.265,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.671,
-   "changePct": 1.04,
+   "price": 5.6635,
+   "changePct": 0.91,
    "prevClose": 5.6125,
    "high52": 6.83,
    "low52": 5.16,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.827,
-   "changePct": 0.15,
+   "price": 104.844,
+   "changePct": 0.17,
    "prevClose": 104.671,
    "high52": 104.77,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 18.2,
+   "price": 18.35,
    "changePct": null,
    "prevClose": 19.25,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T21:02:06Z"
+   "asOf": "2026-12-02T21:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,30 +339,21 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-02T20:10:55Z"
+   "asOf": "2026-12-02T21:10:57Z"
   }
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "sun",
   "conditionText": "Sunny",
-  "temp": 48,
+  "temp": 46,
   "high": 48,
   "low": 32,
-  "humidity": 54,
-  "wind": 3,
-  "summary": "Sunny. High near 48, with temperatures falling to around 44 in the afternoon. South wind around 3 mph. Partly cloudy. Low around 32, with temperatures rising to around 34 overnight. South wind around 2 mph. Mostly sunny. High near 57, with temperatures falling to around 52 in the afternoon. South wind 1 to 6 mph.",
+  "humidity": 60,
+  "wind": 2,
+  "summary": "Sunny. High near 48, with temperatures falling to around 44 in the afternoon. South wind around 2 mph. Partly cloudy. Low around 32, with temperatures rising to around 34 overnight. South wind around 2 mph. Mostly sunny. High near 57, with temperatures falling to around 52 in the afternoon. South wind 1 to 6 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-02T15:00:00-05:00",
-    "temp": 48,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 3,
-    "humidity": 54
-   },
    {
     "time": "2026-12-02T16:00:00-05:00",
     "temp": 46,
@@ -569,6 +560,15 @@
     "precipPct": 1,
     "wind": 6,
     "humidity": 59
+   },
+   {
+    "time": "2026-12-03T15:00:00-05:00",
+    "temp": 56,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
+    "precipPct": 1,
+    "wind": 6,
+    "humidity": 62
    }
   ],
   "daily": [
@@ -578,9 +578,9 @@
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 0,
-    "wind": 3,
-    "windText": "S 3 mph",
-    "summary": "Sunny. High near 48, with temperatures falling to around 44 in the afternoon. South wind around 3 mph.",
+    "wind": 2,
+    "windText": "S 2 mph",
+    "summary": "Sunny. High near 48, with temperatures falling to around 44 in the afternoon. South wind around 2 mph.",
     "low": 32,
     "night": {
      "low": 32,
@@ -701,6 +701,34 @@
   ]
  },
  "news": [
+  {
+   "title": "More Trump tariffs, Warren Buffett, and Grand Theft Auto VI",
+   "source": "SWI swissinfo.ch",
+   "summary": "Listen to the article Listening the article Toggle language selector Select your language Generated with artificial intelligence.",
+   "body": "Listen to the article Listening the article Toggle language selector Select your language Generated with artificial intelligence. +Switzerland's position on world affairs Welcome to our press review of events in the United States. Every Wednesday we look at how the Swiss media have reported and reacted to three major stories in the US - in politics, finance and science. Give or take the odd $150 billion, Warren Buffett and I were pretty similar: we both played table tennis and bridge and were partial to McDonald's. However, Buffett, who has died aged 96, wasn't a big traveller and rarely visited Europe (he never attended the World Economic Forum in Switzerland). Nevertheless, the Swiss…",
+   "sources": [
+    "https://www.swissinfo.ch/eng/various/more-trump-tariffs-warren-buffett-and-grand-theft-auto-vi/92422527"
+   ],
+   "publishedAt": "2026-12-02T20:49:16Z",
+   "topic": "World",
+   "id": "BB370839F7EB613618C7DEA27D42889D",
+   "provider": "Bigdata.com",
+   "sentiment": -0.21
+  },
+  {
+   "title": "Crude Oil Advances As Investors Assess U.S. Inventory Data Amid U.S.-Iran Re-escalation Concerns",
+   "source": "Nasdaq",
+   "summary": "Despite rising tensions between both nations, Qatar's Foreign Ministry Ibrahim bin Sultan Al Hashmi stressed that communications among all parties are ongoing with an aim to revive the negotiation process.",
+   "body": "Despite rising tensions between both nations, Qatar's Foreign Ministry Ibrahim bin Sultan Al Hashmi stressed that communications among all parties are ongoing with an aim to revive the negotiation process. The members of the Organization of Petroleum Exporting Countries met on Sunday and agreed to push the review process to calculate production targets to 2027. Reportedly, every member nation wants an increase in its market share. Data from the American Petroleum Institute revealed that U.S. crude oil inventories declined by 1,191,000 barrels in the week ending November 27, surpassing expectations for a 410,000-barrel draw and reversing the modest 126,000-barrel build recorded a week…",
+   "sources": [
+    "https://www.nasdaq.com/articles/crude-oil-advances-investors-assess-us-inventory-data-amid-us-iran-re-escalation-concerns"
+   ],
+   "publishedAt": "2026-12-02T20:12:03Z",
+   "topic": "Energy",
+   "id": "051AE66D7B80286A61373CB1F75000A6",
+   "provider": "Bigdata.com",
+   "sentiment": 0.0
+  },
   {
    "title": "Myanmar Was Found Guilty of Genocide. Israel Supporters Are Panicked.",
    "source": "The Intercept",
@@ -845,32 +873,6 @@
    ],
    "publishedAt": "2026-12-02T16:10:53Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Update: Weekly US Crude Inventories Rise By 3.3 Million Barrels, EIA Says",
-   "source": "MT Newswires - Global Energy",
-   "summary": "US commercial crude oil inventories increased by 3.3 million barrels to 422.2 mmbbls in the week ended Nov.",
-   "body": "US commercial crude oil inventories increased by 3.3 million barrels to 422.2 mmbbls in the week ended Nov. 27, the Energy Information Administration said in its weekly report released on Wednesday. Crude inventories are 2% below the five-year average, the EIA said. The build was larger than Macquarie's estimate of a 1-mmbbl build for the week ended Nov. 27. US Strategic Petroleum Reserve inventories dropped to 270.5 mmbbls in the week ended Nov. 27, down from 273.5 mmbbls a week earlier, marking a weekly decline of 3 million barrels, EIA data showed. Crude oil input to refineries rose by 58,000 barrels per day from the previous week, averaging about 17.4 mmb/d in the week ended Nov. 27.…",
-   "sources": [],
-   "publishedAt": "2026-12-02T15:49:32Z",
-   "topic": "Energy",
-   "id": "C65F921E628A16EC2747CAB1C8E6DDD3",
-   "provider": "Bigdata.com",
-   "sentiment": -0.21
-  },
-  {
-   "title": "US Midterms: Democracy May Be Slow, But Its Results Are Enduring",
-   "source": "The Freepress Journal",
-   "summary": "US midterm election results are a classic case of self-correction in a democracy.",
-   "body": "US midterm election results are a classic case of self-correction in a democracy. Many people around the world are questioning whether a democratic system can effectively confront the complex challenges of today's world. The spectacular rise of China and the volatility and uncertainty many liberal democracies are facing are fuelling this scepticism. The US election results may prove the sceptics wrong and restore, in some measure, our faith in the democratic system's ability to confront modern challenges and reconcile conflicting interests. The US has many firsts in democratic evolution. A written constitution, a peaceful and structured process to amend the fundamental rules of…",
-   "sources": [
-    "https://www.freepressjournal.in/analysis/us-midterms-democracy-may-be-slow-but-its-results-are-enduring"
-   ],
-   "publishedAt": "2026-12-02T14:05:07Z",
-   "topic": "World",
-   "id": "D6944FAEDB8CD45B020820DC6A645743",
-   "provider": "Bigdata.com",
-   "sentiment": -0.26
   },
   {
    "title": "U.S. Military Wants to Upgrade Ecuador Air Base Despite Atrocity Allegations",
