@@ -1,90 +1,90 @@
 {
- "updatedAt": "2026-12-02T18:05:47Z",
+ "updatedAt": "2026-12-02T18:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 740.2401,
-   "changePct": 0.3,
+   "price": 740.365,
+   "changePct": 0.32,
    "prevClose": 738.0,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 667.88,
-   "changePct": 0.03,
+   "price": 668.09,
+   "changePct": 0.06,
    "prevClose": 667.7053,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 513.155,
-   "changePct": 0.81,
+   "price": 513.325,
+   "changePct": 0.85,
    "prevClose": 509.02,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 277.125,
-   "changePct": 0.63,
+   "price": 277.075,
+   "changePct": 0.61,
    "prevClose": 275.4,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59458.3789,
-   "changePct": -0.29,
+   "price": 59450.0,
+   "changePct": -0.3,
    "prevClose": 59631.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1665.0,
-   "changePct": 0.19,
+   "price": 1666.79,
+   "changePct": 0.3,
    "prevClose": 1661.84,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 86.93,
-   "changePct": 0.29,
+   "price": 86.84,
+   "changePct": 0.18,
    "prevClose": 86.68,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T17:10:34Z"
+   "asOf": "2026-12-02T18:10:42Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 92.6,
-   "changePct": 0.14,
+   "price": 92.49,
+   "changePct": 0.02,
    "prevClose": 92.47,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T17:10:34Z"
+   "asOf": "2026-12-02T18:10:42Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 38.07,
-   "changePct": 2.01,
+   "price": 37.98,
+   "changePct": 1.77,
    "prevClose": 37.32,
-   "note": "Gasoline 21.14 · Diesel 71.93",
+   "note": "Gasoline 21.03 · Diesel 71.86",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.496,
-   "changePct": -0.85,
+   "price": 3.488,
+   "changePct": -1.08,
    "prevClose": 3.526,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.573,
-   "changePct": 1.0,
+   "price": 2.5684,
+   "changePct": 0.82,
    "prevClose": 2.5476,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7824,
-   "changePct": 0.53,
+   "price": 3.7786,
+   "changePct": 0.43,
    "prevClose": 3.7623,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.75,
+   "price": 3.76,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T17:10:34Z"
+   "asOf": "2026-12-02T18:10:42Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T17:10:34Z"
+   "asOf": "2026-12-02T18:10:42Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T17:10:34Z"
+   "asOf": "2026-12-02T18:10:42Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": 0.21,
    "note": "Week ago 3.5866 · Year ago 2.9975",
    "source": "AAA",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9698 · Year ago 3.132",
    "source": "AAA",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.35,
    "note": "Week ago 5.7645 · Year ago 3.7392",
    "source": "AAA",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,117 +252,108 @@
    "changePct": -0.23,
    "note": "Week ago 6.1897 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3675.3,
-   "changePct": 1.35,
+   "price": 3680.6001,
+   "changePct": 1.5,
    "prevClose": 3626.2,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.645,
-   "changePct": 3.19,
+   "price": 44.785,
+   "changePct": 3.51,
    "prevClose": 43.265,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.658,
-   "changePct": 0.81,
+   "price": 5.672,
+   "changePct": 1.06,
    "prevClose": 5.6125,
    "high52": 6.83,
    "low52": 5.16,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 5.07,
-   "changePct": 0.32,
+   "price": 5.068,
+   "changePct": 0.28,
    "prevClose": 5.054,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.831,
-   "changePct": 0.15,
+   "price": 104.82,
+   "changePct": 0.14,
    "prevClose": 104.671,
    "high52": 104.77,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 18.43,
+   "price": 18.47,
    "changePct": null,
    "prevClose": 19.25,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T18:02:05Z"
+   "asOf": "2026-12-02T18:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
    "name": "Fear & Greed",
    "group": "Macro",
-   "price": 32.8,
+   "price": 32.7,
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-02T17:10:34Z"
+   "asOf": "2026-12-02T18:10:42Z"
   }
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "sun",
   "conditionText": "Sunny",
-  "temp": 47,
+  "temp": 49,
   "high": 49,
   "low": 31,
-  "humidity": 44,
+  "humidity": 40,
   "wind": 2,
   "summary": "Sunny. High near 49, with temperatures falling to around 43 in the afternoon. Southwest wind around 3 mph. Partly cloudy, with a low around 31. South wind around 2 mph. Mostly sunny. High near 57, with temperatures falling to around 53 in the afternoon. South wind 2 to 7 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-02T12:00:00-05:00",
-    "temp": 47,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 44
-   },
    {
     "time": "2026-12-02T13:00:00-05:00",
     "temp": 49,
@@ -569,6 +560,15 @@
     "precipPct": 0,
     "wind": 5,
     "humidity": 71
+   },
+   {
+    "time": "2026-12-03T12:00:00-05:00",
+    "temp": 53,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 0,
+    "wind": 6,
+    "humidity": 64
    }
   ],
   "daily": [
@@ -702,6 +702,59 @@
  },
  "news": [
   {
+   "title": "US emergency oil stockpile plunges to lows not seen since 1982",
+   "source": "CNN",
+   "summary": "Plains All American oil storage tanks at the Cushing crude oil storage terminal in Cushing, Oklahoma, on June 18.",
+   "body": "Plains All American oil storage tanks at the Cushing crude oil storage terminal in Cushing, Oklahoma, on June 18. Economy Investing Oil & gas New York - America's rainy day fund of emergency oil is at historic lows. The amount of crude in the Strategic Petroleum Reserve (SPR) tumbled by another 3 million barrels last week to 270.458 million, according to federal data released Wednesday. That is virtually tied with the 270.455 million recorded in August 1982 when the US Energy Information Administration began publishing weekly records. The emergency stockpile has been whittled away by back-to-back wars that caused chaos in global energy markets. The Biden administration aggressively…",
+   "sources": [
+    "https://us.cnn.com/2026/12/02/economy/oil-reserves-trump-iran-war"
+   ],
+   "publishedAt": "2026-12-02T18:03:47Z",
+   "topic": "Energy",
+   "id": "ADFC7BCF1E0C443A86EAD6AF4590891B",
+   "provider": "Bigdata.com",
+   "sentiment": -0.54
+  },
+  {
+   "title": "Here’s How Democrats in Congress Hold ‘King’ Trump Accountable",
+   "source": "Zeteo",
+   "summary": "The new Dem-led Congress must be strategic if voters are to see any meaningful accountability for the terror Trump and his cronies have wielded, constitutional law scholar Kim Wehle writes.",
+   "body": "The new Dem-led Congress must be strategic if voters are to see any meaningful accountability for the terror Trump and his cronies have wielded, constitutional law scholar Kim Wehle writes.",
+   "sources": [
+    "https://zeteo.com/p/heres-how-democrats-in-congress-hold"
+   ],
+   "publishedAt": "2026-12-02T18:01:34Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+   "source": "Khaleej Times",
+   "summary": "Preliminary tanker-tracking data showed Gulf oil exports remained above 80% of pre-war levels in November, even though they edged lower from October.",
+   "body": "Preliminary tanker-tracking data showed Gulf oil exports remained above 80% of pre-war levels in November, even though they edged lower from October. US crude stocks fell while fuel inventories rose in the week ended November 27, market sources said on Tuesday, citing data from the American Petroleum Institute. In China, crude imports will rebound next year but fall short of the record set in 2025, according to new forecasts from state oil major CNOOC's think tank. It suggested oil demand in the world's largest crude importer may already have peaked. China slashed crude imports and refinery output this year after the effective closure of the Strait of Hormuz. Western countries may step…",
+   "sources": [
+    "https://www.khaleejtimes.com/business/energy/oil-extends-rally-as-mounting-attacks-on-gulf-shipping-raise-supply-concerns"
+   ],
+   "publishedAt": "2026-12-02T17:15:31Z",
+   "topic": "Energy",
+   "id": "C67BBD8D17AB9D7850FDC0C3CA75F721",
+   "provider": "Bigdata.com",
+   "sentiment": -0.63
+  },
+  {
+   "title": "US midterm elections are over! What now?",
+   "source": "The Times Of India",
+   "summary": "The Republicans lost control of both Senate and House Finally, long awaited US midterm elections are over.",
+   "body": "The Republicans lost control of both Senate and House Finally, long awaited US midterm elections are over. Now, the question is what would happen in the USA and the world. The short answer is not much. Democrats won 56 Senate seats as compared to 44 seats by Republicana and Democrats flipped 8 seats. In the House, Democrats won 259 and Republicans won 173 seats and thus flipped more than 20 seats. Thirty states would have Democratic governors and 20 Republican governors.2For the first time, there would be one Muslim Senator. There are six Indian Congressmen. Amit Shah and Pia Dandiya won in the conservative states of Arizona and Florida. Indian American Nitya Raman became the Mayor of…",
+   "sources": [
+    "https://timesofindia.indiatimes.com/toi-blogs/beyond-borders/us-midterm-elections-are-over-what-now/articleshow/136384626.cms"
+   ],
+   "publishedAt": "2026-12-02T17:10:03Z",
+   "topic": "World",
+   "id": "44A6FAA5ECD30279CBFD2A3CC657B3CD",
+   "provider": "Bigdata.com",
+   "sentiment": -0.36
+  },
+  {
    "title": "Concerns Over Supply Disruptions Boost Crude Oil Prices",
    "source": "Schramm Feedlot Inc.",
    "summary": "January WTI crude oil (CLF27) is up +0.57 (+0.66%) today, and January RBOB gasoline (RBF27) is up +0.0310 (+1.22%).",
@@ -769,30 +822,6 @@
    "topic": "Independent"
   },
   {
-   "title": "Update: Weekly US Crude Inventories Rise By 3.3 Million Barrels, EIA Says",
-   "source": "MT Newswires - Global Energy",
-   "summary": "US commercial crude oil inventories increased by 3.3 million barrels to 422.2 mmbbls in the week ended Nov.",
-   "body": "US commercial crude oil inventories increased by 3.3 million barrels to 422.2 mmbbls in the week ended Nov. 27, the Energy Information Administration said in its weekly report released on Wednesday. Crude inventories are 2% below the five-year average, the EIA said. The build was larger than Macquarie's estimate of a 1-mmbbl build for the week ended Nov. 27. US Strategic Petroleum Reserve inventories dropped to 270.5 mmbbls in the week ended Nov. 27, down from 273.5 mmbbls a week earlier, marking a weekly decline of 3 million barrels, EIA data showed. Crude oil input to refineries rose by 58,000 barrels per day from the previous week, averaging about 17.4 mmb/d in the week ended Nov. 27.…",
-   "sources": [],
-   "publishedAt": "2026-12-02T15:49:32Z",
-   "topic": "Energy",
-   "id": "C65F921E628A16EC2747CAB1C8E6DDD3",
-   "provider": "Bigdata.com",
-   "sentiment": -0.21
-  },
-  {
-   "title": "US Total Crude Oil Stocks Rise in Week Ended Nov. 27",
-   "source": "MT Newswires",
-   "summary": "10:46 AM EST, 12/02/2026 (MT Newswires) -- US crude oil stocks, including those in the Strategic Petroleum Reserve, rose by 300,000 barrels in the week ended Nov.",
-   "body": "10:46 AM EST, 12/02/2026 (MT Newswires) -- US crude oil stocks, including those in the Strategic Petroleum Reserve, rose by 300,000 barrels in the week ended Nov. 27 following a decrease of 1.8 million barrels in the previous week. Excluding inventories in the SPR, commercial crude oil stocks increased by 3.3 million barrels after a 1.1-million-barrel increase in the previous week, a larger gain than the 1-million barrel increase expected in a survey compiled by Bloomberg. Stocks in the SPR fell by 3 million barrels in the week after falling by 2.9 million in the previous week. Overall crude oil stocks were roughly unchanged from the previous week but were down 17.5% from a year earlier.…",
-   "sources": [],
-   "publishedAt": "2026-12-02T15:46:30Z",
-   "topic": "Energy",
-   "id": "28E900E7C74C4CE55292873C58B462B4",
-   "provider": "Bigdata.com",
-   "sentiment": 0.02
-  },
-  {
    "title": "US Midterms: Democracy May Be Slow, But Its Results Are Enduring",
    "source": "The Freepress Journal",
    "summary": "US midterm election results are a classic case of self-correction in a democracy.",
@@ -805,20 +834,6 @@
    "id": "D6944FAEDB8CD45B020820DC6A645743",
    "provider": "Bigdata.com",
    "sentiment": -0.26
-  },
-  {
-   "title": "Get breaking politics news straight to your inbox with our free daily newsletter",
-   "source": "MSN (UK Edition)",
-   "summary": "Our regular bulletin will drop each morning, at lunchtime and in the evening so you never miss a beat.",
-   "body": "Our regular bulletin will drop each morning, at lunchtime and in the evening so you never miss a beat. You will also get exclusive analysis and insights. You can even have your say on the key issues of the day by voting in our reader polls and joining the debate with other Express readers Want to get the latest political updates straight to your inbox? We use your sign-up to provide content in ways you've consented to and to improve our understanding of you. This may include adverts from us and third parties based on our understanding. If you're interested in hearing more from The Express in your inbox, from updates on the Royal Family to World news and all your other favourite subjects,…",
-   "sources": [
-    "https://www.msn.com/en-gb/news/other/get-breaking-politics-news-straight-to-your-inbox-with-our-free-daily-newsletter/ar-AA2iHcKj"
-   ],
-   "publishedAt": "2026-12-02T13:57:59Z",
-   "topic": "World",
-   "id": "6D0771C371AADF353431E4BEA7CC6FEC",
-   "provider": "Bigdata.com",
-   "sentiment": 0.0
   },
   {
    "title": "U.S. Military Wants to Upgrade Ecuador Air Base Despite Atrocity Allegations",
@@ -879,17 +894,6 @@
     "https://www.dropsitenews.com/p/syria-quneitra-sufa53-israeli-military-road-golan-environment"
    ],
    "publishedAt": "2026-12-02T12:02:24Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Arabs Voted for Apartheid Over Terror in Latest Israeli Elections, Palestinian Lawyer Says",
-   "source": "Zeteo",
-   "summary": "Plus, Jewish-American journalist Jasper Nathaniel divulges how Chuck Schumer completely ignored him after he was attacked by Israeli terrorists.",
-   "body": "Plus, Jewish-American journalist Jasper Nathaniel divulges how Chuck Schumer completely ignored him after he was attacked by Israeli terrorists.",
-   "sources": [
-    "https://zeteo.com/p/arabs-voted-for-apartheid-over-terror"
-   ],
-   "publishedAt": "2026-12-02T02:00:56Z",
    "topic": "Independent"
   },
   {
