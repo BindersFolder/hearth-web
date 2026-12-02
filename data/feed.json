@@ -1,90 +1,90 @@
 {
- "updatedAt": "2026-12-02T17:02:05Z",
+ "updatedAt": "2026-12-02T17:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 738.7811,
-   "changePct": 0.11,
+   "price": 738.96,
+   "changePct": 0.13,
    "prevClose": 738.0,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 665.64,
-   "changePct": -0.31,
+   "price": 666.175,
+   "changePct": -0.23,
    "prevClose": 667.7053,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 512.9253,
-   "changePct": 0.77,
+   "price": 512.78,
+   "changePct": 0.74,
    "prevClose": 509.02,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 276.77,
-   "changePct": 0.5,
+   "price": 276.815,
+   "changePct": 0.51,
    "prevClose": 275.4,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59605.5195,
-   "changePct": -0.04,
+   "price": 59407.5898,
+   "changePct": -0.38,
    "prevClose": 59631.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1667.67,
-   "changePct": 0.35,
+   "price": 1661.86,
+   "changePct": 0.0,
    "prevClose": 1661.84,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 86.58,
-   "changePct": -0.12,
+   "price": 86.52,
+   "changePct": -0.18,
    "prevClose": 86.68,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T16:10:53Z"
+   "asOf": "2026-12-02T17:10:34Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 92.4,
-   "changePct": -0.08,
+   "price": 92.32,
+   "changePct": -0.16,
    "prevClose": 92.47,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T16:10:53Z"
+   "asOf": "2026-12-02T17:10:34Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.66,
-   "changePct": 0.91,
+   "price": 37.56,
+   "changePct": 0.64,
    "prevClose": 37.32,
-   "note": "Gasoline 20.94 · Diesel 71.11",
+   "note": "Gasoline 20.85 · Diesel 71.00",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.507,
-   "changePct": -0.54,
+   "price": 3.513,
+   "changePct": -0.37,
    "prevClose": 3.526,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.56,
-   "changePct": 0.49,
+   "price": 2.5564,
+   "changePct": 0.35,
    "prevClose": 2.5476,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7545,
-   "changePct": -0.21,
+   "price": 3.7504,
+   "changePct": -0.32,
    "prevClose": 3.7623,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.77,
+   "price": 3.75,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T16:10:53Z"
+   "asOf": "2026-12-02T17:10:34Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T16:10:53Z"
+   "asOf": "2026-12-02T17:10:34Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T16:10:53Z"
+   "asOf": "2026-12-02T17:10:34Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": 0.21,
    "note": "Week ago 3.5866 · Year ago 2.9975",
    "source": "AAA",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9698 · Year ago 3.132",
    "source": "AAA",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.35,
    "note": "Week ago 5.7645 · Year ago 3.7392",
    "source": "AAA",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,20 +252,20 @@
    "changePct": -0.23,
    "note": "Week ago 6.1897 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3671.8,
-   "changePct": 1.26,
+   "price": 3669.0,
+   "changePct": 1.18,
    "prevClose": 3626.2,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.16,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.857,
+   "price": 104.863,
    "changePct": 0.18,
    "prevClose": 104.671,
    "high52": 104.77,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 18.81,
+   "price": 18.75,
    "changePct": null,
    "prevClose": 19.25,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T17:02:05Z"
+   "asOf": "2026-12-02T17:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,30 +339,21 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-02T16:10:53Z"
+   "asOf": "2026-12-02T17:10:34Z"
   }
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "sun",
   "conditionText": "Sunny",
-  "temp": 45,
+  "temp": 47,
   "high": 49,
   "low": 31,
-  "humidity": 48,
+  "humidity": 44,
   "wind": 2,
   "summary": "Sunny. High near 49, with temperatures falling to around 43 in the afternoon. Southwest wind around 3 mph. Partly cloudy, with a low around 31. South wind around 2 mph. Mostly sunny. High near 57, with temperatures falling to around 53 in the afternoon. South wind 2 to 7 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-02T11:00:00-05:00",
-    "temp": 45,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 48
-   },
    {
     "time": "2026-12-02T12:00:00-05:00",
     "temp": 47,
@@ -569,6 +560,15 @@
     "precipPct": 0,
     "wind": 3,
     "humidity": 82
+   },
+   {
+    "time": "2026-12-03T11:00:00-05:00",
+    "temp": 49,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 0,
+    "wind": 5,
+    "humidity": 71
    }
   ],
   "daily": [
@@ -702,6 +702,62 @@
  },
  "news": [
   {
+   "title": "Concerns Over Supply Disruptions Boost Crude Oil Prices",
+   "source": "Schramm Feedlot Inc.",
+   "summary": "January WTI crude oil (CLF27) is up +0.57 (+0.66%) today, and January RBOB gasoline (RBF27) is up +0.0310 (+1.22%).",
+   "body": "January WTI crude oil (CLF27) is up +0.57 (+0.66%) today, and January RBOB gasoline (RBF27) is up +0.0310 (+1.22%). Crude oil and gasoline added to Tuesday's sharp gains today and posted new 2-week highs. Persistent geopolitical risk in the Middle East is underpinning crude prices. Today's rally in the dollar index ($DXY) to a 1.75-year high is limiting the upside in crude oil. Crude prices also faced pressure after today's weekly EIA report showed crude supplies rose more than expected and US crude production climbed to a new all-time high. Crude prices are rising today as recent attacks on ships attempting to transit the Strait of Hormuz are showing signs of disrupting energy…",
+   "sources": [
+    "https://schrammfeedlot.net/news/story/9104146/concerns-over-supply-disruptions-boost-crude-oil-prices"
+   ],
+   "publishedAt": "2026-12-02T16:48:30Z",
+   "topic": "Energy",
+   "id": "AD0CF64431B31383EA318A1FE34F36C4",
+   "provider": "Bigdata.com",
+   "sentiment": -0.47
+  },
+  {
+   "title": "Oil Prices Climb Despite Crude Inventory Build",
+   "source": "Yahoo! Finance",
+   "summary": "For total motor gasoline, the EIA reported that inventories increased 1.1 million barrels after gaining 1.7 million barrels in the week prior.",
+   "body": "For total motor gasoline, the EIA reported that inventories increased 1.1 million barrels after gaining 1.7 million barrels in the week prior. The most recent figures showed that average daily gasoline production dipped by 9.6 million barrels. For middle distillates, inventories grew by 1.2 million barrels with production increasing to an average of 5.5 million barrels daily. Distillate inventories are now 8% below the five-year average. Total products supplied-a proxy for U.S. oil demand-averaged 20.7 million barrels per day over the last four weeks, up 1.7% compared to the same period last year. Gasoline demand averaged 8.7 million barrels per day over the last four weeks, with the…",
+   "sources": [
+    "https://finance.yahoo.com/energy/articles/oil-prices-climb-despite-crude-153900934.html"
+   ],
+   "publishedAt": "2026-12-02T16:39:20Z",
+   "topic": "Energy",
+   "id": "CA3849A4F7E8E809CB814048776886AF",
+   "provider": "Bigdata.com",
+   "sentiment": -0.17
+  },
+  {
+   "title": "U.S. Crude Oil Stockpiles Extend Build to Four Weeks Provided by Dow Jones",
+   "source": "Morningstar",
+   "summary": "Refinery capacity use rose to 97.8% from 97.5%, with crude input to refineries at 17.4 million barrels a day, up by 58,000 barrels a day from the week before.",
+   "body": "Refinery capacity use rose to 97.8% from 97.5%, with crude input to refineries at 17.4 million barrels a day, up by 58,000 barrels a day from the week before. Refinery runs were forecast to have slipped by 0.2 of a percentage point in the Journal survey. Gasoline inventories increased by 1.1 million barrels to 218.8 million barrels, and were 2% above the five-year average, the EIA said. Gasoline demand was 8.7 million barrels a day, down by 60,000 barrels a day. Gasoline stocks were expected to have risen by 1.5 million barrels. Distillate fuel stocks were up by 1.2 million barrels at 106.8 million barrels, or 8% below the five-year average for the time of year. Distillate inventories…",
+   "sources": [
+    "https://www.morningstar.com/news/dow-jones/202612025270/us-crude-oil-stockpiles-extend-build-to-four-weeks"
+   ],
+   "publishedAt": "2026-12-02T16:29:56Z",
+   "topic": "Energy",
+   "id": "BCD1162A2798673CC0565804E7BFF6B8",
+   "provider": "Bigdata.com",
+   "sentiment": -0.17
+  },
+  {
+   "title": "President Ilham Aliyev's Washington visit covered by 476 media outlets in 72 cou ...",
+   "source": "Azerbaijan Television and Radio Broadcasting",
+   "summary": "President Ilham Aliyev's visit to the US on December 1-2, his meeting with US President Donald Trump at the White House, and the signing of the Azerbaijan-US Charter on Comprehensive Strategic Partnership received…",
+   "body": "President Ilham Aliyev's visit to the US on December 1-2, his meeting with US President Donald Trump at the White House, and the signing of the Azerbaijan-US Charter on Comprehensive Strategic Partnership received extensive international media coverage, with 476 outlets in 72 countries publishing 706 reports, according to Azerbaijan's Media and Broadcasting Council. Of these, 77 news items were selected for analysis. Leading media outlets, including The New York Times, the BBC, Reuters, CNN, Euronews and The Wall Street Journal, highlighted key aspects of President Ilham Aliyev's meeting with US President Donald Trump during his Washington visit. Coverage focused on the lifting of…",
+   "sources": [
+    "https://aztv.az/en/news/90044725/azerbaycan-prezidentinin-vasinqton-seferi-72-olkede-476-media-qurumu-terefinden-isiqlandirilib"
+   ],
+   "publishedAt": "2026-12-02T16:20:10Z",
+   "topic": "World",
+   "id": "00C3CA2A34FE01096D9FD29A2066D261",
+   "provider": "Bigdata.com",
+   "sentiment": -0.03
+  },
+  {
    "title": "Winter storms flood Gaza; Trump expected to sign sweeping permitting bill; ICE plans to surveil “all social media”",
    "source": "Drop Site News",
    "summary": "Drop Site Daily: December 2, 2026.",
@@ -735,34 +791,6 @@
    "id": "28E900E7C74C4CE55292873C58B462B4",
    "provider": "Bigdata.com",
    "sentiment": 0.02
-  },
-  {
-   "title": "US crude oil inventories (DOE) rose more than expected last week",
-   "source": "Finwire",
-   "summary": "US crude oil inventories, excluding strategic reserves, increased by 3,3 million barrels last week.",
-   "body": "US crude oil inventories, excluding strategic reserves, increased by 3,3 million barrels last week. According to Bloomberg, the market expected an increase of 0,7 million barrels. The previous week's figure was 1,1. Gasoline inventories increased by 1,1 million barrels. The market expected an increase of 1,9 million barrels. The previous week's figure was 1,7. Distillate inventories increased by 1,2 million barrels. The market expected an increase of 1,3 million barrels. The previous week's figure was 0,7. The statistics are presented by the US Department of Energy, DOE. |USA|Week 48|Consensus|Week 47| |---|---|---|---| |DOE crude oil inventories, change|3,3|0,7|1,1| |DOE gasoline…",
-   "sources": [
-    "http://media.finwire.com/media/FWE0103CEE-table-1"
-   ],
-   "publishedAt": "2026-12-02T15:31:16Z",
-   "topic": "Energy",
-   "id": "1B8CBFCB3E0031D7351D41FF93880432",
-   "provider": "Bigdata.com",
-   "sentiment": -0.04
-  },
-  {
-   "title": "Global Catalytic Reforming Catalyst Market Report 2026-2030 | Capitalize on 6.4% CAGR as BASF, Honeywell, Clariant and Axens Advance Longer-Life Catalysts and Recycling",
-   "source": "Yahoo! Finance",
-   "summary": "Key catalytic reforming catalyst market trends include the increasing use of high-activity catalysts and longer-life formulations designed to improve operating efficiency.",
-   "body": "Key catalytic reforming catalyst market trends include the increasing use of high-activity catalysts and longer-life formulations designed to improve operating efficiency. Refiners are also prioritizing catalysts that enhance hydrogen production and offer greater resistance to deactivation. Precious metal recovery and catalyst recycling are gaining importance as operators seek to manage costs, maximize resource efficiency and improve the sustainability of refining operations. Rising global fuel consumption remains a significant market growth driver. Increased passenger travel, freight transportation and industrial activity are contributing to higher demand for gasoline, diesel and…",
-   "sources": [
-    "https://finance.yahoo.com/energy/articles/global-catalytic-reforming-catalyst-market-142200804.html"
-   ],
-   "publishedAt": "2026-12-02T14:32:56Z",
-   "topic": "Energy",
-   "id": "887791EA4A31B0A942C586AD967F36D5",
-   "provider": "Bigdata.com",
-   "sentiment": 0.6
   },
   {
    "title": "US Midterms: Democracy May Be Slow, But Its Results Are Enduring",
@@ -832,20 +860,6 @@
    "topic": "Independent"
   },
   {
-   "title": "Milquetoast Verbal Intervention Emboldens The Market, Which Tested JPY161.50",
-   "source": "Seeking Alpha",
-   "summary": "The US dollar is mostly softer but in narrow ranges.",
-   "body": "The US dollar is mostly softer but in narrow ranges. The S&P 500 has risen by 7% over the past six sessions, and the Nasdaq Composite is up around 9.5%. The jump in US rates helped the greenback finally overcome the psychological barrier at JPY160. January WTI jumped 4.8% yesterday, its biggest single-day rise since August 10. The US dollar (DXY) is mostly softer but in narrow ranges. The weakest two G10 currencies today are the Japanese yen and Swiss franc. Rising US rates on the back of strong data helped greenback finally Strong US data lifted yields and pushed the dollar above JPY160; modest Japanese verbal intervention did not prevent a move toward JPY161.50. The next hurdle is…",
-   "sources": [
-    "https://seekingalpha.com/article/4973960-milquetoast-verbal-intervention-emboldens-market-which-tested-jpy161-50"
-   ],
-   "publishedAt": "2026-12-02T12:57:26Z",
-   "topic": "Markets",
-   "id": "144767465096618CD51EE791E91A8D64",
-   "provider": "Bigdata.com",
-   "sentiment": 0.02
-  },
-  {
    "title": "First Draft: 🎤 🎭 Trump Launched a War on Jimmy Kimmel. The Comedian Is Winning the Fight",
    "source": "Zeteo",
    "summary": "The ABC host’s glee at a reverse for FCC chief Brendan Carr showed he has the upper hand over our doofus president",
@@ -866,20 +880,6 @@
    ],
    "publishedAt": "2026-12-02T12:02:24Z",
    "topic": "Independent"
-  },
-  {
-   "title": "The Commodities Feed: Oil market rallies amid Persian Gulf attacks",
-   "source": "Hellenic Shipping News Worldwide",
-   "summary": "The latest API data shows US crude oil inventories fell by 1.2m barrels over the last week.",
-   "body": "The latest API data shows US crude oil inventories fell by 1.2m barrels over the last week. Refined products inventories increased, with gasoline and distillate stocks growing by 2.9m barrels and 1.6m barrels, respectively. Improving refined-product supplies have recently weighed heavily on refinery margins, particularly gasoline cracks. The NY Harbour gasoline crack has fallen back below pre-war levels, with similar weakness evident across Europe and Asia. European gas prices came under pressure yesterday, with TTF falling 2.4%. This is despite supply concerns in the European gas market amid strong storage withdrawals over November. Heating demand picked up and there's stronger demand…",
-   "sources": [
-    "https://www.hellenicshippingnews.com/the-commodities-feed-oil-market-rallies-amid-persian-gulf-attacks/"
-   ],
-   "publishedAt": "2026-12-02T11:18:48Z",
-   "topic": "Energy",
-   "id": "A16110270B3EDE611846937F119733E8",
-   "provider": "Bigdata.com",
-   "sentiment": -0.57
   },
   {
    "title": "Arabs Voted for Apartheid Over Terror in Latest Israeli Elections, Palestinian Lawyer Says",
