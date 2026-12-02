@@ -1,90 +1,90 @@
 {
- "updatedAt": "2026-12-02T15:02:12Z",
+ "updatedAt": "2026-12-02T15:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 739.6536,
-   "changePct": 0.22,
+   "price": 739.085,
+   "changePct": 0.15,
    "prevClose": 738.0,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 666.19,
-   "changePct": -0.23,
+   "price": 665.33,
+   "changePct": -0.36,
    "prevClose": 667.7053,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 513.8499,
-   "changePct": 0.95,
+   "price": 513.2,
+   "changePct": 0.82,
    "prevClose": 509.02,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 277.0116,
-   "changePct": 0.59,
+   "price": 276.385,
+   "changePct": 0.36,
    "prevClose": 275.4,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59381.0312,
-   "changePct": -0.42,
+   "price": 59364.4219,
+   "changePct": -0.45,
    "prevClose": 59631.4492,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1664.28,
-   "changePct": 0.15,
+   "price": 1662.54,
+   "changePct": 0.04,
    "prevClose": 1661.84,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 87.6,
-   "changePct": 1.06,
+   "price": 87.97,
+   "changePct": 1.49,
    "prevClose": 86.68,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 82.24,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T14:11:01Z"
+   "asOf": "2026-12-02T15:10:49Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 93.2,
-   "changePct": 0.79,
+   "price": 93.47,
+   "changePct": 1.08,
    "prevClose": 92.47,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 91.8,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T14:11:01Z"
+   "asOf": "2026-12-02T15:10:49Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.69,
-   "changePct": 0.99,
+   "price": 37.62,
+   "changePct": 0.8,
    "prevClose": 37.32,
-   "note": "Gasoline 20.39 · Diesel 72.28",
+   "note": "Gasoline 20.43 · Diesel 72.00",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.509,
-   "changePct": -0.48,
+   "price": 3.496,
+   "changePct": -0.85,
    "prevClose": 3.526,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5712,
-   "changePct": 0.93,
+   "price": 2.581,
+   "changePct": 1.31,
    "prevClose": 2.5476,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.8066,
-   "changePct": 1.18,
+   "price": 3.8087,
+   "changePct": 1.23,
    "prevClose": 3.7623,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.78,
-   "changePct": 0.8,
+   "price": 3.81,
+   "changePct": 2.1,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T14:11:01Z"
+   "asOf": "2026-12-02T15:10:49Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T14:11:01Z"
+   "asOf": "2026-12-02T15:10:49Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T14:11:01Z"
+   "asOf": "2026-12-02T15:10:49Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": 0.21,
    "note": "Week ago 3.5866 · Year ago 2.9975",
    "source": "AAA",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9698 · Year ago 3.132",
    "source": "AAA",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.35,
    "note": "Week ago 5.7645 · Year ago 3.7392",
    "source": "AAA",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,84 +252,84 @@
    "changePct": -0.23,
    "note": "Week ago 6.1897 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3691.1001,
-   "changePct": 1.79,
+   "price": 3683.6001,
+   "changePct": 1.58,
    "prevClose": 3626.2,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 45.16,
-   "changePct": 4.38,
+   "price": 44.92,
+   "changePct": 3.83,
    "prevClose": 43.265,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.669,
-   "changePct": 1.01,
+   "price": 5.6675,
+   "changePct": 0.98,
    "prevClose": 5.6125,
    "high52": 6.83,
    "low52": 5.16,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 5.076,
-   "changePct": 0.44,
+   "price": 5.078,
+   "changePct": 0.47,
    "prevClose": 5.054,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.727,
-   "changePct": 0.05,
+   "price": 104.71,
+   "changePct": 0.04,
    "prevClose": 104.671,
    "high52": 104.77,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 19.22,
+   "price": 19.12,
    "changePct": null,
    "prevClose": 19.25,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-02T15:02:12Z"
+   "asOf": "2026-12-02T15:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,30 +339,21 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-02T14:11:01Z"
+   "asOf": "2026-12-02T15:10:49Z"
   }
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "sun",
   "conditionText": "Sunny",
-  "temp": 37,
+  "temp": 41,
   "high": 49,
   "low": 31,
-  "humidity": 66,
+  "humidity": 55,
   "wind": 2,
-  "summary": "Sunny. High near 49, with temperatures falling to around 43 in the afternoon. West wind around 3 mph. Partly cloudy, with a low around 31. South wind around 2 mph. Mostly sunny. High near 57, with temperatures falling to around 53 in the afternoon. South wind 2 to 7 mph.",
+  "summary": "Sunny. High near 49, with temperatures falling to around 43 in the afternoon. Southwest wind around 3 mph. Partly cloudy, with a low around 31. South wind around 2 mph. Mostly sunny. High near 57, with temperatures falling to around 53 in the afternoon. South wind 2 to 7 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-02T09:00:00-05:00",
-    "temp": 37,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 66
-   },
    {
     "time": "2026-12-02T10:00:00-05:00",
     "temp": 41,
@@ -569,6 +560,15 @@
     "precipPct": 0,
     "wind": 2,
     "humidity": 100
+   },
+   {
+    "time": "2026-12-03T09:00:00-05:00",
+    "temp": 39,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 0,
+    "wind": 2,
+    "humidity": 92
    }
   ],
   "daily": [
@@ -579,8 +579,8 @@
     "conditionText": "Sunny",
     "precipPct": 0,
     "wind": 3,
-    "windText": "W 3 mph",
-    "summary": "Sunny. High near 49, with temperatures falling to around 43 in the afternoon. West wind around 3 mph.",
+    "windText": "SW 3 mph",
+    "summary": "Sunny. High near 49, with temperatures falling to around 43 in the afternoon. Southwest wind around 3 mph.",
     "low": 31,
     "night": {
      "low": 31,
@@ -702,6 +702,48 @@
  },
  "news": [
   {
+   "title": "Diesel Price SHOCK: Futures Soar 16 Cents Amid Market Chaos",
+   "source": "FreightWaves",
+   "summary": "Looking into next year, two forecasts dominated the conversation: an oversupplied crude market and persistently constrained refining capacity.",
+   "body": "Looking into next year, two forecasts dominated the conversation: an oversupplied crude market and persistently constrained refining capacity. Attacks on Russian energy infrastructure have already taken significant refining capacity offline, and that capacity will take time to rebuild. The result, according to the discussion, is that the wide spread between crude prices and diesel or gasoline prices \"are probably going to continue into 2027\" - meaning consumers of diesel will keep seeing pump prices that don't fall as fast as crude. Weather is pushing the market in both directions. A warm Northeast U.S. winter driven by El Niño is expected to suppress heating oil demand - a bearish…",
+   "sources": [
+    "https://www.freightwaves.com/news/diesel-price-shock-futures-soar-16-cents-amid-market-chaos"
+   ],
+   "publishedAt": "2026-12-02T14:50:10Z",
+   "topic": "Energy",
+   "id": "31C49B79EE05475C40BBF895B22AC37C",
+   "provider": "Bigdata.com",
+   "sentiment": -0.46
+  },
+  {
+   "title": "Global Catalytic Reforming Catalyst Market Report 2026-2030 | Capitalize on 6.4% CAGR as BASF, Honeywell, Clariant and Axens Advance Longer-Life Catalysts and Recycling",
+   "source": "Yahoo! Finance",
+   "summary": "Key catalytic reforming catalyst market trends include the increasing use of high-activity catalysts and longer-life formulations designed to improve operating efficiency.",
+   "body": "Key catalytic reforming catalyst market trends include the increasing use of high-activity catalysts and longer-life formulations designed to improve operating efficiency. Refiners are also prioritizing catalysts that enhance hydrogen production and offer greater resistance to deactivation. Precious metal recovery and catalyst recycling are gaining importance as operators seek to manage costs, maximize resource efficiency and improve the sustainability of refining operations. Rising global fuel consumption remains a significant market growth driver. Increased passenger travel, freight transportation and industrial activity are contributing to higher demand for gasoline, diesel and…",
+   "sources": [
+    "https://finance.yahoo.com/energy/articles/global-catalytic-reforming-catalyst-market-142200804.html"
+   ],
+   "publishedAt": "2026-12-02T14:32:56Z",
+   "topic": "Energy",
+   "id": "887791EA4A31B0A942C586AD967F36D5",
+   "provider": "Bigdata.com",
+   "sentiment": 0.6
+  },
+  {
+   "title": "US Midterms: Democracy May Be Slow, But Its Results Are Enduring",
+   "source": "The Freepress Journal",
+   "summary": "US midterm election results are a classic case of self-correction in a democracy.",
+   "body": "US midterm election results are a classic case of self-correction in a democracy. Many people around the world are questioning whether a democratic system can effectively confront the complex challenges of today's world. The spectacular rise of China and the volatility and uncertainty many liberal democracies are facing are fuelling this scepticism. The US election results may prove the sceptics wrong and restore, in some measure, our faith in the democratic system's ability to confront modern challenges and reconcile conflicting interests. The US has many firsts in democratic evolution. A written constitution, a peaceful and structured process to amend the fundamental rules of…",
+   "sources": [
+    "https://www.freepressjournal.in/analysis/us-midterms-democracy-may-be-slow-but-its-results-are-enduring"
+   ],
+   "publishedAt": "2026-12-02T14:05:07Z",
+   "topic": "World",
+   "id": "D6944FAEDB8CD45B020820DC6A645743",
+   "provider": "Bigdata.com",
+   "sentiment": -0.26
+  },
+  {
    "title": "Get breaking politics news straight to your inbox with our free daily newsletter",
    "source": "MSN (UK Edition)",
    "summary": "Our regular bulletin will drop each morning, at lunchtime and in the evening so you never miss a beat.",
@@ -769,20 +811,6 @@
    "sentiment": 0.02
   },
   {
-   "title": "Mr. President, It's Time to Reboot - Again",
-   "source": "The Patriot Post",
-   "summary": "In my view, Biden's flagrant politicizing of a true global crisis was outrageous, but Trump's bull-in-the-china-shop handling of it opened the political door - and I fear he's doing the same right now.",
-   "body": "In my view, Biden's flagrant politicizing of a true global crisis was outrageous, but Trump's bull-in-the-china-shop handling of it opened the political door - and I fear he's doing the same right now. The good news - for Republicans and for the nation - is that Donald Trump has a remarkable talent for rising from the ashes, shifting gears, and getting back in the game. Left for dead after failing to win reelection in 2020, then tarred by January 6th and subjected to four years of all-out political lawfare, he still managed to flip the script and engineer the most improbable comeback in American political history. At this point, GOP, conservative, and perhaps constitutional survival in…",
-   "sources": [
-    "https://patriotpost.us/articles/1003214-mr-president-its-time-to-reboot-again"
-   ],
-   "publishedAt": "2026-12-02T12:50:10Z",
-   "topic": "World",
-   "id": "CE7165ABE8AE871FF9514D29A9A56B8C",
-   "provider": "Bigdata.com",
-   "sentiment": -0.23
-  },
-  {
    "title": "First Draft: 🎤 🎭 Trump Launched a War on Jimmy Kimmel. The Comedian Is Winning the Fight",
    "source": "Zeteo",
    "summary": "The ABC host’s glee at a reverse for FCC chief Brendan Carr showed he has the upper hand over our doofus president",
@@ -845,34 +873,6 @@
    "id": "CD9A6C35E4606C732133F0925E89DD76",
    "provider": "Bigdata.com",
    "sentiment": -0.22
-  },
-  {
-   "title": "Nasdaq Surges Over 300 Points Amid AI Strength: Investor Sentiment Improves, But Greed Index Remains In 'Fear' Zone",
-   "source": "Benzinga",
-   "summary": "On the economic data front, U.S.",
-   "body": "On the economic data front, U.S. job openings surged by 214 thousand to 7.739 million in October, topping market expectations of 7.46 million. The ISM manufacturing PMI slipped to 55.4 in November from 55.5 in October and topping market estimates of 55. Most sectors on the S&P 500 closed on a positive note, with industrials, information technology and communication services stocks recording the biggest gains on Tuesday. However, health care and consumer staples stocks bucked the overall market trend, closing the session lower. The Dow Jones closed higher by around 112 points to 50,935.33 on Tuesday. The S&P 500 rose 0.81% to 7,404.20, while the Nasdaq Composite climbed 1.31% at 24,800.05…",
-   "sources": [
-    "https://www.benzinga.com/node/63779658?utm_campaign=partner_feed&utm_medium=feed&utm_source=ravenpack"
-   ],
-   "publishedAt": "2026-12-02T07:15:48Z",
-   "topic": "Markets",
-   "id": "E26B862B8E5D6E77104A69FB6FFD1725",
-   "provider": "Bigdata.com",
-   "sentiment": -0.01
-  },
-  {
-   "title": "Oil: Growing supply surplus points to lower prices in 2027 - ING",
-   "source": "Fxstreet",
-   "summary": "\"The trend for oil prices is likely lower.\" \"Significant escalation could change that.",
-   "body": "\"The trend for oil prices is likely lower.\" \"Significant escalation could change that. For now, there are few signs President Trump wants to escalate the situation. War funding could also become an issue.\" Regulated brokers to trade Oil \"The latest API data shows US crude oil inventories fell by 1.2m barrels over the last week. Refined products inventories increased, with gasoline and distillate stocks growing by 2.9m barrels and 1.6m barrels, respectively. Improving refined-product supplies have recently weighed heavily on refinery margins, particularly gasoline cracks.\" \"The NY Harbour gasoline crack has fallen back below pre-war levels, with similar weakness evident across Europe and…",
-   "sources": [
-    "https://www.fxstreet.com/news/oil-growing-supply-surplus-points-to-lower-prices-in-2027-ing-202612020648"
-   ],
-   "publishedAt": "2026-12-02T06:51:36Z",
-   "topic": "Energy",
-   "id": "1DD6E01D4733A69AA8AB253E98AFF07C",
-   "provider": "Bigdata.com",
-   "sentiment": -0.24
   },
   {
    "title": "Arabs Voted for Apartheid Over Terror in Latest Israeli Elections, Palestinian Lawyer Says",
