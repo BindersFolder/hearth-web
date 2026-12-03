@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T12:02:06Z",
+ "updatedAt": "2026-12-03T12:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 52285.0391,
-   "changePct": -11.17,
+   "price": 51880.8516,
+   "changePct": -11.85,
    "prevClose": 58856.5898,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1515.62,
-   "changePct": -7.86,
+   "price": 1505.3,
+   "changePct": -8.49,
    "prevClose": 1644.9,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 85.35,
-   "changePct": -1.78,
+   "price": 85.58,
+   "changePct": -1.52,
    "prevClose": 86.9,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 90.91,
-   "changePct": -1.68,
+   "price": 91.19,
+   "changePct": -1.37,
    "prevClose": 92.46,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.27,
-   "changePct": 0.03,
+   "price": 37.48,
+   "changePct": 0.59,
    "prevClose": 37.26,
-   "note": "Gasoline 21.32 · Diesel 69.17",
+   "note": "Gasoline 21.48 · Diesel 69.48",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.469,
-   "changePct": -0.69,
+   "price": 3.452,
+   "changePct": -1.17,
    "prevClose": 3.493,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5398,
-   "changePct": -1.0,
+   "price": 2.549,
+   "changePct": -0.64,
    "prevClose": 2.5655,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.6791,
-   "changePct": -1.57,
+   "price": 3.692,
+   "changePct": -1.22,
    "prevClose": 3.7377,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.69,
-   "changePct": -1.3,
+   "price": 3.68,
+   "changePct": -1.6,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T11:10:36Z"
+   "asOf": "2026-12-03T12:10:55Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T11:10:36Z"
+   "asOf": "2026-12-03T12:10:55Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T11:10:36Z"
+   "asOf": "2026-12-03T12:10:55Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": 0.19,
    "note": "Week ago 3.5554 · Year ago 2.999",
    "source": "AAA",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7246 · Year ago 3.7339",
    "source": "AAA",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3766.8,
-   "changePct": 2.41,
+   "price": 3760.7,
+   "changePct": 2.25,
    "prevClose": 3678.0,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 46.515,
-   "changePct": 1.97,
+   "price": 46.19,
+   "changePct": 1.26,
    "prevClose": 45.615,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.646,
-   "changePct": -0.62,
+   "price": 5.6315,
+   "changePct": -0.88,
    "prevClose": 5.6815,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.877,
-   "changePct": -0.18,
+   "price": 104.909,
+   "changePct": -0.15,
    "prevClose": 105.067,
    "high52": 104.9,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 20.62,
+   "price": 20.95,
    "changePct": null,
    "prevClose": 18.39,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T12:02:06Z"
+   "asOf": "2026-12-03T12:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,14 +339,14 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-03T11:10:36Z"
+   "asOf": "2026-12-03T12:10:55Z"
   }
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "sun",
   "conditionText": "Sunny",
-  "temp": 30,
+  "temp": 31,
   "high": 56,
   "low": 36,
   "humidity": 90,
@@ -354,15 +354,6 @@
   "summary": "Mostly sunny. High near 56, with temperatures falling to around 49 in the afternoon. Southwest wind 1 to 7 mph. Mostly cloudy, with a low around 36. Southwest wind around 5 mph. Partly sunny. High near 56, with temperatures falling to around 49 in the afternoon. Northeast wind around 3 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-03T06:00:00-05:00",
-    "temp": 30,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 1,
-    "humidity": 90
-   },
    {
     "time": "2026-12-03T07:00:00-05:00",
     "temp": 31,
@@ -569,6 +560,15 @@
     "precipPct": 0,
     "wind": 2,
     "humidity": 100
+   },
+   {
+    "time": "2026-12-04T06:00:00-05:00",
+    "temp": 37,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
+    "precipPct": 0,
+    "wind": 2,
+    "humidity": 100
    }
   ],
   "daily": [
@@ -702,6 +702,48 @@
  },
  "news": [
   {
+   "title": "Why Haven't We Had a Global Trade War?",
+   "source": "EUROPE SAYS",
+   "summary": "Europe basically hasn't followed America's lead, at all.",
+   "body": "Europe basically hasn't followed America's lead, at all. Why haven't other nations followed Trump's protectionist lead? Part of the answer is that America's protectionist lurch reflected some aspects of the U.S. situation that aren't matched in other nations. First, U.S. institutions give the president an unusual amount of power to impose tariffs without Congressional approval. Second, the personality cult around Trump has meant that the rules and procedures meant to constrain this power have effectively been null and void: U.S. agencies like the International Trade Commission are supposed to conduct investigations into whether tariffs are justified, but under Trump such investigations…",
+   "sources": [
+    "https://www.europesays.com/3418241/"
+   ],
+   "publishedAt": "2026-12-03T11:59:07Z",
+   "topic": "World",
+   "id": "C3B21047631806D213CE1FE6019E4849",
+   "provider": "Bigdata.com",
+   "sentiment": -0.46
+  },
+  {
+   "title": "US Warns Ukraine War Could Spread As Poland Seeks NATO Missile Defences",
+   "source": "Yahoo! News",
+   "summary": "US Secretary of State Marco Rubio has warned that Russia's prolonged war in Ukraine could spread beyond the country's borders, threatening wider European security.",
+   "body": "US Secretary of State Marco Rubio has warned that Russia's prolonged war in Ukraine could spread beyond the country's borders, threatening wider European security.",
+   "sources": [
+    "https://www.yahoo.com/news/videos/us-warns-ukraine-war-could-110000835.html"
+   ],
+   "publishedAt": "2026-12-03T11:21:04Z",
+   "topic": "World",
+   "id": "40373E959802F5A157F6C1CC1D2F4568",
+   "provider": "Bigdata.com",
+   "sentiment": -0.74
+  },
+  {
+   "title": "Geopolitics and World Politics Monthly, Issue 02",
+   "source": "EUROPE SAYS",
+   "summary": "The test on Russia's oil customers was not triggered.",
+   "body": "The test on Russia's oil customers was not triggered. Section 113 of the sanctions law aims at countries that buy Russian oil. I found no duty under it, effective before 28 October, that named a country for buying Russian crude or gas. I also wrote that no such duty \"could start before 28 October\". That stated my reading of the law as if it were a fact, and I withdraw it. I also wrote that Brazil \"may swing toward Washington\" in its runoff. The challenger who promised that lost. Brazil's electoral court gave Lula da Silva 51.79 per cent of valid votes. Oil price forecasts are scored in the separate Oil & Gas Letter. The United States is missing from Europe's list of six countries that…",
+   "sources": [
+    "https://www.europesays.com/3418175/"
+   ],
+   "publishedAt": "2026-12-03T11:14:27Z",
+   "topic": "World",
+   "id": "E0907FA2103711FF1121065281A520BC",
+   "provider": "Bigdata.com",
+   "sentiment": -0.58
+  },
+  {
    "title": "Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It",
    "source": "The Intercept",
    "summary": "Democratic voters have made clear they want the war to end now, but their leaders refuse to use their most powerful tool to do so.",
@@ -767,34 +809,6 @@
    "sentiment": -0.57
   },
   {
-   "title": "Europe Today: Marco Rubio warns war in Ukraine might spread beyond the country",
-   "source": "AOL.com",
-   "summary": "On today's show US Secretary of State Marco Rubio was in Brussels for a crucial meeting with NATO allies, as tensions grow on both sides of the Atlantic over the future of European security.",
-   "body": "On today's show US Secretary of State Marco Rubio was in Brussels for a crucial meeting with NATO allies, as tensions grow on both sides of the Atlantic over the future of European security. Our correspondent Shona Murray followed the story at NATO. Yemen is facing one of the world's worst humanitarian crises. But behind the headlines of hunger, displacement and collapsing healthcare lies another devastating emergency: the widespread threat of sexual and gender-based violence against women and girls. Francesco Galtieri, the United Nations Population Fund Representative in Yemen speaks about Yemen's reality. When and where to watch Europe Today? You can join Euronews' Stefan Grobe live on…",
-   "sources": [
-    "https://www.aol.co.uk/articles/europe-today-marco-rubio-warns-070219000.html"
-   ],
-   "publishedAt": "2026-12-03T07:21:40Z",
-   "topic": "World",
-   "id": "B26D880048CDB9C382E75E7CCE1C939F",
-   "provider": "Bigdata.com",
-   "sentiment": -0.02
-  },
-  {
-   "title": "US Congress passes bill to force release of more Epstein files",
-   "source": "Jacaranda 94.2",
-   "summary": "The Senate approved the Epstein Files Transparency Act II by unanimous consent, with no recorded vote, a day after it cleared the House of Representatives by an overwhelming 419-4 vote.",
-   "body": "The Senate approved the Epstein Files Transparency Act II by unanimous consent, with no recorded vote, a day after it cleared the House of Representatives by an overwhelming 419-4 vote. It now goes to Trump, who has not said whether he will sign it. The Epstein scandal has been a rare political vulnerability for the president, triggering one of the first serious rifts with his fiercely loyal MAGA movement -- well before the Iran war deepened divisions among his supporters. Once friends with Epstein, Trump is mentioned thousands of times in records already released, although many references are in news clippings and US authorities have not accused him of participating in Epstein's crimes.…",
-   "sources": [
-    "https://www.jacarandafm.com/news/news/us-congress-passes-bill-to-force-release-of-more-epste/"
-   ],
-   "publishedAt": "2026-12-03T05:43:34Z",
-   "topic": "World",
-   "id": "D22822FD9B5C27828F59247A14E748E1",
-   "provider": "Bigdata.com",
-   "sentiment": -0.64
-  },
-  {
    "title": "Trump Is on the Verge of Executing Nidal Hasan by Firing Squad",
    "source": "The Intercept",
    "summary": "Despite an order allowing the Fort Hood shooter to challenge his case in federal court, the Trump administration plans to execute him on Saturday.",
@@ -804,18 +818,6 @@
    ],
    "publishedAt": "2026-12-03T05:41:48Z",
    "topic": "Independent"
-  },
-  {
-   "title": "GLOBAL BRIEFING: Equities mixed as pressure mounts on Nvidia",
-   "source": "Alliance News",
-   "summary": "Brazil's economy shrank from the previous quarter for the first time in five years, official figures showed, in a blow to President Luiz Inacio Lula da Silva as he tries to reassure markets following his re-election.",
-   "body": "Brazil's economy shrank from the previous quarter for the first time in five years, official figures showed, in a blow to President Luiz Inacio Lula da Silva as he tries to reassure markets following his re-election. Gross domestic product in Latin America's biggest economy dipped 0.4% between July and September compared to the previous quarter. Over the last year, GDP growth now stands at a relatively anaemic two percent, the lowest rate since early 2021. A drop-off in services drove the decline. Investment and household spending also shrank, while agriculture and industry grew, but not enough to offset the dip. Venezuelan human rights activists protested Supreme Court nominees put…",
-   "sources": [],
-   "publishedAt": "2026-12-03T05:38:40Z",
-   "topic": "World",
-   "id": "5E7E8E35C6922B7BFC5E3EC3DFC8F812",
-   "provider": "Bigdata.com",
-   "sentiment": -0.66
   },
   {
    "title": "Investigate gas prices? Will do | Strictly Legal",
