@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T01:02:05Z",
+ "updatedAt": "2026-12-03T01:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59202.4297,
-   "changePct": -0.34,
+   "price": 59156.9883,
+   "changePct": -0.42,
    "prevClose": 59405.7891,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1657.58,
-   "changePct": -0.55,
+   "price": 1655.51,
+   "changePct": -0.67,
    "prevClose": 1666.75,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 87.19,
-   "changePct": 0.59,
+   "price": 87.34,
+   "changePct": 0.76,
    "prevClose": 86.68,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 92.77,
-   "changePct": 0.32,
+   "price": 92.94,
+   "changePct": 0.51,
    "prevClose": 92.47,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.11,
-   "changePct": -0.56,
+   "price": 37.24,
+   "changePct": -0.21,
    "prevClose": 37.32,
-   "note": "Gasoline 20.63 · Diesel 70.06",
+   "note": "Gasoline 20.73 · Diesel 70.26",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.521,
-   "changePct": -0.14,
+   "price": 3.52,
+   "changePct": -0.17,
    "prevClose": 3.526,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5672,
-   "changePct": 0.77,
+   "price": 2.573,
+   "changePct": 1.0,
    "prevClose": 2.5476,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.744,
-   "changePct": -0.49,
+   "price": 3.7523,
+   "changePct": -0.27,
    "prevClose": 3.7623,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.75,
+   "price": 3.74,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T00:11:01Z"
+   "asOf": "2026-12-03T01:10:41Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T00:11:01Z"
+   "asOf": "2026-12-03T01:10:41Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T00:11:01Z"
+   "asOf": "2026-12-03T01:10:41Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": 0.21,
    "note": "Week ago 3.5866 · Year ago 2.9975",
    "source": "AAA",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9698 · Year ago 3.132",
    "source": "AAA",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.35,
    "note": "Week ago 5.7645 · Year ago 3.7392",
    "source": "AAA",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.23,
    "note": "Week ago 6.1897 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3671.3,
-   "changePct": 1.24,
+   "price": 3678.6001,
+   "changePct": 1.45,
    "prevClose": 3626.2,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.47,
-   "changePct": 2.79,
+   "price": 44.77,
+   "changePct": 3.48,
    "prevClose": 43.265,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.638,
-   "changePct": 0.45,
+   "price": 5.6475,
+   "changePct": 0.62,
    "prevClose": 5.6125,
    "high52": 6.83,
    "low52": 5.16,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.855,
-   "changePct": 0.18,
+   "price": 104.934,
+   "changePct": 0.25,
    "prevClose": 104.671,
    "high52": 104.77,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T01:02:05Z"
+   "asOf": "2026-12-03T01:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-03T00:11:01Z"
+   "asOf": "2026-12-03T01:10:41Z"
   }
  ],
  "weather": {
@@ -700,6 +700,20 @@
  },
  "news": [
   {
+   "title": "Dollar Climbs as Traders Bet on US Growth, Interest Rate Hikes",
+   "source": "US News & World Report",
+   "summary": "By Tom Westbrook SING ORE, Dec 3 - The US dollar has swept to a &#8288;21-month &#8288;high against major peers as inflation and &#8288;economic growth in the United States propel market expectations for central bank…",
+   "body": "By Tom Westbrook SING ORE, Dec 3 - The US dollar has swept to a &#8288;21-month &#8288;high against major peers as inflation and &#8288;economic growth in the United States propel market expectations for central bank interest rate hikes, ahead of jobs data on Friday that could cement a hawkish outlook.",
+   "sources": [
+    "https://money.usnews.com/investing/news/articles/2026-12-02/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes"
+   ],
+   "publishedAt": "2026-12-03T01:04:44Z",
+   "topic": "Markets",
+   "id": "86CE4BB6352D64A5EE0DA7B931C3A43C",
+   "provider": "Bigdata.com",
+   "sentiment": 0.36
+  },
+  {
    "title": "NBC Censored a Gaza Ad. Its Owner’s CEO Is a Fan of Israel",
    "source": "Zeteo",
    "summary": "Plus, the latest edition of Mamdani Derangement Syndrome is truly insane.",
@@ -709,6 +723,76 @@
    ],
    "publishedAt": "2026-12-03T01:00:38Z",
    "topic": "Independent"
+  },
+  {
+   "title": "Won edges down to 1,326.5 per dollar amid strong US currency",
+   "source": "Chosun Biz",
+   "summary": "An employee organizes U.S.",
+   "body": "An employee organizes U.S. dollars at Hana Bank's Counterfeit Currency Response Center in Jung District, Seoul. /Courtesy of Yonhap News Agency The won stood at 1,326.5 per U.S. dollar at 9 a.m. on the 3rd, up 0.3 won, or 0.02%, from the previous trading day's daytime close. The exchange rate is expected to remain in the 1,320-won range without much volatility during the day. Based on daytime closing prices, it has remained in that range for three consecutive trading days, from the 30th of last month through the previous day. The dollar's strength has been cited as a factor behind the recent rise in the exchange rate. U.S. Treasury yields are also soaring as the likelihood of an interest…",
+   "sources": [
+    "https://biz.chosun.com/en/en-policy/2026/12/03/3SHOWZA2EVAYHHT6HPOSRO6CCY/"
+   ],
+   "publishedAt": "2026-12-03T00:41:42Z",
+   "topic": "Markets",
+   "id": "A66964CB3B85A90E128886613508DB8A",
+   "provider": "Bigdata.com",
+   "sentiment": -0.07
+  },
+  {
+   "title": "Petrol prices fall by record amount in single month, new data shows",
+   "source": "AOL.com",
+   "summary": "\"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price.",
+   "body": "\"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price. \"The US midterm election result has also calmed energy markets, amid a shift in foreign policy sentiment. \"As a result, we should see fuel prices falling further, with petrol dipping under 150p a litre in the next week or so, and diesel should soon drop below 185p. \"This is of course dependent on retailers passing on savings to consumers.\" The RAC advised drivers to shop around to find the cheapest fuel prices in their local areas which can be done through the organisation's fuel finder app. Motorists can also see fuel prices on Google Maps when…",
+   "sources": [
+    "https://www.aol.co.uk/articles/petrol-prices-fall-record-amount-000122000.html"
+   ],
+   "publishedAt": "2026-12-03T00:20:27Z",
+   "topic": "Energy",
+   "id": "C0170D117EF06CFE17EBFCF7B2E8C639",
+   "provider": "Bigdata.com",
+   "sentiment": -0.15
+  },
+  {
+   "title": "The Independent Petrol prices fall by record amount in single month, new data shows",
+   "source": "Yahoo! News",
+   "summary": "\"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price.",
+   "body": "\"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price. \"The US midterm election result has also calmed energy markets, amid a shift in foreign policy sentiment. \"As a result, we should see fuel prices falling further, with petrol dipping under 150p a litre in the next week or so, and diesel should soon drop below 185p. \"This is of course dependent on retailers passing on savings to consumers.\" The RAC advised drivers to shop around to find the cheapest fuel prices in their local areas which can be done through the organisation's fuel finder app. Motorists can also see fuel prices on Google Maps when…",
+   "sources": [
+    "https://uk.news.yahoo.com/petrol-prices-fall-record-amount-000122591.html"
+   ],
+   "publishedAt": "2026-12-03T00:15:33Z",
+   "topic": "Energy",
+   "id": "601142232F99F456E38EC34D5B8B07A4",
+   "provider": "Bigdata.com",
+   "sentiment": -0.15
+  },
+  {
+   "title": "US emergency oil stockpile plunges to lows not seen since 1982",
+   "source": "KTNV",
+   "summary": "RELATED STORY | Gas prices fall below $4 as more oil flows, but experts warn relief may not last While the SPR is still the world's largest stockpile of emergency crude, it is much less able to respond to future…",
+   "body": "RELATED STORY | Gas prices fall below $4 as more oil flows, but experts warn relief may not last While the SPR is still the world's largest stockpile of emergency crude, it is much less able to respond to future energy shocks that could arise from the Iran war or another incident. \"We're not out of the woods in the Middle East. And now our main line of defense against disruption has shrunk to near record-low levels,\" said Bob McNally, president and founder of Rapidan Energy Group. The Trump administration's emergency releases helped cushion the blow from Iran's closure of the Strait of Hormuz earlier this year, an unthinkable event that sent prices skyrocketing and threatened the world…",
+   "sources": [
+    "https://www.ktnv.com/us-news/us-emergency-oil-stockpile-plunges-to-lows-not-seen-since-1982"
+   ],
+   "publishedAt": "2026-12-03T00:13:52Z",
+   "topic": "Energy",
+   "id": "FC6F78C3B70270B817CCF2E23D86A70A",
+   "provider": "Bigdata.com",
+   "sentiment": -0.47
+  },
+  {
+   "title": "Price of petrol drops by a record amount in single month",
+   "source": "Yahoo! News",
+   "summary": "\"While the two major international conflicts that have driven up global fuel prices - the US-Israel war with Iran, and Russia's war with Ukraine - aren't over, the financial outlook for consumers has, for the time…",
+   "body": "\"While the two major international conflicts that have driven up global fuel prices - the US-Israel war with Iran, and Russia's war with Ukraine - aren't over, the financial outlook for consumers has, for the time being, improved,\" he said. \"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price. \"The US midterm election result has also calmed energy markets, amid a shift in foreign policy sentiment. \"As a result, we should see fuel prices falling further, with petrol dipping under 150p a litre in the next week or so, and diesel should soon drop below 185p. \"This is of course dependent on retailers passing on…",
+   "sources": [
+    "https://uk.news.yahoo.com/price-petrol-drops-record-amount-000109945.html"
+   ],
+   "publishedAt": "2026-12-03T00:06:52Z",
+   "topic": "Energy",
+   "id": "6E9406CEE692908B891E05DBD419DFF0",
+   "provider": "Bigdata.com",
+   "sentiment": -0.29
   },
   {
    "title": "Trump calls Sen. Chuck Schumer to congratulate him on his reelection as Democratic leader",
@@ -753,20 +837,6 @@
    "sentiment": -0.41
   },
   {
-   "title": "WTI Crude Oil futures top $87 despite 3.3M-barrel EIA build.",
-   "source": "CME Group",
-   "summary": "Jan WTI Crude Oil futures climbed over 1.4% to trade back above $87, extending Tuesday's nearly 5% gain as speculative flows and regional shipping disruptions supported prices.",
-   "body": "Jan WTI Crude Oil futures climbed over 1.4% to trade back above $87, extending Tuesday's nearly 5% gain as speculative flows and regional shipping disruptions supported prices. Meanwhile, the latest EIA report showed a weekly crude oil inventory build of 3.3 million barrels for the week of Nov. 27, bringing total stocks to 422.2 million barrels. That figure remains below the five-year average of 428.6 million barrels and more than 5 million barrels under year-ago levels. Refinery utilization reached 97.8%, while gasoline and distillate inventories posted builds of 1.1 million and 1.2 million barrels, respectively. In Natural Gas futures, the Jan contract edged down 0.2% to $3.47 as…",
-   "sources": [
-    "https://www.cmegroup.com/videos/2026/12/02/wti-crude-oil-futures-top-87-despite-3-3m-barrel-eia-build-12-.html"
-   ],
-   "publishedAt": "2026-12-02T22:37:02Z",
-   "topic": "Energy",
-   "id": "22799060CEE353DAC28094B19002ECEF",
-   "provider": "Bigdata.com",
-   "sentiment": -0.02
-  },
-  {
    "title": "How major US stock indexes fared Wednesday 12/2/2026",
    "source": "Yahoo! Finance",
    "summary": "Most of the U.S.",
@@ -781,60 +851,6 @@
    "sentiment": -0.15
   },
   {
-   "title": "Sector Update: Energy Stocks Rise Wednesday",
-   "source": "MT Newswires",
-   "summary": "04:06 PM EST, 12/02/2026 (MT Newswires) -- Energy stocks advanced Wednesday with the NYSE Energy Sector Index rising 1% and the State Street Energy Select Sector SPDR ETF (XLE) adding 0.8%.",
-   "body": "04:06 PM EST, 12/02/2026 (MT Newswires) -- Energy stocks advanced Wednesday with the NYSE Energy Sector Index rising 1% and the State Street Energy Select Sector SPDR ETF (XLE) adding 0.8%. The Philadelphia Oil Service Sector Index fell 0.5%, and the Dow Jones US Utilities Index climbed 1.4%. West Texas Intermediate crude oil rose 0.8% to $87.06 a barrel, and global benchmark Brent added 0.6% to $95.31 a barrel. Henry Hub natural gas futures increased 1% to $3.52 per 1 million BTU. In sector news, US crude oil stocks, including those in the Strategic Petroleum Reserve, rose by 300,000 barrels in the week ended Friday following a drop of 1.8 million in the previous week. Excluding…",
-   "sources": [],
-   "publishedAt": "2026-12-02T21:06:17Z",
-   "topic": "Energy",
-   "id": "293B1A6812369B340501D4436D843970",
-   "provider": "Bigdata.com",
-   "sentiment": 0.5
-  },
-  {
-   "title": "More Trump tariffs, Warren Buffett, and Grand Theft Auto VI",
-   "source": "SWI swissinfo.ch",
-   "summary": "Listen to the article Listening the article Toggle language selector Select your language Generated with artificial intelligence.",
-   "body": "Listen to the article Listening the article Toggle language selector Select your language Generated with artificial intelligence. +Switzerland's position on world affairs Welcome to our press review of events in the United States. Every Wednesday we look at how the Swiss media have reported and reacted to three major stories in the US - in politics, finance and science. Give or take the odd $150 billion, Warren Buffett and I were pretty similar: we both played table tennis and bridge and were partial to McDonald's. However, Buffett, who has died aged 96, wasn't a big traveller and rarely visited Europe (he never attended the World Economic Forum in Switzerland). Nevertheless, the Swiss…",
-   "sources": [
-    "https://www.swissinfo.ch/eng/various/more-trump-tariffs-warren-buffett-and-grand-theft-auto-vi/92422527"
-   ],
-   "publishedAt": "2026-12-02T20:49:16Z",
-   "topic": "World",
-   "id": "BB370839F7EB613618C7DEA27D42889D",
-   "provider": "Bigdata.com",
-   "sentiment": -0.21
-  },
-  {
-   "title": "Crude Oil Advances As Investors Assess U.S. Inventory Data Amid U.S.-Iran Re-escalation Concerns",
-   "source": "Nasdaq",
-   "summary": "Despite rising tensions between both nations, Qatar's Foreign Ministry Ibrahim bin Sultan Al Hashmi stressed that communications among all parties are ongoing with an aim to revive the negotiation process.",
-   "body": "Despite rising tensions between both nations, Qatar's Foreign Ministry Ibrahim bin Sultan Al Hashmi stressed that communications among all parties are ongoing with an aim to revive the negotiation process. The members of the Organization of Petroleum Exporting Countries met on Sunday and agreed to push the review process to calculate production targets to 2027. Reportedly, every member nation wants an increase in its market share. Data from the American Petroleum Institute revealed that U.S. crude oil inventories declined by 1,191,000 barrels in the week ending November 27, surpassing expectations for a 410,000-barrel draw and reversing the modest 126,000-barrel build recorded a week…",
-   "sources": [
-    "https://www.nasdaq.com/articles/crude-oil-advances-investors-assess-us-inventory-data-amid-us-iran-re-escalation-concerns"
-   ],
-   "publishedAt": "2026-12-02T20:12:03Z",
-   "topic": "Energy",
-   "id": "051AE66D7B80286A61373CB1F75000A6",
-   "provider": "Bigdata.com",
-   "sentiment": 0.0
-  },
-  {
-   "title": "US Congress passes Bill to force release of more Epstein files",
-   "source": "Straits Times",
-   "summary": "WASHINGTON - The US Congress approved legislation Dec 2 aimed at forcing President Donald Trump's administration to release more documents from its investigation into convicted sex offender Jeffrey Epstein,…",
-   "body": "WASHINGTON - The US Congress approved legislation Dec 2 aimed at forcing President Donald Trump's administration to release more documents from its investigation into convicted sex offender Jeffrey Epstein, escalating a bipartisan confrontation with the White House. The Senate approved the Epstein Files Transparency Act II by unanimous consent, with no recorded vote, a day after it cleared the House of Representatives by an overwhelming 419-4 vote. It now goes to Trump, who has not said whether he will sign it. The Epstein scandal has been a rare political vulnerability for the president, triggering one of the first serious rifts with his fiercely loyal MAGA movement - well before the…",
-   "sources": [
-    "https://www.straitstimes.com/world/united-states/us-congress-passes-bill-to-force-release-of-more-epstein-files?ref=latest-headlines"
-   ],
-   "publishedAt": "2026-12-02T20:10:40Z",
-   "topic": "World",
-   "id": "AF003975051E918054D75D590C9118B6",
-   "provider": "Bigdata.com",
-   "sentiment": -0.66
-  },
-  {
    "title": "Myanmar Was Found Guilty of Genocide. Israel Supporters Are Panicked.",
    "source": "The Intercept",
    "summary": "Pro-Israel writers worry the Myanmar ruling sets a risky precedent for potential accountability over Gaza, “given the genocide libel about Israel.”.",
@@ -844,20 +860,6 @@
    ],
    "publishedAt": "2026-12-02T20:01:48Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Robert Kiyosaki Says the Biggest Market Crash in History Is Underway",
-   "source": "Crypto Economy",
-   "summary": "TL;DR: Bitcoin Price: The leading cryptocurrency was trading near $60,000 on December 2, 2026 , sitting roughly $30,000 below its level recorded a year ago.",
-   "body": "TL;DR: Bitcoin Price: The leading cryptocurrency was trading near $60,000 on December 2, 2026 , sitting roughly $30,000 below its level recorded a year ago. Nvidia Performance: Shares of the tech company fell 14% on November 20 , extending a seven-week losing streak and erasing nearly $2.6 trillion in market capitalization. Next Monetary Meeting: Financial markets await the Federal Reserve (Fed) monetary policy meeting, scheduled for December 8 and 9, 2026 . For Robert Kiyosaki , the biggest market crash in history is already underway. The author and investor posted on his X account that the magnitude of the current contraction would surpass the 1929 financial crisis and simultaneously…",
-   "sources": [
-    "https://crypto-economy.com/robert-kiyosaki-says-the-biggest-market-crash-in-history-is-underway/"
-   ],
-   "publishedAt": "2026-12-02T18:53:23Z",
-   "topic": "Markets",
-   "id": "ECF29C3EE6AC36E1826B448E7B53C51E",
-   "provider": "Bigdata.com",
-   "sentiment": -0.82
   },
   {
    "title": "Here’s How Democrats in Congress Hold ‘King’ Trump Accountable",
