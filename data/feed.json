@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T04:02:04Z",
+ "updatedAt": "2026-12-03T04:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59312.6211,
-   "changePct": 0.77,
+   "price": 59200.4688,
+   "changePct": 0.58,
    "prevClose": 58856.5898,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1662.11,
-   "changePct": 1.05,
+   "price": 1660.1,
+   "changePct": 0.92,
    "prevClose": 1644.9,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 87.08,
-   "changePct": 0.46,
+   "price": 87.0,
+   "changePct": 0.37,
    "prevClose": 86.68,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 92.57,
-   "changePct": 0.11,
+   "price": 92.52,
+   "changePct": 0.05,
    "prevClose": 92.47,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.28,
-   "changePct": -0.11,
+   "price": 37.26,
+   "changePct": -0.16,
    "prevClose": 37.32,
-   "note": "Gasoline 20.83 · Diesel 70.19",
+   "note": "Gasoline 20.82 · Diesel 70.14",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.501,
-   "changePct": -0.71,
+   "price": 3.496,
+   "changePct": -0.85,
    "prevClose": 3.526,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5693,
-   "changePct": 0.85,
+   "price": 2.5671,
+   "changePct": 0.77,
    "prevClose": 2.5476,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7445,
-   "changePct": -0.47,
+   "price": 3.7415,
+   "changePct": -0.55,
    "prevClose": 3.7623,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.73,
    "changePct": -0.3,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T03:10:42Z"
+   "asOf": "2026-12-03T03:10:46Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T03:10:42Z"
+   "asOf": "2026-12-03T03:10:46Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T03:10:42Z"
+   "asOf": "2026-12-03T03:10:46Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": 0.21,
    "note": "Week ago 3.5866 · Year ago 2.9975",
    "source": "AAA",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9698 · Year ago 3.132",
    "source": "AAA",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.35,
    "note": "Week ago 5.7645 · Year ago 3.7392",
    "source": "AAA",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.23,
    "note": "Week ago 6.1897 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3696.8999,
-   "changePct": 1.95,
+   "price": 3692.1001,
+   "changePct": 1.82,
    "prevClose": 3626.2,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 46.005,
-   "changePct": 6.33,
+   "price": 45.875,
+   "changePct": 6.03,
    "prevClose": 43.265,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.692,
-   "changePct": 1.42,
+   "price": 5.6945,
+   "changePct": 1.46,
    "prevClose": 5.6125,
    "high52": 6.83,
    "low52": 5.16,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 105.029,
+   "price": 105.025,
    "changePct": 0.34,
    "prevClose": 104.671,
    "high52": 104.77,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T04:02:04Z"
+   "asOf": "2026-12-03T04:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,30 +339,21 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-03T03:10:42Z"
+   "asOf": "2026-12-03T03:10:46Z"
   }
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
-  "condition": "clearNight",
-  "conditionText": "Partly Cloudy",
-  "temp": 37,
-  "high": 37,
+  "condition": "cloud",
+  "conditionText": "Mostly Cloudy",
+  "temp": 36,
+  "high": 36,
   "low": 34,
-  "humidity": 75,
+  "humidity": 79,
   "wind": 1,
   "summary": "Partly cloudy, with a low around 34. South wind around 1 mph. Partly cloudy, with a low around 34. South wind around 1 mph. Mostly sunny. High near 57, with temperatures falling to around 52 in the afternoon. South wind 1 to 6 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-02T22:00:00-05:00",
-    "temp": 37,
-    "condition": "clearNight",
-    "conditionText": "Partly Cloudy",
-    "precipPct": 0,
-    "wind": 1,
-    "humidity": 75
-   },
    {
     "time": "2026-12-02T23:00:00-05:00",
     "temp": 36,
@@ -569,6 +560,15 @@
     "precipPct": 0,
     "wind": 3,
     "humidity": 79
+   },
+   {
+    "time": "2026-12-03T22:00:00-05:00",
+    "temp": 46,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
+    "precipPct": 0,
+    "wind": 3,
+    "humidity": 79
    }
   ],
   "daily": [
@@ -582,7 +582,7 @@
      "summary": "Partly cloudy, with a low around 34. South wind around 1 mph.",
      "precipPct": 0
     },
-    "high": 37,
+    "high": 36,
     "conditionText": "Partly Cloudy",
     "condition": "clearNight",
     "summary": "Partly cloudy, with a low around 34. South wind around 1 mph.",
@@ -700,6 +700,34 @@
  },
  "news": [
   {
+   "title": "War for Ukraine Day 1,742: Russia Is Taking Advantage of Trump Cutting Off Aid & Military Sales to Ukraine",
+   "source": "Balloon-Juice.com",
+   "summary": "In letters from prison, he reported being beaten and tortured with electric shocks in Moscow.",
+   "body": "In letters from prison, he reported being beaten and tortured with electric shocks in Moscow. In September, a Russian court sentenced him to life imprisonment. Ukraine has included Grekin on its prisoner exchange lists. The US: Reporter: Has Putin accepted your invitation for the G20 meeting? Trump: I really don't know, but Russia is coming, yes. Holy crap, Jensen Huang is now having an affair with Russia! Reporter: Are you committing to defend NATO with Article 5? Trump: They know what has to happen. NATO is a whole new place now. That answer was nothing but nyet. [embedded content] Sen. Durbin: \"When is United States going to keep its word to stand behind Ukraine, and make it clear…",
+   "sources": [
+    "https://balloon-juice.com/2026/12/02/war-for-ukraine-day-1742-russia-is-taking-advantage-of-trump-cutting-off-aid-military-sales-to-ukraine/"
+   ],
+   "publishedAt": "2026-12-03T04:02:58Z",
+   "topic": "World",
+   "id": "814A9ED4D555C3412F4F4158BA8E915B",
+   "provider": "Bigdata.com",
+   "sentiment": -0.59
+  },
+  {
+   "title": "Price of petrol drops by record amount in single month",
+   "source": "MSN (UK Edition)",
+   "summary": "\"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price.",
+   "body": "\"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price. \"The US midterm election result has also calmed energy markets, amid a shift in foreign policy sentiment. \"As a result, we should see fuel prices falling further, with petrol dipping under 150p a litre in the next week or so, and diesel should soon drop below 185p. \"This is of course dependent on retailers passing on savings to consumers.\" AA president Edmund King said: \"Any drop in the average pump price of petrol and diesel will be a big boost in the cost-of-living crisis for drivers, businesses and families ahead of Christmas. \" Households are going…",
+   "sources": [
+    "https://www.msn.com/en-gb/money/general/price-of-petrol-drops-by-record-amount-in-single-month/ar-AA2iJtOx"
+   ],
+   "publishedAt": "2026-12-03T03:39:55Z",
+   "topic": "Energy",
+   "id": "5EB2A43592C02A3C3F86CA1A90341628",
+   "provider": "Bigdata.com",
+   "sentiment": -0.29
+  },
+  {
    "title": "Oil surges further as crisis in Hormuz intensifies, Brent around $96",
    "source": "MSN (International)",
    "summary": "As the end of the trading year approaches, many investors have moved to the sidelines.",
@@ -809,20 +837,6 @@
    "sentiment": -0.15
   },
   {
-   "title": "Price of petrol drops by a record amount in single month",
-   "source": "Yahoo! News",
-   "summary": "\"While the two major international conflicts that have driven up global fuel prices - the US-Israel war with Iran, and Russia's war with Ukraine - aren't over, the financial outlook for consumers has, for the time…",
-   "body": "\"While the two major international conflicts that have driven up global fuel prices - the US-Israel war with Iran, and Russia's war with Ukraine - aren't over, the financial outlook for consumers has, for the time being, improved,\" he said. \"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price. \"The US midterm election result has also calmed energy markets, amid a shift in foreign policy sentiment. \"As a result, we should see fuel prices falling further, with petrol dipping under 150p a litre in the next week or so, and diesel should soon drop below 185p. \"This is of course dependent on retailers passing on…",
-   "sources": [
-    "https://uk.news.yahoo.com/price-petrol-drops-record-amount-000109945.html"
-   ],
-   "publishedAt": "2026-12-03T00:06:52Z",
-   "topic": "Energy",
-   "id": "6E9406CEE692908B891E05DBD419DFF0",
-   "provider": "Bigdata.com",
-   "sentiment": -0.29
-  },
-  {
    "title": "Trump calls Sen. Chuck Schumer to congratulate him on his reelection as Democratic leader",
    "source": "KTAR",
    "summary": "In Trump's second term, Schumer and Democrats have strongly pushed back on his immigration policies, his tariffs and the Iran war.",
@@ -835,20 +849,6 @@
    "id": "0CEA45D4B11527DA62349AA7D88755BF",
    "provider": "Bigdata.com",
    "sentiment": -0.63
-  },
-  {
-   "title": "Letters for Dec. 3: Phasing out fossil fuels is hiking electricity costs",
-   "source": "The Virginian-Pilot",
-   "summary": "If this were truly to \"save the planet\" perhaps the cost of imports would be justified, but the carbon dioxide reduction from these policies would lower global temperatures by at most 0.001°C in 100 years.",
-   "body": "If this were truly to \"save the planet\" perhaps the cost of imports would be justified, but the carbon dioxide reduction from these policies would lower global temperatures by at most 0.001°C in 100 years. The preposterous assumption is that if Virginia destroys its economy and drives its citizens into poverty, China and India will follow suit. No one truly believes that, but these plans create huge mitigation and climate justice slush funds for politically powerful NGOs. Consequences Elections have consequences, and the impact of the Democrats' decisive wins in the midterms was especially apparent at President Donald Trump's recent meeting in China with the Chinese and Russian…",
-   "sources": [
-    "https://www.pilotonline.com/2026/12/02/letters-for-dec-3-phasing-out-fossil-fuels-is-hiking-electricity-costs/"
-   ],
-   "publishedAt": "2026-12-02T23:02:52Z",
-   "topic": "World",
-   "id": "D852D95E6195DADEBE66C27854C22A71",
-   "provider": "Bigdata.com",
-   "sentiment": -0.59
   },
   {
    "title": "Myanmar Was Found Guilty of Genocide. Israel Supporters Are Panicked.",
