@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T00:47:04Z",
+ "updatedAt": "2026-12-03T01:02:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 59145.0391,
-   "changePct": -0.44,
+   "price": 59202.4297,
+   "changePct": -0.34,
    "prevClose": 59405.7891,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1655.38,
-   "changePct": -0.68,
+   "price": 1657.58,
+   "changePct": -0.55,
    "prevClose": 1666.75,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 87.16,
-   "changePct": 0.55,
+   "price": 87.19,
+   "changePct": 0.59,
    "prevClose": 86.68,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.2,
-   "changePct": -0.32,
+   "price": 37.11,
+   "changePct": -0.56,
    "prevClose": 37.32,
-   "note": "Gasoline 20.75 · Diesel 70.09",
+   "note": "Gasoline 20.63 · Diesel 70.06",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.519,
-   "changePct": -0.2,
+   "price": 3.521,
+   "changePct": -0.14,
    "prevClose": 3.526,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5693,
-   "changePct": 0.85,
+   "price": 2.5672,
+   "changePct": 0.77,
    "prevClose": 2.5476,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": 0.21,
    "note": "Week ago 3.5866 · Year ago 2.9975",
    "source": "AAA",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9698 · Year ago 3.132",
    "source": "AAA",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.35,
    "note": "Week ago 5.7645 · Year ago 3.7392",
    "source": "AAA",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.23,
    "note": "Week ago 6.1897 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3671.1001,
+   "price": 3671.3,
    "changePct": 1.24,
    "prevClose": 3626.2,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.465,
-   "changePct": 2.77,
+   "price": 44.47,
+   "changePct": 2.79,
    "prevClose": 43.265,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.6345,
-   "changePct": 0.39,
+   "price": 5.638,
+   "changePct": 0.45,
    "prevClose": 5.6125,
    "high52": 6.83,
    "low52": 5.16,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.842,
-   "changePct": 0.16,
+   "price": 104.855,
+   "changePct": 0.18,
    "prevClose": 104.671,
    "high52": 104.77,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T00:47:04Z"
+   "asOf": "2026-12-03T01:02:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -345,33 +345,15 @@
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "clearNight",
-  "conditionText": "Clear",
-  "temp": 41,
-  "high": 41,
+  "conditionText": "Mostly Clear",
+  "temp": 39,
+  "high": 39,
   "low": 34,
-  "humidity": 67,
-  "wind": 2,
+  "humidity": 73,
+  "wind": 1,
   "summary": "Partly cloudy, with a low around 34. South wind around 2 mph. Partly cloudy, with a low around 34. South wind around 2 mph. Mostly sunny. High near 57, with temperatures falling to around 52 in the afternoon. South wind 1 to 6 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-02T18:00:00-05:00",
-    "temp": 41,
-    "condition": "clearNight",
-    "conditionText": "Clear",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 67
-   },
-   {
-    "time": "2026-12-02T19:00:00-05:00",
-    "temp": 40,
-    "condition": "clearNight",
-    "conditionText": "Mostly Clear",
-    "precipPct": 0,
-    "wind": 1,
-    "humidity": 70
-   },
    {
     "time": "2026-12-02T20:00:00-05:00",
     "temp": 39,
@@ -569,6 +551,24 @@
     "precipPct": 0,
     "wind": 6,
     "humidity": 69
+   },
+   {
+    "time": "2026-12-03T18:00:00-05:00",
+    "temp": 50,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
+    "precipPct": 0,
+    "wind": 5,
+    "humidity": 71
+   },
+   {
+    "time": "2026-12-03T19:00:00-05:00",
+    "temp": 48,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
+    "precipPct": 0,
+    "wind": 5,
+    "humidity": 77
    }
   ],
   "daily": [
@@ -582,7 +582,7 @@
      "summary": "Partly cloudy, with a low around 34. South wind around 2 mph.",
      "precipPct": 0
     },
-    "high": 41,
+    "high": 39,
     "conditionText": "Partly Cloudy",
     "condition": "clearNight",
     "summary": "Partly cloudy, with a low around 34. South wind around 2 mph.",
@@ -699,6 +699,17 @@
   ]
  },
  "news": [
+  {
+   "title": "NBC Censored a Gaza Ad. Its Owner’s CEO Is a Fan of Israel",
+   "source": "Zeteo",
+   "summary": "Plus, the latest edition of Mamdani Derangement Syndrome is truly insane.",
+   "body": "Plus, the latest edition of Mamdani Derangement Syndrome is truly insane.",
+   "sources": [
+    "https://zeteo.com/p/nbc-censored-a-gaza-ad-its-owners"
+   ],
+   "publishedAt": "2026-12-03T01:00:38Z",
+   "topic": "Independent"
+  },
   {
    "title": "Trump calls Sen. Chuck Schumer to congratulate him on his reelection as Democratic leader",
    "source": "KTAR",
@@ -879,17 +890,6 @@
     "https://theintercept.com/2026/12/02/us-ecuador-military-operations-air-base/"
    ],
    "publishedAt": "2026-12-02T13:29:38Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "First Draft: 🎤 🎭 Trump Launched a War on Jimmy Kimmel. The Comedian Is Winning the Fight",
-   "source": "Zeteo",
-   "summary": "The ABC host’s glee at a reverse for FCC chief Brendan Carr showed he has the upper hand over our doofus president",
-   "body": "The ABC host’s glee at a reverse for FCC chief Brendan Carr showed he has the upper hand over our doofus president. On Capitol Hill, Jensen Huang of Nvidia sought to ride out a storm of his own.",
-   "sources": [
-    "https://zeteo.com/p/trump-launched-a-war-on-jimmy-kimmel"
-   ],
-   "publishedAt": "2026-12-02T12:17:14Z",
    "topic": "Independent"
   },
   {
