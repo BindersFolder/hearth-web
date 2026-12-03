@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T21:02:04Z",
+ "updatedAt": "2026-12-03T21:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,101 +35,101 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 276.69,
-   "changePct": 0.28,
+   "price": 276.71,
+   "changePct": 0.29,
    "prevClose": 275.91,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 52490.1914,
-   "changePct": -10.82,
+   "price": 52221.2188,
+   "changePct": -11.27,
    "prevClose": 58856.5898,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1617.61,
-   "changePct": -1.66,
+   "price": 1609.61,
+   "changePct": -2.15,
    "prevClose": 1644.9,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 84.21,
-   "changePct": -3.1,
+   "price": 84.24,
+   "changePct": -3.06,
    "prevClose": 86.9,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
    "name": "WTI spot",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 82.24,
+   "price": 86.72,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T20:10:59Z"
+   "asOf": "2026-12-03T21:10:01Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 90.09,
-   "changePct": -2.56,
+   "price": 90.1,
+   "changePct": -2.55,
    "prevClose": 92.46,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
    "name": "Brent spot",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 91.8,
+   "price": 98.28,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-02T20:10:59Z"
+   "asOf": "2026-12-03T21:10:01Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 36.26,
-   "changePct": -2.68,
+   "price": 36.24,
+   "changePct": -2.74,
    "prevClose": 37.26,
-   "note": "Gasoline 21.24 · Diesel 66.29",
+   "note": "Gasoline 21.22 · Diesel 66.29",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.683,
-   "changePct": 5.44,
+   "price": 3.688,
+   "changePct": 5.58,
    "prevClose": 3.493,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5108,
-   "changePct": -2.13,
+   "price": 2.511,
+   "changePct": -2.12,
    "prevClose": 2.5655,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.5834,
-   "changePct": -4.13,
+   "price": 3.584,
+   "changePct": -4.11,
    "prevClose": 3.7377,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.59,
-   "changePct": 0.0,
+   "price": 3.74,
+   "changePct": 4.2,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T20:10:08Z"
+   "asOf": "2026-12-03T21:10:01Z"
   },
   {
    "symbol": "JET",
@@ -190,10 +190,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.4,
+   "price": 3.34,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T20:10:08Z"
+   "asOf": "2026-12-03T21:10:01Z"
   },
   {
    "symbol": "PROPANE",
@@ -201,10 +201,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 0.97,
+   "price": 1.02,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T20:10:08Z"
+   "asOf": "2026-12-03T21:10:01Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": 0.19,
    "note": "Week ago 3.5554 · Year ago 2.999",
    "source": "AAA",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7246 · Year ago 3.7339",
    "source": "AAA",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3768.3,
-   "changePct": 2.46,
+   "price": 3765.8,
+   "changePct": 2.39,
    "prevClose": 3678.0,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 46.2,
-   "changePct": 1.28,
+   "price": 46.25,
+   "changePct": 1.39,
    "prevClose": 45.615,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.687,
-   "changePct": 0.1,
+   "price": 5.688,
+   "changePct": 0.11,
    "prevClose": 5.6815,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 105.064,
-   "changePct": -0.0,
+   "price": 105.058,
+   "changePct": -0.01,
    "prevClose": 105.067,
    "high52": 104.9,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 18.6,
+   "price": 18.37,
    "changePct": null,
    "prevClose": 18.39,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T21:02:04Z"
+   "asOf": "2026-12-03T21:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Neutral",
    "source": "Stocklake",
-   "asOf": "2026-12-03T20:10:08Z"
+   "asOf": "2026-12-03T21:10:01Z"
   }
  ],
  "weather": {
@@ -702,16 +702,53 @@
  },
  "news": [
   {
+   "title": "Is AI About to Break Encryption? Here’s What You Need to Know",
+   "source": "Zeteo",
+   "summary": "We answer 9 of the most pressing questions about post-quantum cryptography, ‘harvest now, decrypt later,’ and more following the latest warning from AI companies.",
+   "body": "We answer 9 of the most pressing questions about post-quantum cryptography, ‘harvest now, decrypt later,’ and more following the latest warning from AI companies.",
+   "sources": [
+    "https://zeteo.com/p/is-ai-break-encryption-quantum-cryptography-explainer"
+   ],
+   "publishedAt": "2026-12-03T21:01:31Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "Sector Update: Energy Stocks Decline Late Afternoon",
+   "source": "MT Newswires",
+   "summary": "03:57 PM EST, 12/03/2026 (MT Newswires) -- Energy stocks were lower late Thursday afternoon, with the NYSE Energy Sector Index falling 1.1% and the State Street Energy Select Sector SPDR ETF (XLE) shedding 1.2%.",
+   "body": "03:57 PM EST, 12/03/2026 (MT Newswires) -- Energy stocks were lower late Thursday afternoon, with the NYSE Energy Sector Index falling 1.1% and the State Street Energy Select Sector SPDR ETF (XLE) shedding 1.2%. The Philadelphia Oil Service Sector Index was falling 1.3%, and the Dow Jones US Utilities Index was up 0.3%. Front-month West Texas Intermediate crude oil fell 3.1% to $84.29 a barrel, and the global benchmark Brent crude contract shed 2.6% to $92.83 a barrel. Henry Hub natural gas futures rose 3.7% to $3.68 per 1 million BTU. In sector news, US natural gas stocks fell by 24 billion cubic feet in the week ended Nov. 27, above the 21 billion cubic foot decrease expected in a…",
+   "sources": [],
+   "publishedAt": "2026-12-03T20:57:44Z",
+   "topic": "Energy",
+   "id": "A68B4627E8B6FACD34A516F28FAD89CC",
+   "provider": "Bigdata.com",
+   "sentiment": -0.43
+  },
+  {
+   "title": "Oil is trading lower following a weekly petroleum status report from the U.S. Energy Information Administration that included a 3.3 million-barrel build in U.S. commercial crude inventories and a 1.1 million-barrel build in gasoline inventories. This offsets concerns about the impact of attacks on tankers in the Persian Gulf region.",
+   "source": "Benzinga",
+   "summary": "Oil is trading lower following a weekly petroleum status report from the U.S.",
+   "body": "Oil is trading lower following a weekly petroleum status report from the U.S. Energy Information Administration that included a 3.3 million-barrel build in U.S. commercial crude inventories and a 1.1 million-barrel build in gasoline inventories. This offsets concerns about the impact of attacks on tankers in the Persian Gulf region.",
+   "sources": [
+    "https://www.benzinga.com/node/63854371?utm_campaign=partner_feed&utm_medium=feed&utm_source=ravenpack"
+   ],
+   "publishedAt": "2026-12-03T20:44:14Z",
+   "topic": "Energy",
+   "id": "A95D32A8DD4407064CA4C151693061D1",
+   "provider": "Bigdata.com",
+   "sentiment": -0.36
+  },
+  {
    "title": "Crude Oil Tumbles As U.S. Inventory Data Overshadows Concerns Of Gulf Supply Disruptions",
-   "source": "FinanzNachrichten News",
+   "source": "Nasdaq",
    "summary": "U.S.",
    "body": "U.S. crude oil inventories were 2.00% below the five-year average for this time of year. Of note, in November alone, U.S. crude oil inventories increased for four consecutive weeks, and overall, climbed to a record high for the sixth straight week. Similarly, gasoline and middle distillate stocks increased by 1,138,000 barrels and 1,193,000 barrels, respectively. Yesterday, the Chief of Staff of Iranian armed forces Ali Abdollahi warned that regional energy infrastructure could face retaliatory attacks if Iranian facilities were targeted by the U.S. Late last month, admitting that talks were ongoing with Iran, U.S. President Donald Trump stated that he preferred to defer any decision on…",
    "sources": [
-    "https://www.finanznachrichten.de/nachrichten-2026-12/70300433-crude-oil-tumbles-as-u-s-inventory-data-overshadows-concerns-of-gulf-supply-disruptions-020.htm"
+    "https://www.nasdaq.com/articles/crude-oil-tumbles-us-inventory-data-overshadows-concerns-gulf-supply-disruptions"
    ],
-   "publishedAt": "2026-12-03T20:01:56Z",
+   "publishedAt": "2026-12-03T20:10:56Z",
    "topic": "Energy",
-   "id": "CDF54D2B84F737CA4B1C969426001493",
+   "id": "507370D46CA6FAA288DEF6FBC05D315B",
    "provider": "Bigdata.com",
    "sentiment": -0.42
   },
@@ -767,6 +804,20 @@
    "sentiment": -0.21
   },
   {
+   "title": "Which way forward for the US Left?",
+   "source": "Canadian Dimension",
+   "summary": "Triumph of capitalist centrism The good news for the people of the United States and world is that Trump and the Republicans were wiped out.",
+   "body": "Triumph of capitalist centrism The good news for the people of the United States and world is that Trump and the Republicans were wiped out. The bad news is that the Democratic Party won. Contrary to some popular misperception, this party is not a democratic socialist one but a capitalist one tightly controlled by rich donors and a party bureaucracy committed to the existing social and economic order, albeit with this or that minor liberal reform. Most of the party's victorious candidates in federal, state, and local elections are pro-capitalist centrists. They have co-opted progressive language about affordability, focusing on bread-and-butter issues, and tied that to Ezra Klein's…",
+   "sources": [
+    "https://canadiandimension.com/articles/view/which-way-forward-for-the-us-left"
+   ],
+   "publishedAt": "2026-12-03T18:35:20Z",
+   "topic": "World",
+   "id": "5BB1B3DB2C5191064475DE5D64E3D760",
+   "provider": "Bigdata.com",
+   "sentiment": -0.17
+  },
+  {
    "title": "Oil Falls as Investors Weigh Mounting Supply Against Gulf Shipping ...",
    "source": "Ground News",
    "summary": "The latest oil and gas news, dedicated to all things oil and gas: people, technologies, transactions, trends, and macro-economic analysis that impact commodity prices.",
@@ -779,20 +830,6 @@
    "id": "FD02FAEA0D8C24F3A506335214193E78",
    "provider": "Bigdata.com",
    "sentiment": 0.0
-  },
-  {
-   "title": "Gas Price Fixing Exposed: It's Not What You Think!",
-   "source": "Yahoo! Finance",
-   "summary": "The explanation is far less dramatic than the political spin.",
-   "body": "The explanation is far less dramatic than the political spin. Crude oil prices fell, seasonal demand patterns began shifting, and the gasoline market moved with those changes. Retail prices don't always follow crude oil prices immediately. Refining costs, inventories, transportation, regional supply, taxes, and wholesale contracts all influence what drivers see on the sign. But the timeline is clear: gasoline prices were moving down before Election Day. So let's stop pretending a new Congress made it happen. There is, however, a much bigger question that deserves attention, and it has nothing to do with campaign speeches. Who, or what, is helping determine the price at the pump? I…",
-   "sources": [
-    "https://finance.yahoo.com/energy/articles/gas-price-fixing-exposed-not-172535952.html"
-   ],
-   "publishedAt": "2026-12-03T18:22:52Z",
-   "topic": "Energy",
-   "id": "3AC92CEF46FAA0EE5624507B232E9066",
-   "provider": "Bigdata.com",
-   "sentiment": -0.02
   },
   {
    "title": "Congress Set To Vote On Banning Chinese Cars In The U.S. Until 2042",
@@ -823,34 +860,6 @@
    "sentiment": -0.39
   },
   {
-   "title": "New Jobless Claims Fall to 1969 Levels, Huang Back on the Hill",
-   "source": "Nasdaq",
-   "summary": "These numbers follow the Manufacturing PMI and ISM Manufacturing results on Tuesday, which both dipped slightly from October levels, to 53.8 and 55.4, respectively.",
-   "body": "These numbers follow the Manufacturing PMI and ISM Manufacturing results on Tuesday, which both dipped slightly from October levels, to 53.8 and 55.4, respectively. Take these productivity figures with the overall historic jobless claims, and it becomes difficult to explain that the U.S. economy is experiencing hardship. (Of course, these numbers do not take inflation into account.) Factory Orders for October are expected to register in positive territory for the fourth straight month, even if they step back to an estimated +0.5% from +1.8% reported the prior month. We haven't seen a notable pop in either direction since this past April's +5.3%, but perhaps a low and slow grind higher is…",
-   "sources": [
-    "https://www.nasdaq.com/articles/new-jobless-claims-fall-1969-levels-huang-back-hill"
-   ],
-   "publishedAt": "2026-12-03T17:37:40Z",
-   "topic": "Markets",
-   "id": "2660B1394AD9879C0E19185134DDCB3C",
-   "provider": "Bigdata.com",
-   "sentiment": -0.4
-  },
-  {
-   "title": "Fox News Promotes Fear Of Muslim Takeover Of The World",
-   "source": "Crooks and Liars",
-   "summary": "Fear and hate is all Republicans have left.",
-   "body": "Fear and hate is all Republicans have left. Fox News continued fearmongering against Senate elect Abdul El-Sayed when host Will Cain put up statistics predicting that worldwide by 2035, Muslims might outpace Christians globally, and then he segued into the U.S. and warned America might be taken over because the population is getting smaller. Republicans used fear of Muslims taking over and Sharia law becoming the U.S. preferred religion as a way to try to smear El-Sayed. It failed. Being racist didn't help Republicans in the midterms, and it surely will not help now. But it shows how completely corrupt, hateful, and bankrupt the MAGA cult and the entire Republican party has become. This…",
-   "sources": [
-    "https://crooksandliars.com/2026/12/fox-news-promotes-fear-muslim-take-over-us"
-   ],
-   "publishedAt": "2026-12-03T17:14:36Z",
-   "topic": "World",
-   "id": "2ABA01A81D672780BEF4193F5CAFCD31",
-   "provider": "Bigdata.com",
-   "sentiment": -0.66
-  },
-  {
    "title": "Congress passes new Epstein bill; Fuel shortages in Gaza; Ansarallah strike kills Syrian military officials in Saudi Arabia",
    "source": "Drop Site News",
    "summary": "Drop Site Daily: December 3, 2026.",
@@ -870,17 +879,6 @@
     "https://zeteo.com/p/matt-bernstein-anti-zionism"
    ],
    "publishedAt": "2026-12-03T16:02:04Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "First Draft: Did Jon Ossoff Just Blow His Chance for 2028?",
-   "source": "Zeteo",
-   "summary": "The young Georgia senator has become a Democratic star but his abstention in the leadership vote between Chuck Schumer and Chris Van Hollen means he has some explaining to do",
-   "body": "The young Georgia senator has become a Democratic star but his abstention in the leadership vote between Chuck Schumer and Chris Van Hollen means he has some explaining to do. So does Jensen Huang.",
-   "sources": [
-    "https://zeteo.com/p/did-jon-ossoff-just-blow-his-chance"
-   ],
-   "publishedAt": "2026-12-03T12:16:26Z",
    "topic": "Independent"
   },
   {
