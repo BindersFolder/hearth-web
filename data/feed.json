@@ -1,90 +1,90 @@
 {
- "updatedAt": "2026-12-03T15:02:05Z",
+ "updatedAt": "2026-12-03T15:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 735.61,
-   "changePct": 0.08,
+   "price": 735.41,
+   "changePct": 0.05,
    "prevClose": 735.04,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 667.38,
-   "changePct": 0.94,
+   "price": 668.0,
+   "changePct": 1.03,
    "prevClose": 661.1692,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 509.75,
-   "changePct": -0.06,
+   "price": 509.17,
+   "changePct": -0.18,
    "prevClose": 510.0686,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 274.73,
-   "changePct": -0.43,
+   "price": 275.505,
+   "changePct": -0.15,
    "prevClose": 275.91,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 52686.2305,
-   "changePct": -10.48,
+   "price": 53010.3711,
+   "changePct": -9.93,
    "prevClose": 58856.5898,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1565.27,
-   "changePct": -4.84,
+   "price": 1591.5699,
+   "changePct": -3.24,
    "prevClose": 1644.9,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 84.76,
-   "changePct": -2.46,
+   "price": 84.74,
+   "changePct": -2.49,
    "prevClose": 86.9,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 90.45,
-   "changePct": -2.17,
+   "price": 90.36,
+   "changePct": -2.27,
    "prevClose": 92.46,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 36.96,
-   "changePct": -0.81,
+   "price": 36.89,
+   "changePct": -0.99,
    "prevClose": 37.26,
-   "note": "Gasoline 21.21 · Diesel 68.47",
+   "note": "Gasoline 21.10 · Diesel 68.48",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.56,
-   "changePct": 1.92,
+   "price": 3.549,
+   "changePct": 1.6,
    "prevClose": 3.493,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.523,
-   "changePct": -1.66,
+   "price": 2.5199,
+   "changePct": -1.78,
    "prevClose": 2.5655,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.6484,
-   "changePct": -2.39,
+   "price": 3.648,
+   "changePct": -2.4,
    "prevClose": 3.7377,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.65,
+   "price": 3.67,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T14:10:58Z"
+   "asOf": "2026-12-03T15:11:04Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T14:10:58Z"
+   "asOf": "2026-12-03T15:11:04Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T14:10:58Z"
+   "asOf": "2026-12-03T15:11:04Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": 0.19,
    "note": "Week ago 3.5554 · Year ago 2.999",
    "source": "AAA",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7246 · Year ago 3.7339",
    "source": "AAA",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,84 +252,84 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3790.6001,
-   "changePct": 3.06,
+   "price": 3788.7,
+   "changePct": 3.01,
    "prevClose": 3678.0,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 46.44,
-   "changePct": 1.81,
+   "price": 46.47,
+   "changePct": 1.87,
    "prevClose": 45.615,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.661,
-   "changePct": -0.36,
+   "price": 5.659,
+   "changePct": -0.4,
    "prevClose": 5.6815,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 5.064,
-   "changePct": -0.24,
+   "price": 5.06,
+   "changePct": -0.32,
    "prevClose": 5.076,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 105.018,
+   "price": 105.014,
    "changePct": -0.05,
    "prevClose": 105.067,
    "high52": 104.9,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 19.71,
+   "price": 19.48,
    "changePct": null,
    "prevClose": 18.39,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T15:02:05Z"
+   "asOf": "2026-12-03T15:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,30 +339,21 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-03T14:10:58Z"
+   "asOf": "2026-12-03T15:11:04Z"
   }
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "sun",
   "conditionText": "Sunny",
-  "temp": 40,
+  "temp": 44,
   "high": 56,
   "low": 36,
-  "humidity": 77,
-  "wind": 2,
-  "summary": "Mostly sunny. High near 56, with temperatures falling to around 49 in the afternoon. Southwest wind 2 to 7 mph. Mostly cloudy, with a low around 36. Southwest wind around 5 mph. Partly sunny. High near 56, with temperatures falling to around 49 in the afternoon. Northeast wind around 3 mph.",
+  "humidity": 72,
+  "wind": 3,
+  "summary": "Mostly sunny. High near 56, with temperatures falling to around 49 in the afternoon. Southwest wind 1 to 7 mph. Mostly cloudy, with a low around 36. Southwest wind around 5 mph. Partly sunny. High near 56, with temperatures falling to around 49 in the afternoon. Northeast wind around 3 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-03T09:00:00-05:00",
-    "temp": 40,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 77
-   },
    {
     "time": "2026-12-03T10:00:00-05:00",
     "temp": 44,
@@ -569,6 +560,15 @@
     "precipPct": 0,
     "wind": 2,
     "humidity": 100
+   },
+   {
+    "time": "2026-12-04T09:00:00-05:00",
+    "temp": 43,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
+    "precipPct": 0,
+    "wind": 2,
+    "humidity": 100
    }
   ],
   "daily": [
@@ -579,8 +579,8 @@
     "conditionText": "Mostly Sunny",
     "precipPct": 0,
     "wind": 7,
-    "windText": "SW 2 to 7 mph",
-    "summary": "Mostly sunny. High near 56, with temperatures falling to around 49 in the afternoon. Southwest wind 2 to 7 mph.",
+    "windText": "SW 1 to 7 mph",
+    "summary": "Mostly sunny. High near 56, with temperatures falling to around 49 in the afternoon. Southwest wind 1 to 7 mph.",
     "low": 36,
     "night": {
      "low": 36,
@@ -713,6 +713,48 @@
    "topic": "Independent"
   },
   {
+   "title": "Russian motorists wait in line as gasoline shortages return",
+   "source": "AOL.com",
+   "summary": "Dec 3 (Reuters) - Long queues have formed at filling stations in parts of Russia after Ukraine resumed attacks on the country's oil refineries, leading to fresh gasoline shortages, Reuters witnesses said and local…",
+   "body": "Dec 3 (Reuters) - Long queues have formed at filling stations in parts of Russia after Ukraine resumed attacks on the country's oil refineries, leading to fresh gasoline shortages, Reuters witnesses said and local media reported. Ukraine has stepped up attacks on Russian refineries since late October, after an energy truce between Moscow and Kyiv announced by US President Donald Trump failed to hold. Russia, once the world's largest seaborne diesel exporter, has sought to avert major fuel supply disruptions by boosting imports and bringing additional refining capacity online. Gasoline demand also traditionally declines in November as colder weather sets in. However, some regions are…",
+   "sources": [
+    "https://www.aol.com/articles/russian-motorists-wait-line-gasoline-142444000.html"
+   ],
+   "publishedAt": "2026-12-03T14:54:09Z",
+   "topic": "Energy",
+   "id": "D82358F58165858F6AE0029EA47AB14F",
+   "provider": "Bigdata.com",
+   "sentiment": -0.66
+  },
+  {
+   "title": "Bitcoin drops below $53,000, and US stocks fall on worries about AI threats to encryption",
+   "source": "Pasadena Star-News",
+   "summary": "Treasury yields fell with oil prices.",
+   "body": "Treasury yields fell with oil prices.",
+   "sources": [
+    "https://www.pasadenastarnews.com/2026/12/03/financial-markets-nvidia-testimony/"
+   ],
+   "publishedAt": "2026-12-03T14:46:24Z",
+   "topic": "Markets",
+   "id": "1BD79DB8A35FE1B0082A7AFDECAF8A21",
+   "provider": "Bigdata.com",
+   "sentiment": -0.01
+  },
+  {
+   "title": "Federal judge temporarily halts opening of new ICE detention facility",
+   "source": "MS NOW",
+   "summary": "Ali Velshi is an award winning journalist, anchor of \"The 11 Hour with Ali Velshi\" and Chief Data Reporter for MS NOW, and a weekly economics contributor to NPR's \"Here And Now.\" He has covered multiple U.S.",
+   "body": "Ali Velshi is an award winning journalist, anchor of \"The 11 Hour with Ali Velshi\" and Chief Data Reporter for MS NOW, and a weekly economics contributor to NPR's \"Here And Now.\" He has covered multiple U.S. Midterm and Presidential elections and significant news stories around the globe, including extensive reporting from Israel during the war with Israel and Hamas, Ukraine and across Central and Eastern Europe during the Russian invasion, the Syrian refugee crisis from Turkey and Jordan, and the Iran Nuclear Deal in Tehran. He hosts the \"Velshi Banned Book Club\" on MS NOW, and the \"Velshi Banned Book Club\" podcast. Velshi is known for his immersive on-the-ground reporting and his…",
+   "sources": [
+    "https://www.ms.now/11th-hour/watch/fed-judge-temporarily-halts-opening-of-new-ice-detention-facility-2522774595550"
+   ],
+   "publishedAt": "2026-12-03T14:32:54Z",
+   "topic": "World",
+   "id": "F63548A578CD43CD0A1F48129C371D38",
+   "provider": "Bigdata.com",
+   "sentiment": 0.01
+  },
+  {
    "title": "Natural Gas Update: European Futures Down as Supplies Improve, US Gas Prices Slide on Bearish Weather",
    "source": "MT Newswires - Global Energy",
    "summary": "The region, however, continues to grapple with low gas inventories, at just 63.94% of capacity, compared to 74.79% during the corresponding period a year ago, according to Gas Infrastructure Europe.",
@@ -723,20 +765,6 @@
    "id": "93972E7D5EAB32596F53AF3423BF8B5F",
    "provider": "Bigdata.com",
    "sentiment": -0.52
-  },
-  {
-   "title": "The Trump-media legal battle wages on",
-   "source": "Poynter",
-   "summary": "Judge mulls Trump's ban on CNN, MS NOW and Politico; meanwhile, everyone's talking 'slopaganda' This is The Poynter Report, your daily guide to the news about news.",
-   "body": "Judge mulls Trump's ban on CNN, MS NOW and Politico; meanwhile, everyone's talking 'slopaganda' This is The Poynter Report, your daily guide to the news about news. Subscribe to get it in your inbox every weekday. The media vs. President Donald Trump continued on Wednesday as news outlets CNN, MS NOW and Politico were back in court, asking for their full access to the president to be restored. This showdown between Trump and these particular media outlets has been going on now for months. It started back in September when Trump announced he was banning CNN, MS NOW and Politico from the White House. After the outlets sued, U.S. District Judge Timothy Kelly quickly restored their access.…",
-   "sources": [
-    "https://www.poynter.org/newsletters/2026/the-trump-media-legal-battle-wages-on-president-donald-trump-cnn-msnow-politico-press-pool/"
-   ],
-   "publishedAt": "2026-12-03T13:58:52Z",
-   "topic": "World",
-   "id": "D090153902085F275D55514A7F029DF5",
-   "provider": "Bigdata.com",
-   "sentiment": -0.31
   },
   {
    "title": "U.S. Refinery Utilization Rose to 97.8% in Week Ended Nov. 27",
@@ -762,6 +790,20 @@
    ],
    "publishedAt": "2026-12-03T12:16:26Z",
    "topic": "Independent"
+  },
+  {
+   "title": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
+   "source": "CNBC.com",
+   "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
+   "body": "Follow along as CNBC highlights the biggest stock moves of the day. Salesforce shares were under pressure Thursday due to disappointing guidance for the fourth quarter, while Snowflake and Five Below were among the names that ticked higher in early trading. CrowdStrike also outperformed amid growing cybersecurity concerns. Follow along as CNBC highlights the biggest stock moves of the day. Shares of Novo Nordisk popped 1.5% after the company said that it plans to debut a higher-dose version of its popular diabetes and weight loss drug across the U.S. The Danish drugmaker said Wednesday in a statement that the FDA had greenlighted its proposal to offer a 25 mg once-daily Ozempic pill on…",
+   "sources": [
+    "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
+   ],
+   "publishedAt": "2026-12-03T12:04:49Z",
+   "topic": "Markets",
+   "id": "E8C1B70AD443FE17B578D4DA1C5C6B9E",
+   "provider": "Bigdata.com",
+   "sentiment": -0.7
   },
   {
    "title": "Why Haven't We Had a Global Trade War?",
@@ -829,34 +871,6 @@
    "sentiment": -0.36
   },
   {
-   "title": "US Dollar Index Price Forecast: Rally likely extend towards 106.00",
-   "source": "TradingKey.com",
-   "summary": "The US Dollar Index hits a fresh 21-month high at 105.10.",
-   "body": "The US Dollar Index hits a fresh 21-month high at 105.10. Strong US economic data reinforces hawkish Fed prospects. Investors await the US ISM Services PMI and the NFP data for November. The US Dollar (USD) continues its outperformance against its major currency peers on Thursday. In the European trade, the US Dollar Index (DXY), which gauges the Greenback's value against six major currencies, hits a fresh 21-month high at 105.10. US Dollar Price Today The table below shows the percentage change of US Dollar (USD) against listed major currencies today. US Dollar was the strongest against the New Zealand Dollar. USD EUR GBP JPY CAD AUD NZD CHF 0.16% 0.40% -0.08% 0.23% 0.27% 0.59% 0.15%…",
-   "sources": [
-    "https://www.tradingkey.com/news/indices/262333062-fxstr"
-   ],
-   "publishedAt": "2026-12-03T09:29:06Z",
-   "topic": "Markets",
-   "id": "12455A162934EFC9D4971E3325DD36D8",
-   "provider": "Bigdata.com",
-   "sentiment": 0.08
-  },
-  {
-   "title": "CNN host Harry Enten storms off on live TV as he shares worrying polls for Donald Trump",
-   "source": "AOL.com",
-   "summary": "\"So even Republicans are not with Trump when it comes to tariffs, at least when it comes to helping the economy.",
-   "body": "\"So even Republicans are not with Trump when it comes to tariffs, at least when it comes to helping the economy. They simply put didn't see it when they went out and were, you know, buying those goods from the grocery store, going to the department stores, going to fill up against all this stuff,\" he said. Enten then discussed Trump's declining popularity, saying he was \"speechless\" that the president continues advancing tariff policies despite widespread public opposition. \"It was the real turning point that took Trump from the green to the red, a red, and right now he is deep in that Red Sea with no sign of coming up for any breath,\" Enten said, referring to Trump's \"Liberation Day\"…",
-   "sources": [
-    "https://www.aol.com/articles/cnn-host-harry-enten-storms-091500000.html"
-   ],
-   "publishedAt": "2026-12-03T09:22:26Z",
-   "topic": "World",
-   "id": "0EDE98B49E42A58CE2C233FCFA86F43B",
-   "provider": "Bigdata.com",
-   "sentiment": -0.48
-  },
-  {
    "title": "Trump Is on the Verge of Executing Nidal Hasan by Firing Squad",
    "source": "The Intercept",
    "summary": "Despite an order allowing the Fort Hood shooter to challenge his case in federal court, the Trump administration plans to execute him on Saturday.",
@@ -866,20 +880,6 @@
    ],
    "publishedAt": "2026-12-03T05:41:48Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Investigate gas prices? Will do | Strictly Legal",
-   "source": "Yahoo! News",
-   "summary": "In addition, according to Forbes Magazine, in the fall, retailers switch from summer-grade gasoline to the cheaper winter blend.",
-   "body": "In addition, according to Forbes Magazine, in the fall, retailers switch from summer-grade gasoline to the cheaper winter blend. So again, this drops prices. Also according to Forbes, this year, the markets responded to the Democrats massive success in the midterm elections. Many commenters, including JD Vance, have blamed the Republicans' dismal performance on the Iran War's unpopularity. Investors read the news and are expecting a wind-down in the war, and this optimism helped drive down the price of crude oil. The fact that more oil is getting through the Strait of Hormuz has also contributed. And it's not like prices have plummeted. According to AAA, this November's gas prices are…",
-   "sources": [
-    "https://www.yahoo.com/news/politics/articles/investigate-gas-prices-strictly-legal-050021103.html"
-   ],
-   "publishedAt": "2026-12-03T05:10:43Z",
-   "topic": "Energy",
-   "id": "7B7EBD7805BB38194F23A6200DF136B2",
-   "provider": "Bigdata.com",
-   "sentiment": -0.08
   },
   {
    "title": "NBC Censored a Gaza Ad. Its Owner’s CEO Is a Fan of Israel",
