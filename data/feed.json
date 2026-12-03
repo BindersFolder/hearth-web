@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T10:02:05Z",
+ "updatedAt": "2026-12-03T10:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 52852.1797,
-   "changePct": -10.2,
+   "price": 53571.5195,
+   "changePct": -8.98,
    "prevClose": 58856.5898,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1528.5,
-   "changePct": -7.08,
+   "price": 1530.22,
+   "changePct": -6.97,
    "prevClose": 1644.9,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 86.11,
-   "changePct": -0.91,
+   "price": 85.67,
+   "changePct": -1.42,
    "prevClose": 86.9,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 91.55,
-   "changePct": -0.98,
+   "price": 91.11,
+   "changePct": -1.46,
    "prevClose": 92.46,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.41,
-   "changePct": 0.4,
+   "price": 37.3,
+   "changePct": 0.11,
    "prevClose": 37.26,
-   "note": "Gasoline 21.39 · Diesel 69.44",
+   "note": "Gasoline 21.22 · Diesel 69.46",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.497,
-   "changePct": 0.11,
+   "price": 3.508,
+   "changePct": 0.43,
    "prevClose": 3.493,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5596,
-   "changePct": -0.23,
+   "price": 2.5451,
+   "changePct": -0.8,
    "prevClose": 2.5655,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.7036,
-   "changePct": -0.91,
+   "price": 3.6935,
+   "changePct": -1.18,
    "prevClose": 3.7377,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": 0.19,
    "note": "Week ago 3.5554 · Year ago 2.999",
    "source": "AAA",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7246 · Year ago 3.7339",
    "source": "AAA",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3704.8,
-   "changePct": 0.73,
+   "price": 3740.5,
+   "changePct": 1.7,
    "prevClose": 3678.0,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 45.74,
-   "changePct": 0.27,
+   "price": 46.355,
+   "changePct": 1.62,
    "prevClose": 45.615,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.6565,
-   "changePct": -0.44,
+   "price": 5.671,
+   "changePct": -0.18,
    "prevClose": 5.6815,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.956,
-   "changePct": -0.11,
+   "price": 104.877,
+   "changePct": -0.18,
    "prevClose": 105.067,
    "high52": 104.9,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 19.34,
+   "price": 20.51,
    "changePct": null,
    "prevClose": 18.39,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T10:02:05Z"
+   "asOf": "2026-12-03T10:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -349,11 +349,20 @@
   "temp": 30,
   "high": 56,
   "low": 36,
-  "humidity": 85,
-  "wind": 1,
+  "humidity": 88,
+  "wind": 2,
   "summary": "Mostly sunny. High near 56, with temperatures falling to around 49 in the afternoon. Southwest wind 1 to 7 mph. Mostly cloudy, with a low around 36. Southwest wind around 5 mph. Partly sunny. High near 56, with temperatures falling to around 49 in the afternoon. Northeast wind around 3 mph.",
   "alerts": [],
   "hourly": [
+   {
+    "time": "2026-12-03T04:00:00-05:00",
+    "temp": 30,
+    "condition": "clearNight",
+    "conditionText": "Mostly Clear",
+    "precipPct": 0,
+    "wind": 2,
+    "humidity": 88
+   },
    {
     "time": "2026-12-03T05:00:00-05:00",
     "temp": 30,
@@ -560,15 +569,6 @@
     "precipPct": 0,
     "wind": 2,
     "humidity": 100
-   },
-   {
-    "time": "2026-12-04T04:00:00-05:00",
-    "temp": 39,
-    "condition": "clearNight",
-    "conditionText": "Mostly Clear",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 100
    }
   ],
   "daily": [
@@ -695,6 +695,60 @@
  },
  "news": [
   {
+   "title": "Price of petrol in UK drops by record amount in single month",
+   "source": "Alliance News",
+   "summary": "\"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price.",
+   "body": "\"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price. \"The US midterm election result has also calmed energy markets, amid a shift in foreign policy sentiment. \"As a result, we should see fuel prices falling further, with petrol dipping under 150p a litre in the next week or so, and diesel should soon drop below 185p. \"This is of course dependent on retailers passing on savings to consumers.\" AA President Edmund King said: \"Any drop in the average pump price of petrol and diesel will be a big boost in the cost-of-living crisis for drivers, businesses and families ahead of Christmas. \"Households are going…",
+   "sources": [],
+   "publishedAt": "2026-12-03T09:34:18Z",
+   "topic": "Energy",
+   "id": "13FD40454F48E615BB74F24E65BDC3CA",
+   "provider": "Bigdata.com",
+   "sentiment": -0.36
+  },
+  {
+   "title": "US Dollar Index Price Forecast: Rally likely extend towards 106.00",
+   "source": "TradingKey.com",
+   "summary": "The US Dollar Index hits a fresh 21-month high at 105.10.",
+   "body": "The US Dollar Index hits a fresh 21-month high at 105.10. Strong US economic data reinforces hawkish Fed prospects. Investors await the US ISM Services PMI and the NFP data for November. The US Dollar (USD) continues its outperformance against its major currency peers on Thursday. In the European trade, the US Dollar Index (DXY), which gauges the Greenback's value against six major currencies, hits a fresh 21-month high at 105.10. US Dollar Price Today The table below shows the percentage change of US Dollar (USD) against listed major currencies today. US Dollar was the strongest against the New Zealand Dollar. USD EUR GBP JPY CAD AUD NZD CHF 0.16% 0.40% -0.08% 0.23% 0.27% 0.59% 0.15%…",
+   "sources": [
+    "https://www.tradingkey.com/news/indices/262333062-fxstr"
+   ],
+   "publishedAt": "2026-12-03T09:29:06Z",
+   "topic": "Markets",
+   "id": "12455A162934EFC9D4971E3325DD36D8",
+   "provider": "Bigdata.com",
+   "sentiment": 0.08
+  },
+  {
+   "title": "Petrol prices fall by record amount in single month, RAC data shows",
+   "source": "MSN (International)",
+   "summary": "\"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price.",
+   "body": "\"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price. \"The US midterm election result has also calmed energy markets, amid a shift in foreign policy sentiment. \"As a result, we should see fuel prices falling further, with petrol dipping under 150p a litre in the next week or so, and diesel should soon drop below 185p. \"This is of course dependent on retailers passing on savings to consumers.\" The RAC advised drivers to shop around to find the cheapest fuel prices in their local areas which can be done through the organisation's fuel finder app. Motorists can also see fuel prices on Google Maps when…",
+   "sources": [
+    "https://www.msn.com/en-gb/money/general/petrol-prices-fall-by-record-amount-in-single-month-rac-data-shows/ar-AA2iKhEF"
+   ],
+   "publishedAt": "2026-12-03T09:26:29Z",
+   "topic": "Energy",
+   "id": "6100BD3AD40FD6B92B00AD30DB375427",
+   "provider": "Bigdata.com",
+   "sentiment": 0.01
+  },
+  {
+   "title": "CNN host Harry Enten storms off on live TV as he shares worrying polls for Donald Trump",
+   "source": "AOL.com",
+   "summary": "\"So even Republicans are not with Trump when it comes to tariffs, at least when it comes to helping the economy.",
+   "body": "\"So even Republicans are not with Trump when it comes to tariffs, at least when it comes to helping the economy. They simply put didn't see it when they went out and were, you know, buying those goods from the grocery store, going to the department stores, going to fill up against all this stuff,\" he said. Enten then discussed Trump's declining popularity, saying he was \"speechless\" that the president continues advancing tariff policies despite widespread public opposition. \"It was the real turning point that took Trump from the green to the red, a red, and right now he is deep in that Red Sea with no sign of coming up for any breath,\" Enten said, referring to Trump's \"Liberation Day\"…",
+   "sources": [
+    "https://www.aol.com/articles/cnn-host-harry-enten-storms-091500000.html"
+   ],
+   "publishedAt": "2026-12-03T09:22:26Z",
+   "topic": "World",
+   "id": "0EDE98B49E42A58CE2C233FCFA86F43B",
+   "provider": "Bigdata.com",
+   "sentiment": -0.48
+  },
+  {
    "title": "Is Marco Rubio staging a quiet revolt inside the Trump White House over Nvidia, Jensen Huang and China?",
    "source": "Firstpost",
    "summary": "I think it was around this time that Rubio and the security hawks decided to go on the front foot.",
@@ -760,34 +814,6 @@
    "sentiment": -0.66
   },
   {
-   "title": "Brent Crude Trades Flat At $95 Amid West Asia Tensions, Rising US Inventories",
-   "source": "The Freepress Journal",
-   "summary": "Saudi Arabia also continued to face attacks from the Houthis, according to media reports.",
-   "body": "Saudi Arabia also continued to face attacks from the Houthis, according to media reports. Meanwhile, Iranian armed forces Chief of Staff Ali Abdollahi warned of retaliatory action against regional energy infrastructure if Iranian facilities came under attack. On the supply front, the US Energy Information Administration (EIA) reported that commercial crude inventories increased by 3.3 million barrels to 422.2 million barrels during the week ended Nov 27. Gasoline inventories rose by 1.1 million barrels, standing 2% above their five-year average, while distillate stocks increased by 1.2 million barrels but remained 8% below their corresponding average. Over the preceding four weeks, total…",
-   "sources": [
-    "https://www.freepressjournal.in/business/brent-crude-trades-flat-at-95-amid-west-asia-tensions-rising-us-inventories"
-   ],
-   "publishedAt": "2026-12-03T05:28:23Z",
-   "topic": "Energy",
-   "id": "0CEA3CE6CE73AACED64A644FAEA6C29B",
-   "provider": "Bigdata.com",
-   "sentiment": -0.2
-  },
-  {
-   "title": "Is the orbit next battlefield? China's secret test, US weapons and Russia's nuclear satellite fuel space war fears",
-   "source": "Livemint",
-   "summary": "US confirms on-orbit arsenal Asked about the Reuters report at the White House, US President Donald Trump said the US is \"leading the way\" in space and is also testing space weapons.",
-   "body": "US confirms on-orbit arsenal Asked about the Reuters report at the White House, US President Donald Trump said the US is \"leading the way\" in space and is also testing space weapons. The remarks follow a September disclosure by US Air Force Secretary Troy Meink, who confirmed for the first time that Washington operates \"on-orbit space control weapons capable of defending the Joint Force against hostile adversary action.\" While the Pentagon did not specify the type of weapons deployed, experts told they are most likely tools to jam communications rather than kinetic weapons. Separately, the Trump administration has launched the $180 billion Golden Dome initiative, which aims to build a…",
-   "sources": [
-    "https://www.livemint.com/news/world/is-the-orbit-next-battlefield-china-s-secret-test-us-weapons-and-russia-s-nuclear-satellite-fuel-space-war-fears-11796273343117.html"
-   ],
-   "publishedAt": "2026-12-03T05:18:09Z",
-   "topic": "World",
-   "id": "AE1789AF5B004377667C3796FBEC7C11",
-   "provider": "Bigdata.com",
-   "sentiment": -0.61
-  },
-  {
    "title": "Investigate gas prices? Will do | Strictly Legal",
    "source": "Yahoo! News",
    "summary": "In addition, according to Forbes Magazine, in the fall, retailers switch from summer-grade gasoline to the cheaper winter blend.",
@@ -814,34 +840,6 @@
    "id": "268397151EF6CBD20093E5AC6D6F9DAD",
    "provider": "Bigdata.com",
    "sentiment": -0.09
-  },
-  {
-   "title": "Price of petrol drops by record amount in single month",
-   "source": "MSN (UK Edition)",
-   "summary": "\"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price.",
-   "body": "\"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price. \"The US midterm election result has also calmed energy markets, amid a shift in foreign policy sentiment. \"As a result, we should see fuel prices falling further, with petrol dipping under 150p a litre in the next week or so, and diesel should soon drop below 185p. \"This is of course dependent on retailers passing on savings to consumers.\" AA president Edmund King said: \"Any drop in the average pump price of petrol and diesel will be a big boost in the cost-of-living crisis for drivers, businesses and families ahead of Christmas. \" Households are going…",
-   "sources": [
-    "https://www.msn.com/en-gb/money/general/price-of-petrol-drops-by-record-amount-in-single-month/ar-AA2iJtOx"
-   ],
-   "publishedAt": "2026-12-03T03:39:55Z",
-   "topic": "Energy",
-   "id": "5EB2A43592C02A3C3F86CA1A90341628",
-   "provider": "Bigdata.com",
-   "sentiment": -0.29
-  },
-  {
-   "title": "Oil surges further as crisis in Hormuz intensifies, Brent around $96",
-   "source": "MSN (International)",
-   "summary": "As the end of the trading year approaches, many investors have moved to the sidelines.",
-   "body": "As the end of the trading year approaches, many investors have moved to the sidelines. Open interest in Brent, the global benchmark, a measure of outstanding market contracts is near its lowest level since 2024. Thin liquidity typically magnifies price swings that may have little basis in real-world developments. RISE IN INVENTORIES Elsewhere, US crude inventories increased by 3.3 million barrels to their highest level in nearly two months, according to the Energy Information Administration. The Strategic Petroleum Reserve, however, fell to a record low in data dating back to August 1982, following major drawdowns prompted by the wars in the Middle East and between Russia and Ukraine. A…",
-   "sources": [
-    "https://www.msn.com/en-in/money/economy/oil-surges-further-as-crisis-in-hormuz-intensifies-brent-around-96/ar-AA2iK5E9?ocid=finance-verthp-feeds"
-   ],
-   "publishedAt": "2026-12-03T02:48:42Z",
-   "topic": "Energy",
-   "id": "D6019F11B3AEF994755CFDB8CBDB3421",
-   "provider": "Bigdata.com",
-   "sentiment": -0.47
   },
   {
    "title": "NBC Censored a Gaza Ad. Its Owner’s CEO Is a Fan of Israel",
