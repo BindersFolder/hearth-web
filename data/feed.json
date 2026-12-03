@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T11:02:05Z",
+ "updatedAt": "2026-12-03T11:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 52969.1484,
-   "changePct": -10.0,
+   "price": 52754.0898,
+   "changePct": -10.37,
    "prevClose": 58856.5898,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1523.89,
-   "changePct": -7.36,
+   "price": 1520.27,
+   "changePct": -7.58,
    "prevClose": 1644.9,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 85.66,
-   "changePct": -1.43,
+   "price": 85.63,
+   "changePct": -1.46,
    "prevClose": 86.9,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 91.22,
-   "changePct": -1.34,
+   "price": 91.25,
+   "changePct": -1.31,
    "prevClose": 92.46,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 37.42,
-   "changePct": 0.43,
+   "price": 37.28,
+   "changePct": 0.05,
    "prevClose": 37.26,
-   "note": "Gasoline 21.33 · Diesel 69.61",
+   "note": "Gasoline 21.33 · Diesel 69.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.518,
-   "changePct": 0.72,
+   "price": 3.509,
+   "changePct": 0.46,
    "prevClose": 3.493,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5473,
-   "changePct": -0.71,
+   "price": 2.5467,
+   "changePct": -0.73,
    "prevClose": 2.5655,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.6968,
-   "changePct": -1.09,
+   "price": 3.6858,
+   "changePct": -1.39,
    "prevClose": 3.7377,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.73,
-   "changePct": -0.3,
+   "price": 3.69,
+   "changePct": -1.3,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T03:10:46Z"
+   "asOf": "2026-12-03T11:10:36Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T03:10:46Z"
+   "asOf": "2026-12-03T11:10:36Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T03:10:46Z"
+   "asOf": "2026-12-03T11:10:36Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": 0.19,
    "note": "Week ago 3.5554 · Year ago 2.999",
    "source": "AAA",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7246 · Year ago 3.7339",
    "source": "AAA",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,20 +252,20 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3757.0,
-   "changePct": 2.15,
+   "price": 3762.6001,
+   "changePct": 2.3,
    "prevClose": 3678.0,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,20 +278,20 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.6725,
-   "changePct": -0.16,
+   "price": 5.664,
+   "changePct": -0.31,
    "prevClose": 5.6815,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.921,
-   "changePct": -0.14,
+   "price": 104.847,
+   "changePct": -0.21,
    "prevClose": 105.067,
    "high52": 104.9,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 20.21,
+   "price": 20.33,
    "changePct": null,
    "prevClose": 18.39,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T11:02:05Z"
+   "asOf": "2026-12-03T11:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-03T03:10:46Z"
+   "asOf": "2026-12-03T11:10:36Z"
   }
  ],
  "weather": {
@@ -732,20 +732,6 @@
    "sentiment": 0.08
   },
   {
-   "title": "Petrol prices fall by record amount in single month, RAC data shows",
-   "source": "MSN (International)",
-   "summary": "\"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price.",
-   "body": "\"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price. \"The US midterm election result has also calmed energy markets, amid a shift in foreign policy sentiment. \"As a result, we should see fuel prices falling further, with petrol dipping under 150p a litre in the next week or so, and diesel should soon drop below 185p. \"This is of course dependent on retailers passing on savings to consumers.\" The RAC advised drivers to shop around to find the cheapest fuel prices in their local areas which can be done through the organisation's fuel finder app. Motorists can also see fuel prices on Google Maps when…",
-   "sources": [
-    "https://www.msn.com/en-gb/money/general/petrol-prices-fall-by-record-amount-in-single-month-rac-data-shows/ar-AA2iKhEF"
-   ],
-   "publishedAt": "2026-12-03T09:26:29Z",
-   "topic": "Energy",
-   "id": "6100BD3AD40FD6B92B00AD30DB375427",
-   "provider": "Bigdata.com",
-   "sentiment": 0.01
-  },
-  {
    "title": "CNN host Harry Enten storms off on live TV as he shares worrying polls for Donald Trump",
    "source": "AOL.com",
    "summary": "\"So even Republicans are not with Trump when it comes to tariffs, at least when it comes to helping the economy.",
@@ -851,6 +837,20 @@
    "id": "268397151EF6CBD20093E5AC6D6F9DAD",
    "provider": "Bigdata.com",
    "sentiment": -0.09
+  },
+  {
+   "title": "Price of petrol drops by record amount in single month",
+   "source": "MSN (UK Edition)",
+   "summary": "\"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price.",
+   "body": "\"Easing tensions and increases in oil supply - and even the prospect of an oversupply into next year - are leading to a lower oil price. \"The US midterm election result has also calmed energy markets, amid a shift in foreign policy sentiment. \"As a result, we should see fuel prices falling further, with petrol dipping under 150p a litre in the next week or so, and diesel should soon drop below 185p. \"This is of course dependent on retailers passing on savings to consumers.\" AA president Edmund King said: \"Any drop in the average pump price of petrol and diesel will be a big boost in the cost-of-living crisis for drivers, businesses and families ahead of Christmas. \" Households are going…",
+   "sources": [
+    "https://www.msn.com/en-gb/money/general/price-of-petrol-drops-by-record-amount-in-single-month/ar-AA2iJtOx"
+   ],
+   "publishedAt": "2026-12-03T03:39:55Z",
+   "topic": "Energy",
+   "id": "5EB2A43592C02A3C3F86CA1A90341628",
+   "provider": "Bigdata.com",
+   "sentiment": -0.29
   },
   {
    "title": "NBC Censored a Gaza Ad. Its Owner’s CEO Is a Fan of Israel",
