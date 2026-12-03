@@ -1,90 +1,90 @@
 {
- "updatedAt": "2026-12-03T19:02:05Z",
+ "updatedAt": "2026-12-03T19:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 738.28,
-   "changePct": 0.44,
+   "price": 738.58,
+   "changePct": 0.48,
    "prevClose": 735.04,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 671.03,
-   "changePct": 1.49,
+   "price": 671.16,
+   "changePct": 1.51,
    "prevClose": 661.1692,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 511.29,
-   "changePct": 0.24,
+   "price": 511.645,
+   "changePct": 0.31,
    "prevClose": 510.0686,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 276.29,
-   "changePct": 0.14,
+   "price": 276.46,
+   "changePct": 0.2,
    "prevClose": 275.91,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 51770.3984,
-   "changePct": -12.04,
+   "price": 51548.5781,
+   "changePct": -12.42,
    "prevClose": 58856.5898,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1577.38,
-   "changePct": -4.1,
+   "price": 1573.98,
+   "changePct": -4.31,
    "prevClose": 1644.9,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 84.86,
-   "changePct": -2.35,
+   "price": 84.32,
+   "changePct": -2.97,
    "prevClose": 86.9,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 90.87,
-   "changePct": -1.72,
+   "price": 90.37,
+   "changePct": -2.26,
    "prevClose": 92.46,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 36.35,
-   "changePct": -2.44,
+   "price": 36.46,
+   "changePct": -2.15,
    "prevClose": 37.26,
-   "note": "Gasoline 21.24 · Diesel 66.57",
+   "note": "Gasoline 21.43 · Diesel 66.51",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.689,
-   "changePct": 5.61,
+   "price": 3.668,
+   "changePct": 5.01,
    "prevClose": 3.493,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5261,
-   "changePct": -1.54,
+   "price": 2.5179,
+   "changePct": -1.86,
    "prevClose": 2.5655,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.6055,
-   "changePct": -3.54,
+   "price": 3.5912,
+   "changePct": -3.92,
    "prevClose": 3.7377,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -182,7 +182,7 @@
    "price": 3.61,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T18:10:10Z"
+   "asOf": "2026-12-03T19:10:16Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.4,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T18:10:10Z"
+   "asOf": "2026-12-03T19:10:16Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 0.97,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-03T18:10:10Z"
+   "asOf": "2026-12-03T19:10:16Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": 0.19,
    "note": "Week ago 3.5554 · Year ago 2.999",
    "source": "AAA",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7246 · Year ago 3.7339",
    "source": "AAA",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,84 +252,84 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3777.2,
-   "changePct": 2.7,
+   "price": 3785.5,
+   "changePct": 2.92,
    "prevClose": 3678.0,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 46.45,
-   "changePct": 1.83,
+   "price": 46.65,
+   "changePct": 2.27,
    "prevClose": 45.615,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.699,
-   "changePct": 0.31,
+   "price": 5.7115,
+   "changePct": 0.53,
    "prevClose": 5.6815,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 5.074,
-   "changePct": -0.04,
+   "price": 5.068,
+   "changePct": -0.16,
    "prevClose": 5.076,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 105.053,
-   "changePct": -0.01,
+   "price": 104.998,
+   "changePct": -0.07,
    "prevClose": 105.067,
    "high52": 104.9,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 19.03,
+   "price": 18.91,
    "changePct": null,
    "prevClose": 18.39,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-03T19:02:05Z"
+   "asOf": "2026-12-03T19:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Neutral",
    "source": "Stocklake",
-   "asOf": "2026-12-03T18:10:10Z"
+   "asOf": "2026-12-03T19:10:16Z"
   }
  ],
  "weather": {
@@ -349,20 +349,11 @@
   "temp": 56,
   "high": 57,
   "low": 39,
-  "humidity": 62,
-  "wind": 7,
+  "humidity": 47,
+  "wind": 6,
   "summary": "Mostly sunny. High near 57, with temperatures falling to around 51 in the afternoon. Southwest wind around 6 mph. Partly cloudy, with a low around 39. Southwest wind around 5 mph. Partly sunny. High near 56, with temperatures falling to around 53 in the afternoon. Northeast wind around 3 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-03T13:00:00-05:00",
-    "temp": 56,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
-    "precipPct": 0,
-    "wind": 7,
-    "humidity": 62
-   },
    {
     "time": "2026-12-03T14:00:00-05:00",
     "temp": 56,
@@ -370,7 +361,7 @@
     "conditionText": "Mostly Sunny",
     "precipPct": 0,
     "wind": 6,
-    "humidity": 62
+    "humidity": 47
    },
    {
     "time": "2026-12-03T15:00:00-05:00",
@@ -379,82 +370,118 @@
     "conditionText": "Mostly Sunny",
     "precipPct": 0,
     "wind": 6,
-    "humidity": 62
+    "humidity": 47
    },
    {
     "time": "2026-12-03T16:00:00-05:00",
-    "temp": 53,
+    "temp": 54,
     "condition": "sun",
     "conditionText": "Mostly Sunny",
     "precipPct": 0,
     "wind": 6,
-    "humidity": 66
+    "humidity": 50
    },
    {
     "time": "2026-12-03T17:00:00-05:00",
-    "temp": 49,
+    "temp": 51,
     "condition": "sun",
     "conditionText": "Mostly Sunny",
     "precipPct": 0,
     "wind": 6,
-    "humidity": 77
+    "humidity": 59
    },
    {
     "time": "2026-12-03T18:00:00-05:00",
+    "temp": 49,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
+    "precipPct": 0,
+    "wind": 5,
+    "humidity": 66
+   },
+   {
+    "time": "2026-12-03T19:00:00-05:00",
+    "temp": 48,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
+    "precipPct": 0,
+    "wind": 5,
+    "humidity": 71
+   },
+   {
+    "time": "2026-12-03T20:00:00-05:00",
     "temp": 47,
     "condition": "clearNight",
-    "conditionText": "Mostly Clear",
+    "conditionText": "Partly Cloudy",
+    "precipPct": 0,
+    "wind": 5,
+    "humidity": 74
+   },
+   {
+    "time": "2026-12-03T21:00:00-05:00",
+    "temp": 46,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
+    "precipPct": 0,
+    "wind": 3,
+    "humidity": 79
+   },
+   {
+    "time": "2026-12-03T22:00:00-05:00",
+    "temp": 46,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
     "precipPct": 0,
     "wind": 5,
     "humidity": 79
    },
    {
-    "time": "2026-12-03T19:00:00-05:00",
-    "temp": 45,
-    "condition": "clearNight",
-    "conditionText": "Mostly Clear",
-    "precipPct": 0,
-    "wind": 5,
-    "humidity": 86
-   },
-   {
-    "time": "2026-12-03T20:00:00-05:00",
-    "temp": 45,
-    "condition": "clearNight",
-    "conditionText": "Partly Cloudy",
-    "precipPct": 0,
-    "wind": 5,
-    "humidity": 86
-   },
-   {
-    "time": "2026-12-03T21:00:00-05:00",
-    "temp": 44,
-    "condition": "clearNight",
-    "conditionText": "Partly Cloudy",
-    "precipPct": 0,
-    "wind": 3,
-    "humidity": 89
-   },
-   {
-    "time": "2026-12-03T22:00:00-05:00",
-    "temp": 43,
-    "condition": "clearNight",
-    "conditionText": "Partly Cloudy",
-    "precipPct": 0,
-    "wind": 3,
-    "humidity": 93
-   },
-   {
     "time": "2026-12-03T23:00:00-05:00",
-    "temp": 43,
-    "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
+    "temp": 45,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
     "precipPct": 0,
     "wind": 3,
-    "humidity": 89
+    "humidity": 82
    },
    {
     "time": "2026-12-04T00:00:00-05:00",
+    "temp": 44,
+    "condition": "cloud",
+    "conditionText": "Mostly Cloudy",
+    "precipPct": 0,
+    "wind": 3,
+    "humidity": 86
+   },
+   {
+    "time": "2026-12-04T01:00:00-05:00",
+    "temp": 44,
+    "condition": "cloud",
+    "conditionText": "Mostly Cloudy",
+    "precipPct": 0,
+    "wind": 3,
+    "humidity": 86
+   },
+   {
+    "time": "2026-12-04T02:00:00-05:00",
+    "temp": 43,
+    "condition": "cloud",
+    "conditionText": "Mostly Cloudy",
+    "precipPct": 0,
+    "wind": 3,
+    "humidity": 89
+   },
+   {
+    "time": "2026-12-04T03:00:00-05:00",
+    "temp": 41,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
+    "precipPct": 0,
+    "wind": 3,
+    "humidity": 96
+   },
+   {
+    "time": "2026-12-04T04:00:00-05:00",
     "temp": 41,
     "condition": "clearNight",
     "conditionText": "Partly Cloudy",
@@ -463,75 +490,39 @@
     "humidity": 96
    },
    {
-    "time": "2026-12-04T01:00:00-05:00",
-    "temp": 41,
-    "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
-    "precipPct": 0,
-    "wind": 3,
-    "humidity": 100
-   },
-   {
-    "time": "2026-12-04T02:00:00-05:00",
-    "temp": 41,
-    "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 96
-   },
-   {
-    "time": "2026-12-04T03:00:00-05:00",
-    "temp": 40,
-    "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 100
-   },
-   {
-    "time": "2026-12-04T04:00:00-05:00",
-    "temp": 39,
-    "condition": "clearNight",
-    "conditionText": "Mostly Clear",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 100
-   },
-   {
     "time": "2026-12-04T05:00:00-05:00",
-    "temp": 37,
+    "temp": 40,
     "condition": "clearNight",
-    "conditionText": "Mostly Clear",
+    "conditionText": "Partly Cloudy",
     "precipPct": 0,
     "wind": 2,
     "humidity": 100
    },
    {
     "time": "2026-12-04T06:00:00-05:00",
-    "temp": 37,
-    "condition": "cloud",
-    "conditionText": "Partly Sunny",
+    "temp": 39,
+    "condition": "sun",
+    "conditionText": "Mostly Sunny",
     "precipPct": 0,
-    "wind": 2,
+    "wind": 1,
     "humidity": 100
    },
    {
     "time": "2026-12-04T07:00:00-05:00",
-    "temp": 36,
-    "condition": "cloud",
-    "conditionText": "Partly Sunny",
+    "temp": 39,
+    "condition": "sun",
+    "conditionText": "Mostly Sunny",
     "precipPct": 0,
-    "wind": 2,
+    "wind": 1,
     "humidity": 100
    },
    {
     "time": "2026-12-04T08:00:00-05:00",
-    "temp": 39,
+    "temp": 40,
     "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
+    "conditionText": "Partly Sunny",
     "precipPct": 0,
-    "wind": 2,
+    "wind": 1,
     "humidity": 100
    },
    {
@@ -545,30 +536,39 @@
    },
    {
     "time": "2026-12-04T10:00:00-05:00",
-    "temp": 47,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
+    "temp": 46,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
     "precipPct": 0,
     "wind": 2,
     "humidity": 93
    },
    {
     "time": "2026-12-04T11:00:00-05:00",
-    "temp": 51,
+    "temp": 49,
     "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
+    "conditionText": "Partly Sunny",
     "precipPct": 0,
-    "wind": 2,
-    "humidity": 80
+    "wind": 3,
+    "humidity": 83
    },
    {
     "time": "2026-12-04T12:00:00-05:00",
-    "temp": 53,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
+    "temp": 52,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
     "precipPct": 0,
     "wind": 3,
     "humidity": 74
+   },
+   {
+    "time": "2026-12-04T13:00:00-05:00",
+    "temp": 55,
+    "condition": "cloud",
+    "conditionText": "Mostly Cloudy",
+    "precipPct": 0,
+    "wind": 3,
+    "humidity": 64
    }
   ],
   "daily": [
@@ -702,6 +702,76 @@
  },
  "news": [
   {
+   "title": "11 Big Funds Bought CSX Last Quarter, While 8 Sold. Who's Right?",
+   "source": "Yahoo! Finance",
+   "summary": "The stock hasn't slowed down since.",
+   "body": "The stock hasn't slowed down since. CSX is up 13% from its Sept. 30 price and 50% over the past year, and it sits 2% below its 52-week high. Railroads stayed in the sellers' 13Fs, too. Two of them hold far bigger stakes in Union Pacific (UNP:NYSE), and one of the biggest buyers also opened a new stake in Canadian Pacific Kansas City (CP). The biggest buyers started from scratch Alphinity Investment Management made the biggest buy: a new stake of 3.72 million shares, worth $173 million at Sept. 30 prices, alongside buys of Entergy and Mastercard. That's 3.8% of the $4.51 billion of US stocks its 13F holds, and its 10th-largest position. Evergreen Quality Fund, whose 13F holds $7.24…",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/11-big-funds-bought-csx-184316464.html"
+   ],
+   "publishedAt": "2026-12-03T18:54:34Z",
+   "topic": "Markets",
+   "id": "9FF6DF54EBE3B005DB513F9BF85B1FE7",
+   "provider": "Bigdata.com",
+   "sentiment": -0.02
+  },
+  {
+   "title": "NAR's Lawrence Yun on mortgage rates: '7% is sort of the new normal'",
+   "source": "The Real Deal",
+   "summary": "How the conditions creating the first three factors will land is unknown, Yun said.",
+   "body": "How the conditions creating the first three factors will land is unknown, Yun said. But, by his reasoning, AI-related spending, which started surging in 2025, will bring about lower interest rates, whether by delivering large profits or causing a stock market crash. Compared to 2000, economic factors point to a more robust economy. The U.S. has more people, more jobs, more stock market wealth, more housing wealth and interest rates are lower - 7 percent, compared to 8 percent. Yet, home sales are down. Consumer sentiment and affordability are to blame, according to Yun. On the bright side, the mismatch between the state of the economy and home sales speaks to pent-up demand. \"Once we…",
+   "sources": [
+    "https://therealdeal.com/national/2026/12/03/nars-lawrence-yun-calls-7-interest-rates-the-new-normal/"
+   ],
+   "publishedAt": "2026-12-03T18:53:44Z",
+   "topic": "Markets",
+   "id": "3779E2588B309E840A49CB54CCE20A91",
+   "provider": "Bigdata.com",
+   "sentiment": -0.21
+  },
+  {
+   "title": "Oil Falls as Investors Weigh Mounting Supply Against Gulf Shipping ...",
+   "source": "Ground News",
+   "summary": "The latest oil and gas news, dedicated to all things oil and gas: people, technologies, transactions, trends, and macro-economic analysis that impact commodity prices.",
+   "body": "The latest oil and gas news, dedicated to all things oil and gas: people, technologies, transactions, trends, and macro-economic analysis that impact commodity prices.",
+   "sources": [
+    "https://ground.news/article/crude-falls-while-investors-weigh-more-supply-and-attacks-on-ships"
+   ],
+   "publishedAt": "2026-12-03T18:27:18Z",
+   "topic": "Energy",
+   "id": "FD02FAEA0D8C24F3A506335214193E78",
+   "provider": "Bigdata.com",
+   "sentiment": 0.0
+  },
+  {
+   "title": "Gas Price Fixing Exposed: It's Not What You Think!",
+   "source": "Yahoo! Finance",
+   "summary": "The explanation is far less dramatic than the political spin.",
+   "body": "The explanation is far less dramatic than the political spin. Crude oil prices fell, seasonal demand patterns began shifting, and the gasoline market moved with those changes. Retail prices don't always follow crude oil prices immediately. Refining costs, inventories, transportation, regional supply, taxes, and wholesale contracts all influence what drivers see on the sign. But the timeline is clear: gasoline prices were moving down before Election Day. So let's stop pretending a new Congress made it happen. There is, however, a much bigger question that deserves attention, and it has nothing to do with campaign speeches. Who, or what, is helping determine the price at the pump? I…",
+   "sources": [
+    "https://finance.yahoo.com/energy/articles/gas-price-fixing-exposed-not-172535952.html"
+   ],
+   "publishedAt": "2026-12-03T18:22:52Z",
+   "topic": "Energy",
+   "id": "3AC92CEF46FAA0EE5624507B232E9066",
+   "provider": "Bigdata.com",
+   "sentiment": -0.02
+  },
+  {
+   "title": "Congress Set To Vote On Banning Chinese Cars In The U.S. Until 2042",
+   "source": "AOL.com",
+   "summary": "Good morning!",
+   "body": "Good morning! It's Thursday, December 3, 2026, and this is The Morning Shift, your daily roundup of the top automotive headlines from around the world, in one place. This is where you'll find the most important stories that are shaping the way Americans drive and get around. In this morning's edition, the House of Representatives is scheduled to vote next week on whether or not to ban Chinese vehicles in the U.S. until 2042, Audi is pulling the plug on the Q4 E-Tron and Q4 E-Tron Sportback in the U.S., General Motors realizes it should probably sell more hybrids than just the Corvette Grand Sport X and ZR1X and Hyundai is cutting the ribbon on its $2 billion EV plant in Korea. If you'd…",
+   "sources": [
+    "https://www.aol.com/articles/congress-set-vote-banning-chinese-152029000.html"
+   ],
+   "publishedAt": "2026-12-03T18:20:19Z",
+   "topic": "World",
+   "id": "2C67858D130ADC6D17D38B9834E11A05",
+   "provider": "Bigdata.com",
+   "sentiment": -0.02
+  },
+  {
    "title": "The Dollar finally get sold for once",
    "source": "Fxstreet",
    "summary": "And a Tub Thumpin' Thursday to one and all!",
@@ -772,62 +842,6 @@
    "sentiment": 0.12
   },
   {
-   "title": "U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY",
-   "source": "FXEmpire",
-   "summary": "Traders also focused on the Factory Orders report for October.",
-   "body": "Traders also focused on the Factory Orders report for October. The report showed that Factory Orders increased by +1% month-over-month, compared to analyst forecast of +0.4%. The U.S. economy continues to expand at a robust pace, so it's not surprising to see that traders are ready to bet on hawkish Fed. In case U.S. Dollar Index settles above the 105.00 level, it will head towards the nearest resistance, which is located in the 105.35 - 105.50 range.",
-   "sources": [
-    "https://www.fxempire.com/forecasts/article/u-s-dollar-tests-yearly-highs-as-ism-services-pmi-beats-estimates-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1649572"
-   ],
-   "publishedAt": "2026-12-03T16:58:57Z",
-   "topic": "Markets",
-   "id": "B91CD51C3A9C399EA25324638E5E0019",
-   "provider": "Bigdata.com",
-   "sentiment": 0.13
-  },
-  {
-   "title": "U.S. crude, fuel inventories rise on strong production and refining activity",
-   "source": "Hydrocarbon Processing",
-   "summary": "Refinery crude runs USOICR=ECI rose by 59,000 barrels per day in the week, the EIA said, while utilization rates USOIRU=ECI rose by 0.3 percentage points to 97.8%.",
-   "body": "Refinery crude runs USOICR=ECI rose by 59,000 barrels per day in the week, the EIA said, while utilization rates USOIRU=ECI rose by 0.3 percentage points to 97.8%. Gulf coast refinery utilization rose to a record high. US gasoline stocks USOILG=ECI rose by 1.1 million barrels to 218.8 million barrels, the EIA said, compared with analysts' expectations in a Reuters poll for a 2.2 million-barrel build. Distillate stockpiles USOILD=ECI, which include diesel and heating oil, rose by 1.2 million barrels in the week to 106.8 million barrels, versus expectations for a 1.6 million-barrel rise, the EIA data showed. \"Gasoline and distillate stocks are building slower than we might like to see,…",
-   "sources": [
-    "https://www.hydrocarbonprocessing.com/news/2026/12/us-crude-fuel-inventories-rise-on-strong-production-and-refining-activity/"
-   ],
-   "publishedAt": "2026-12-03T16:56:44Z",
-   "topic": "Energy",
-   "id": "63C5B9E137379D12DE78E9D95F8C92DC",
-   "provider": "Bigdata.com",
-   "sentiment": 0.02
-  },
-  {
-   "title": "NVIDIA in Focus",
-   "source": "Yahoo! Finance",
-   "summary": "These numbers follow the Manufacturing PMI and ISM Manufacturing results on Tuesday, which both dipped slightly from October levels, to 53.8 and 55.4, respectively.",
-   "body": "These numbers follow the Manufacturing PMI and ISM Manufacturing results on Tuesday, which both dipped slightly from October levels, to 53.8 and 55.4, respectively. Take these productivity figures with the overall historic jobless claims, and it becomes difficult to explain that the U.S. economy is experiencing hardship. (Of course, these numbers do not take inflation into account.) Factory Ordersfor October are expected to register in positive territory for the fourth straight month, even if they step back to an estimated +0.5% from +1.8% reported the prior month. We haven't seen a notable pop in either direction since this past April's +5.3%, but perhaps a low and slow grind higher is…",
-   "sources": [
-    "https://finance.yahoo.com/economy/articles/nvidia-focus-145500667.html"
-   ],
-   "publishedAt": "2026-12-03T16:52:49Z",
-   "topic": "Markets",
-   "id": "E02A570C800EFB19D752D4DDC9C64DB4",
-   "provider": "Bigdata.com",
-   "sentiment": -0.33
-  },
-  {
-   "title": "Oil Extends Gains on Gulf Concerns, Shrugs Off EIA Builds",
-   "source": "Progressive Farmer",
-   "summary": "Among refined products, NYMEX January RBOB gasoline led the complex higher, settling up $0.0411, or 1.62%, at $2.5749 a gallon.",
-   "body": "Among refined products, NYMEX January RBOB gasoline led the complex higher, settling up $0.0411, or 1.62%, at $2.5749 a gallon. Gasoline inventories increased by 1.1 million bbl to 218.8 million bbl, the EIA reported, bringing November's cumulative build to 9.8 million bbl. Stocks exceeded the 214.4 million bbl reported during the comparable week of 2025 by 2.1%. On the distillates front, January ULSD futures settled up $0.0076, or 0.20%, at $3.7633 a gallon. Distillate fuel stocks reached 106.8 million bbl following a 1.2-million-bbl weekly build, recovering 7.5 million bbl from the 23-year low recorded in late October, EIA data showed. Wednesday's higher settlements for crude and…",
-   "sources": [
-    "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/02/oil-extends-gains-gulf-concerns-eia"
-   ],
-   "publishedAt": "2026-12-03T16:24:47Z",
-   "topic": "Energy",
-   "id": "DF9D04A4BEAD076CBE05859D1043F953",
-   "provider": "Bigdata.com",
-   "sentiment": -0.65
-  },
-  {
    "title": "Congress passes new Epstein bill; Fuel shortages in Gaza; Ansarallah strike kills Syrian military officials in Saudi Arabia",
    "source": "Drop Site News",
    "summary": "Drop Site Daily: December 3, 2026.",
@@ -848,20 +862,6 @@
    ],
    "publishedAt": "2026-12-03T16:02:04Z",
    "topic": "Independent"
-  },
-  {
-   "title": "83-cent gas price drop raises questions about what's driving the decline",
-   "source": "Yahoo! Finance",
-   "summary": "Patrick De Haan, head of petroleum analysis at GasBuddy, has pointed to lower seasonal demand as one factor behind the recent decline.",
-   "body": "Patrick De Haan, head of petroleum analysis at GasBuddy, has pointed to lower seasonal demand as one factor behind the recent decline. When fewer people are buying gasoline, prices can come under pressure, especially when supplies are available. This helps explain why fuel costs often move lower during certain parts of the year. Fun fact: The federal gasoline tax has remained at 18.4 cents per gallon since October 1993. The cost of crude oil is another major factor behind gasoline prices. Oil is the main raw material used to produce gasoline, so changes in its market price can eventually affect what drivers pay at the pump. Reuters reported that Brent crude had fallen approximately 20%…",
-   "sources": [
-    "https://finance.yahoo.com/energy/articles/83-cent-gas-price-drop-151500835.html"
-   ],
-   "publishedAt": "2026-12-03T16:01:30Z",
-   "topic": "Energy",
-   "id": "625B1D34FB196D3D6630C30E9A101B79",
-   "provider": "Bigdata.com",
-   "sentiment": -0.13
   },
   {
    "title": "A War Without Bombs: Sanctions Designed To Hurt Ordinary Iranians with Ehsan Safarnejad",
