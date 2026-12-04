@@ -15,6 +15,24 @@
   // ?kiosk: always-on wall screen (no mouse): one screen, clock, self-refreshing.
   const KIOSK = new URLSearchParams(location.search).has('kiosk');
   if (KIOSK) document.documentElement.classList.add('kiosk');
+  // ?kiosk&split=2560: one window stretched over two side-by-side screens. The number is the left
+  // screen's width in screen pixels. The layout then keeps every card on one screen, so nothing sits
+  // under the gap. Off whenever the window is not really wider than that (one screen unplugged).
+  const SPLIT_PX = KIOSK ? parseInt(new URLSearchParams(location.search).get('split'), 10) || 0 : 0;
+  let split = false;
+  function checkSplit() {
+    const px = Math.round(SPLIT_PX / (window.devicePixelRatio || 1));
+    const on = px >= 800 && window.innerWidth - px >= 800;
+    document.documentElement.classList.toggle('split', on);
+    if (on) document.documentElement.style.setProperty('--split', px + 'px');
+    const changed = on !== split;
+    split = on;
+    return changed;
+  }
+  if (SPLIT_PX) {
+    checkSplit();
+    window.addEventListener('resize', () => { if (checkSplit()) renderToday(); });
+  }
   // Per-user accounts (accounts.js). Never on the wall screen: kiosk keeps the passphrase tier.
   const ACCT = (!KIOSK && window.HearthAccounts) || null;
 
@@ -412,7 +430,11 @@
     }
 
     if (ACCT) kids.push(...ACCT.welcomeNodes());
-    kids.push(...watchCard(currentMedia()));
+    // Two-screen wall: Watch sits beside News on the right screen instead of in this column.
+    const watch = watchCard(currentMedia());
+    const side = document.getElementById('watch-side');
+    if (side) side.replaceChildren(...(split ? watch : []));
+    if (!split) kids.push(...watch);
     kids.push(...renderHighlights());
     if (ACCT) kids.push(...ACCT.accountNodes());
     body.replaceChildren(...kids);

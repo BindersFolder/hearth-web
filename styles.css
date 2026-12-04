@@ -353,6 +353,19 @@ html.kiosk .watch-title { font-size: 0.95rem; -webkit-line-clamp: 1; line-clamp:
 html.kiosk .watch-time { display: none; }
 html.kiosk .watch-when { display: inline; font-weight: 500; letter-spacing: 0; text-transform: none; }
 
+/* Kiosk on two side-by-side screens (?kiosk&split=<left screen px>): one window covers both, so the
+   gap between them falls in a gutter. Left screen: ticker, weather, today. Right screen: news, watch. */
+.watch-side { display: none; }
+html.kiosk.split .layout {
+  column-gap: 0;
+  grid-template-columns: calc((var(--split) - 76px) * 0.526) 28px calc((var(--split) - 76px) * 0.474) 48px minmax(0, 1.5fr) 28px minmax(0, 1fr);
+  grid-template-areas: "markets markets markets . news . watch" "weather . today . news . watch";
+}
+html.kiosk.split .watch-side { display: block; grid-area: watch; min-height: 0; overflow: hidden; }
+html.kiosk.split .watch-side .section-label:first-child { margin: 4px 2px 10px; }
+html.kiosk.split .watch-title { -webkit-line-clamp: 2; line-clamp: 2; }
+html.kiosk.split .alerts { width: var(--split); }
+
 /* Housing email alert banner: pinned above everything until dismissed. */
 .alerts { display: flex; flex-direction: column; gap: 8px; max-width: 1100px; margin: 10px auto 0; padding: 0 16px; }
 .alerts[hidden] { display: none; }
