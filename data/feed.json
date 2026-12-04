@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T03:32:05Z",
+ "updatedAt": "2026-12-04T03:47:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 52417.3789,
-   "changePct": -2.04,
+   "price": 52202.8906,
+   "changePct": -2.44,
    "prevClose": 53511.2383,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1596.3,
-   "changePct": -1.91,
+   "price": 1593.8,
+   "changePct": -2.07,
    "prevClose": 1627.42,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.77,
-   "changePct": -3.6,
+   "price": 83.7,
+   "changePct": -3.68,
    "prevClose": 86.9,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 89.58,
-   "changePct": -3.11,
+   "price": 89.57,
+   "changePct": -3.13,
    "prevClose": 92.46,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 36.08,
-   "changePct": -3.17,
+   "price": 36.11,
+   "changePct": -3.09,
    "prevClose": 37.26,
-   "note": "Gasoline 21.34 · Diesel 65.55",
+   "note": "Gasoline 21.38 · Diesel 65.56",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.697,
-   "changePct": 5.84,
+   "price": 3.698,
+   "changePct": 5.87,
    "prevClose": 3.493,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5026,
-   "changePct": -2.45,
+   "price": 2.5019,
+   "changePct": -2.48,
    "prevClose": 2.5655,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.5552,
-   "changePct": -4.88,
+   "price": 3.5537,
+   "changePct": -4.92,
    "prevClose": 3.7377,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": 0.19,
    "note": "Week ago 3.5554 · Year ago 2.999",
    "source": "AAA",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7246 · Year ago 3.7339",
    "source": "AAA",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3713.0,
-   "changePct": 0.95,
+   "price": 3718.7,
+   "changePct": 1.11,
    "prevClose": 3678.0,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.585,
-   "changePct": -2.26,
+   "price": 44.75,
+   "changePct": -1.9,
    "prevClose": 45.615,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.589,
-   "changePct": -1.63,
+   "price": 5.593,
+   "changePct": -1.56,
    "prevClose": 5.6815,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 105.071,
-   "changePct": 0.0,
+   "price": 105.052,
+   "changePct": -0.01,
    "prevClose": 105.067,
    "high52": 104.9,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T03:32:05Z"
+   "asOf": "2026-12-04T03:47:05Z"
   },
   {
    "symbol": "FEAR_GREED",
