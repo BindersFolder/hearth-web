@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T01:02:04Z",
+ "updatedAt": "2026-12-04T01:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 52929.5586,
-   "changePct": -1.09,
+   "price": 53007.6914,
+   "changePct": -0.94,
    "prevClose": 53511.2383,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1610.6801,
-   "changePct": -1.03,
+   "price": 1609.8101,
+   "changePct": -1.08,
    "prevClose": 1627.42,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 84.28,
-   "changePct": -3.01,
+   "price": 84.48,
+   "changePct": -2.78,
    "prevClose": 86.9,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -94,20 +94,20 @@
    "price": 86.72,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-04T00:10:02Z"
+   "asOf": "2026-12-04T01:10:05Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 90.18,
-   "changePct": -2.47,
+   "price": 90.38,
+   "changePct": -2.25,
    "prevClose": 92.46,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -117,19 +117,19 @@
    "price": 98.28,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-04T00:10:02Z"
+   "asOf": "2026-12-04T01:10:05Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 36.21,
-   "changePct": -2.82,
+   "price": 36.23,
+   "changePct": -2.76,
    "prevClose": 37.26,
-   "note": "Gasoline 21.26 · Diesel 66.09",
+   "note": "Gasoline 21.29 · Diesel 66.12",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.692,
-   "changePct": 5.7,
+   "price": 3.711,
+   "changePct": 6.24,
    "prevClose": 3.493,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5129,
-   "changePct": -2.05,
+   "price": 2.5183,
+   "changePct": -1.84,
    "prevClose": 2.5655,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.5803,
-   "changePct": -4.21,
+   "price": 3.5858,
+   "changePct": -4.06,
    "prevClose": 3.7377,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -179,10 +179,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.74,
-   "changePct": 4.5,
+   "price": 3.58,
+   "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-04T00:10:02Z"
+   "asOf": "2026-12-04T01:10:05Z"
   },
   {
    "symbol": "JET",
@@ -193,7 +193,7 @@
    "price": 3.34,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-04T00:10:02Z"
+   "asOf": "2026-12-04T01:10:05Z"
   },
   {
    "symbol": "PROPANE",
@@ -204,7 +204,7 @@
    "price": 1.02,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-04T00:10:02Z"
+   "asOf": "2026-12-04T01:10:05Z"
   },
   {
    "symbol": "US-REG",
@@ -216,7 +216,7 @@
    "changePct": 0.19,
    "note": "Week ago 3.5554 · Year ago 2.999",
    "source": "AAA",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7246 · Year ago 3.7339",
    "source": "AAA",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3762.2,
-   "changePct": 2.29,
+   "price": 3772.5,
+   "changePct": 2.57,
    "prevClose": 3678.0,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 46.05,
-   "changePct": 0.95,
+   "price": 46.15,
+   "changePct": 1.17,
    "prevClose": 45.615,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.683,
-   "changePct": 0.03,
+   "price": 5.696,
+   "changePct": 0.26,
    "prevClose": 5.6815,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 105.152,
+   "price": 105.151,
    "changePct": 0.08,
    "prevClose": 105.067,
    "high52": 104.9,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T01:02:04Z"
+   "asOf": "2026-12-04T01:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -339,7 +339,7 @@
    "changePct": null,
    "note": "Neutral",
    "source": "Stocklake",
-   "asOf": "2026-12-04T00:10:02Z"
+   "asOf": "2026-12-04T01:10:05Z"
   }
  ],
  "weather": {
@@ -711,6 +711,20 @@
    "topic": "Independent"
   },
   {
+   "title": "America Is Getting Closer To Banning Chinese Cars Until At Least 2042",
+   "source": "Yahoo! News",
+   "summary": "\"There are millions of jobs at stake, and we cannot allow the Chinese Communist Party to get a foothold in the US auto industry with the goal of undermining and overtaking our manufacturing base,\" said Slotkin, in a…",
+   "body": "\"There are millions of jobs at stake, and we cannot allow the Chinese Communist Party to get a foothold in the US auto industry with the goal of undermining and overtaking our manufacturing base,\" said Slotkin, in a statement. The ban would also be a blow to American consumers who have been watching with envy as the rest of the world has its pick of well-priced, high-tech Chinese cars. They're popular in Mexico, and sales are starting in Canada too. To some degree, it would also insulate American automakers from some of the world's fiercest competition. Keep in mind that 15 years is basically an eternity in the automotive world. Just consider the cars sold in 2011 versus today. Tesla's…",
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/america-getting-closer-banning-chinese-233251043.html"
+   ],
+   "publishedAt": "2026-12-04T00:08:46Z",
+   "topic": "World",
+   "id": "E99DE967F9B649C51C48A8103F6D6A96",
+   "provider": "Bigdata.com",
+   "sentiment": -0.68
+  },
+  {
    "title": "Five-Year-Old Palestinian Child Dies of Drowning as Winter Storms Flood Gaza",
    "source": "Drop Site News",
    "summary": "For the fourth winter in a row, Palestinian children are dying from exposure to the elements as a result of Israel’s continued blockade.",
@@ -720,6 +734,20 @@
    ],
    "publishedAt": "2026-12-04T00:06:40Z",
    "topic": "Independent"
+  },
+  {
+   "title": "Dollar rallies for sixth consecutive day amid rate hike expectations",
+   "source": "San Joaquin Valley Sun",
+   "summary": "The US dollar continued its rally for a sixth straight day, boosted by expectations of a Federal Reserve rate hike at the upcoming policy meeting and increased safe-haven demand following a sharp drop in…",
+   "body": "The US dollar continued its rally for a sixth straight day, boosted by expectations of a Federal Reserve rate hike at the upcoming policy meeting and increased safe-haven demand following a sharp drop in cryptocurrencies. The dollar index climbed 0.26% to 105.03, hitting its highest point since March 2025, and has now risen in 15 of the last 18 trading sessions. Driving the news: Persistent inflation and robust economic data have supported the dollar's nearly 7% rise this year. Zoom out: The euro weakened 0.24% to $1.0811, its lowest since April 2025, while sterling fell to $1.297, its lowest since April 10. Labor market data showed initial jobless claims dropped to 181,000, a level not…",
+   "sources": [
+    "https://sjvsun.com/u-s/dollar-rallies-for-sixth-consecutive-day-amid-rate-hike-expectations/"
+   ],
+   "publishedAt": "2026-12-04T00:06:30Z",
+   "topic": "Markets",
+   "id": "E57E8B663509A679525743128AE4FEA1",
+   "provider": "Bigdata.com",
+   "sentiment": 0.03
   },
   {
    "title": "Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF",
@@ -758,18 +786,6 @@
    "topic": "Independent"
   },
   {
-   "title": "Sector Update: Energy Stocks Decline Late Afternoon",
-   "source": "MT Newswires",
-   "summary": "03:57 PM EST, 12/03/2026 (MT Newswires) -- Energy stocks were lower late Thursday afternoon, with the NYSE Energy Sector Index falling 1.1% and the State Street Energy Select Sector SPDR ETF (XLE) shedding 1.2%.",
-   "body": "03:57 PM EST, 12/03/2026 (MT Newswires) -- Energy stocks were lower late Thursday afternoon, with the NYSE Energy Sector Index falling 1.1% and the State Street Energy Select Sector SPDR ETF (XLE) shedding 1.2%. The Philadelphia Oil Service Sector Index was falling 1.3%, and the Dow Jones US Utilities Index was up 0.3%. Front-month West Texas Intermediate crude oil fell 3.1% to $84.29 a barrel, and the global benchmark Brent crude contract shed 2.6% to $92.83 a barrel. Henry Hub natural gas futures rose 3.7% to $3.68 per 1 million BTU. In sector news, US natural gas stocks fell by 24 billion cubic feet in the week ended Nov. 27, above the 21 billion cubic foot decrease expected in a…",
-   "sources": [],
-   "publishedAt": "2026-12-03T20:57:44Z",
-   "topic": "Energy",
-   "id": "A68B4627E8B6FACD34A516F28FAD89CC",
-   "provider": "Bigdata.com",
-   "sentiment": -0.43
-  },
-  {
    "title": "Crude Oil Tumbles As U.S. Inventory Data Overshadows Concerns Of Gulf Supply Disruptions",
    "source": "Nasdaq",
    "summary": "U.S.",
@@ -805,6 +821,20 @@
    ],
    "publishedAt": "2026-12-03T19:27:33Z",
    "topic": "Independent"
+  },
+  {
+   "title": "Tanker Attacks in Strait of Hormuz Fail to Extend Oil Rally; Brent Holds Near $95",
+   "source": "BigGo Finance",
+   "summary": "Countervailing signals also emerged.",
+   "body": "Countervailing signals also emerged. According to the U.S. Energy Information Administration (EIA), U.S. commercial crude inventories rose by 3.3 million barrels last week to 422.2 million barrels - well above the 363,000-barrel increase the market had expected. Gasoline and distillate stockpiles also increased. Ample supply is another factor weighing on prices. Norbert Rücker, head of research at Julius Baer, estimated that global oil supply exceeds demand by roughly 1 million barrels a day. That cushion could help absorb short-term export disruptions for Middle East crude, according to the view. ING analysts likewise noted that while the shipping incidents will keep the risk premium…",
+   "sources": [
+    "https://finance.biggo.com/news/b4e4b86d-4815-4872-9f3a-a3f204ab800a"
+   ],
+   "publishedAt": "2026-12-03T19:06:08Z",
+   "topic": "Energy",
+   "id": "3F486B75C103C4FC31B61D830BC03221",
+   "provider": "Bigdata.com",
+   "sentiment": -0.21
   },
   {
    "title": "Oil Falls as Investors Weigh Mounting Supply Against Gulf Shipping ...",
@@ -861,34 +891,6 @@
    "id": "2660B1394AD9879C0E19185134DDCB3C",
    "provider": "Bigdata.com",
    "sentiment": -0.4
-  },
-  {
-   "title": "Fox News Promotes Fear Of Muslim Takeover Of The World",
-   "source": "Crooks and Liars",
-   "summary": "Fear and hate is all Republicans have left.",
-   "body": "Fear and hate is all Republicans have left. Fox News continued fearmongering against Senate elect Abdul El-Sayed when host Will Cain put up statistics predicting that worldwide by 2035, Muslims might outpace Christians globally, and then he segued into the U.S. and warned America might be taken over because the population is getting smaller. Republicans used fear of Muslims taking over and Sharia law becoming the U.S. preferred religion as a way to try to smear El-Sayed. It failed. Being racist didn't help Republicans in the midterms, and it surely will not help now. But it shows how completely corrupt, hateful, and bankrupt the MAGA cult and the entire Republican party has become. This…",
-   "sources": [
-    "https://crooksandliars.com/2026/12/fox-news-promotes-fear-muslim-take-over-us"
-   ],
-   "publishedAt": "2026-12-03T17:14:36Z",
-   "topic": "World",
-   "id": "2ABA01A81D672780BEF4193F5CAFCD31",
-   "provider": "Bigdata.com",
-   "sentiment": -0.66
-  },
-  {
-   "title": "Trump Rips Into Elizabeth Warren for Her 'Grilling' of Jensen Huang in Bonkers Truth Social Tirade",
-   "source": "Mediaite",
-   "summary": "Tens of Trillions of Dollars are being invested in the U.S.A., A RECORD - Let's keep it that way!",
-   "body": "Tens of Trillions of Dollars are being invested in the U.S.A., A RECORD - Let's keep it that way! Congress should do its work, thoughtfully and tough, but if nothing is found, it should be ended, Jensen should be allowed to focus on growing NVIDIA, and they should continue to dominate China, and everyone else, in what has become the single most important weapon in the World today, A CHIP. Let's go back to my longtime Political Philosophy of, AMERICA FIRST and, importantly, MAKE AMERICA GREAT AGAIN! President DONALD J. TRUMP The post first appeared on Mediaite.",
-   "sources": [
-    "https://www.mediaite.com/media/news/trump-rips-into-elizabeth-warren-for-her-grilling-of-jensen-huang-in-bonkers-truth-social-tirade/"
-   ],
-   "publishedAt": "2026-12-03T16:59:03Z",
-   "topic": "World",
-   "id": "0BFEBC7CCFE215E1F5EAC304DB40E35E",
-   "provider": "Bigdata.com",
-   "sentiment": 0.12
   },
   {
    "title": "What Zionism Did to My Brain - Gen Z Influencer Matt Bernstein on His Political Evolution",
