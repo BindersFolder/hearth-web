@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T13:17:04Z",
+ "updatedAt": "2026-12-04T13:27:57Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 51936.8984,
-   "changePct": -1.55,
+   "price": 51861.75,
+   "changePct": -1.69,
    "prevClose": 52754.1406,
    "high52": 97860.6,
    "low52": 50785.41,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1576.9301,
-   "changePct": -2.15,
+   "price": 1573.96,
+   "changePct": -2.34,
    "prevClose": 1611.6,
    "high52": 3446.62,
    "low52": 1480.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 82.35,
-   "changePct": -1.46,
+   "price": 82.5,
+   "changePct": -1.28,
    "prevClose": 83.57,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 90.7,
-   "changePct": 1.51,
+   "price": 90.85,
+   "changePct": 1.68,
    "prevClose": 89.35,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 35.36,
-   "changePct": -2.43,
+   "price": 35.45,
+   "changePct": -2.18,
    "prevClose": 36.24,
-   "note": "Gasoline 20.82 · Diesel 64.42",
+   "note": "Gasoline 20.92 · Diesel 64.53",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.616,
-   "changePct": -1.87,
+   "price": 3.621,
+   "changePct": -1.74,
    "prevClose": 3.685,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4565,
-   "changePct": -1.81,
+   "price": 2.4623,
+   "changePct": -1.58,
    "prevClose": 2.5019,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.4946,
-   "changePct": -1.68,
+   "price": 3.5007,
+   "changePct": -1.51,
    "prevClose": 3.5544,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.34,
    "note": "Week ago 3.9408 · Year ago 3.1269",
    "source": "AAA",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.22,
    "note": "Week ago 6.1595 · Year ago 3.936",
    "source": "AAA",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3659.8999,
-   "changePct": -1.02,
+   "price": 3661.3,
+   "changePct": -0.98,
    "prevClose": 3697.6001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.65,
-   "changePct": -1.7,
+   "price": 43.74,
+   "changePct": -1.5,
    "prevClose": 44.405,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.55,
-   "changePct": -0.48,
+   "price": 5.565,
+   "changePct": -0.22,
    "prevClose": 5.577,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "US10Y",
@@ -299,37 +299,37 @@
    "group": "Macro",
    "unit": "%",
    "price": 5.076,
-   "changePct": 0.0,
+   "changePct": -0.0,
    "prevClose": 5.076,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 105.196,
-   "changePct": 0.11,
+   "price": 105.206,
+   "changePct": 0.12,
    "prevClose": 105.081,
    "high52": 105.1,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 20.06,
+   "price": 20.07,
    "changePct": null,
    "prevClose": 18.45,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T13:17:04Z"
+   "asOf": "2026-12-04T13:27:57Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -346,23 +346,14 @@
   "location": "Cornwall-on-Hudson, NY",
   "condition": "sun",
   "conditionText": "Sunny",
-  "temp": 42,
+  "temp": 43,
   "high": 56,
   "low": 44,
-  "humidity": 84,
+  "humidity": 86,
   "wind": 2,
   "summary": "Mostly sunny. High near 56, with temperatures falling to around 49 in the afternoon. Northeast wind around 3 mph. Rain between 7pm and 4am. Cloudy. Low around 44, with temperatures rising to around 47 overnight. Southeast wind around 5 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of…",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-04T07:00:00-05:00",
-    "temp": 42,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 84
-   },
    {
     "time": "2026-12-04T08:00:00-05:00",
     "temp": 43,
@@ -569,6 +560,15 @@
     "precipPct": 7,
     "wind": 2,
     "humidity": 100
+   },
+   {
+    "time": "2026-12-05T07:00:00-05:00",
+    "temp": 47,
+    "condition": "cloud",
+    "conditionText": "Mostly Cloudy",
+    "precipPct": 4,
+    "wind": 2,
+    "humidity": 100
    }
   ],
   "daily": [
@@ -702,6 +702,17 @@
  },
  "news": [
   {
+   "title": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans?",
+   "source": "The Intercept",
+   "summary": "Liberals make weak arguments and think too narrowly about reforms",
+   "body": "Liberals make weak arguments and think too narrowly about reforms. Going after the gun industry requires interrogating corporate interests.",
+   "sources": [
+    "https://theintercept.com/2026/12/04/supreme-court-ar-15-gun-control/"
+   ],
+   "publishedAt": "2026-12-04T13:18:15Z",
+   "topic": "Independent"
+  },
+  {
    "title": "The power of voters: Participation matters",
    "source": "The Nassau Guardian",
    "summary": "It was expected that the Democratic Party in the United States would gain seats in the recent midterm elections in that country.",
@@ -797,6 +808,17 @@
    "sentiment": -0.58
   },
   {
+   "title": "Socialist Down: Spanish Elections and the Global Far Right",
+   "source": "The Intercept",
+   "summary": "With Spanish Prime Minister Pedro Sánchez’s loss, is social democracy waning? Major upcoming EU elections will tell.",
+   "body": "With Spanish Prime Minister Pedro Sánchez’s loss, is social democracy waning? Major upcoming EU elections will tell.",
+   "sources": [
+    "https://theintercept.com/2026/12/04/spain-election-eu-right-immigration/"
+   ],
+   "publishedAt": "2026-12-04T11:00:00Z",
+   "topic": "Independent"
+  },
+  {
    "title": "Oil extends decline as rising US inventories offset Middle East disruptions",
    "source": "Channel NewsAsia",
    "summary": "For the week, Brent was on track to fall nearly 5 per cent, while WTI was down 0.5 per cent so far.",
@@ -853,6 +875,62 @@
    "sentiment": -0.19
   },
   {
+   "title": "National average gas price drops 5 cents since Thanksgiving, AAA says",
+   "source": "WRNJ Radio",
+   "summary": "At the close of Wednesday's trading session, West Texas Intermediate crude oil rose 58 cents to settle at $86.99 per barrel.",
+   "body": "At the close of Wednesday's trading session, West Texas Intermediate crude oil rose 58 cents to settle at $86.99 per barrel. U.S. crude oil inventories increased by 3.3 million barrels to 422.2 million barrels, 2% below the five-year average. Hawaii had the nation's highest average gasoline price at $5.57 per gallon, followed by California ($5.32), Nevada ($4.54), Washington ($4.42), Alaska ($4.09), Oregon ($4.07), Washington, D.C. ($3.94), Pennsylvania ($3.88), New York ($3.86) and Vermont ($3.77). Indiana had the lowest average gasoline price at $2.83 per gallon, followed by Ohio ($2.94), Oklahoma ($2.95), Georgia ($3.01), Texas ($3.04), Arkansas ($3.07), Missouri ($3.11), Louisiana…",
+   "sources": [
+    "https://wrnjradio.com/national-average-gas-price-drops-5-cents-since-thanksgiving-aaa-says/"
+   ],
+   "publishedAt": "2026-12-04T09:31:57Z",
+   "topic": "Energy",
+   "id": "294F482DD42563C43BEF7741AE0B93E5",
+   "provider": "Bigdata.com",
+   "sentiment": -0.13
+  },
+  {
+   "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
+   "source": "IdahoStatesman.com",
+   "summary": "The greenback and Treasury yields received a fresh boost this week as a string of robust US economic readings, including weekly jobless claims at a 57-1/2-year low, services-sector activity rising in November and…",
+   "body": "The greenback and Treasury yields received a fresh boost this week as a string of robust US economic readings, including weekly jobless claims at a 57-1/2-year low, services-sector activity rising in November and factory orders beating expectations, all bolstered bets that the Federal Reserve would stay hawkish. Markets have now fully priced in a rate increase of at least 25 basis points by the Fed at its meeting next week, according to CME FedWatch, with a 9.1% chance for an outsized rise of 50 basis points. Treasury yields rose across the curve on the repricing, with those on interest-rate-sensitive 2-year notes up roughly 15 basis points, their biggest weekly jump in a month. The next…",
+   "sources": [
+    "https://www.idahostatesman.com/news/nation-world/national/article318388591.html#storylink=hpdigest_business"
+   ],
+   "publishedAt": "2026-12-04T07:23:03Z",
+   "topic": "Markets",
+   "id": "B618ADFF8648FD6ADD650E1C2987E308",
+   "provider": "Bigdata.com",
+   "sentiment": -0.46
+  },
+  {
+   "title": "Asian Shares Fall After US Stocks Zigzag, While Bitcoin Tumbles Past a 2-Year Low",
+   "source": "US News & World Report",
+   "summary": "Anthropic, the company behind the Claude AI chatbot, rose 8.3% and touched its highest level since its stock's ballyhooed debut on Wall Street last month.",
+   "body": "Anthropic, the company behind the Claude AI chatbot, rose 8.3% and touched its highest level since its stock's ballyhooed debut on Wall Street last month. Reports on the U.S. economy came in stronger than economists expected. One said fewer U.S. workers filed for unemployment benefits last week, while another said growth in activity for mining, healthcare and other services businesses was stronger last month than economists expected. Strong economic data might give the Federal Reserve more leeway to raise interest rates to rein in inflation. Higher rates make it more expensive to borrow money, slowing the economy and pushing stock prices downward. In other dealings early Friday, Brent…",
+   "sources": [
+    "https://www.usnews.com/news/business/articles/2026-12-04/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low"
+   ],
+   "publishedAt": "2026-12-04T05:49:01Z",
+   "topic": "Markets",
+   "id": "C58C435015389FBB0295C73136E3EE3F",
+   "provider": "Bigdata.com",
+   "sentiment": -0.06
+  },
+  {
+   "title": "Jensen Huang's Capitol Hill roasting",
+   "source": "MSN (International)",
+   "summary": "Jensen Huang's latest appearance before the US Senate delivered some extraordinary moments, but did it provide any answers?",
+   "body": "Jensen Huang's latest appearance before the US Senate delivered some extraordinary moments, but did it provide any answers? We discuss the Nvidia boss's grilling, his relationship with Donald Trump and signs of growing Republican divisions. Plus, JD Vance appears to be positioning himself for 2028, and Volodymyr Zelenskyy's infamous Oval Office outfit is put on display. You can watch episodes of Trump100 on our YouTube channel. Email us on trump100@sky.uk with your comments and questions. Sky News Insider requires a paid subscription and is available to UK listeners aged 18 and over.",
+   "sources": [
+    "https://www.msn.com/en-gb/news/other/jensen-huang-s-capitol-hill-roasting/ar-AA2iPQ3H"
+   ],
+   "publishedAt": "2026-12-04T05:46:04Z",
+   "topic": "World",
+   "id": "9B953066AA7B2BE64132FF0B966AEAAF",
+   "provider": "Bigdata.com",
+   "sentiment": -0.02
+  },
+  {
    "title": "Is the President a Traitor?",
    "source": "Zeteo",
    "summary": "Trump’s Nvidia scandal sharpens the question.",
@@ -864,17 +942,6 @@
    "topic": "Independent"
   },
   {
-   "title": "Decoding the NSA’s Cryptic Cryptography Press Release",
-   "source": "The Intercept",
-   "summary": "With language so opaque it sparked a panic, the NSA urged system engineers to update old cryptographic protocols.",
-   "body": "With language so opaque it sparked a panic, the NSA urged system engineers to update old cryptographic protocols.",
-   "sources": [
-    "https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/"
-   ],
-   "publishedAt": "2026-12-04T00:59:57Z",
-   "topic": "Independent"
-  },
-  {
    "title": "Five-Year-Old Palestinian Child Dies of Drowning as Winter Storms Flood Gaza",
    "source": "Drop Site News",
    "summary": "For the fourth winter in a row, Palestinian children are dying from exposure to the elements as a result of Israel’s continued blockade.",
@@ -883,17 +950,6 @@
     "https://www.dropsitenews.com/p/gaza-floods-winter-storm-drown-israel-blockade"
    ],
    "publishedAt": "2026-12-04T00:06:40Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF",
-   "source": "The Intercept",
-   "summary": "“So we have to confirm you without knowing anything about your personal opinions on cases that involve many, many women in this country?”.",
-   "body": "“So we have to confirm you without knowing anything about your personal opinions on cases that involve many, many women in this country?”",
-   "sources": [
-    "https://theintercept.com/2026/12/03/trump-eeoc-zandi-women-iud-ivf-abortion/"
-   ],
-   "publishedAt": "2026-12-03T21:57:33Z",
    "topic": "Independent"
   },
   {
