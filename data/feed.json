@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T05:02:04Z",
+ "updatedAt": "2026-12-04T05:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 51563.9883,
-   "changePct": -2.26,
+   "price": 51545.8398,
+   "changePct": -2.29,
    "prevClose": 52754.1406,
    "high52": 97860.6,
    "low52": 55149.57,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1571.4,
-   "changePct": -2.49,
+   "price": 1571.8199,
+   "changePct": -2.47,
    "prevClose": 1611.6,
    "high52": 3446.62,
    "low52": 1506.51,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.52,
-   "changePct": -3.89,
-   "prevClose": 86.9,
+   "price": 83.49,
+   "changePct": -0.19,
+   "prevClose": 83.65,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 89.35,
-   "changePct": -3.36,
-   "prevClose": 92.46,
+   "price": 89.34,
+   "changePct": -0.16,
+   "prevClose": 89.48,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 36.24,
-   "changePct": -2.74,
-   "prevClose": 37.26,
-   "note": "Gasoline 21.51 · Diesel 65.71",
+   "price": 36.11,
+   "changePct": -0.19,
+   "prevClose": 36.18,
+   "note": "Gasoline 21.43 · Diesel 65.47",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.688,
-   "changePct": 5.58,
-   "prevClose": 3.493,
+   "price": 3.685,
+   "changePct": -0.57,
+   "prevClose": 3.706,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5007,
-   "changePct": -2.53,
-   "prevClose": 2.5655,
+   "price": 2.4982,
+   "changePct": -0.16,
+   "prevClose": 2.5023,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.5531,
-   "changePct": -4.94,
-   "prevClose": 3.7377,
+   "price": 3.5467,
+   "changePct": -0.23,
+   "prevClose": 3.5547,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": 0.19,
    "note": "Week ago 3.5554 · Year ago 2.999",
    "source": "AAA",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7246 · Year ago 3.7339",
    "source": "AAA",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3703.0,
-   "changePct": 0.68,
-   "prevClose": 3678.0,
+   "price": 3698.2,
+   "changePct": -0.42,
+   "prevClose": 3713.8999,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.52,
-   "changePct": -2.4,
-   "prevClose": 45.615,
+   "price": 44.4,
+   "changePct": -0.6,
+   "prevClose": 44.67,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.576,
-   "changePct": -1.86,
-   "prevClose": 5.6815,
+   "price": 5.5755,
+   "changePct": 0.01,
+   "prevClose": 5.575,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 105.07,
-   "changePct": 0.0,
-   "prevClose": 105.067,
+   "price": 105.088,
+   "changePct": 0.02,
+   "prevClose": 105.065,
    "high52": 105.1,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T05:02:04Z"
+   "asOf": "2026-12-04T05:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -700,6 +700,34 @@
  },
  "news": [
   {
+   "title": "Oil extends decline as rising US supply offsets Middle East disruptions",
+   "source": "Channel NewsAsia",
+   "summary": "NEW DELHI, Dec 4 : Oil prices extended losses on Friday as rising crude and fuel supplies in the US, the world's biggest crude producer, eased fears about Middle East supply disruptions from the US-Israeli war with Iran.",
+   "body": "NEW DELHI, Dec 4 : Oil prices extended losses on Friday as rising crude and fuel supplies in the US, the world's biggest crude producer, eased fears about Middle East supply disruptions from the US-Israeli war with Iran. Brent crude futures fell 84 cents, or 0.90 per cent, to $92.10 a barrel by 0421 GMT, after falling 2.5 per cent on Thursday. US West Texas Intermediate futures were at $83.58 a barrel, down 78 cents, or 0.92 per cent, following a 3 per cent decline in the previous session. Prices cooled after the US Energy Information Administration reported on Wednesday that higher crude inventories and increased refinery activity boosted stocks of both crude and refined products. The…",
+   "sources": [
+    "https://www.channelnewsasia.com/business/oil-extends-decline-rising-us-supply-offsets-middle-east-disruptions-6603811"
+   ],
+   "publishedAt": "2026-12-04T04:52:44Z",
+   "topic": "Energy",
+   "id": "795B4085748B72E90C25C092DBADB0A4",
+   "provider": "Bigdata.com",
+   "sentiment": -0.41
+  },
+  {
+   "title": "Crude oil price today: Brent futures fall as US production increases",
+   "source": "BusinessLine",
+   "summary": "Brent and WTI futures decline nearly 1%, while MCX crude oil futures slip over 1.5% amid increased US refinery activity and a rise in commercial crude inventories.",
+   "body": "Brent and WTI futures decline nearly 1%, while MCX crude oil futures slip over 1.5% amid increased US refinery activity and a rise in commercial crude inventories. Crude oil futures traded lower on Friday morning following an increase in production at US oil refineries. At 9.38 am on Friday, February Brent oil futures were at $92.15, down by 0.85 per cent, and January crude oil futures on WTI (West Texas Intermediate) were at $83.62, down by 0.88 per cent. December crude oil futures were trading at INR7788 on Multi Commodity Exchange (MCX) during the initial hour of trading on Friday against the previous close of INR7926, down by 1.74 per cent, and January futures were trading at INR7730…",
+   "sources": [
+    "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-us-production-increases/article71775808.ece"
+   ],
+   "publishedAt": "2026-12-04T04:17:19Z",
+   "topic": "Energy",
+   "id": "761A8A90A4EDBE193889303C2B4D99C5",
+   "provider": "Bigdata.com",
+   "sentiment": -0.41
+  },
+  {
    "title": "Crude Oil Price Crash! Brent falls over 4% in a week, trades below $93: What's driving decline?",
    "source": "ZeeNews",
    "summary": "The latest recovery in petrol and diesel margins indicates an improvement in the operating environment for Indian OMCs compared with October.",
@@ -823,20 +851,6 @@
    "sentiment": -0.38
   },
   {
-   "title": "Global Market Today: Asian stocks to track US chip rally, Bitcoin sinks",
-   "source": "The Economic Times",
-   "summary": "Investor attention will now turn toward Friday's jobs data.",
-   "body": "Investor attention will now turn toward Friday's jobs data. Ahead of payrolls, initial jobless claims fell last week to the lowest since the 1960s, according to data released Thursday by the Labor Department. \"The Federal Reserve has fallen behind the curve,\" RSM chief economist Joseph Brusuelas wrote in a Thursday note, citing indicators like the central bank's preferred inflation metric, the personal consumption expenditures index, which he said implies the federal funds rate needs to be lifted by at least 100 basis points. \"Expect more, not fewer rate hikes,\" Brusuelas said. (What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025…",
-   "sources": [
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-to-track-us-chip-rally-bitcoin-sinks/articleshow/136437109.cms"
-   ],
-   "publishedAt": "2026-12-04T01:09:07Z",
-   "topic": "Markets",
-   "id": "A43B2FC864B659BF98CE35510790330A",
-   "provider": "Bigdata.com",
-   "sentiment": -0.23
-  },
-  {
    "title": "Decoding the NSA’s Cryptic Cryptography Press Release",
    "source": "The Intercept",
    "summary": "With language so opaque it sparked a panic, the NSA urged system engineers to update old cryptographic protocols.",
@@ -857,20 +871,6 @@
    ],
    "publishedAt": "2026-12-04T00:06:40Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Dollar rallies for sixth consecutive day amid rate hike expectations",
-   "source": "San Joaquin Valley Sun",
-   "summary": "The US dollar continued its rally for a sixth straight day, boosted by expectations of a Federal Reserve rate hike at the upcoming policy meeting and increased safe-haven demand following a sharp drop in…",
-   "body": "The US dollar continued its rally for a sixth straight day, boosted by expectations of a Federal Reserve rate hike at the upcoming policy meeting and increased safe-haven demand following a sharp drop in cryptocurrencies. The dollar index climbed 0.26% to 105.03, hitting its highest point since March 2025, and has now risen in 15 of the last 18 trading sessions. Driving the news: Persistent inflation and robust economic data have supported the dollar's nearly 7% rise this year. Zoom out: The euro weakened 0.24% to $1.0811, its lowest since April 2025, while sterling fell to $1.297, its lowest since April 10. Labor market data showed initial jobless claims dropped to 181,000, a level not…",
-   "sources": [
-    "https://sjvsun.com/u-s/dollar-rallies-for-sixth-consecutive-day-amid-rate-hike-expectations/"
-   ],
-   "publishedAt": "2026-12-04T00:06:30Z",
-   "topic": "Markets",
-   "id": "E57E8B663509A679525743128AE4FEA1",
-   "provider": "Bigdata.com",
-   "sentiment": 0.03
   },
   {
    "title": "Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF",
