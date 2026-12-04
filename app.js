@@ -31,7 +31,7 @@
   }
   if (SPLIT_PX) {
     checkSplit();
-    window.addEventListener('resize', () => { if (checkSplit()) renderToday(); });
+    window.addEventListener('resize', () => { if (checkSplit()) renderAll(); });
   }
   // Per-user accounts (accounts.js). Never on the wall screen: kiosk keeps the passphrase tier.
   const ACCT = (!KIOSK && window.HearthAccounts) || null;
@@ -432,7 +432,7 @@
     if (ACCT) kids.push(...ACCT.welcomeNodes());
     // Two-screen wall: Watch sits beside News on the right screen instead of in this column.
     const watch = watchCard(currentMedia());
-    const side = document.getElementById('watch-side');
+    const side = document.getElementById('side-watch');
     if (side) side.replaceChildren(...(split ? watch : []));
     if (!split) kids.push(...watch);
     kids.push(...renderHighlights());
@@ -817,7 +817,7 @@
   function renderMarkets() {
     const body = document.getElementById('markets-body');
     const tickers = arr(state.feed && state.feed.ticker).map(obj).filter((t) => t && str(t.symbol));
-    if (!tickers.length) { body.replaceChildren(el('p', { class: 'empty', text: state.feed ? 'No market data.' : 'Loading…' })); return; }
+    if (!tickers.length) { body.replaceChildren(el('p', { class: 'empty', text: state.feed ? 'No market data.' : 'Loading…' })); renderSideMarkets(null); return; }
 
     const groups = new Map();
     for (const t of tickers) {
@@ -852,6 +852,22 @@
     });
 
     body.replaceChildren(marquee(tickers), WIDE.matches ? toggle : '', container);
+    renderSideMarkets(groups);
+  }
+
+  // Two-screen wall: every market at a glance under Watch on the right screen (the ticker only scrolls).
+  function renderSideMarkets(groups) {
+    const side = document.getElementById('side-markets');
+    if (!side) return;
+    if (!split || !groups) { side.replaceChildren(); return; }
+    const board = el('div', { class: 'mkt-board' });
+    for (const [name, list] of groups) {
+      board.append(el('section', { class: 'mkt-group', 'aria-label': name }, el('h4', { class: 'group-title', text: name }),
+        list.map((t) => el('div', { class: 'mkt-row' },
+          el('span', { class: 'mkt-sym', text: displaySymbol(t) }),
+          priceNode(t), (isFearGreed(t) ? fgChip(t) : changeChip(t)) || el('span', { class: 'chip' })))));
+    }
+    side.replaceChildren(el('h3', { class: 'section-label', text: 'Markets' }), board);
   }
 
   /* ---------- Weather ---------- */
@@ -1012,7 +1028,7 @@
 
   function renderNews() {
     const body = document.getElementById('news-body');
-    const items = arr(state.feed && state.feed.news).map(obj).filter((n) => n && str(n.title));
+    const items = arr(state.feed && state.feed.news).map(obj).filter((n) => n && str(n.title)).slice(0, KIOSK && !split ? 16 : 20);
     if (!items.length) { body.replaceChildren(el('p', { class: 'empty', text: state.feed ? 'No stories right now.' : 'Loading…' })); return; }
     const list = el('div', { class: 'list' });
     items.forEach((n) => {

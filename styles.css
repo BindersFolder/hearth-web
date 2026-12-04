@@ -362,7 +362,20 @@ html.kiosk.split .layout {
   grid-template-areas: "markets markets markets . news . watch" "weather . today . news . watch";
 }
 html.kiosk.split .watch-side { display: block; grid-area: watch; min-height: 0; overflow: hidden; }
-html.kiosk.split .watch-side .section-label:first-child { margin: 4px 2px 10px; }
+html.kiosk.split #side-watch .section-label:first-child { margin: 4px 2px 10px; }
+html.kiosk.split #side-markets .section-label { margin: 16px 2px 8px; }
+/* 20 news rows on the right screen: slightly tighter than the 16-row single-screen list. */
+html.kiosk.split #news-body .list { gap: 2px; }
+html.kiosk.split #news-body .exp-btn { padding: 4px 12px; }
+/* Markets board under Watch: two newspaper columns of one-line rows. */
+.mkt-board { column-count: 2; column-gap: 28px; }
+.mkt-group { break-inside: avoid; margin: 0 0 10px; }
+.mkt-group .group-title { margin: 0 2px 3px; font-size: 0.7rem; }
+.mkt-row { display: flex; align-items: baseline; gap: 10px; padding: 2px 10px; font-size: 0.85rem; line-height: 1.35; border-radius: 6px; }
+.mkt-row:nth-child(even) { background: var(--surface, rgba(255, 255, 255, 0.04)); }
+.mkt-row .mkt-sym { flex: 1; min-width: 0; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mkt-row .price { color: var(--text-2); }
+.mkt-row .chip, .mkt-row .small { flex: none; min-width: 68px; text-align: right; font-size: 0.78rem; }
 html.kiosk.split .watch-title { -webkit-line-clamp: 2; line-clamp: 2; }
 html.kiosk.split .alerts { width: var(--split); }
 
