@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T08:02:04Z",
+ "updatedAt": "2026-12-04T08:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 50274.2891,
-   "changePct": -4.7,
+   "price": 50290.3281,
+   "changePct": -4.67,
    "prevClose": 52754.1406,
    "high52": 97860.6,
    "low52": 50785.41,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1538.58,
-   "changePct": -4.53,
+   "price": 1537.04,
+   "changePct": -4.63,
    "prevClose": 1611.6,
    "high52": 3446.62,
    "low52": 1480.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.54,
-   "changePct": -0.13,
+   "price": 83.39,
+   "changePct": -0.31,
    "prevClose": 83.65,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 89.4,
-   "changePct": -0.09,
+   "price": 89.19,
+   "changePct": -0.32,
    "prevClose": 89.48,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 36.44,
-   "changePct": 0.72,
+   "price": 36.55,
+   "changePct": 1.02,
    "prevClose": 36.18,
-   "note": "Gasoline 21.50 · Diesel 66.30",
+   "note": "Gasoline 21.66 · Diesel 66.34",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.649,
-   "changePct": -1.54,
+   "price": 3.658,
+   "changePct": -1.3,
    "prevClose": 3.706,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.501,
-   "changePct": -0.05,
+   "price": 2.5012,
+   "changePct": -0.04,
    "prevClose": 2.5023,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.5677,
-   "changePct": 0.37,
+   "price": 3.565,
+   "changePct": 0.29,
    "prevClose": 3.5547,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": 0.19,
    "note": "Week ago 3.5554 · Year ago 2.999",
    "source": "AAA",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7246 · Year ago 3.7339",
    "source": "AAA",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3656.1001,
-   "changePct": -1.56,
+   "price": 3663.6001,
+   "changePct": -1.35,
    "prevClose": 3713.8999,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.24,
-   "changePct": -3.2,
+   "price": 43.43,
+   "changePct": -2.78,
    "prevClose": 44.67,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.5065,
-   "changePct": -1.23,
+   "price": 5.5075,
+   "changePct": -1.21,
    "prevClose": 5.575,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 105.189,
-   "changePct": 0.12,
+   "price": 105.208,
+   "changePct": 0.14,
    "prevClose": 105.065,
    "high52": 105.1,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-04T08:02:04Z"
+   "asOf": "2026-12-04T08:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -695,6 +695,34 @@
  },
  "news": [
   {
+   "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
+   "source": "IdahoStatesman.com",
+   "summary": "The greenback and Treasury yields received a fresh boost this week as a string of robust US economic readings, including weekly jobless claims at a 57-1/2-year low, services-sector activity rising in November and…",
+   "body": "The greenback and Treasury yields received a fresh boost this week as a string of robust US economic readings, including weekly jobless claims at a 57-1/2-year low, services-sector activity rising in November and factory orders beating expectations, all bolstered bets that the Federal Reserve would stay hawkish. Markets have now fully priced in a rate increase of at least 25 basis points by the Fed at its meeting next week, according to CME FedWatch, with a 9.1% chance for an outsized rise of 50 basis points. Treasury yields rose across the curve on the repricing, with those on interest-rate-sensitive 2-year notes up roughly 15 basis points, their biggest weekly jump in a month. The next…",
+   "sources": [
+    "https://www.idahostatesman.com/news/nation-world/national/article318388591.html#storylink=hpdigest_business"
+   ],
+   "publishedAt": "2026-12-04T07:23:03Z",
+   "topic": "Markets",
+   "id": "B618ADFF8648FD6ADD650E1C2987E308",
+   "provider": "Bigdata.com",
+   "sentiment": -0.46
+  },
+  {
+   "title": "US emergency crude stocks fall close to historic low",
+   "source": "Financial World",
+   "summary": "Analysts disagree about how much more oil can be removed without damaging those caverns.",
+   "body": "Analysts disagree about how much more oil can be removed without damaging those caverns. Lipow said logistical constraints would slow the withdrawal rate even if additional releases remained possible. Bob McNally of Rapidan Energy Group warned that Middle East disruption risks have not disappeared. Pump prices have fallen sharply US gasoline reached $4.56 a gallon earlier this year, below the record above $5 set in 2022. Prices have since fallen as oil futures eased, refinery output improved and seasonal demand declined. November's drop was almost 68 cents a gallon, the largest monthly fall since November 2008. The national average reached $3.49 on Tuesday. It rose slightly on Wednesday,…",
+   "sources": [
+    "https://www.financial-world.org/news/news/financial/31531/us-emergency-crude-stocks-fall-close-to-historic-low/"
+   ],
+   "publishedAt": "2026-12-04T07:15:58Z",
+   "topic": "Energy",
+   "id": "85894E70AF9C6ECF0CACFB6B17CFFEBE",
+   "provider": "Bigdata.com",
+   "sentiment": -0.46
+  },
+  {
    "title": "Santos Spotlight Turns Attention to Comet Ridge (ASX:COI) - Kalkine Media",
    "source": "Kalkine Media",
    "summary": "Banks gave back some of Thursday's gains, when investors had rotated out of CSL and into the major lenders.",
@@ -793,20 +821,6 @@
    "sentiment": -0.3
   },
   {
-   "title": "Energy's Lag Weighs on ASX 200's Strike Energy (ASX:STX) - Kalkine Media",
-   "source": "Kalkine Media",
-   "summary": "Domestic gas reservation requires a share of gas to be sold locally.",
-   "body": "Domestic gas reservation requires a share of gas to be sold locally. The Perth Basin is a gas region near Perth. Urea is a nitrogen fertiliser made from natural gas. Friday's Market in Detail The Australian share market extended its winning streak this week, with the ASX 200 closing Thursday higher to extend its winning streak. The benchmark has climbed well above its late November low, recovering most of the ground lost during a volatile month. On Friday morning, the index held near its recent highs as gold and materials led, while banks dipped and energy lagged. Thursday's session was marked by a sharp sector rotation. Materials, technology and financials each rose strongly, while…",
-   "sources": [
-    "https://kalkinemedia.com/au/stocks/energy/energys-lag-weighs-on-asx-200s-strike-energy-asxstx"
-   ],
-   "publishedAt": "2026-12-04T05:46:01Z",
-   "topic": "Energy",
-   "id": "163EF34B76E0B622195800A328F682EC",
-   "provider": "Bigdata.com",
-   "sentiment": -0.3
-  },
-  {
    "title": "S&P, Nasdaq edge higher; Dow slips after Nvidia CEO faces senate grilling",
    "source": "Financial Express",
    "summary": "The results offered a boost to the drugmaker and made it one of the biggest gainers in Thursday's trading session.",
@@ -819,20 +833,6 @@
    "id": "15A164C7DA880C99BAAA58C80FEB2427",
    "provider": "Bigdata.com",
    "sentiment": -0.19
-  },
-  {
-   "title": "U.S. dollar hits 21-month high as traders expect Fed rate hike",
-   "source": "Ticker News",
-   "summary": "The U.S.",
-   "body": "The U.S. dollar climbed to its highest level in nearly two years, as traders increased bets on another Federal Reserve interest rate increase. The dollar index is up about 1.1% this week, according to market data. Ticker Today · DailyThe day's biggest stories with Ahron Young. Breaking news, politics, tech and money, every day on Ticker. Watch Ticker TodayRelatedOil prices fluctuate after Gulf shipping attacks This marks the dollar's sixth straight week of gains, with the currency now trading around its strongest levels against the euro and sterling since April 2025. Reuters reports that the move comes ahead of expected policy decisions by the Federal Reserve. Investors are closely…",
-   "sources": [
-    "https://tickernews.co/u-s-dollar-hits-21-month-high-as-traders-expect-fed-rate-hike/"
-   ],
-   "publishedAt": "2026-12-04T05:13:17Z",
-   "topic": "Markets",
-   "id": "D49C0110CB35A785FC543ED4920AE2E8",
-   "provider": "Bigdata.com",
-   "sentiment": -0.12
   },
   {
    "title": "Is the President a Traitor?",
