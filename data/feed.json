@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T08:02:04Z",
+ "updatedAt": "2026-12-05T08:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 44638.5898,
-   "changePct": -1.71,
+   "price": 44887.2695,
+   "changePct": -1.17,
    "prevClose": 45417.2305,
    "high52": 97860.6,
    "low52": 41949.04,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1401.74,
-   "changePct": -0.82,
+   "price": 1407.9,
+   "changePct": -0.38,
    "prevClose": 1413.29,
    "high52": 3446.62,
    "low52": 1331.85,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.34,
    "note": "Week ago 3.9408 · Year ago 3.1269",
    "source": "AAA",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.22,
    "note": "Week ago 6.1595 · Year ago 3.936",
    "source": "AAA",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T08:02:04Z"
+   "asOf": "2026-12-05T08:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -345,86 +345,77 @@
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "rain",
-  "conditionText": "Light Rain",
+  "conditionText": "Rain Showers",
   "temp": 53,
   "high": 67,
   "low": 36,
   "humidity": 93,
-  "wind": 2,
+  "wind": 1,
   "summary": "A slight chance of rain before 7am. Mostly sunny. High near 67, with temperatures falling to around 60 in the afternoon. West wind 2 to 10 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible. Mostly cloudy, with a low around 36. North wind 3 to 8 mph. Mostly cloudy. High…",
   "alerts": [],
   "hourly": [
    {
-    "time": "2026-12-05T02:00:00-05:00",
-    "temp": 53,
-    "condition": "rain",
-    "conditionText": "Light Rain",
-    "precipPct": 99,
-    "wind": 2,
-    "humidity": 93
-   },
-   {
     "time": "2026-12-05T03:00:00-05:00",
     "temp": 53,
     "condition": "rain",
-    "conditionText": "Light Rain",
-    "precipPct": 99,
-    "wind": 2,
+    "conditionText": "Rain Showers",
+    "precipPct": 100,
+    "wind": 1,
     "humidity": 93
    },
    {
     "time": "2026-12-05T04:00:00-05:00",
     "temp": 53,
     "condition": "rain",
-    "conditionText": "Slight Chance Light Rain",
-    "precipPct": 17,
-    "wind": 1,
+    "conditionText": "Slight Chance Rain Showers",
+    "precipPct": 21,
+    "wind": 2,
     "humidity": 93
    },
    {
     "time": "2026-12-05T05:00:00-05:00",
     "temp": 52,
     "condition": "rain",
-    "conditionText": "Slight Chance Light Rain",
-    "precipPct": 17,
-    "wind": 1,
+    "conditionText": "Slight Chance Rain Showers",
+    "precipPct": 21,
+    "wind": 2,
     "humidity": 96
    },
    {
     "time": "2026-12-05T06:00:00-05:00",
     "temp": 52,
     "condition": "rain",
-    "conditionText": "Slight Chance Light Rain",
-    "precipPct": 17,
-    "wind": 2,
+    "conditionText": "Slight Chance Rain Showers",
+    "precipPct": 21,
+    "wind": 1,
     "humidity": 96
    },
    {
     "time": "2026-12-05T07:00:00-05:00",
-    "temp": 52,
+    "temp": 53,
     "condition": "cloud",
     "conditionText": "Mostly Cloudy",
-    "precipPct": 4,
-    "wind": 2,
-    "humidity": 93
+    "precipPct": 3,
+    "wind": 1,
+    "humidity": 89
    },
    {
     "time": "2026-12-05T08:00:00-05:00",
-    "temp": 53,
+    "temp": 55,
     "condition": "cloud",
     "conditionText": "Partly Sunny",
-    "precipPct": 4,
-    "wind": 3,
-    "humidity": 96
+    "precipPct": 3,
+    "wind": 2,
+    "humidity": 86
    },
    {
     "time": "2026-12-05T09:00:00-05:00",
-    "temp": 56,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
-    "precipPct": 4,
+    "temp": 58,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
+    "precipPct": 3,
     "wind": 5,
-    "humidity": 93
+    "humidity": 83
    },
    {
     "time": "2026-12-05T10:00:00-05:00",
@@ -432,80 +423,80 @@
     "condition": "sun",
     "conditionText": "Mostly Sunny",
     "precipPct": 2,
-    "wind": 6,
-    "humidity": 84
+    "wind": 7,
+    "humidity": 81
    },
    {
     "time": "2026-12-05T11:00:00-05:00",
-    "temp": 63,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 2,
-    "wind": 8,
-    "humidity": 78
-   },
-   {
-    "time": "2026-12-05T12:00:00-05:00",
-    "temp": 65,
+    "temp": 64,
     "condition": "sun",
     "conditionText": "Mostly Sunny",
     "precipPct": 2,
     "wind": 9,
-    "humidity": 70
+    "humidity": 75
+   },
+   {
+    "time": "2026-12-05T12:00:00-05:00",
+    "temp": 66,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
+    "precipPct": 2,
+    "wind": 10,
+    "humidity": 68
    },
    {
     "time": "2026-12-05T13:00:00-05:00",
-    "temp": 67,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
+    "temp": 66,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
     "precipPct": 3,
-    "wind": 10,
-    "humidity": 63
+    "wind": 12,
+    "humidity": 65
    },
    {
     "time": "2026-12-05T14:00:00-05:00",
     "temp": 66,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
+    "precipPct": 3,
+    "wind": 12,
+    "humidity": 63
+   },
+   {
+    "time": "2026-12-05T15:00:00-05:00",
+    "temp": 66,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
     "precipPct": 3,
     "wind": 10,
     "humidity": 63
    },
    {
-    "time": "2026-12-05T15:00:00-05:00",
-    "temp": 65,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
-    "precipPct": 3,
-    "wind": 9,
-    "humidity": 63
-   },
-   {
     "time": "2026-12-05T16:00:00-05:00",
-    "temp": 64,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
+    "temp": 65,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
     "precipPct": 3,
-    "wind": 8,
+    "wind": 10,
     "humidity": 63
    },
    {
     "time": "2026-12-05T17:00:00-05:00",
-    "temp": 60,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
+    "temp": 62,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
     "precipPct": 3,
-    "wind": 7,
-    "humidity": 69
+    "wind": 9,
+    "humidity": 67
    },
    {
     "time": "2026-12-05T18:00:00-05:00",
-    "temp": 57,
+    "temp": 59,
     "condition": "clearNight",
     "conditionText": "Partly Cloudy",
     "precipPct": 3,
-    "wind": 5,
-    "humidity": 72
+    "wind": 8,
+    "humidity": 69
    },
    {
     "time": "2026-12-05T19:00:00-05:00",
@@ -513,17 +504,17 @@
     "condition": "clearNight",
     "conditionText": "Partly Cloudy",
     "precipPct": 0,
-    "wind": 3,
-    "humidity": 74
+    "wind": 8,
+    "humidity": 77
    },
    {
     "time": "2026-12-05T20:00:00-05:00",
     "temp": 53,
-    "condition": "clearNight",
-    "conditionText": "Partly Cloudy",
+    "condition": "cloud",
+    "conditionText": "Mostly Cloudy",
     "precipPct": 0,
-    "wind": 5,
-    "humidity": 77
+    "wind": 8,
+    "humidity": 80
    },
    {
     "time": "2026-12-05T21:00:00-05:00",
@@ -531,7 +522,7 @@
     "condition": "cloud",
     "conditionText": "Mostly Cloudy",
     "precipPct": 0,
-    "wind": 6,
+    "wind": 8,
     "humidity": 77
    },
    {
@@ -558,7 +549,7 @@
     "condition": "cloud",
     "conditionText": "Mostly Cloudy",
     "precipPct": 0,
-    "wind": 7,
+    "wind": 6,
     "humidity": 76
    },
    {
@@ -567,7 +558,16 @@
     "condition": "cloud",
     "conditionText": "Mostly Cloudy",
     "precipPct": 0,
-    "wind": 8,
+    "wind": 5,
+    "humidity": 76
+   },
+   {
+    "time": "2026-12-06T02:00:00-05:00",
+    "temp": 42,
+    "condition": "cloud",
+    "conditionText": "Mostly Cloudy",
+    "precipPct": 0,
+    "wind": 3,
     "humidity": 76
    }
   ],
@@ -695,6 +695,34 @@
  },
  "news": [
   {
+   "title": "Brent Crude Falls 4% Weekly to $91.39: Oil Price Outlook",
+   "source": "EUROPE SAYS",
+   "summary": "The week's dominant bearish catalyst arrived on Wednesday, December 2, when the EIA reported a 3.3 million barrel increase in commercial crude inventories to 422.2 million barrels for the week ended November 27.",
+   "body": "The week's dominant bearish catalyst arrived on Wednesday, December 2, when the EIA reported a 3.3 million barrel increase in commercial crude inventories to 422.2 million barrels for the week ended November 27. Analysts had expected a build of 363,000 barrels, making the actual figure more than nine times the consensus estimate and marking a fourth consecutive weekly increase. Gasoline inventories rose by 1.1 million barrels to 218.8 million barrels, while distillate stocks including diesel added 1.2 million barrels to 106.8 million barrels. Both contributed to the bearish sentiment by signalling softer refined-product demand alongside the crude overhang. The inventory build reinforced…",
+   "sources": [
+    "https://www.europesays.com/3422446/"
+   ],
+   "publishedAt": "2026-12-05T07:44:05Z",
+   "topic": "Energy",
+   "id": "99B55164235E3430E2BCA80844C60DD8",
+   "provider": "Bigdata.com",
+   "sentiment": -0.45
+  },
+  {
+   "title": "Trump Is Seriously Ill Says Elizabeth Graham, Bestselling Author of 'Survival: Democracy's Struggle to Survive'",
+   "source": "Leesville Daily Leader",
+   "summary": "Trump initially responded to this electoral bloodbath with days of unusual silence.",
+   "body": "Trump initially responded to this electoral bloodbath with days of unusual silence. Then on November 13th, Trump squelched those nationwide hopeful voices by shutting down all flights in the United States for five hours (costing $345 million dollars), followed by extensive cyber-attacks on banks, media, the FBI, and other infrastructures. At the hollow, rotting core of Trump's presidency, a predatory storm has drained oxygen from the air hovering over the United States - leaving the Legislative and Judicial branches of government and our citizenry gasping to breathe while watching daily attacks on the rule of law and democracy. The full post is available at her Substack at . 'Survival'…",
+   "sources": [
+    "https://smb.theleesvilleleader.com/article/Trump-Is-Seriously-Ill-Says-Elizabeth-Graham-Bestselling-Author-of-Survival-Democracys-Struggle-to-Survive/6b13bac785f739000261f898"
+   ],
+   "publishedAt": "2026-12-05T07:24:37Z",
+   "topic": "World",
+   "id": "6059AD38C86523118E9CAE01B5544993",
+   "provider": "Bigdata.com",
+   "sentiment": -0.56
+  },
+  {
    "title": "BBC From Anfield to Harvard: Origi on Liverpool and life after football",
    "source": "Yahoo! News",
    "summary": "Trump appoints Michael Waltz as White House press secretary Dec 4 (Reuters) - US President Donald Trump announced on Friday that he has chosen Michael Waltz, the US ambassador to the UN, as the third White House…",
@@ -721,20 +749,6 @@
    "id": "56242C5AF7E02FBB9EE1B17FC4AB2F65",
    "provider": "Bigdata.com",
    "sentiment": -0.67
-  },
-  {
-   "title": "US Crude Inventories Slip as Product Stocks Build",
-   "source": "IndexBox",
-   "summary": "U.S.",
-   "body": "U.S. Crude Petroleum Oil Market Report Full report in PDF · Excel data package · Word document · Executive presentation Email delivery 24/7, including weekends and holidays Unlimited clarification rounds after delivery Production Sets Another Record US crude oil production for the week ending November 20 climbed to 14.065 million barrels per day, a fresh high for the fifth consecutive week. Output rose from 14.032 million barrels per day in the prior week and was up 251,000 barrels per day from a year earlier. Refined Products and Cushing Gasoline inventories increased by 2.908 million barrels in the week ending November 27, following a decline of 47,000 barrels the week before.…",
-   "sources": [
-    "https://www.indexbox.io/blog/us-crude-inventories-slip-as-product-stocks-build/"
-   ],
-   "publishedAt": "2026-12-05T04:57:01Z",
-   "topic": "Energy",
-   "id": "9B8ACD731260050A1469128338C7BAF8",
-   "provider": "Bigdata.com",
-   "sentiment": -0.06
   },
   {
    "title": "Bitcoin sinks towards US$50,000 as investors question AI boom",
@@ -779,20 +793,6 @@
    "sentiment": -0.2
   },
   {
-   "title": "War for Ukraine Day 1,744: Kyiv Under the Gun",
-   "source": "Balloon-Juice.com",
-   "summary": "The US: A US senator says Witkoff and Kushner have no clear plan to end Russia's war in Ukraine.",
-   "body": "The US: A US senator says Witkoff and Kushner have no clear plan to end Russia's war in Ukraine. Well, welcome to what Ukrainians have been telling you for months. A plan to end a war requires understanding why it started, who started it, and what it would take to prevent the next one. Smiling at Putin and calling it progress isn't a strategy. [embedded content] [embedded content] Trump: \"America now has complete and total control of Greenland\" Trump believes that Poland and Ukraine should decide for themselves whether to shoot down Russian missiles and drones over Ukraine before they reach NATO territory. Back to Ukraine. &#9762;Five people dead at Russia's main nuclear weapons center,…",
-   "sources": [
-    "https://balloon-juice.com/2026/12/04/war-for-ukraine-day-1744-kyiv-under-the-gun/"
-   ],
-   "publishedAt": "2026-12-05T04:38:51Z",
-   "topic": "World",
-   "id": "192B45F916BE97F327F6046363558803",
-   "provider": "Bigdata.com",
-   "sentiment": -0.25
-  },
-  {
    "title": "India Fuel Prices: Gasoline Benchmark Falls Below $100 but Pump Relief Unlikely",
    "source": "IndexBox",
    "summary": "May Hikes and Resilient Import Demand In May, the Indian government lifted fuel prices for the first time in four years, making four increases in rapid succession during that month.",
@@ -819,6 +819,20 @@
    "id": "B236305479FB52A6DD774F2943816885",
    "provider": "Bigdata.com",
    "sentiment": -0.38
+  },
+  {
+   "title": "Nationwide Gas Station Fuel Prices Fall for 29th Consecutive Week",
+   "source": "Chosun",
+   "summary": "International oil prices this week rose due to uncertainty over the prospect of an end to the war between the U.S.",
+   "body": "International oil prices this week rose due to uncertainty over the prospect of an end to the war between the U.S. and Iran and concerns over crude oil supply disruptions following attacks on Saudi Arabia's energy facilities by Yemen's Houthi rebels. Dubai crude, the benchmark for domestic imported crude oil prices, rose to $87.8 per barrel, up $1.8 from the previous week. International gasoline and automotive diesel prices recorded $95.8 and $138.9, respectively, up $6 and $2.8. International oil price fluctuations are typically reflected in domestic gas station selling prices with a lag of two to three weeks. The government is implementing a maximum oil price system to reduce the…",
+   "sources": [
+    "https://www.chosun.com/english/market-money-en/2026/12/05/VZTCDU3B3ZE5LE2Z56M77EQIB4/"
+   ],
+   "publishedAt": "2026-12-05T02:36:56Z",
+   "topic": "Energy",
+   "id": "FADC4413B890E4957A69272AFA95E936",
+   "provider": "Bigdata.com",
+   "sentiment": -0.26
   },
   {
    "title": "Trump touts US industrial revival at defense forum",
@@ -895,17 +909,6 @@
    "id": "46B3E8CD850BC2C395857BA3E8B3134A",
    "provider": "Bigdata.com",
    "sentiment": -0.47
-  },
-  {
-   "title": "Pressing Susan Rice on Democrats, Genocide, and if Trump Is a Traitor",
-   "source": "Zeteo",
-   "summary": "John Harwood asks the ex-security official about Nvidia, Russia, Biden’s Gaza missteps, and whether Democrats will do enough in 2027.",
-   "body": "John Harwood asks the ex-security official about Nvidia, Russia, Biden’s Gaza missteps, and whether Democrats will do enough in 2027.",
-   "sources": [
-    "https://zeteo.com/p/pressing-susan-rice-on-democrats"
-   ],
-   "publishedAt": "2026-12-04T18:08:37Z",
-   "topic": "Independent"
   },
   {
    "title": "Palestinian man dies in Israeli prison; Democrats win 260th House seat; Pro-Hezbollah protests grow following weapons probe",
