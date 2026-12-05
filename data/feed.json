@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T13:17:04Z",
+ "updatedAt": "2026-12-05T13:32:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 41620.5195,
-   "changePct": -8.36,
+   "price": 41798.7305,
+   "changePct": -7.97,
    "prevClose": 45417.2305,
    "high52": 97860.6,
    "low52": 41949.04,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1274.99,
-   "changePct": -9.79,
+   "price": 1282.4301,
+   "changePct": -9.26,
    "prevClose": 1413.29,
    "high52": 3446.62,
    "low52": 1331.85,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:17:04Z"
+   "asOf": "2026-12-05T13:32:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -351,7 +351,7 @@
   "low": 36,
   "humidity": 86,
   "wind": 2,
-  "summary": "Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. Northwest wind 2 to 12 mph, with gusts as high as 22 mph. Mostly cloudy. Low around 36, with temperatures rising to around 38 overnight. North wind 2 to 8 mph. Partly sunny. High near 52, with temperatures falling to around 50 in the…",
+  "summary": "A slight chance of rain showers before 7am. Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. West wind 1 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible. Mostly cloudy. Low around 36, with…",
   "alerts": [],
   "hourly": [
    {
@@ -575,12 +575,12 @@
    {
     "date": "2026-12-05",
     "high": 66,
-    "condition": "cloud",
-    "conditionText": "Partly Sunny",
-    "precipPct": 3,
+    "condition": "rain",
+    "conditionText": "Slight Chance Rain Showers then Partly Sunny",
+    "precipPct": 21,
     "wind": 12,
-    "windText": "NW 2 to 12 mph",
-    "summary": "Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. Northwest wind 2 to 12 mph, with gusts as high as 22 mph.",
+    "windText": "W 1 to 12 mph",
+    "summary": "A slight chance of rain showers before 7am. Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. West wind 1 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible.",
     "low": 36,
     "night": {
      "low": 36,
