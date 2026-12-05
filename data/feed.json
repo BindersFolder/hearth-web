@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T01:02:04Z",
+ "updatedAt": "2026-12-05T01:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 43832.0195,
-   "changePct": -3.49,
+   "price": 44381.9414,
+   "changePct": -2.28,
    "prevClose": 45417.2305,
    "high52": 97860.6,
    "low52": 50785.41,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1389.24,
-   "changePct": -1.7,
+   "price": 1385.11,
+   "changePct": -1.99,
    "prevClose": 1413.29,
    "high52": 3446.62,
    "low52": 1480.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.20 · Diesel 62.08",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.34,
    "note": "Week ago 3.9408 · Year ago 3.1269",
    "source": "AAA",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.22,
    "note": "Week ago 6.1595 · Year ago 3.936",
    "source": "AAA",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.1,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T01:02:04Z"
+   "asOf": "2026-12-05T01:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -346,23 +346,14 @@
   "location": "Cornwall-on-Hudson, NY",
   "condition": "rain",
   "conditionText": "Chance Light Rain",
-  "temp": 51,
+  "temp": 50,
   "high": 51,
   "low": 50,
-  "humidity": 77,
-  "wind": 3,
+  "humidity": 83,
+  "wind": 5,
   "summary": "Rain after 7pm. Cloudy. Low around 50, with temperatures rising to around 52 overnight. South wind 1 to 5 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible. Rain after 7pm. Cloudy. Low around 50, with temperatures rising to around 52 overnight. South wind 1 to 5 mph.…",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-04T19:00:00-05:00",
-    "temp": 51,
-    "condition": "rain",
-    "conditionText": "Chance Light Rain",
-    "precipPct": 38,
-    "wind": 3,
-    "humidity": 77
-   },
    {
     "time": "2026-12-04T20:00:00-05:00",
     "temp": 50,
@@ -569,6 +560,15 @@
     "precipPct": 3,
     "wind": 5,
     "humidity": 72
+   },
+   {
+    "time": "2026-12-05T19:00:00-05:00",
+    "temp": 55,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
+    "precipPct": 0,
+    "wind": 3,
+    "humidity": 74
    }
   ],
   "daily": [
@@ -700,6 +700,20 @@
  },
  "news": [
   {
+   "title": "Nationwide Gas Prices Fall for 29th Consecutive Week",
+   "source": "Chosun",
+   "summary": "International oil prices rose this week on concerns over crude supply disruptions stemming from uncertainty about prospects for a ceasefire between the U.S.",
+   "body": "International oil prices rose this week on concerns over crude supply disruptions stemming from uncertainty about prospects for a ceasefire between the U.S. and Iran and attacks by Yemen's Houthi rebels on Saudi Arabia's energy facilities. Dubai crude, the benchmark for domestic imported crude oil prices, rose to $87.8 per barrel, up $1.8 from the previous week. International gasoline and automotive diesel prices rose by $6 and $2.8, respectively, to $95.8 and $138.9. International oil price movements are typically reflected in domestic gas station prices with a lag of two to three weeks. The government is implementing an oil price ceiling system to reduce the burden of domestic fuel…",
+   "sources": [
+    "https://www.chosun.com/english/industry-en/2026/12/05/VZTCDU3B3ZE5LE2Z56M77EQIB4/"
+   ],
+   "publishedAt": "2026-12-05T00:21:27Z",
+   "topic": "Energy",
+   "id": "A4C96D3AEC4D7B41F273C356190D7E84",
+   "provider": "Bigdata.com",
+   "sentiment": -0.08
+  },
+  {
    "title": "This Week in Democracy – Weeks 97 & 98: ICE Holds Pregnant Women in Extended Custody, and Trump Snaps at Woman Journalist",
    "source": "Zeteo",
    "summary": "Zeteo’s weekly round-up, documenting the growth of authoritarianism in Trump’s second term.",
@@ -790,34 +804,6 @@
    "sentiment": -0.01
   },
   {
-   "title": "Cuba Says Plane Dropped Leaflets Over Havana",
-   "source": "The Rio Times",
-   "summary": "Is the United States involved?",
-   "body": "Is the United States involved? No report links the plane to the US government. Washington had not commented when Reuters asked on Friday. Free · Any country in the world · Prediction markets Want prediction market reports on your country? Pick any country in the world. Your report arrives right away, then every Sunday: what the markets say about elections, currencies and policy there, with volumes and plain-English explanations. Sign up another address or choice This article was produced by The Rio Times' automated AI newsroom. The Rio Times also runs Ask Rio Times, which answers from 100,000+ of our own articles, the daily Latin America Power Map, and prediction-market odds on elections…",
-   "sources": [
-    "https://www.riotimesonline.com/cuba-says-plane-dropped-leaflets-over-havana/"
-   ],
-   "publishedAt": "2026-12-04T17:37:27Z",
-   "topic": "World",
-   "id": "28CD5A2F9197C1754FE6F1B1A16F2B92",
-   "provider": "Bigdata.com",
-   "sentiment": -0.01
-  },
-  {
-   "title": "Notification Issued on Petroleum Product Price Changes",
-   "source": "UrduPoint",
-   "summary": "Petrol has become Rs2 per litre more expensive, while the price of diesel has been cut by Rs1 per litre.",
-   "body": "Petrol has become Rs2 per litre more expensive, while the price of diesel has been cut by Rs1 per litre. ISLAMABAD, (UrduPoint/Pakistan Point News - 4th Dec, 2026) OGRA has announced changes to petroleum product prices. According to a notification issued by the Petroleum Division, the price of petrol has been increased by Rs2 per litre, while diesel has become Rs1 per litre cheaper. The new price of petrol has been set at Rs313 per litre, while high-speed diesel will cost Rs341 per litre. The new petroleum prices will take effect from midnight tonight. Meanwhile, crude oil, gold, silver and most agricultural commodities generally trended lower in global markets on Friday, the final…",
-   "sources": [
-    "https://www.urdupoint.com/en/pakistan/pakistan-petrol-diesel-price-changes-2304627.html"
-   ],
-   "publishedAt": "2026-12-04T17:29:22Z",
-   "topic": "Energy",
-   "id": "82D4CC77FE819ECA63C039CC55978400",
-   "provider": "Bigdata.com",
-   "sentiment": -0.42
-  },
-  {
    "title": "Cheapest petrol and diesel prices near you revealed - check with your postcode",
    "source": "AOL.com",
    "summary": "\"While the two major international conflicts that have driven up global fuel prices - the US-Israel war with Iran, and Russia's war with Ukraine - aren't over, the financial outlook for consumers has, for the time…",
@@ -844,6 +830,20 @@
    "id": "EC3A16F0EB588CCC669D5AB73B2D49C0",
    "provider": "Bigdata.com",
    "sentiment": -0.5
+  },
+  {
+   "title": "Pump price hikes loom next week",
+   "source": "Philippine Star",
+   "summary": "Brix Lelis - The Philippine Star MANILA, Philippines - After four straight rounds of rollbacks, domestic pump prices are expected to go up next week amid lingering oil supply risks in the Middle East.",
+   "body": "Brix Lelis - The Philippine Star MANILA, Philippines - After four straight rounds of rollbacks, domestic pump prices are expected to go up next week amid lingering oil supply risks in the Middle East. Industry estimates indicate possible price hikes of P1.50 to P2.50 per liter for diesel and P2.50 to P3.50 per liter for gasoline, based on the four-day trading in the regional benchmark Mean of Platts Singapore. The projected adjustments, however, remain subject to change, as they do not yet account for week-on-week movements in ocean freight and insurance costs. Jetti Petroleum president Leo Bellas said prices rallied this week as persistent supply risks offset expectations of a growing…",
+   "sources": [
+    "https://www.philstar.com/headlines/2026/12/05/2574677/pump-price-hikes-loom-next-week"
+   ],
+   "publishedAt": "2026-12-04T16:10:13Z",
+   "topic": "Energy",
+   "id": "415A22D68F3B7C66A2C6C3BB95E3B655",
+   "provider": "Bigdata.com",
+   "sentiment": 0.24
   },
   {
    "title": "'Trump is an economic hitman': Author says war on Iran is about oil and global control",
@@ -874,6 +874,20 @@
    "sentiment": -0.21
   },
   {
+   "title": "Donald Trump Just Got a Peek at What a Real Congress Looks Like",
+   "source": "Yahoo! News",
+   "summary": "That's the intrinsic reason why this could be the Big One-the shocking nature of the facts themselves.",
+   "body": "That's the intrinsic reason why this could be the Big One-the shocking nature of the facts themselves. But there's also an extrinsic reason, and that's something I'd bet the president noticed yesterday if he was watching: For the first time, certainly in his second term and really for the entire six years he's been president, the Senate is ready to act like a real branch of government. The Democratic-controlled House obviously will do the same next year. That spells a heap of trouble for the White House, and it's why this story is going to be with us for a long while. Huang's testimony at the Senate on Thursday was an unmitigated disaster. And it was just a taste of what's to come. It's…",
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/donald-trump-just-got-peek-151743378.html"
+   ],
+   "publishedAt": "2026-12-04T15:38:50Z",
+   "topic": "World",
+   "id": "8EFDC1370589A4569A32DBF8F35387AF",
+   "provider": "Bigdata.com",
+   "sentiment": -0.52
+  },
+  {
    "title": "Palestinian man dies in Israeli prison; Democrats win 260th House seat; Pro-Hezbollah protests grow following weapons probe",
    "source": "Drop Site News",
    "summary": "Drop Site Daily: December 4, 2026.",
@@ -883,6 +897,18 @@
    ],
    "publishedAt": "2026-12-04T15:33:11Z",
    "topic": "Independent"
+  },
+  {
+   "title": "JOHANNESBURG MARKET CLOSE: Top 40 edges higher after weaker US data",
+   "source": "Alliance News",
+   "summary": "The report comes ahead of the December Federal Open Market Committee meeting which takes place on December 8 to December 9.",
+   "body": "The report comes ahead of the December Federal Open Market Committee meeting which takes place on December 8 to December 9. Quilter analyst Kit Rees commented: \"With US GDP growing at an annualised rate of 4.2% in the third quarter, we are seeing contrasting signals for the economy. How much further monetary tightening from the Fed remains to be seen, but it will be watching the labour market for further signs of weakness incredibly closely now. For now, hiring is on hold, but so are layoffs, and the Fed will likely be comfortable with that situation going into next week. If that dynamic begins to shift in the new year, then corrective action may start to come into play for the Federal…",
+   "sources": [],
+   "publishedAt": "2026-12-04T15:20:58Z",
+   "topic": "Markets",
+   "id": "5E487599B22E9A3F65EA91BF4CC1EE90",
+   "provider": "Bigdata.com",
+   "sentiment": -0.36
   },
   {
    "title": "5 Things You Need to Know About Friday's Markets",
@@ -897,34 +923,6 @@
    "id": "4EAD6D2944F0E22E8796EB0EDE581439",
    "provider": "Bigdata.com",
    "sentiment": -0.39
-  },
-  {
-   "title": "Oil extends losses as rising US inventories ease supply concerns",
-   "source": "Economies.com",
-   "summary": "Brent crude is heading toward a weekly loss of approximately 5%.",
-   "body": "Brent crude is heading toward a weekly loss of approximately 5%. Official data released on Wednesday showed that US commercial crude inventories increased by approximately 3.3 million barrels last week to 422.2 million barrels, recording their fourth consecutive weekly increase. Gasoline inventories increased by 1.1 million barrels, while distillate inventories rose by 1.2 million barrels. American crude production reached a record high for a sixth consecutive week, reinforcing expectations of more comfortable global supply conditions in 2027. Middle East supplies Despite continued attacks on commercial shipping in the Gulf, regional shipments of crude oil, condensates and refined…",
-   "sources": [
-    "https://www.economies.com/stocks/united-states-news/oil-extends-losses-as-rising-us-inventories-ease-supply-concerns-50995"
-   ],
-   "publishedAt": "2026-12-04T14:48:51Z",
-   "topic": "Energy",
-   "id": "242FFF397BDAEC02EA144D9EAF408E3A",
-   "provider": "Bigdata.com",
-   "sentiment": -0.26
-  },
-  {
-   "title": "Markets Digest The Weak U.S. Jobs Data",
-   "source": "FinanzNachrichten News",
-   "summary": "The Dollar Index has plunged more than a quarter percent after the tepid jobs data caused a repricing in Fed rate hike expectations.",
-   "body": "The Dollar Index has plunged more than a quarter percent after the tepid jobs data caused a repricing in Fed rate hike expectations. Bond yields mostly eased. Both the crude oil price benchmarks have shed more than 2 percent. Gold cut losses after the jobs data update. Cryptocurrencies mostly rebounded. Here is a snapshot of the major world markets at this hour. Stock Indexes: DJIA (US30) at 51,350.20 up 0.38% S&P 500 (US500) at 7,376.90 down 0.39% Nasdaq 100 (US Tech 100) at 27,195.50 down 1.50% Germany's DAX at 25,978.52, up 0.59% U.K.'s FTSE 100 at 11,014.93, up 0.81% France's CAC 40 at 8,400.84, up 0.42% Euro Stoxx 50 at 6,238.75, up 0.29% Japan's Nikkei 225 at 59,944.73, down 2.70%…",
-   "sources": [
-    "https://www.finanznachrichten.de/nachrichten-2026-12/70308258-markets-digest-the-weak-u-s-jobs-data-020.htm"
-   ],
-   "publishedAt": "2026-12-04T14:21:54Z",
-   "topic": "Markets",
-   "id": "50FBB3873E5F73456FCF8BE349A94367",
-   "provider": "Bigdata.com",
-   "sentiment": -0.3
   },
   {
    "title": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans?",
