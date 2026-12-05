@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T05:02:04Z",
+ "updatedAt": "2026-12-05T05:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 44783.0781,
-   "changePct": -1.4,
+   "price": 44712.5508,
+   "changePct": -1.55,
    "prevClose": 45417.2305,
    "high52": 97860.6,
    "low52": 50785.41,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1407.7,
-   "changePct": -0.4,
+   "price": 1406.36,
+   "changePct": -0.49,
    "prevClose": 1413.29,
    "high52": 3446.62,
    "low52": 1480.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.34,
    "note": "Week ago 3.9408 · Year ago 3.1269",
    "source": "AAA",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.22,
    "note": "Week ago 6.1595 · Year ago 3.936",
    "source": "AAA",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T05:02:04Z"
+   "asOf": "2026-12-05T05:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -700,6 +700,104 @@
  },
  "news": [
   {
+   "title": "US Crude Inventories Slip as Product Stocks Build",
+   "source": "IndexBox",
+   "summary": "U.S.",
+   "body": "U.S. Crude Petroleum Oil Market Report Full report in PDF · Excel data package · Word document · Executive presentation Email delivery 24/7, including weekends and holidays Unlimited clarification rounds after delivery Production Sets Another Record US crude oil production for the week ending November 20 climbed to 14.065 million barrels per day, a fresh high for the fifth consecutive week. Output rose from 14.032 million barrels per day in the prior week and was up 251,000 barrels per day from a year earlier. Refined Products and Cushing Gasoline inventories increased by 2.908 million barrels in the week ending November 27, following a decline of 47,000 barrels the week before.…",
+   "sources": [
+    "https://www.indexbox.io/blog/us-crude-inventories-slip-as-product-stocks-build/"
+   ],
+   "publishedAt": "2026-12-05T04:57:01Z",
+   "topic": "Energy",
+   "id": "9B8ACD731260050A1469128338C7BAF8",
+   "provider": "Bigdata.com",
+   "sentiment": -0.06
+  },
+  {
+   "title": "Bitcoin sinks towards US$50,000 as investors question AI boom",
+   "source": "Klse I3investor.com",
+   "summary": "The dollar reversed early gains after a highly anticipated report showed the US economy shed 6,000 jobs in November, well below analyst expectations for 90,000 new jobs.",
+   "body": "The dollar reversed early gains after a highly anticipated report showed the US economy shed 6,000 jobs in November, well below analyst expectations for 90,000 new jobs. While investors widely expect the Federal Reserve to raise interest rates by a quarter-point next week, the report could lead them to pause further tightening that could slow growth in the world's biggest economy. \"Unemployment fell to four per cent, but was more driven by a falling participation rate than job creation,\" said James Knightley, an economist at the bank ING. \"Inflation remains above target and the Fed has clearly lost patience after nearly six years of this situation, so a December and January rate hike…",
+   "sources": [
+    "https://klse.i3investor.com/web/news/detail/255221"
+   ],
+   "publishedAt": "2026-12-05T04:45:33Z",
+   "topic": "Markets",
+   "id": "74D5A1063D6A89A39B9385FBEB948CFE",
+   "provider": "Bigdata.com",
+   "sentiment": -0.41
+  },
+  {
+   "title": "Brent Crude Falls 4% to $91.39 as 3.3 Million Barrel US Inventory Build Counters Hormuz Attacks",
+   "source": "HDFC Sky",
+   "summary": "The week's dominant bearish catalyst arrived on Wednesday, December 2, when the EIA reported a 3.3 million barrel increase in commercial crude inventories to 422.2 million barrels for the week ended November 27.",
+   "body": "The week's dominant bearish catalyst arrived on Wednesday, December 2, when the EIA reported a 3.3 million barrel increase in commercial crude inventories to 422.2 million barrels for the week ended November 27. Analysts had expected a build of 363,000 barrels, making the actual figure more than nine times the consensus estimate and marking a fourth consecutive weekly increase. Gasoline inventories rose by 1.1 million barrels to 218.8 million barrels, while distillate stocks including diesel added 1.2 million barrels to 106.8 million barrels. Both contributed to the bearish sentiment by signalling softer refined-product demand alongside the crude overhang. The inventory build reinforced…",
+   "sources": [
+    "https://hdfcsky.com/news/brent-crude-falls-4percent-to-91-39-as-3-3-million-barrel-us-inventory-build-counters-hormuz-attacks"
+   ],
+   "publishedAt": "2026-12-05T04:45:30Z",
+   "topic": "Energy",
+   "id": "1BF660484A0948E9F0A87EF01F627090",
+   "provider": "Bigdata.com",
+   "sentiment": -0.45
+  },
+  {
+   "title": "Oil Prices Slip as U.S. Crude Inventories Extend Gains",
+   "source": "IndexBox",
+   "summary": "Oil prices fell by more than 2% early on Thursday after U.S.",
+   "body": "Oil prices fell by more than 2% early on Thursday after U.S. crude oil inventories climbed for a fourth consecutive week, according to Oilprice.com. The build in stockpiles eased concerns that intensified attacks on tankers in the Strait of Hormuz could meaningfully disrupt Middle Eastern oil exports again. By late morning in Europe, front-month Brent Crude futures had dropped 2.19% to $93.24 per barrel, while the U.S. benchmark WTI Crude was down 2.36% at $84.94 per barrel. Data from the U.S. Energy Information Administration released on Wednesday showed U.S. crude inventories rose by 3.3 million barrels in the week ending November 27. November marked four straight weeks of inventory…",
+   "sources": [
+    "https://www.indexbox.io/blog/oil-prices-slip-as-us-crude-inventories-extend-gains/"
+   ],
+   "publishedAt": "2026-12-05T04:42:10Z",
+   "topic": "Energy",
+   "id": "F90283B4B9B798D62225CF40DB728339",
+   "provider": "Bigdata.com",
+   "sentiment": -0.2
+  },
+  {
+   "title": "War for Ukraine Day 1,744: Kyiv Under the Gun",
+   "source": "Balloon-Juice.com",
+   "summary": "The US: A US senator says Witkoff and Kushner have no clear plan to end Russia's war in Ukraine.",
+   "body": "The US: A US senator says Witkoff and Kushner have no clear plan to end Russia's war in Ukraine. Well, welcome to what Ukrainians have been telling you for months. A plan to end a war requires understanding why it started, who started it, and what it would take to prevent the next one. Smiling at Putin and calling it progress isn't a strategy. [embedded content] [embedded content] Trump: \"America now has complete and total control of Greenland\" Trump believes that Poland and Ukraine should decide for themselves whether to shoot down Russian missiles and drones over Ukraine before they reach NATO territory. Back to Ukraine. &#9762;Five people dead at Russia's main nuclear weapons center,…",
+   "sources": [
+    "https://balloon-juice.com/2026/12/04/war-for-ukraine-day-1744-kyiv-under-the-gun/"
+   ],
+   "publishedAt": "2026-12-05T04:38:51Z",
+   "topic": "World",
+   "id": "192B45F916BE97F327F6046363558803",
+   "provider": "Bigdata.com",
+   "sentiment": -0.25
+  },
+  {
+   "title": "India Fuel Prices: Gasoline Benchmark Falls Below $100 but Pump Relief Unlikely",
+   "source": "IndexBox",
+   "summary": "May Hikes and Resilient Import Demand In May, the Indian government lifted fuel prices for the first time in four years, making four increases in rapid succession during that month.",
+   "body": "May Hikes and Resilient Import Demand In May, the Indian government lifted fuel prices for the first time in four years, making four increases in rapid succession during that month. Diesel rose 8.6% cumulatively and gasoline 7.8%. The conflict-driven energy squeeze fueled inflation in the world's third-largest oil importer, yet demand for crude recovered quickly. October brought record imports of 5.58 million barrels per day, up 4.7% from September and 6.9% from October 2025, helped by recovering Gulf supplies and discounts on Saudi crude. Interactive table based on the Store Companies dataset for this report. Company Headquarters Focus Scale Note 1 Oil and Natural Gas Corporation (ONGC)…",
+   "sources": [
+    "https://www.indexbox.io/blog/india-fuel-prices-gasoline-benchmark-falls-below-100-but-pump-relief-unlikely/"
+   ],
+   "publishedAt": "2026-12-05T04:32:07Z",
+   "topic": "Energy",
+   "id": "03529AA8A20DBE723143420910617C4C",
+   "provider": "Bigdata.com",
+   "sentiment": 0.22
+  },
+  {
+   "title": "Nasdaq Gains 0.2% Weekly as US Payrolls Contract by 6,000 and AI Concerns Intensify",
+   "source": "HDFC Sky",
+   "summary": "Also Read: What Are Fractional Shares?",
+   "body": "Also Read: What Are Fractional Shares? US Dollar Index Gains 0.77% as Elevated Borrowing Costs Pressure Major Global Currencies The US Dollar Index (DXY) extended its winning streak to a sixth consecutive week, advancing 0.77% to 104.82, compared with its opening level of 104.02. The index reached a 20-month high of 105.31, while its weekly low stood at 104.02. Elevated US borrowing costs and expectations of unchanged Federal Reserve interest rates supported the currency. The euro declined 1.2% to $1.0805, recording its seventh consecutive weekly loss. Meanwhile, the US dollar strengthened against the Japanese yen to 161.02, with the yen declining approximately 1% during its weakest week…",
+   "sources": [
+    "https://hdfcsky.com/news/nasdaq-gains-0-2percent-weekly-as-us-payrolls-contract-by-6000-and-ai-concerns-intensify"
+   ],
+   "publishedAt": "2026-12-05T04:22:10Z",
+   "topic": "Markets",
+   "id": "EE4B215E64FC1F02A452063EB2AC7709",
+   "provider": "Bigdata.com",
+   "sentiment": -0.35
+  },
+  {
    "title": "Congressman Michael Baumgartner talks wildfire disaster declaration and gas prices",
    "source": "Yahoo! News",
    "summary": "MH: Related to that, gas prices, Strait of Hormuz.",
@@ -712,20 +810,6 @@
    "id": "B236305479FB52A6DD774F2943816885",
    "provider": "Bigdata.com",
    "sentiment": -0.38
-  },
-  {
-   "title": "Nationwide Gas Station Fuel Prices Fall for 29th Consecutive Week",
-   "source": "Chosun",
-   "summary": "International oil prices this week rose due to uncertainty over the prospect of an end to the war between the U.S.",
-   "body": "International oil prices this week rose due to uncertainty over the prospect of an end to the war between the U.S. and Iran and concerns over crude oil supply disruptions following attacks on Saudi Arabia's energy facilities by Yemen's Houthi rebels. Dubai crude, the benchmark for domestic imported crude oil prices, rose to $87.8 per barrel, up $1.8 from the previous week. International gasoline and automotive diesel prices recorded $95.8 and $138.9, respectively, up $6 and $2.8. International oil price fluctuations are typically reflected in domestic gas station selling prices with a lag of two to three weeks. The government is implementing a maximum oil price system to reduce the…",
-   "sources": [
-    "https://www.chosun.com/english/market-money-en/2026/12/05/VZTCDU3B3ZE5LE2Z56M77EQIB4/"
-   ],
-   "publishedAt": "2026-12-05T02:36:56Z",
-   "topic": "Energy",
-   "id": "FADC4413B890E4957A69272AFA95E936",
-   "provider": "Bigdata.com",
-   "sentiment": -0.26
   },
   {
    "title": "Trump touts US industrial revival at defense forum",
@@ -767,20 +851,6 @@
    "topic": "Independent"
   },
   {
-   "title": "US gas prices drop about 70 cents in a month, but relief hinges on Middle East tensions",
-   "source": "Yahoo! Finance",
-   "summary": "Meanwhile, industry lobbying delays cleaner energy alternatives that could better protect households against international disruptions.",
-   "body": "Meanwhile, industry lobbying delays cleaner energy alternatives that could better protect households against international disruptions. What's being done? Qatar and Pakistan have participated in diplomatic efforts that have helped ease the war, according to THV11. Those signs of progress have reduced pressure on oil markets. Roughly 20% of the world's oil supply typically passes through the Strait of Hormuz off Iran's southern coast, the outlet added. Global oil prices remain sensitive to the flow of oil through that passage. Military escalation could push gasoline prices back up, while further diplomatic progress could help keep the savings in place. THV11 said drivers could wait months…",
-   "sources": [
-    "https://finance.yahoo.com/energy/articles/us-gas-prices-drop-70-012600180.html"
-   ],
-   "publishedAt": "2026-12-05T01:55:52Z",
-   "topic": "Energy",
-   "id": "B09A31F026C7BB0470532C0FC560A457",
-   "provider": "Bigdata.com",
-   "sentiment": -0.34
-  },
-  {
    "title": "How a Trump rant put a fundamental constitutional right in the spotlight",
    "source": "MSN (International)",
    "summary": "President Donald Trump has long been known for making provocative statements that generate widespread debate.",
@@ -793,20 +863,6 @@
    "id": "3B746DF08F888F50EBF674CC944949B2",
    "provider": "Bigdata.com",
    "sentiment": -0.5
-  },
-  {
-   "title": "Nationwide Gas Prices Fall for 29th Consecutive Week",
-   "source": "Chosun",
-   "summary": "International oil prices rose this week on concerns over crude supply disruptions stemming from uncertainty about prospects for a ceasefire between the U.S.",
-   "body": "International oil prices rose this week on concerns over crude supply disruptions stemming from uncertainty about prospects for a ceasefire between the U.S. and Iran and attacks by Yemen's Houthi rebels on Saudi Arabia's energy facilities. Dubai crude, the benchmark for domestic imported crude oil prices, rose to $87.8 per barrel, up $1.8 from the previous week. International gasoline and automotive diesel prices rose by $6 and $2.8, respectively, to $95.8 and $138.9. International oil price movements are typically reflected in domestic gas station prices with a lag of two to three weeks. The government is implementing an oil price ceiling system to reduce the burden of domestic fuel…",
-   "sources": [
-    "https://www.chosun.com/english/industry-en/2026/12/05/VZTCDU3B3ZE5LE2Z56M77EQIB4/"
-   ],
-   "publishedAt": "2026-12-05T00:21:27Z",
-   "topic": "Energy",
-   "id": "A4C96D3AEC4D7B41F273C356190D7E84",
-   "provider": "Bigdata.com",
-   "sentiment": -0.08
   },
   {
    "title": "This Week in Democracy – Weeks 97 & 98: ICE Holds Pregnant Women in Extended Custody, and Trump Snaps at Woman Journalist",
@@ -860,45 +916,6 @@
    "sentiment": -0.69
   },
   {
-   "title": "Fuel prices to rise next week",
-   "source": "The Manila Times",
-   "summary": "This week, diesel prices declined by P1.60 per liter, while gasoline prices were cut by P2.40 per liter.",
-   "body": "This week, diesel prices declined by P1.60 per liter, while gasoline prices were cut by P2.40 per liter. In a related development, liquefied petroleum gas (LPG) prices will increase by P1.02 per kilogram (kg), or P11.27 for a standard 11-kg cylinder, effective Thursday, the Department of Energy (DOE) announced. International LPG markets tightened late in November following attacks on Middle Eastern shipping lanes and a temporary operational disruption at Saudi Arabia's Jazan refinery, the agency reported. Colder weather also spurred stronger winter buying across Asia, reflected in lower October LPG inventories in Japan amid higher consumption and imports, alongside firmer late-November…",
-   "sources": [
-    "https://www.manilatimes.net/2026/12/05/news/national/fuel-prices-to-rise-next-week/2483837"
-   ],
-   "publishedAt": "2026-12-04T20:34:41Z",
-   "topic": "Energy",
-   "id": "437D80C24841A996876D165CDCFB4012",
-   "provider": "Bigdata.com",
-   "sentiment": -0.52
-  },
-  {
-   "title": "Pressing Susan Rice on Democrats, Genocide, and if Trump Is a Traitor",
-   "source": "Zeteo",
-   "summary": "John Harwood asks the ex-security official about Nvidia, Russia, Biden’s Gaza missteps, and whether Democrats will do enough in 2027.",
-   "body": "John Harwood asks the ex-security official about Nvidia, Russia, Biden’s Gaza missteps, and whether Democrats will do enough in 2027.",
-   "sources": [
-    "https://zeteo.com/p/pressing-susan-rice-on-democrats"
-   ],
-   "publishedAt": "2026-12-04T18:08:37Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "'Trump is an economic hitman': Author says war on Iran is about oil and global control",
-   "source": "Press TV",
-   "summary": "\"Also here in the United States, we're going through tremendous turmoil because increasingly we're seeing that the American public does not like what the Trump administration is doing.\" Although he sees the…",
-   "body": "\"Also here in the United States, we're going through tremendous turmoil because increasingly we're seeing that the American public does not like what the Trump administration is doing.\" Although he sees the replacement of numerous Republican lawmakers with Democrats as a strong political message, Perkins remains concerned about the prospect of Trump continuing in office for the next two years, \"which to me is a very, very frightening situation.\" Americans have suffered; obviously, the economic numbers make it clear. Different scenarios have recently unfolded, not only in the United States, but also elsewhere; the collapse of flights that were grounded in the USA; some bank accounts were…",
-   "sources": [
-    "https://presstv.co.uk/Detail/2026/12/04/782287/confessions-of-an-economic-hit-man"
-   ],
-   "publishedAt": "2026-12-04T15:59:54Z",
-   "topic": "World",
-   "id": "5B399D5616B72033D9883CE987C2F2B8",
-   "provider": "Bigdata.com",
-   "sentiment": -0.68
-  },
-  {
    "title": "Palestinian man dies in Israeli prison; Democrats win 260th House seat; Pro-Hezbollah protests grow following weapons probe",
    "source": "Drop Site News",
    "summary": "Drop Site Daily: December 4, 2026.",
@@ -908,20 +925,6 @@
    ],
    "publishedAt": "2026-12-04T15:33:11Z",
    "topic": "Independent"
-  },
-  {
-   "title": "5 Things You Need to Know About Friday's Markets",
-   "source": "Yahoo! Finance",
-   "summary": "Stock futures are pointing to a mostly lower opening Friday morning; The U.S.",
-   "body": "Stock futures are pointing to a mostly lower opening Friday morning; The U.S. economy lost jobs in November; OpenAI is reportedly struggling to meet internal revenue targets and the news is weighing on chip and cloud stocks; SentinelOne shares are climbing after the cybersecurity firm reported its latest quarterly results. Here's what you need to know today. S&P 500, Nasdaq 100 Look Set to Open Lower Major stock indexes appear headed for a mostly downbeat opening. Futures tied to the Nasdaq 100 were recently down 1.8% and those tied to the S&P 500 were off by about 0.6%. Meanwhile, futures tied to the Dow were up marginally. The yield on the 10-year Treasury note was 5.046%, down from…",
-   "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/5-things-know-friday-markets-134053413.html"
-   ],
-   "publishedAt": "2026-12-04T15:01:07Z",
-   "topic": "Markets",
-   "id": "4EAD6D2944F0E22E8796EB0EDE581439",
-   "provider": "Bigdata.com",
-   "sentiment": -0.39
   },
   {
    "title": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans?",
