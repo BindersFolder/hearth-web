@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T18:17:05Z",
+ "updatedAt": "2026-12-05T18:32:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 44202.9688,
-   "changePct": -2.67,
+   "price": 43648.1016,
+   "changePct": -3.9,
    "prevClose": 45417.2305,
    "high52": 97860.6,
    "low52": 41949.04,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1345.24,
-   "changePct": -4.82,
+   "price": 1327.96,
+   "changePct": -6.04,
    "prevClose": 1413.29,
    "high52": 3446.62,
    "low52": 1331.85,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T18:17:05Z"
+   "asOf": "2026-12-05T18:32:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -347,11 +347,11 @@
   "condition": "cloud",
   "conditionText": "Partly Sunny",
   "temp": 66,
-  "high": 66,
-  "low": 36,
+  "high": 67,
+  "low": 35,
   "humidity": 68,
   "wind": 10,
-  "summary": "A slight chance of rain showers before 7am. Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. West wind 1 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible. Mostly cloudy. Low around 36, with…",
+  "summary": "Mostly sunny. High near 67, with temperatures falling to around 61 in the afternoon. Northwest wind around 10 mph, with gusts as high as 21 mph. Mostly cloudy. Low around 35, with temperatures rising to around 37 overnight. North wind 3 to 8 mph. Partly sunny. High near 51, with temperatures falling to around 48 in the…",
   "alerts": [],
   "hourly": [
    {
@@ -574,56 +574,56 @@
   "daily": [
    {
     "date": "2026-12-05",
-    "high": 66,
-    "condition": "rain",
-    "conditionText": "Slight Chance Rain Showers then Partly Sunny",
-    "precipPct": 21,
-    "wind": 12,
-    "windText": "W 1 to 12 mph",
-    "summary": "A slight chance of rain showers before 7am. Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. West wind 1 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible.",
-    "low": 36,
+    "high": 67,
+    "condition": "sun",
+    "conditionText": "Mostly Sunny",
+    "precipPct": 1,
+    "wind": 10,
+    "windText": "NW 10 mph",
+    "summary": "Mostly sunny. High near 67, with temperatures falling to around 61 in the afternoon. Northwest wind around 10 mph, with gusts as high as 21 mph.",
+    "low": 35,
     "night": {
-     "low": 36,
+     "low": 35,
      "condition": "cloud",
      "conditionText": "Mostly Cloudy",
-     "summary": "Mostly cloudy. Low around 36, with temperatures rising to around 38 overnight. North wind 2 to 8 mph.",
-     "precipPct": 3
+     "summary": "Mostly cloudy. Low around 35, with temperatures rising to around 37 overnight. North wind 3 to 8 mph.",
+     "precipPct": 1
     }
    },
    {
     "date": "2026-12-06",
-    "high": 52,
+    "high": 51,
     "condition": "cloud",
     "conditionText": "Partly Sunny",
-    "precipPct": 6,
-    "wind": 7,
-    "windText": "NE 2 to 7 mph",
-    "summary": "Partly sunny. High near 52, with temperatures falling to around 50 in the afternoon. Northeast wind 2 to 7 mph.",
+    "precipPct": 3,
+    "wind": 9,
+    "windText": "E 2 to 9 mph",
+    "summary": "Partly sunny. High near 51, with temperatures falling to around 48 in the afternoon. East wind 2 to 9 mph.",
     "low": 46,
     "night": {
      "low": 46,
      "condition": "rain",
-     "conditionText": "Rain Showers Likely",
-     "summary": "Rain showers likely between 7pm and 1am, then rain showers and patchy fog. Cloudy. Low around 46, with temperatures rising to around 58 overnight. Southeast wind 7 to 12 mph, with gusts as high as 26 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+     "conditionText": "Rain",
+     "summary": "Rain after 10pm. Cloudy. Low around 46, with temperatures rising to around 58 overnight. Southeast wind 7 to 14 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
      "precipPct": 100
     }
    },
    {
     "date": "2026-12-07",
-    "high": 66,
+    "high": 68,
     "condition": "rain",
-    "conditionText": "Rain Showers",
+    "conditionText": "Rain",
     "precipPct": 100,
-    "wind": 20,
-    "windText": "W 12 to 20 mph",
-    "summary": "Rain showers and patchy fog before 1pm. Partly sunny. High near 66, with temperatures falling to around 49 in the afternoon. West wind 12 to 20 mph, with gusts as high as 33 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
-    "low": 32,
+    "wind": 17,
+    "windText": "SW 12 to 17 mph",
+    "summary": "Rain before 1pm. Partly sunny. High near 68, with temperatures falling to around 51 in the afternoon. Southwest wind 12 to 17 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+    "low": 33,
     "night": {
-     "low": 32,
+     "low": 33,
      "condition": "clearNight",
      "conditionText": "Mostly Clear",
-     "summary": "Mostly clear, with a low around 32.",
-     "precipPct": 7
+     "summary": "Mostly clear, with a low around 33.",
+     "precipPct": 8
     }
    },
    {
@@ -631,71 +631,71 @@
     "high": 47,
     "condition": "sun",
     "conditionText": "Sunny",
-    "precipPct": 0,
+    "precipPct": 1,
     "wind": 5,
-    "windText": "W 5 mph",
+    "windText": "W 1 to 5 mph",
     "summary": "Sunny, with a high near 47.",
+    "low": 29,
+    "night": {
+     "low": 29,
+     "condition": "clearNight",
+     "conditionText": "Mostly Clear",
+     "summary": "Mostly clear, with a low around 29.",
+     "precipPct": 4
+    }
+   },
+   {
+    "date": "2026-12-09",
+    "high": 50,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 4,
+    "wind": 5,
+    "windText": "W 1 to 5 mph",
+    "summary": "Sunny, with a high near 50.",
     "low": 30,
     "night": {
      "low": 30,
      "condition": "clearNight",
      "conditionText": "Mostly Clear",
      "summary": "Mostly clear, with a low around 30.",
-     "precipPct": 0
-    }
-   },
-   {
-    "date": "2026-12-09",
-    "high": 51,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 3,
-    "wind": 3,
-    "windText": "W 3 mph",
-    "summary": "Sunny, with a high near 51.",
-    "low": 32,
-    "night": {
-     "low": 32,
-     "condition": "clearNight",
-     "conditionText": "Mostly Clear",
-     "summary": "Mostly clear, with a low around 32.",
      "precipPct": 12
     }
    },
    {
     "date": "2026-12-10",
     "high": 50,
-    "condition": "snow",
-    "conditionText": "Chance Rain And Snow",
-    "precipPct": 34,
+    "condition": "rain",
+    "conditionText": "Slight Chance Light Rain",
+    "precipPct": 23,
     "wind": 5,
-    "windText": "NW 0 to 5 mph",
-    "summary": "A chance of rain and snow after 7am. Mostly sunny, with a high near 50. Chance of precipitation is 30%.",
-    "low": 36,
+    "windText": "SE 0 to 5 mph",
+    "summary": "A slight chance of rain after 7am. Mostly sunny, with a high near 50.",
+    "low": 35,
     "night": {
-     "low": 36,
+     "low": 35,
      "condition": "rain",
      "conditionText": "Chance Light Rain",
-     "summary": "A chance of rain. Mostly cloudy, with a low around 36. Chance of precipitation is 40%.",
-     "precipPct": 42
+     "summary": "A chance of rain. Mostly cloudy, with a low around 35. Chance of precipitation is 40%.",
+     "precipPct": 37
     }
    },
    {
     "date": "2026-12-11",
-    "high": 50,
+    "high": 49,
     "condition": "rain",
     "conditionText": "Chance Light Rain",
-    "precipPct": 39,
+    "precipPct": 37,
     "wind": 12,
     "windText": "NW 5 to 12 mph",
-    "summary": "A chance of rain before 1pm. Partly sunny, with a high near 50. Chance of precipitation is 40%.",
-    "low": 34,
+    "summary": "A chance of rain. Partly sunny, with a high near 49. Chance of precipitation is 40%.",
+    "low": 33,
     "night": {
-     "low": 34,
-     "condition": "clearNight",
-     "conditionText": "Partly Cloudy",
-     "summary": "Partly cloudy, with a low around 34.",
-     "precipPct": 12
+     "low": 33,
+     "condition": "rain",
+     "conditionText": "Slight Chance Light Rain",
+     "summary": "A slight chance of rain before 1am. Partly cloudy, with a low around 33.",
+     "precipPct": 21
     }
    }
   ]
