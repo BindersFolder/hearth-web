@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T22:02:04Z",
+ "updatedAt": "2026-12-05T22:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 43697.1016,
-   "changePct": -3.79,
+   "price": 43535.8008,
+   "changePct": -4.14,
    "prevClose": 45417.2305,
    "high52": 97860.6,
    "low52": 41949.04,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1339.8101,
-   "changePct": -5.2,
+   "price": 1337.17,
+   "changePct": -5.39,
    "prevClose": 1413.29,
    "high52": 3446.62,
    "low52": 1331.85,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T22:02:04Z"
+   "asOf": "2026-12-05T22:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -702,81 +702,32 @@
  },
  "news": [
   {
-   "title": "US military executes Fort Hood attacker by firing squad",
-   "source": "BBC",
-   "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-   "body": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+   "title": "Europe prepared for Trump's next trade attack. It actually came from Congress. - POLITICO",
+   "source": "EUROPE SAYS",
+   "summary": "The prospect of the bill's becoming law has triggered a flurry of diplomatic and corporate lobbying, adding to tensions between Washington and allies already bruised by nearly two years of tariff battles.",
+   "body": "The prospect of the bill's becoming law has triggered a flurry of diplomatic and corporate lobbying, adding to tensions between Washington and allies already bruised by nearly two years of tariff battles. But European efforts to enlist help from the Trump administration haven't gotten them far. One senior EU government official described the situation as \"tricky.\" Brussels raised its concerns with the White House, the official said, only to be told: \"What do you want us to do? It's Congress. We didn't want this. They came up with it.\" \"We will have a lot of conversations with Congress about this,\" the official added, expressing worry that the MATCH Act could pass before Europeans get a…",
    "sources": [
-    "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+    "https://www.europesays.com/europe/197746/"
    ],
-   "publishedAt": "2026-12-05T21:48:29Z",
-   "topic": "World"
+   "publishedAt": "2026-12-05T21:52:15Z",
+   "topic": "World",
+   "id": "F4CD7FE126E242006DD1361586C9E504",
+   "provider": "Bigdata.com",
+   "sentiment": -0.38
   },
   {
-   "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
-   "source": "BBC",
-   "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-   "body": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+   "title": "Weekend storm threatens tornadoes in the South and heavy snow in the Rockies",
+   "source": "NBC News",
+   "summary": "FOR SUBSCRIBERSWhy congressional scrutiny of Jensen Huang will only intensify FOR SUBSCRIBERSA guide to major U.S.",
+   "body": "FOR SUBSCRIBERSWhy congressional scrutiny of Jensen Huang will only intensify FOR SUBSCRIBERSA guide to major U.S. sanctions imposed during Trump's second term FOR SUBSCRIBERSWhy Democratic senators chose to stick with Schumer, despite pressure to move on FOR SUBSCRIBERSInside the fight between MLB players and owners as a lockout looms FOR SUBSCRIBERSThe Data Dive: Where local race results defied national midterm trends FOR SUBSCRIBERSAnthropic discovers theoretical risk to next generation of digital security American Airlines is waiving change fees for eligible travelers flying to, from or through Dallas-Fort Worth International Airport this weekend. By late Saturday morning,…",
    "sources": [
-    "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
+    "https://www.nbcnews.com/weather/storms/weekend-storm-threatens-tornadoes-south-heavy-snow-rockies-rcna612980"
    ],
-   "publishedAt": "2026-12-05T20:46:13Z",
-   "topic": "World"
-  },
-  {
-   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "source": "BBC",
-   "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-   "body": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-05T20:30:55Z",
-   "topic": "World"
-  },
-  {
-   "title": "Greece tax site temporarily taken offline over cyber-attack",
-   "source": "BBC",
-   "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-   "body": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-05T20:16:36Z",
-   "topic": "World"
-  },
-  {
-   "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
-   "source": "NPR",
-   "summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
-   "body": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
-   "sources": [
-    "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter"
-   ],
-   "publishedAt": "2026-12-05T19:27:13Z",
-   "topic": "News"
-  },
-  {
-   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "source": "BBC",
-   "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-   "body": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-05T19:04:15Z",
-   "topic": "World"
-  },
-  {
-   "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-   "source": "NPR",
-   "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
-   "body": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
-   "sources": [
-    "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday"
-   ],
-   "publishedAt": "2026-12-05T18:25:34Z",
-   "topic": "News"
+   "publishedAt": "2026-12-05T17:19:46Z",
+   "topic": "World",
+   "id": "42E370CC9EB2BABAC02BF6078135D94F",
+   "provider": "Bigdata.com",
+   "sentiment": -0.41
   },
   {
    "title": "Newborn Dies from the Cold and a 5-year-old Drowns as Storm Devastates Gaza",
@@ -790,37 +741,88 @@
    "topic": "Independent"
   },
   {
-   "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
-   "source": "NPR",
-   "summary": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
-   "body": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
+   "title": "Trump makes claim on Cuba's future as leaflets air-dropped on island",
+   "source": "MSN (International)",
+   "summary": "Donald Trump has claimed Cuba will soon be \" as leaflets calling for the \"independence of the Cuban people \" were dropped over the island in a dramatic aerial stunt.",
+   "body": "Donald Trump has claimed Cuba will soon be \" as leaflets calling for the \"independence of the Cuban people \" were dropped over the island in a dramatic aerial stunt. The US president made the comments during a speech at the annual Reagan National Defense Forum in California, where he suggested the communist-run country was nearing the end of its current political situation. It comes after a plane flew over the island's capital, Havana, scattering pamphlets calling for greater freedoms and political change. The pilot was identified as 37-year-old Canadian Steven Edwin Mylrea, who was flying with his dog, Mexicali. To see more of the stories you love from The Mirror and to find them easily…",
    "sources": [
-    "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast"
+    "https://www.msn.com/en-gb/news/other/trump-makes-claim-on-cuba-s-future-as-leaflets-air-dropped-on-island/ar-AA2iVffm"
    ],
-   "publishedAt": "2026-12-05T14:22:41Z",
-   "topic": "News"
+   "publishedAt": "2026-12-05T15:07:48Z",
+   "topic": "World",
+   "id": "58C4584D77ABEAB9959ED01E4FC15CA3",
+   "provider": "Bigdata.com",
+   "sentiment": -0.48
   },
   {
-   "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
-   "source": "NPR",
-   "summary": "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues.",
-   "body": "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues.",
+   "title": "Cuba-U.S. Tensions Spike After Cuban Airspace Incursion And Trump's Promise Of Freedom 'Coming Soon'",
+   "source": "Yahoo! News",
+   "summary": "Tensions between Cuba and the U.S.",
+   "body": "Tensions between Cuba and the U.S. have risen once again this week, after a plane departing from Florida flew over the Cuban capital of Havana and dropped anti-government leaflets and President Donald Trump reiterated his promise that regime change on the island nation is imminent. \"We ... look forward to the day, coming soon, when Cuba will likewise be free. It's going to happen. They're running very low. And so fitting that [Secretary of State] Marco Rubio's parents were born in Cuba, stayed in Cuba. They were there for a long time ... Marco will probably be the one that gets that assignment. They're calling all the time. They want to make a deal. The country is really at the end,\" the…",
    "sources": [
-    "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets"
+    "https://www.yahoo.com/news/us/articles/cuba-u-tensions-spike-cuban-143931727.html"
    ],
-   "publishedAt": "2026-12-05T12:39:58Z",
-   "topic": "News"
+   "publishedAt": "2026-12-05T14:45:06Z",
+   "topic": "World",
+   "id": "CA194A04C5586179DF50C8CCB291D714",
+   "provider": "Bigdata.com",
+   "sentiment": -0.59
   },
   {
-   "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
-   "source": "NPR",
-   "summary": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
-   "body": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
+   "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
+   "source": "WFTV 9",
+   "summary": "The Associated Press could not independently verify either claim.",
+   "body": "The Associated Press could not independently verify either claim. US investigates cause of F-16 crash U.S. President Donald Trump said Friday that an F-16 fighter jet crashed in the Middle East, but the pilot is \"fine\" and in \"great shape.\" He added that it's unclear exactly what happened to the plane, whether it was shot down or had mechanical issues. U.S. Central Command said the pilot was rescued after \"an emergency ejection near the coast of Oman.\" It said the cause of the crash is under investigation and the pilot was in good condition. Hezbollah leader challenges Lebanon's handling of weapons case Hezbollah leader Naim Kassem said in a televised speech that Lebanon's government…",
    "sources": [
-    "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic"
+    "https://www.wftv.com/news/world/saudi-arabia-accuses/CUMYUUWJCY4CLPHNQMYLP5W5ZA/"
    ],
-   "publishedAt": "2026-12-05T12:00:00Z",
-   "topic": "News"
+   "publishedAt": "2026-12-05T14:40:27Z",
+   "topic": "World",
+   "id": "AADD44A33A362F085E1E552C92F25768",
+   "provider": "Bigdata.com",
+   "sentiment": -0.56
+  },
+  {
+   "title": "Trilateral summit highlights shifting global power dynamics",
+   "source": "MSN (International)",
+   "summary": "Overview of the Trilateral Summit US President Donald Trump, Russian President Vladimir Putin (right), and Chinese President Xi Jinping (centre) during their trilateral meeting on the sidelines of the APEC summit in…",
+   "body": "Overview of the Trilateral Summit US President Donald Trump, Russian President Vladimir Putin (right), and Chinese President Xi Jinping (centre) during their trilateral meeting on the sidelines of the APEC summit in Shenzhen, China(Photo: X) New Delhi, Dec 5: A recent report has highlighted the Trilateral Summit that took place between US President Donald Trump, Russian President Vladimir Putin, and Chinese President Xi Jinping during the Asia-Pacific Economic Cooperation (APEC) summit in Shenzhen, China. This meeting reflects a reluctance to recognize the changing power dynamics in the global landscape. The report emphasizes that the current shift in global power is steering towards a…",
+   "sources": [
+    "https://www.msn.com/en-in/news/other/trilateral-summit-highlights-shifting-global-power-dynamics/ar-AA2iUDuZ?ocid=Peregrine"
+   ],
+   "publishedAt": "2026-12-05T12:54:04Z",
+   "topic": "World",
+   "id": "BB89B47F85B3C78BA9B2381F1232BBEB",
+   "provider": "Bigdata.com",
+   "sentiment": -0.11
+  },
+  {
+   "title": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
+   "source": "RocketNews",
+   "summary": "The total count of active drilling rigs for oil and gas operations in the United States remained unchanged at 607 during the latest reporting period, marking the second week without movement in the metric.",
+   "body": "The total count of active drilling rigs for oil and gas operations in the United States remained unchanged at 607 during the latest reporting period, marking the second week without movement in the metric. This represents a year-over-year increase of 58 rigs compared to the same period in the previous year, according to data published by Baker Hughes. Within the broader rig count, oil-focused rigs maintained their level at 470, reflecting a gain of 57 units from the comparable period last year. Gas rigs similarly remained static at 127, though this represents a slight decline of 2 rigs year-over-year. Miscellaneous rigs stayed constant at 10. Meanwhile, activity in well completion…",
+   "sources": [
+    "https://rocketnews.com/2026/12/u-s-oil-gas-rig-count-still-stuck-in-the-mud/"
+   ],
+   "publishedAt": "2026-12-05T11:51:31Z",
+   "topic": "Energy",
+   "id": "0AD087C30DC5B412219C9C07D053769E",
+   "provider": "Bigdata.com",
+   "sentiment": -0.05
+  },
+  {
+   "title": "Oil Prices Are Expected to Rise Again on Tuesday",
+   "source": "Ground News",
+   "summary": "If the government does not intervene in the taxes by then, a reversal in the movement of regulated petroleum product prices is expected on Tuesday.",
+   "body": "If the government does not intervene in the taxes by then, a reversal in the movement of regulated petroleum product prices is expected on Tuesday. Calculations show that gasoline is expected to increase by 3.2 cents per liter, and diesel and heating oil by 0.2 cents per liter.",
+   "sources": [
+    "https://ground.news/article/a-new-fuel-price-increase-is-possible-from-tuesday-heres-how-much-gasoline-and-diesel-should-cost"
+   ],
+   "publishedAt": "2026-12-05T09:55:02Z",
+   "topic": "Energy",
+   "id": "949129972737AED7D92022BF9171CE13",
+   "provider": "Bigdata.com",
+   "sentiment": -0.05
   },
   {
    "title": "Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope",
@@ -834,6 +836,90 @@
    "topic": "Independent"
   },
   {
+   "title": "Brent Crude Falls 4% Weekly to $91.39: Oil Price Outlook",
+   "source": "EUROPE SAYS",
+   "summary": "The week's dominant bearish catalyst arrived on Wednesday, December 2, when the EIA reported a 3.3 million barrel increase in commercial crude inventories to 422.2 million barrels for the week ended November 27.",
+   "body": "The week's dominant bearish catalyst arrived on Wednesday, December 2, when the EIA reported a 3.3 million barrel increase in commercial crude inventories to 422.2 million barrels for the week ended November 27. Analysts had expected a build of 363,000 barrels, making the actual figure more than nine times the consensus estimate and marking a fourth consecutive weekly increase. Gasoline inventories rose by 1.1 million barrels to 218.8 million barrels, while distillate stocks including diesel added 1.2 million barrels to 106.8 million barrels. Both contributed to the bearish sentiment by signalling softer refined-product demand alongside the crude overhang. The inventory build reinforced…",
+   "sources": [
+    "https://www.europesays.com/3422446/"
+   ],
+   "publishedAt": "2026-12-05T07:44:05Z",
+   "topic": "Energy",
+   "id": "99B55164235E3430E2BCA80844C60DD8",
+   "provider": "Bigdata.com",
+   "sentiment": -0.45
+  },
+  {
+   "title": "Oil falls after US employment declines, crude inventories build",
+   "source": "ARY News",
+   "summary": "A coalition of Israeli parties is seeking to form a new government and oust Prime Minister Benjamin Netanyahu.",
+   "body": "A coalition of Israeli parties is seeking to form a new government and oust Prime Minister Benjamin Netanyahu. For the week, Brent fell about 4%, while WTI was up 0.2%. US OIL STOCKS BUILD Prices came under pressure after the US Energy Information Administration reported on Wednesday higher crude inventories and stronger refinery activity. \"The latest EIA numbers tell the story,\" Phil Flynn, senior analyst with Price Futures Group, wrote &#8288;in a note, pointing out the surge in overall inventories with refining activity at nearly 98% of capacity. Iran has continued attacks on oil and gas tankers transiting the Strait of Hormuz, while Yemen's Houthis have attacked Saudi energy…",
+   "sources": [
+    "https://arynews.tv/oil-falls-after-us-employment-declines-crude-inventories-build"
+   ],
+   "publishedAt": "2026-12-05T05:53:10Z",
+   "topic": "Energy",
+   "id": "F0F84AE47C06519A9CD13A8A529BB1B7",
+   "provider": "Bigdata.com",
+   "sentiment": -0.63
+  },
+  {
+   "title": "US Crude Inventories Slip as Product Stocks Build",
+   "source": "IndexBox",
+   "summary": "U.S.",
+   "body": "U.S. Crude Petroleum Oil Market Report Full report in PDF · Excel data package · Word document · Executive presentation Email delivery 24/7, including weekends and holidays Unlimited clarification rounds after delivery Production Sets Another Record US crude oil production for the week ending November 20 climbed to 14.065 million barrels per day, a fresh high for the fifth consecutive week. Output rose from 14.032 million barrels per day in the prior week and was up 251,000 barrels per day from a year earlier. Refined Products and Cushing Gasoline inventories increased by 2.908 million barrels in the week ending November 27, following a decline of 47,000 barrels the week before.…",
+   "sources": [
+    "https://www.indexbox.io/blog/us-crude-inventories-slip-as-product-stocks-build/"
+   ],
+   "publishedAt": "2026-12-05T04:57:01Z",
+   "topic": "Energy",
+   "id": "9B8ACD731260050A1469128338C7BAF8",
+   "provider": "Bigdata.com",
+   "sentiment": -0.06
+  },
+  {
+   "title": "Bitcoin sinks towards US$50,000 as investors question AI boom",
+   "source": "Klse I3investor.com",
+   "summary": "The dollar reversed early gains after a highly anticipated report showed the US economy shed 6,000 jobs in November, well below analyst expectations for 90,000 new jobs.",
+   "body": "The dollar reversed early gains after a highly anticipated report showed the US economy shed 6,000 jobs in November, well below analyst expectations for 90,000 new jobs. While investors widely expect the Federal Reserve to raise interest rates by a quarter-point next week, the report could lead them to pause further tightening that could slow growth in the world's biggest economy. \"Unemployment fell to four per cent, but was more driven by a falling participation rate than job creation,\" said James Knightley, an economist at the bank ING. \"Inflation remains above target and the Fed has clearly lost patience after nearly six years of this situation, so a December and January rate hike…",
+   "sources": [
+    "https://klse.i3investor.com/web/news/detail/255221"
+   ],
+   "publishedAt": "2026-12-05T04:45:33Z",
+   "topic": "Markets",
+   "id": "74D5A1063D6A89A39B9385FBEB948CFE",
+   "provider": "Bigdata.com",
+   "sentiment": -0.41
+  },
+  {
+   "title": "Brent Crude Falls 4% to $91.39 as 3.3 Million Barrel US Inventory Build Counters Hormuz Attacks",
+   "source": "HDFC Sky",
+   "summary": "The week's dominant bearish catalyst arrived on Wednesday, December 2, when the EIA reported a 3.3 million barrel increase in commercial crude inventories to 422.2 million barrels for the week ended November 27.",
+   "body": "The week's dominant bearish catalyst arrived on Wednesday, December 2, when the EIA reported a 3.3 million barrel increase in commercial crude inventories to 422.2 million barrels for the week ended November 27. Analysts had expected a build of 363,000 barrels, making the actual figure more than nine times the consensus estimate and marking a fourth consecutive weekly increase. Gasoline inventories rose by 1.1 million barrels to 218.8 million barrels, while distillate stocks including diesel added 1.2 million barrels to 106.8 million barrels. Both contributed to the bearish sentiment by signalling softer refined-product demand alongside the crude overhang. The inventory build reinforced…",
+   "sources": [
+    "https://hdfcsky.com/news/brent-crude-falls-4percent-to-91-39-as-3-3-million-barrel-us-inventory-build-counters-hormuz-attacks"
+   ],
+   "publishedAt": "2026-12-05T04:45:30Z",
+   "topic": "Energy",
+   "id": "1BF660484A0948E9F0A87EF01F627090",
+   "provider": "Bigdata.com",
+   "sentiment": -0.45
+  },
+  {
+   "title": "Nasdaq Gains 0.2% Weekly as US Payrolls Contract by 6,000 and AI Concerns Intensify",
+   "source": "HDFC Sky",
+   "summary": "Also Read: What Are Fractional Shares?",
+   "body": "Also Read: What Are Fractional Shares? US Dollar Index Gains 0.77% as Elevated Borrowing Costs Pressure Major Global Currencies The US Dollar Index (DXY) extended its winning streak to a sixth consecutive week, advancing 0.77% to 104.82, compared with its opening level of 104.02. The index reached a 20-month high of 105.31, while its weekly low stood at 104.02. Elevated US borrowing costs and expectations of unchanged Federal Reserve interest rates supported the currency. The euro declined 1.2% to $1.0805, recording its seventh consecutive weekly loss. Meanwhile, the US dollar strengthened against the Japanese yen to 161.02, with the yen declining approximately 1% during its weakest week…",
+   "sources": [
+    "https://hdfcsky.com/news/nasdaq-gains-0-2percent-weekly-as-us-payrolls-contract-by-6000-and-ai-concerns-intensify"
+   ],
+   "publishedAt": "2026-12-05T04:22:10Z",
+   "topic": "Markets",
+   "id": "EE4B215E64FC1F02A452063EB2AC7709",
+   "provider": "Bigdata.com",
+   "sentiment": -0.35
+  },
+  {
    "title": "5 Things to Know About MAGA’s Craziest New Congressman",
    "source": "Zeteo",
    "summary": "Anthony Constantino, just elected to Congress, is an Islamophobic Trump superfan and absolutely desperate for attention.",
@@ -842,28 +928,6 @@
     "https://zeteo.com/p/anthony-constantino-5-things-to-know"
    ],
    "publishedAt": "2026-12-05T02:00:51Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "This Week in Democracy – Weeks 97 & 98: ICE Holds Pregnant Women in Extended Custody, and Trump Snaps at Woman Journalist",
-   "source": "Zeteo",
-   "summary": "Zeteo’s weekly round-up, documenting the growth of authoritarianism in Trump’s second term.",
-   "body": "Zeteo’s weekly round-up, documenting the growth of authoritarianism in Trump’s second term.",
-   "sources": [
-    "https://zeteo.com/p/this-week-in-democracy-weeks-97-and"
-   ],
-   "publishedAt": "2026-12-04T22:01:24Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Pressing Susan Rice on Democrats, Genocide, and if Trump Is a Traitor",
-   "source": "Zeteo",
-   "summary": "John Harwood asks the ex-security official about Nvidia, Russia, Biden’s Gaza missteps, and whether Democrats will do enough in 2027.",
-   "body": "John Harwood asks the ex-security official about Nvidia, Russia, Biden’s Gaza missteps, and whether Democrats will do enough in 2027.",
-   "sources": [
-    "https://zeteo.com/p/pressing-susan-rice-on-democrats"
-   ],
-   "publishedAt": "2026-12-04T18:08:37Z",
    "topic": "Independent"
   },
   {
@@ -886,28 +950,6 @@
     "https://theintercept.com/2026/12/04/supreme-court-ar-15-gun-control/"
    ],
    "publishedAt": "2026-12-04T13:18:15Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "First Draft: Is Trump Throwing Jensen Huang Under the Bus?",
-   "source": "Zeteo",
-   "summary": "Senate Dems and Republicans could hardly hide their glee as they ripped into the Nvidia CEO over his Chinese spy scandal",
-   "body": "Senate Dems and Republicans could hardly hide their glee as they ripped into the Nvidia CEO over his Chinese spy scandal. In the House, Rep. Haley Stevens wallowed in her own derangement syndrome.",
-   "sources": [
-    "https://zeteo.com/p/is-trump-throwing-jensen-huang-under"
-   ],
-   "publishedAt": "2026-12-04T12:06:32Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Socialist Down: Spanish Elections and the Global Far Right",
-   "source": "The Intercept",
-   "summary": "With Spanish Prime Minister Pedro Sánchez’s loss, is social democracy waning? Major upcoming EU elections will tell.",
-   "body": "With Spanish Prime Minister Pedro Sánchez’s loss, is social democracy waning? Major upcoming EU elections will tell.",
-   "sources": [
-    "https://theintercept.com/2026/12/04/spain-election-eu-right-immigration/"
-   ],
-   "publishedAt": "2026-12-04T11:00:00Z",
    "topic": "Independent"
   },
   {
