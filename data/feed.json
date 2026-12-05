@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T13:02:04Z",
+ "updatedAt": "2026-12-05T13:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 41311.2891,
-   "changePct": -9.04,
+   "price": 41620.5195,
+   "changePct": -8.36,
    "prevClose": 45417.2305,
    "high52": 97860.6,
    "low52": 41949.04,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1267.24,
-   "changePct": -10.33,
+   "price": 1274.99,
+   "changePct": -9.79,
    "prevClose": 1413.29,
    "high52": 3446.62,
    "low52": 1331.85,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T13:02:04Z"
+   "asOf": "2026-12-05T13:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -345,24 +345,15 @@
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "cloud",
-  "conditionText": "Mostly Cloudy",
-  "temp": 53,
+  "conditionText": "Partly Sunny",
+  "temp": 55,
   "high": 66,
   "low": 36,
-  "humidity": 89,
-  "wind": 1,
-  "summary": "A slight chance of rain showers before 7am. Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. West wind 1 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible. Mostly cloudy. Low around 36, with…",
+  "humidity": 86,
+  "wind": 2,
+  "summary": "Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. Northwest wind 2 to 12 mph, with gusts as high as 22 mph. Mostly cloudy. Low around 36, with temperatures rising to around 38 overnight. North wind 2 to 8 mph. Partly sunny. High near 52, with temperatures falling to around 50 in the…",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-05T07:00:00-05:00",
-    "temp": 53,
-    "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
-    "precipPct": 3,
-    "wind": 1,
-    "humidity": 89
-   },
    {
     "time": "2026-12-05T08:00:00-05:00",
     "temp": 55,
@@ -569,18 +560,27 @@
     "precipPct": 0,
     "wind": 2,
     "humidity": 82
+   },
+   {
+    "time": "2026-12-06T07:00:00-05:00",
+    "temp": 36,
+    "condition": "sun",
+    "conditionText": "Mostly Sunny",
+    "precipPct": 0,
+    "wind": 2,
+    "humidity": 85
    }
   ],
   "daily": [
    {
     "date": "2026-12-05",
     "high": 66,
-    "condition": "rain",
-    "conditionText": "Slight Chance Rain Showers then Partly Sunny",
-    "precipPct": 21,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
+    "precipPct": 3,
     "wind": 12,
-    "windText": "W 1 to 12 mph",
-    "summary": "A slight chance of rain showers before 7am. Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. West wind 1 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible.",
+    "windText": "NW 2 to 12 mph",
+    "summary": "Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. Northwest wind 2 to 12 mph, with gusts as high as 22 mph.",
     "low": 36,
     "night": {
      "low": 36,
@@ -702,6 +702,34 @@
  },
  "news": [
   {
+   "title": "Trump's damning label comes from an unexpected source: The American public",
+   "source": "MSN (International)",
+   "summary": "Few figures have divided America as deeply as Donald Trump.",
+   "body": "Few figures have divided America as deeply as Donald Trump. His presidency still draws fierce opposition, with new polling showing how negatively many Americans view his leadership and legacy. But has Trump become one of the most unpopular presidents in U.S. history? US President Donald Trump may have nothing good to say about Canada in the wake of his changing attitude towards his northern neighbor, but Americans themselves still love Canada and Canadians, according to a recent poll. On July 1st, YouGov published the findings from an interesting survey conducted ahead of America's 250th birthday that found Trump topped the shortlist of possible candidates for the worst American in US…",
+   "sources": [
+    "https://www.msn.com/en-sg/news/other/trump-s-damning-label-comes-from-an-unexpected-source-the-american-public/ss-AA27n8zY"
+   ],
+   "publishedAt": "2026-12-05T12:55:54Z",
+   "topic": "World",
+   "id": "27514FB9F316B21995773DE296FBA43B",
+   "provider": "Bigdata.com",
+   "sentiment": -0.18
+  },
+  {
+   "title": "Trilateral summit highlights shifting global power dynamics",
+   "source": "MSN (International)",
+   "summary": "Overview of the Trilateral Summit US President Donald Trump, Russian President Vladimir Putin (right), and Chinese President Xi Jinping (centre) during their trilateral meeting on the sidelines of the APEC summit in…",
+   "body": "Overview of the Trilateral Summit US President Donald Trump, Russian President Vladimir Putin (right), and Chinese President Xi Jinping (centre) during their trilateral meeting on the sidelines of the APEC summit in Shenzhen, China(Photo: X) New Delhi, Dec 5: A recent report has highlighted the Trilateral Summit that took place between US President Donald Trump, Russian President Vladimir Putin, and Chinese President Xi Jinping during the Asia-Pacific Economic Cooperation (APEC) summit in Shenzhen, China. This meeting reflects a reluctance to recognize the changing power dynamics in the global landscape. The report emphasizes that the current shift in global power is steering towards a…",
+   "sources": [
+    "https://www.msn.com/en-in/news/other/trilateral-summit-highlights-shifting-global-power-dynamics/ar-AA2iUDuZ?ocid=Peregrine"
+   ],
+   "publishedAt": "2026-12-05T12:54:04Z",
+   "topic": "World",
+   "id": "BB89B47F85B3C78BA9B2381F1232BBEB",
+   "provider": "Bigdata.com",
+   "sentiment": -0.11
+  },
+  {
    "title": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
    "source": "RocketNews",
    "summary": "The total count of active drilling rigs for oil and gas operations in the United States remained unchanged at 607 during the latest reporting period, marking the second week without movement in the metric.",
@@ -758,20 +786,6 @@
    "sentiment": -0.42
   },
   {
-   "title": "Trump's damning label comes from an unexpected source: The American public",
-   "source": "MSN (International)",
-   "summary": "Few figures have divided America as deeply as Donald Trump.",
-   "body": "Few figures have divided America as deeply as Donald Trump. His presidency still draws fierce opposition, with new polling showing how negatively many Americans view his leadership and legacy. But has Trump become one of the most unpopular presidents in U.S. history? US President Donald Trump may have nothing good to say about Canada in the wake of his changing attitude towards his northern neighbor, but Americans themselves still love Canada and Canadians, according to a recent poll. On July 1st, YouGov published the findings from an interesting survey conducted ahead of America's 250th birthday that found Trump topped the shortlist of possible candidates for the worst American in US…",
-   "sources": [
-    "https://www.msn.com/en-xl/news/other/trump-s-damning-label-comes-from-an-unexpected-source-the-american-public/ss-AA27nb0p"
-   ],
-   "publishedAt": "2026-12-05T10:13:52Z",
-   "topic": "World",
-   "id": "D9F3B6A8E6B66D301217F8B5F96B0749",
-   "provider": "Bigdata.com",
-   "sentiment": -0.18
-  },
-  {
    "title": "Oil Prices Are Expected to Rise Again on Tuesday",
    "source": "Ground News",
    "summary": "If the government does not intervene in the taxes by then, a reversal in the movement of regulated petroleum product prices is expected on Tuesday.",
@@ -809,20 +823,6 @@
    "id": "99B55164235E3430E2BCA80844C60DD8",
    "provider": "Bigdata.com",
    "sentiment": -0.45
-  },
-  {
-   "title": "Trump Is Seriously Ill Says Elizabeth Graham, Bestselling Author of 'Survival: Democracy's Struggle to Survive'",
-   "source": "Leesville Daily Leader",
-   "summary": "Trump initially responded to this electoral bloodbath with days of unusual silence.",
-   "body": "Trump initially responded to this electoral bloodbath with days of unusual silence. Then on November 13th, Trump squelched those nationwide hopeful voices by shutting down all flights in the United States for five hours (costing $345 million dollars), followed by extensive cyber-attacks on banks, media, the FBI, and other infrastructures. At the hollow, rotting core of Trump's presidency, a predatory storm has drained oxygen from the air hovering over the United States - leaving the Legislative and Judicial branches of government and our citizenry gasping to breathe while watching daily attacks on the rule of law and democracy. The full post is available at her Substack at . 'Survival'…",
-   "sources": [
-    "https://smb.theleesvilleleader.com/article/Trump-Is-Seriously-Ill-Says-Elizabeth-Graham-Bestselling-Author-of-Survival-Democracys-Struggle-to-Survive/6b13bac785f739000261f898"
-   ],
-   "publishedAt": "2026-12-05T07:24:37Z",
-   "topic": "World",
-   "id": "6059AD38C86523118E9CAE01B5544993",
-   "provider": "Bigdata.com",
-   "sentiment": -0.56
   },
   {
    "title": "Bitcoin sinks towards US$50,000 as investors question AI boom",
