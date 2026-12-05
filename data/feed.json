@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T15:02:04Z",
+ "updatedAt": "2026-12-05T15:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 42719.3789,
-   "changePct": -5.94,
+   "price": 42513.2891,
+   "changePct": -6.39,
    "prevClose": 45417.2305,
    "high52": 97860.6,
    "low52": 41949.04,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1303.54,
-   "changePct": -7.77,
+   "price": 1301.1,
+   "changePct": -7.94,
    "prevClose": 1413.29,
    "high52": 3446.62,
    "low52": 1331.85,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T15:02:04Z"
+   "asOf": "2026-12-05T15:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -351,7 +351,7 @@
   "low": 36,
   "humidity": 83,
   "wind": 5,
-  "summary": "Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. Northwest wind 5 to 12 mph, with gusts as high as 22 mph. Mostly cloudy. Low around 36, with temperatures rising to around 38 overnight. North wind 2 to 8 mph. Partly sunny. High near 52, with temperatures falling to around 50 in the…",
+  "summary": "A slight chance of rain showers before 7am. Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. West wind 1 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible. Mostly cloudy. Low around 36, with…",
   "alerts": [],
   "hourly": [
    {
@@ -575,12 +575,12 @@
    {
     "date": "2026-12-05",
     "high": 66,
-    "condition": "cloud",
-    "conditionText": "Partly Sunny",
-    "precipPct": 3,
+    "condition": "rain",
+    "conditionText": "Slight Chance Rain Showers then Partly Sunny",
+    "precipPct": 21,
     "wind": 12,
-    "windText": "NW 5 to 12 mph",
-    "summary": "Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. Northwest wind 5 to 12 mph, with gusts as high as 22 mph.",
+    "windText": "W 1 to 12 mph",
+    "summary": "A slight chance of rain showers before 7am. Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. West wind 1 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible.",
     "low": 36,
     "night": {
      "low": 36,
@@ -702,18 +702,32 @@
  },
  "news": [
   {
-   "title": "Trump makes claim on Cuba's future as leaflets air-dropped on island",
-   "source": "MSN (UK Edition)",
-   "summary": "Speaking at the forum, Trump said: \"We also look forward to the day, coming soon, when Cuba will likewise be free.",
-   "body": "Speaking at the forum, Trump said: \"We also look forward to the day, coming soon, when Cuba will likewise be free. It's going to happen. They're running very low.\" He added: \"They want to make a deal. The country is really at the end. It's at the end.\" The remarks come amid growing pressure from Washington and Havana, with Trump repeatedly suggesting the island's government is running out of options. In January, the US president announced plans to impose tariffs on any country selling oil to Cuba, effectively cutting off a vital source of fuel to the island. The measures have exacerbated an already severe economic crisis, with widespread power outages disrupting water supplies, internet…",
+   "title": "Cuba-U.S. Tensions Spike After Cuban Airspace Incursion And Trump's Promise Of Freedom 'Coming Soon'",
+   "source": "Yahoo! News",
+   "summary": "Tensions between Cuba and the U.S.",
+   "body": "Tensions between Cuba and the U.S. have risen once again this week, after a plane departing from Florida flew over the Cuban capital of Havana and dropped anti-government leaflets and President Donald Trump reiterated his promise that regime change on the island nation is imminent. \"We ... look forward to the day, coming soon, when Cuba will likewise be free. It's going to happen. They're running very low. And so fitting that [Secretary of State] Marco Rubio's parents were born in Cuba, stayed in Cuba. They were there for a long time ... Marco will probably be the one that gets that assignment. They're calling all the time. They want to make a deal. The country is really at the end,\" the…",
    "sources": [
-    "https://www.msn.com/en-gb/news/other/trump-makes-claim-on-cuba-s-future-as-leaflets-air-dropped-on-island/ar-AA2iVffm"
+    "https://www.yahoo.com/news/us/articles/cuba-u-tensions-spike-cuban-143931727.html"
    ],
-   "publishedAt": "2026-12-05T13:35:59Z",
+   "publishedAt": "2026-12-05T14:45:06Z",
    "topic": "World",
-   "id": "CE9A4C7108843CA9B5AFBB7DDF6502A5",
+   "id": "CA194A04C5586179DF50C8CCB291D714",
    "provider": "Bigdata.com",
-   "sentiment": -0.72
+   "sentiment": -0.59
+  },
+  {
+   "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
+   "source": "WFTV 9",
+   "summary": "The Associated Press could not independently verify either claim.",
+   "body": "The Associated Press could not independently verify either claim. US investigates cause of F-16 crash U.S. President Donald Trump said Friday that an F-16 fighter jet crashed in the Middle East, but the pilot is \"fine\" and in \"great shape.\" He added that it's unclear exactly what happened to the plane, whether it was shot down or had mechanical issues. U.S. Central Command said the pilot was rescued after \"an emergency ejection near the coast of Oman.\" It said the cause of the crash is under investigation and the pilot was in good condition. Hezbollah leader challenges Lebanon's handling of weapons case Hezbollah leader Naim Kassem said in a televised speech that Lebanon's government…",
+   "sources": [
+    "https://www.wftv.com/news/world/saudi-arabia-accuses/CUMYUUWJCY4CLPHNQMYLP5W5ZA/"
+   ],
+   "publishedAt": "2026-12-05T14:40:27Z",
+   "topic": "World",
+   "id": "AADD44A33A362F085E1E552C92F25768",
+   "provider": "Bigdata.com",
+   "sentiment": -0.56
   },
   {
    "title": "Trilateral summit highlights shifting global power dynamics",
@@ -867,6 +881,34 @@
    "sentiment": -0.2
   },
   {
+   "title": "India Fuel Prices: Gasoline Benchmark Falls Below $100 but Pump Relief Unlikely",
+   "source": "IndexBox",
+   "summary": "May Hikes and Resilient Import Demand In May, the Indian government lifted fuel prices for the first time in four years, making four increases in rapid succession during that month.",
+   "body": "May Hikes and Resilient Import Demand In May, the Indian government lifted fuel prices for the first time in four years, making four increases in rapid succession during that month. Diesel rose 8.6% cumulatively and gasoline 7.8%. The conflict-driven energy squeeze fueled inflation in the world's third-largest oil importer, yet demand for crude recovered quickly. October brought record imports of 5.58 million barrels per day, up 4.7% from September and 6.9% from October 2025, helped by recovering Gulf supplies and discounts on Saudi crude. Interactive table based on the Store Companies dataset for this report. Company Headquarters Focus Scale Note 1 Oil and Natural Gas Corporation (ONGC)…",
+   "sources": [
+    "https://www.indexbox.io/blog/india-fuel-prices-gasoline-benchmark-falls-below-100-but-pump-relief-unlikely/"
+   ],
+   "publishedAt": "2026-12-05T04:32:07Z",
+   "topic": "Energy",
+   "id": "03529AA8A20DBE723143420910617C4C",
+   "provider": "Bigdata.com",
+   "sentiment": 0.22
+  },
+  {
+   "title": "Nasdaq Gains 0.2% Weekly as US Payrolls Contract by 6,000 and AI Concerns Intensify",
+   "source": "HDFC Sky",
+   "summary": "Also Read: What Are Fractional Shares?",
+   "body": "Also Read: What Are Fractional Shares? US Dollar Index Gains 0.77% as Elevated Borrowing Costs Pressure Major Global Currencies The US Dollar Index (DXY) extended its winning streak to a sixth consecutive week, advancing 0.77% to 104.82, compared with its opening level of 104.02. The index reached a 20-month high of 105.31, while its weekly low stood at 104.02. Elevated US borrowing costs and expectations of unchanged Federal Reserve interest rates supported the currency. The euro declined 1.2% to $1.0805, recording its seventh consecutive weekly loss. Meanwhile, the US dollar strengthened against the Japanese yen to 161.02, with the yen declining approximately 1% during its weakest week…",
+   "sources": [
+    "https://hdfcsky.com/news/nasdaq-gains-0-2percent-weekly-as-us-payrolls-contract-by-6000-and-ai-concerns-intensify"
+   ],
+   "publishedAt": "2026-12-05T04:22:10Z",
+   "topic": "Markets",
+   "id": "EE4B215E64FC1F02A452063EB2AC7709",
+   "provider": "Bigdata.com",
+   "sentiment": -0.35
+  },
+  {
    "title": "5 Things to Know About MAGA’s Craziest New Congressman",
    "source": "Zeteo",
    "summary": "Anthony Constantino, just elected to Congress, is an Islamophobic Trump superfan and absolutely desperate for attention.",
@@ -887,46 +929,6 @@
    ],
    "publishedAt": "2026-12-04T22:01:24Z",
    "topic": "Independent"
-  },
-  {
-   "title": "NEW YORK MARKET CLOSE: Technology stocks slump; bitcoin fall continues",
-   "source": "Alliance News",
-   "summary": "Major US technology firms release a joint statement on Thursday in support of the NSA inititave.",
-   "body": "Major US technology firms release a joint statement on Thursday in support of the NSA inititave. Shares in BTC treasury Strategy closed down 9.2% on Friday. A barrel of Brent was at USD91.52, down from USD92.80. West Texas Intermediate fell to USD83.06 from USD84.25. The yield on the 10-year US Treasury was at 5.02%, down from 5.10% on Thursday. The 30-year yield fell to 5.37% from 5.43%. Against the dollar, the euro was at USD1.0830, up from USD1.0816. Sterling rose to USD1.2990 from USD1.2969. Against the yen, the dollar was at JPY160.68, down from JPY160.86. In Europe, the FTSE 100 ended up 0.5% in London. The DAX 40 in Frankfurt rose 0.4%. The CAC 40 gave back 0.2% in Paris. In…",
-   "sources": [],
-   "publishedAt": "2026-12-04T21:35:18Z",
-   "topic": "Markets",
-   "id": "574301535516733348BB415828DE64A2",
-   "provider": "Bigdata.com",
-   "sentiment": -0.2
-  },
-  {
-   "title": "U.S. Indexes Declined Friday; Freedom Holding Took Biggest Hit",
-   "source": "Barron's",
-   "summary": "U.S.",
-   "body": "U.S. Indexes Declined Friday; Freedom Holding Took Biggest Hit",
-   "sources": [
-    "https://www.barrons.com/articles/u-s-indexes-declined-friday-freedom-holding-took-biggest-hit-6e6d74f6"
-   ],
-   "publishedAt": "2026-12-04T21:15:02Z",
-   "topic": "Markets",
-   "id": "823F3D2060C61A634644A85A2F2D8AF3",
-   "provider": "Bigdata.com",
-   "sentiment": -0.45
-  },
-  {
-   "title": "Stock Market Today: Nasdaq, S&P 500 Drop as Nvidia Leads AI Sell-Off, Jobs Report Arrives Weak",
-   "source": "Yahoo! Finance",
-   "summary": "Shares of Anthropic (ANT), the OpenAI rival that completed the biggest IPO ever two weeks ago, were edging higher after closing yesterday at a post-IPO record high of $121.",
-   "body": "Shares of Anthropic (ANT), the OpenAI rival that completed the biggest IPO ever two weeks ago, were edging higher after closing yesterday at a post-IPO record high of $121. Other mega-cap tech stocks were mostly lower, with SpaceX (SPCX), Tesla (TSLA) and Microsoft (MSFT) all falling. The Roundhill Magnificent Seven ETF (MAGS) was down 2%. Shares of Nvidia partner Coherent (COHR), a maker of lasers and optical networking hardware, were down 7%, while software giant Oracle (ORCL) paced S&P 500 decliners with a nearly 9% slide. Cloud computing and cybersecurity company Akamai (AKAM) led S&P 500 gainers, adding almost 8%. The yield on the 10-year Treasury note, which affects interest rates…",
-   "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132253963.html"
-   ],
-   "publishedAt": "2026-12-04T21:14:29Z",
-   "topic": "Markets",
-   "id": "46B3E8CD850BC2C395857BA3E8B3134A",
-   "provider": "Bigdata.com",
-   "sentiment": -0.47
   },
   {
    "title": "Palestinian man dies in Israeli prison; Democrats win 260th House seat; Pro-Hezbollah protests grow following weapons probe",
