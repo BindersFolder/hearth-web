@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T11:02:04Z",
+ "updatedAt": "2026-12-05T11:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 44077.7695,
-   "changePct": -2.95,
+   "price": 43929.4883,
+   "changePct": -3.28,
    "prevClose": 45417.2305,
    "high52": 97860.6,
    "low52": 41949.04,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1399.09,
-   "changePct": -1.0,
+   "price": 1399.9301,
+   "changePct": -0.95,
    "prevClose": 1413.29,
    "high52": 3446.62,
    "low52": 1331.85,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T11:02:04Z"
+   "asOf": "2026-12-05T11:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -350,19 +350,10 @@
   "high": 66,
   "low": 36,
   "humidity": 96,
-  "wind": 2,
+  "wind": 1,
   "summary": "A slight chance of rain showers before 7am. Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. West wind 1 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible. Mostly cloudy. Low around 36, with…",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-05T05:00:00-05:00",
-    "temp": 52,
-    "condition": "rain",
-    "conditionText": "Slight Chance Rain Showers",
-    "precipPct": 21,
-    "wind": 2,
-    "humidity": 96
-   },
    {
     "time": "2026-12-05T06:00:00-05:00",
     "temp": 52,
@@ -569,11 +560,27 @@
     "precipPct": 0,
     "wind": 2,
     "humidity": 82
+   },
+   {
+    "time": "2026-12-06T05:00:00-05:00",
+    "temp": 38,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
+    "precipPct": 0,
+    "wind": 2,
+    "humidity": 82
    }
   ],
   "daily": [
    {
     "date": "2026-12-05",
+    "high": 66,
+    "condition": "rain",
+    "conditionText": "Slight Chance Rain Showers then Partly Sunny",
+    "precipPct": 21,
+    "wind": 12,
+    "windText": "W 1 to 12 mph",
+    "summary": "A slight chance of rain showers before 7am. Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. West wind 1 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible.",
     "low": 36,
     "night": {
      "low": 36,
@@ -581,14 +588,7 @@
      "conditionText": "Mostly Cloudy",
      "summary": "Mostly cloudy. Low around 36, with temperatures rising to around 38 overnight. North wind 2 to 8 mph.",
      "precipPct": 3
-    },
-    "high": 66,
-    "condition": "rain",
-    "conditionText": "Slight Chance Rain Showers then Partly Sunny",
-    "precipPct": 21,
-    "wind": 12,
-    "windText": "W 1 to 12 mph",
-    "summary": "A slight chance of rain showers before 7am. Partly sunny. High near 66, with temperatures falling to around 62 in the afternoon. West wind 1 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible."
+    }
    },
    {
     "date": "2026-12-06",
@@ -616,7 +616,7 @@
     "precipPct": 100,
     "wind": 20,
     "windText": "W 12 to 20 mph",
-    "summary": "Rain showers and patchy fog before 1pm. Partly sunny. High near 66, with temperatures falling to around 49 in the afternoon. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+    "summary": "Rain showers and patchy fog before 1pm. Partly sunny. High near 66, with temperatures falling to around 49 in the afternoon. West wind 12 to 20 mph, with gusts as high as 33 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
     "low": 32,
     "night": {
      "low": 32,
@@ -688,12 +688,61 @@
     "precipPct": 39,
     "wind": 12,
     "windText": "NW 5 to 12 mph",
-    "summary": "A chance of rain before 1pm. Partly sunny, with a high near 50.",
-    "low": null
+    "summary": "A chance of rain before 1pm. Partly sunny, with a high near 50. Chance of precipitation is 40%.",
+    "low": 34,
+    "night": {
+     "low": 34,
+     "condition": "clearNight",
+     "conditionText": "Partly Cloudy",
+     "summary": "Partly cloudy, with a low around 34.",
+     "precipPct": 12
+    }
    }
   ]
  },
  "news": [
+  {
+   "title": "Newsweek's 2028 Presidential Power Rankings: Who's up, who's down?",
+   "source": "AOL.com",
+   "summary": "The race for the White House in 2028 is already taking shape, and is launching a new way to track the contenders, pretenders and political dark horses hoping to become America's 48th president.",
+   "body": "The race for the White House in 2028 is already taking shape, and is launching a new way to track the contenders, pretenders and political dark horses hoping to become America's 48th president. Welcome to , a weekly assessment of the 10 people we believe have the best chance of winning the next presidential election. The rankings are a central feature of , our new thrice-weekly political newsletter, which launched following the midterm elections and will be a cornerstone of coverage of the race for the White House. For the past few weeks, newsletter subscribers have had exclusive access to our rankings. Now, for the first time, we're opening them up to all readers. That explains why some…",
+   "sources": [
+    "https://www.aol.com/articles/newsweek-2028-presidential-power-rankings-103058000.html"
+   ],
+   "publishedAt": "2026-12-05T10:38:54Z",
+   "topic": "World",
+   "id": "73518928E803B2E0F9F7EF099DF78FC8",
+   "provider": "Bigdata.com",
+   "sentiment": 0.0
+  },
+  {
+   "title": "America wanted authentic politicians. Here comes Annie Andrews",
+   "source": "AOL.com",
+   "summary": "In one segment, Andrews held up an X-ray of a constipated child and said, \"And this kid, and there's really no other way to say this, is quite literally full of\" a curse word that is bleeped out.",
+   "body": "In one segment, Andrews held up an X-ray of a constipated child and said, \"And this kid, and there's really no other way to say this, is quite literally full of\" a curse word that is bleeped out. Then, Andrews pointed at a video of Graham and said, \"And this is an adult who is also completely and unequivocally full of\" the same bleep, followed by a reel of Graham's flip flopping on Trump. Andrews campaigned heavily on opposition for Trump's Iran war and hammered Graham - a four-term senator and foreign policy hawk - over his support for it. Graham told then-\"Sunday Morning Futures\" host Maria Bartiromo on Fox News that \"we're going to blow the hell out of these people\" when discussing…",
+   "sources": [
+    "https://www.aol.com/articles/america-wanted-authentic-politicians-comes-100211000.html"
+   ],
+   "publishedAt": "2026-12-05T10:24:40Z",
+   "topic": "World",
+   "id": "6FE882CFD50EF20DC5EBDBE1348771A7",
+   "provider": "Bigdata.com",
+   "sentiment": -0.42
+  },
+  {
+   "title": "Trump's damning label comes from an unexpected source: The American public",
+   "source": "MSN (International)",
+   "summary": "Few figures have divided America as deeply as Donald Trump.",
+   "body": "Few figures have divided America as deeply as Donald Trump. His presidency still draws fierce opposition, with new polling showing how negatively many Americans view his leadership and legacy. But has Trump become one of the most unpopular presidents in U.S. history? US President Donald Trump may have nothing good to say about Canada in the wake of his changing attitude towards his northern neighbor, but Americans themselves still love Canada and Canadians, according to a recent poll. On July 1st, YouGov published the findings from an interesting survey conducted ahead of America's 250th birthday that found Trump topped the shortlist of possible candidates for the worst American in US…",
+   "sources": [
+    "https://www.msn.com/en-xl/news/other/trump-s-damning-label-comes-from-an-unexpected-source-the-american-public/ss-AA27nb0p"
+   ],
+   "publishedAt": "2026-12-05T10:13:52Z",
+   "topic": "World",
+   "id": "D9F3B6A8E6B66D301217F8B5F96B0749",
+   "provider": "Bigdata.com",
+   "sentiment": -0.18
+  },
   {
    "title": "Oil Prices Are Expected to Rise Again on Tuesday",
    "source": "Ground News",
@@ -762,18 +811,18 @@
    "sentiment": -0.44
   },
   {
-   "title": "Trump claims Cuba will soon be 'free' - as plane drops leaflets over Havana",
-   "source": "MSN (International)",
-   "summary": "The warning has effectively cut off fuel to the island, leading to widespread power outages that have disrupted water supplies and internet and telephone services, with fuel, food, medicine and other basic goods…",
-   "body": "The warning has effectively cut off fuel to the island, leading to widespread power outages that have disrupted water supplies and internet and telephone services, with fuel, food, medicine and other basic goods scarce - an economic crisis years in the making. Mr Trump continued: \"They want to make a deal. The country is really at the end. It's at the end.\\\" In the same speech, the US president said: \"Sixty-five billion barrels of oil belong to the United States of America because we took over Venezuela, and now we're running Venezuela.\\\" There are fears in Cuba about the potential level of US interference in domestic affairs, given its aggressive approach to foreign policy, especially…",
+   "title": "US Crude Inventories Slip as Product Stocks Build",
+   "source": "IndexBox",
+   "summary": "U.S.",
+   "body": "U.S. Crude Petroleum Oil Market Report Full report in PDF · Excel data package · Word document · Executive presentation Email delivery 24/7, including weekends and holidays Unlimited clarification rounds after delivery Production Sets Another Record US crude oil production for the week ending November 20 climbed to 14.065 million barrels per day, a fresh high for the fifth consecutive week. Output rose from 14.032 million barrels per day in the prior week and was up 251,000 barrels per day from a year earlier. Refined Products and Cushing Gasoline inventories increased by 2.908 million barrels in the week ending November 27, following a decline of 47,000 barrels the week before.…",
    "sources": [
-    "https://www.msn.com/en-gb/news/other/trump-claims-cuba-will-soon-be-free-as-plane-drops-leaflets-over-havana/ar-AA2iTPXD"
+    "https://www.indexbox.io/blog/us-crude-inventories-slip-as-product-stocks-build/"
    ],
-   "publishedAt": "2026-12-05T06:37:09Z",
-   "topic": "World",
-   "id": "56242C5AF7E02FBB9EE1B17FC4AB2F65",
+   "publishedAt": "2026-12-05T04:57:01Z",
+   "topic": "Energy",
+   "id": "9B8ACD731260050A1469128338C7BAF8",
    "provider": "Bigdata.com",
-   "sentiment": -0.67
+   "sentiment": -0.06
   },
   {
    "title": "Bitcoin sinks towards US$50,000 as investors question AI boom",
@@ -832,34 +881,6 @@
    "sentiment": 0.22
   },
   {
-   "title": "Trump touts US industrial revival at defense forum",
-   "source": "Yahoo! News",
-   "summary": "US President Donald Trump tours Ronald Reagan Presidential Library in Simi Valley SIMI VALLEY, California, Dec 4 (Reuters) - US President Donald Trump on Friday traveled to the Ronald Reagan Presidential Library, a…",
-   "body": "US President Donald Trump tours Ronald Reagan Presidential Library in Simi Valley SIMI VALLEY, California, Dec 4 (Reuters) - US President Donald Trump on Friday traveled to the Ronald Reagan Presidential Library, a symbolic venue for a muscular defense policy, to promote what he called a \"revival\" of American military and industrial power. Trump compared his own approach to military policy to the former president's \"Reagan revolution\" that included massive defense spending to counter the Soviet Union, and spoke of a \"dramatic and sweeping national revival that is taking place today.\" \"Our military is feared again. Our economy is booming again,\" Trump said at the 13th annual Reagan…",
-   "sources": [
-    "https://www.yahoo.com/news/politics/articles/trump-touts-us-industrial-revival-021751009.html"
-   ],
-   "publishedAt": "2026-12-05T02:23:37Z",
-   "topic": "World",
-   "id": "B0CCDAFEB2212F3282B518D3B70E3EB8",
-   "provider": "Bigdata.com",
-   "sentiment": -0.35
-  },
-  {
-   "title": "China announces new humanoid robot soldier as arms race with U.S. expands",
-   "source": "Central Charts",
-   "summary": "NBC News' Ed Augustin reports from Old Havana, where a small plane dropped leaflets demanding free elections and free ...",
-   "body": "NBC News' Ed Augustin reports from Old Havana, where a small plane dropped leaflets demanding free elections and free ...",
-   "sources": [
-    "https://www.centralcharts.com/es/news/5887657-china-announces-new-humanoid-robot-soldier-as-arms-race-with-u-s-expands"
-   ],
-   "publishedAt": "2026-12-05T02:01:25Z",
-   "topic": "World",
-   "id": "F5476EC0AB8840EFB62841BE967063AD",
-   "provider": "Bigdata.com",
-   "sentiment": 0.0
-  },
-  {
    "title": "5 Things to Know About MAGA’s Craziest New Congressman",
    "source": "Zeteo",
    "summary": "Anthony Constantino, just elected to Congress, is an Islamophobic Trump superfan and absolutely desperate for attention.",
@@ -906,20 +927,6 @@
    "id": "46B3E8CD850BC2C395857BA3E8B3134A",
    "provider": "Bigdata.com",
    "sentiment": -0.47
-  },
-  {
-   "title": "Stocks Slump as the Rout in Tech and Bitcoin Deepens",
-   "source": "Nasdaq",
-   "summary": "Jan WTI crude oil prices (CLF27) are down more than -2% today, adding to Thursday's -3% slide as risk-off sentiment in asset markets is weighing on crude oil.",
-   "body": "Jan WTI crude oil prices (CLF27) are down more than -2% today, adding to Thursday's -3% slide as risk-off sentiment in asset markets is weighing on crude oil. However, hopes have diminished for an end to US-Iran hostilities anytime soon, which could keep tensions high and potentially disrupt energy supplies in the Middle East indefinitely. Stocks are supported by solid Q3 quarterly earnings. According to data compiled by Bloomberg Intelligence, Q3 S&P 500 earnings rose by +31% from a year earlier, much better than a July forecast of +22%. As of today, 490 of the S&P 500 companies have reported results, with 84% beating estimates. Overseas stock markets are moving lower today. The Euro…",
-   "sources": [
-    "https://www.nasdaq.com/articles/stocks-slump-rout-tech-and-bitcoin-deepens"
-   ],
-   "publishedAt": "2026-12-04T18:26:51Z",
-   "topic": "Markets",
-   "id": "317F8846C854C9262D7F0A949434EA2F",
-   "provider": "Bigdata.com",
-   "sentiment": -0.07
   },
   {
    "title": "Palestinian man dies in Israeli prison; Democrats win 260th House seat; Pro-Hezbollah protests grow following weapons probe",
