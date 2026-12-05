@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T10:02:04Z",
+ "updatedAt": "2026-12-05T10:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 44513.3086,
-   "changePct": -1.99,
+   "price": 44642.4492,
+   "changePct": -1.71,
    "prevClose": 45417.2305,
    "high52": 97860.6,
    "low52": 41949.04,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1393.08,
-   "changePct": -1.43,
+   "price": 1407.39,
+   "changePct": -0.42,
    "prevClose": 1413.29,
    "high52": 3446.62,
    "low52": 1331.85,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T10:02:04Z"
+   "asOf": "2026-12-05T10:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -695,6 +695,20 @@
  },
  "news": [
   {
+   "title": "Oil Prices Are Expected to Rise Again on Tuesday",
+   "source": "Ground News",
+   "summary": "If the government does not intervene in the taxes by then, a reversal in the movement of regulated petroleum product prices is expected on Tuesday.",
+   "body": "If the government does not intervene in the taxes by then, a reversal in the movement of regulated petroleum product prices is expected on Tuesday. Calculations show that gasoline is expected to increase by 3.2 cents per liter, and diesel and heating oil by 0.2 cents per liter.",
+   "sources": [
+    "https://ground.news/article/a-new-fuel-price-increase-is-possible-from-tuesday-heres-how-much-gasoline-and-diesel-should-cost"
+   ],
+   "publishedAt": "2026-12-05T09:55:02Z",
+   "topic": "Energy",
+   "id": "949129972737AED7D92022BF9171CE13",
+   "provider": "Bigdata.com",
+   "sentiment": -0.05
+  },
+  {
    "title": "Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope",
    "source": "The Intercept",
    "summary": "Jared Kushner’s weak-sauce lawsuit against a new book got assigned to a judge who writes opinions that read like Truth Social posts.",
@@ -818,20 +832,6 @@
    "sentiment": 0.22
   },
   {
-   "title": "Nationwide Gas Station Fuel Prices Fall for 29th Consecutive Week",
-   "source": "Chosun",
-   "summary": "International oil prices this week rose due to uncertainty over the prospect of an end to the war between the U.S.",
-   "body": "International oil prices this week rose due to uncertainty over the prospect of an end to the war between the U.S. and Iran and concerns over crude oil supply disruptions following attacks on Saudi Arabia's energy facilities by Yemen's Houthi rebels. Dubai crude, the benchmark for domestic imported crude oil prices, rose to $87.8 per barrel, up $1.8 from the previous week. International gasoline and automotive diesel prices recorded $95.8 and $138.9, respectively, up $6 and $2.8. International oil price fluctuations are typically reflected in domestic gas station selling prices with a lag of two to three weeks. The government is implementing a maximum oil price system to reduce the…",
-   "sources": [
-    "https://www.chosun.com/english/market-money-en/2026/12/05/VZTCDU3B3ZE5LE2Z56M77EQIB4/"
-   ],
-   "publishedAt": "2026-12-05T02:36:56Z",
-   "topic": "Energy",
-   "id": "FADC4413B890E4957A69272AFA95E936",
-   "provider": "Bigdata.com",
-   "sentiment": -0.26
-  },
-  {
    "title": "Trump touts US industrial revival at defense forum",
    "source": "Yahoo! News",
    "summary": "US President Donald Trump tours Ronald Reagan Presidential Library in Simi Valley SIMI VALLEY, California, Dec 4 (Reuters) - US President Donald Trump on Friday traveled to the Ronald Reagan Presidential Library, a…",
@@ -908,15 +908,18 @@
    "sentiment": -0.47
   },
   {
-   "title": "Pressing Susan Rice on Democrats, Genocide, and if Trump Is a Traitor",
-   "source": "Zeteo",
-   "summary": "John Harwood asks the ex-security official about Nvidia, Russia, Biden’s Gaza missteps, and whether Democrats will do enough in 2027.",
-   "body": "John Harwood asks the ex-security official about Nvidia, Russia, Biden’s Gaza missteps, and whether Democrats will do enough in 2027.",
+   "title": "Stocks Slump as the Rout in Tech and Bitcoin Deepens",
+   "source": "Nasdaq",
+   "summary": "Jan WTI crude oil prices (CLF27) are down more than -2% today, adding to Thursday's -3% slide as risk-off sentiment in asset markets is weighing on crude oil.",
+   "body": "Jan WTI crude oil prices (CLF27) are down more than -2% today, adding to Thursday's -3% slide as risk-off sentiment in asset markets is weighing on crude oil. However, hopes have diminished for an end to US-Iran hostilities anytime soon, which could keep tensions high and potentially disrupt energy supplies in the Middle East indefinitely. Stocks are supported by solid Q3 quarterly earnings. According to data compiled by Bloomberg Intelligence, Q3 S&P 500 earnings rose by +31% from a year earlier, much better than a July forecast of +22%. As of today, 490 of the S&P 500 companies have reported results, with 84% beating estimates. Overseas stock markets are moving lower today. The Euro…",
    "sources": [
-    "https://zeteo.com/p/pressing-susan-rice-on-democrats"
+    "https://www.nasdaq.com/articles/stocks-slump-rout-tech-and-bitcoin-deepens"
    ],
-   "publishedAt": "2026-12-04T18:08:37Z",
-   "topic": "Independent"
+   "publishedAt": "2026-12-04T18:26:51Z",
+   "topic": "Markets",
+   "id": "317F8846C854C9262D7F0A949434EA2F",
+   "provider": "Bigdata.com",
+   "sentiment": -0.07
   },
   {
    "title": "Palestinian man dies in Israeli prison; Democrats win 260th House seat; Pro-Hezbollah protests grow following weapons probe",
