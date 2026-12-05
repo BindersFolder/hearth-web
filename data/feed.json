@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T07:02:04Z",
+ "updatedAt": "2026-12-05T07:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 44842.6602,
-   "changePct": -1.27,
+   "price": 44863.5586,
+   "changePct": -1.22,
    "prevClose": 45417.2305,
    "high52": 97860.6,
-   "low52": 50785.41,
+   "low52": 41949.04,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1404.24,
+   "price": 1404.3,
    "changePct": -0.64,
    "prevClose": 1413.29,
    "high52": 3446.62,
-   "low52": 1480.21,
+   "low52": 1331.85,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.34,
    "note": "Week ago 3.9408 · Year ago 3.1269",
    "source": "AAA",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.22,
    "note": "Week ago 6.1595 · Year ago 3.936",
    "source": "AAA",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-05T07:02:04Z"
+   "asOf": "2026-12-05T07:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -695,6 +695,34 @@
  },
  "news": [
   {
+   "title": "BBC From Anfield to Harvard: Origi on Liverpool and life after football",
+   "source": "Yahoo! News",
+   "summary": "Trump appoints Michael Waltz as White House press secretary Dec 4 (Reuters) - US President Donald Trump announced on Friday that he has chosen Michael Waltz, the US ambassador to the UN, as the third White House…",
+   "body": "Trump appoints Michael Waltz as White House press secretary Dec 4 (Reuters) - US President Donald Trump announced on Friday that he has chosen Michael Waltz, the US ambassador to the UN, as the third White House press secretary of his second term. In a Truth Social post, Trump said Waltz will start on January 1. Incumbent Barrow seeks third term as Gambia votes for president By Pap Saine and Malick Njie BANJUL, Dec 5 (Reuters) - Gambians vote in a presidential election on Saturday, with incumbent Adama Barrow favoured to win despite voter concerns about rising prices and US F-16 pilot in good condition after fighter downed near Iran, US military says SIMI VALLEY, California, Dec 4 () -…",
+   "sources": [
+    "https://malaysia.news.yahoo.com/anfield-harvard-origi-liverpool-life-064804163.html"
+   ],
+   "publishedAt": "2026-12-05T07:01:05Z",
+   "topic": "World",
+   "id": "5A79BDB92CF96DA8735638E28EFE6378",
+   "provider": "Bigdata.com",
+   "sentiment": -0.44
+  },
+  {
+   "title": "Trump claims Cuba will soon be 'free' - as plane drops leaflets over Havana",
+   "source": "MSN (International)",
+   "summary": "The warning has effectively cut off fuel to the island, leading to widespread power outages that have disrupted water supplies and internet and telephone services, with fuel, food, medicine and other basic goods…",
+   "body": "The warning has effectively cut off fuel to the island, leading to widespread power outages that have disrupted water supplies and internet and telephone services, with fuel, food, medicine and other basic goods scarce - an economic crisis years in the making. Mr Trump continued: \"They want to make a deal. The country is really at the end. It's at the end.\\\" In the same speech, the US president said: \"Sixty-five billion barrels of oil belong to the United States of America because we took over Venezuela, and now we're running Venezuela.\\\" There are fears in Cuba about the potential level of US interference in domestic affairs, given its aggressive approach to foreign policy, especially…",
+   "sources": [
+    "https://www.msn.com/en-gb/news/other/trump-claims-cuba-will-soon-be-free-as-plane-drops-leaflets-over-havana/ar-AA2iTPXD"
+   ],
+   "publishedAt": "2026-12-05T06:37:09Z",
+   "topic": "World",
+   "id": "56242C5AF7E02FBB9EE1B17FC4AB2F65",
+   "provider": "Bigdata.com",
+   "sentiment": -0.67
+  },
+  {
    "title": "US Crude Inventories Slip as Product Stocks Build",
    "source": "IndexBox",
    "summary": "U.S.",
@@ -779,32 +807,18 @@
    "sentiment": 0.22
   },
   {
-   "title": "Nasdaq Gains 0.2% Weekly as US Payrolls Contract by 6,000 and AI Concerns Intensify",
-   "source": "HDFC Sky",
-   "summary": "Also Read: What Are Fractional Shares?",
-   "body": "Also Read: What Are Fractional Shares? US Dollar Index Gains 0.77% as Elevated Borrowing Costs Pressure Major Global Currencies The US Dollar Index (DXY) extended its winning streak to a sixth consecutive week, advancing 0.77% to 104.82, compared with its opening level of 104.02. The index reached a 20-month high of 105.31, while its weekly low stood at 104.02. Elevated US borrowing costs and expectations of unchanged Federal Reserve interest rates supported the currency. The euro declined 1.2% to $1.0805, recording its seventh consecutive weekly loss. Meanwhile, the US dollar strengthened against the Japanese yen to 161.02, with the yen declining approximately 1% during its weakest week…",
+   "title": "Congressman Michael Baumgartner talks wildfire disaster declaration and gas prices",
+   "source": "Yahoo! News",
+   "summary": "MH: Related to that, gas prices, Strait of Hormuz.",
+   "body": "MH: Related to that, gas prices, Strait of Hormuz. Gas prices, at least, have begun to come down pretty dramatically. MB: Yes, we've noticed about $1 since the election. MH: However, diesel prices they're coming down as well, but still high, right? How do we bring down the price of diesel specifically, the fuel that fuels commerce in our country, because that's hurting a lot of people. MB: Well, whether it's, you know, pizza or pencils, if you want to bring the price down on something, you increase the supply of it. That's how supply and demand work. You know, we have not licensed a new refinery in America since the 1970s, and in California, they've actually reduced the amount of…",
    "sources": [
-    "https://hdfcsky.com/news/nasdaq-gains-0-2percent-weekly-as-us-payrolls-contract-by-6000-and-ai-concerns-intensify"
+    "https://www.yahoo.com/news/politics/articles/congressman-michael-baumgartner-talks-wildfire-022953240.html"
    ],
-   "publishedAt": "2026-12-05T04:22:10Z",
-   "topic": "Markets",
-   "id": "EE4B215E64FC1F02A452063EB2AC7709",
-   "provider": "Bigdata.com",
-   "sentiment": -0.35
-  },
-  {
-   "title": "Nationwide Gas Station Fuel Prices Fall for 29th Consecutive Week",
-   "source": "Chosun",
-   "summary": "International oil prices this week rose due to uncertainty over the prospect of an end to the war between the U.S.",
-   "body": "International oil prices this week rose due to uncertainty over the prospect of an end to the war between the U.S. and Iran and concerns over crude oil supply disruptions following attacks on Saudi Arabia's energy facilities by Yemen's Houthi rebels. Dubai crude, the benchmark for domestic imported crude oil prices, rose to $87.8 per barrel, up $1.8 from the previous week. International gasoline and automotive diesel prices recorded $95.8 and $138.9, respectively, up $6 and $2.8. International oil price fluctuations are typically reflected in domestic gas station selling prices with a lag of two to three weeks. The government is implementing a maximum oil price system to reduce the…",
-   "sources": [
-    "https://www.chosun.com/english/market-money-en/2026/12/05/VZTCDU3B3ZE5LE2Z56M77EQIB4/"
-   ],
-   "publishedAt": "2026-12-05T02:36:56Z",
+   "publishedAt": "2026-12-05T03:00:39Z",
    "topic": "Energy",
-   "id": "FADC4413B890E4957A69272AFA95E936",
+   "id": "B236305479FB52A6DD774F2943816885",
    "provider": "Bigdata.com",
-   "sentiment": -0.26
+   "sentiment": -0.38
   },
   {
    "title": "Trump touts US industrial revival at defense forum",
@@ -846,20 +860,6 @@
    "topic": "Independent"
   },
   {
-   "title": "How a Trump rant put a fundamental constitutional right in the spotlight",
-   "source": "MSN (International)",
-   "summary": "President Donald Trump has long been known for making provocative statements that generate widespread debate.",
-   "body": "President Donald Trump has long been known for making provocative statements that generate widespread debate. US President Donald Trump and his administration are proving to be the biggest issues Canadians think their country is facing, according to a new poll on political opinions in Canada. Back in April 2025, a series of posts on his social media platform sparked renewed controversy, with critics and observers describing the remarks as among the most contentious of his presidency at the time. Canada and the United States appeared set to sign a new agreement before the 50% tariffs would be levied. Trump announced on Truth Social that he had paused the new 50% tariffs against Canada for…",
-   "sources": [
-    "https://www.msn.com/en-sg/news/other/how-a-trump-rant-put-a-fundamental-constitutional-right-in-the-spotlight/ss-AA1DsmFo"
-   ],
-   "publishedAt": "2026-12-05T01:25:49Z",
-   "topic": "World",
-   "id": "3B746DF08F888F50EBF674CC944949B2",
-   "provider": "Bigdata.com",
-   "sentiment": -0.5
-  },
-  {
    "title": "This Week in Democracy – Weeks 97 & 98: ICE Holds Pregnant Women in Extended Custody, and Trump Snaps at Woman Journalist",
    "source": "Zeteo",
    "summary": "Zeteo’s weekly round-up, documenting the growth of authoritarianism in Trump’s second term.",
@@ -897,18 +897,15 @@
    "sentiment": -0.47
   },
   {
-   "title": "BBC Bristol Rovers appoint Evatt as boss",
-   "source": "Yahoo! News",
-   "summary": "Trump says will look at Epstein bill, warns of 'very tricky territory' WASHINGTON, Dec 4 () - US President Donald Trump on Friday said he would look at the measure passed by Congress to force the release of more…",
-   "body": "Trump says will look at Epstein bill, warns of 'very tricky territory' WASHINGTON, Dec 4 () - US President Donald Trump on Friday said he would look at the measure passed by Congress to force the release of more files related to late convicted sex offender Jeffrey Epstein but gave no indication whether he would sign it into law. It has not been sent to me yet,\" Trump told reporters as he left the White House for a trip to Arizona. Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports Dec 4 (Reuters) - Anthropic and OpenAI's sophisticated AI models remain highly vulnerable to Chinese and other nation-state hackers, the Financial Times reported on Friday, citing…",
+   "title": "Pressing Susan Rice on Democrats, Genocide, and if Trump Is a Traitor",
+   "source": "Zeteo",
+   "summary": "John Harwood asks the ex-security official about Nvidia, Russia, Biden’s Gaza missteps, and whether Democrats will do enough in 2027.",
+   "body": "John Harwood asks the ex-security official about Nvidia, Russia, Biden’s Gaza missteps, and whether Democrats will do enough in 2027.",
    "sources": [
-    "https://malaysia.news.yahoo.com/bristol-rovers-appoint-evatt-boss-204830973.html"
+    "https://zeteo.com/p/pressing-susan-rice-on-democrats"
    ],
-   "publishedAt": "2026-12-04T21:05:59Z",
-   "topic": "World",
-   "id": "BF1D012EB4E27B913776F00BC09C9D70",
-   "provider": "Bigdata.com",
-   "sentiment": -0.69
+   "publishedAt": "2026-12-04T18:08:37Z",
+   "topic": "Independent"
   },
   {
    "title": "Palestinian man dies in Israeli prison; Democrats win 260th House seat; Pro-Hezbollah protests grow following weapons probe",
