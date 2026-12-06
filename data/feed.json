@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T19:02:05Z",
+ "updatedAt": "2026-12-06T19:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 46190.5391,
-   "changePct": 7.35,
+   "price": 46071.7891,
+   "changePct": 7.08,
    "prevClose": 43027.3203,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1445.8199,
-   "changePct": 8.87,
+   "price": 1441.8,
+   "changePct": 8.56,
    "prevClose": 1328.0601,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T19:02:05Z"
+   "asOf": "2026-12-06T19:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -746,6 +746,34 @@
  },
  "news": [
   {
+   "title": "The post-election 'miracle'",
+   "source": "Griffin Daily News",
+   "summary": "One month after the disastrous (for Republicans) mid-term elections in which \"affordability\" was a top issue, something astounding occurred.",
+   "body": "One month after the disastrous (for Republicans) mid-term elections in which \"affordability\" was a top issue, something astounding occurred. Without the help of Democrats, who have yet to assume congressional majority status, prices on some things are coming down. I was in Louisiana last week and to my surprise a gallon of regular gasoline at one station was $2.68. Mid-grade was just over $3 and premium was well below $4. Diesel prices were just under $5. Diesel is still higher than it was a year ago, but less than what Democrats were screaming about before the election, which they blamed on President Trump. When gas and other prices were much higher during the Biden administration,…",
+   "sources": [
+    "https://www.griffindailynews.com/news/the-post-election-miracle/article_dfb40b06-7b68-5b4f-bfce-768520f10684.html"
+   ],
+   "publishedAt": "2026-12-06T18:56:31Z",
+   "topic": "Energy",
+   "id": "0B61785F1FCAE97D20AB54BE3A7BF3E2",
+   "provider": "Bigdata.com",
+   "sentiment": -0.23
+  },
+  {
+   "title": "Santa Rally 2026: The Setup Is There. The Timing Isn't Yet.",
+   "source": "TalkMarkets",
+   "summary": "With respect to Thursday's CPI report, this is the market's second test.",
+   "body": "With respect to Thursday's CPI report, this is the market's second test. October's report showed headline prices up 0.4% and core up 0.3%. A repeat would harden the case for further tightening. However, a cooler print would let the market treat Wednesday's hike as the last one for a while. With oil and gasoline prices falling, the case for a cooler inflation print is growing. The Fed's blackout ends after the meeting. Chicago Fed President Austan Goolsbee and Governor Lisa Cook are the first officials scheduled to speak, both on Friday. Earnings add a second AI test on the same night as the Fed. Broadcom (AVGO), a $1.6 trillion bellwether for AI chips and custom accelerators, reports…",
+   "sources": [
+    "https://talkmarkets.com/article/santa-rally-2026-the-setup-is-there-the-timing-isnt-yet"
+   ],
+   "publishedAt": "2026-12-06T18:56:17Z",
+   "topic": "Energy",
+   "id": "8F96B90FBFE08089520608FBE6DA0E14",
+   "provider": "Bigdata.com",
+   "sentiment": -0.07
+  },
+  {
    "title": "Hillary Clinton criticizes 'news blackout' on damage to US bases from Iranian strikes",
    "source": "Press TV",
    "summary": "Clinton also called for a more comprehensive diplomatic approach in dealing with international crises, saying engagement with the Trump administration requires a deeper diplomatic effort than it has been willing to…",
@@ -970,34 +998,6 @@
    "id": "435AF347BCFFF438EDDEB8FE6CF98E00",
    "provider": "Bigdata.com",
    "sentiment": -0.2
-  },
-  {
-   "title": "Stock market outlook: US Fed meeting to FII flows - 5 factors that will dictate Sensex, Nifty next week",
-   "source": "Livemint",
-   "summary": "In the international market, spot gold declined by $79.26, or 2.12%, to $3,654.30 per ounce.",
-   "body": "In the international market, spot gold declined by $79.26, or 2.12%, to $3,654.30 per ounce. Silver prices also witnessed a steep fall of nearly 5%, slipping to $43.79 per ounce. Foreign institutional investors (FIIs) turned net sellers of Indian equities on Thursday, December 3, snapping a buying streak that had lasted for more than a month. The reversal came a day ahead of the RBI's December monetary policy announcement, amid pressure on domestic equities from global market developments. Despite the late-week selling, FIIs remained net buyers for the sixth consecutive week, with net inflows of around INR6,600 crore. However, this was significantly lower than the previous week's buying…",
-   "sources": [
-    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-us-fed-meeting-to-fii-flows-5-factors-that-will-dictate-sensex-nifty-next-week-11796530116057.html"
-   ],
-   "publishedAt": "2026-12-06T05:13:14Z",
-   "topic": "Markets",
-   "id": "F3CF77E0223E5990C2B46E539F1ED9C9",
-   "provider": "Bigdata.com",
-   "sentiment": -0.5
-  },
-  {
-   "title": "5 Vehicles That Are Better Rated In GPM (Gallons Per Mile) Instead Of MPG",
-   "source": "AOL.com",
-   "summary": "Drivers in the U.S.",
-   "body": "Drivers in the U.S. have had a rough 2026 at the pump. Regular gas averaged $2.98 a gallon on February 26, and then came the war with Iran, which sent oil prices up. On November 12, AAA reported that \"so far, this month is the most expensive November on record for gas prices.\" Meanwhile, premium averaged $5.01 a gallon that week, according to Energy Information Administration data. Fuel economy in America is measured in miles per gallon, or how far a vehicle travels on one gallon. And federal fuel economy rules born out of the 1970s oil crisis are how your car got its mpg rating in the first place. Naturally, the higher the number, the better. Near the bottom of the scale sits something…",
-   "sources": [
-    "https://www.aol.com/articles/5-vehicles-better-rated-gpm-232500000.html"
-   ],
-   "publishedAt": "2026-12-06T00:48:48Z",
-   "topic": "Energy",
-   "id": "4EB118F33D50C9CEF82D619BA3FA1FE8",
-   "provider": "Bigdata.com",
-   "sentiment": -0.37
   },
   {
    "title": "Newborn Dies from the Cold and a 5-year-old Drowns as Storm Devastates Gaza",
