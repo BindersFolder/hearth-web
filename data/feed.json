@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T05:02:05Z",
+ "updatedAt": "2026-12-06T05:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 43908.0703,
-   "changePct": 2.05,
+   "price": 43771.1719,
+   "changePct": 1.73,
    "prevClose": 43027.3203,
    "high52": 97860.6,
    "low52": 41949.04,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1386.62,
-   "changePct": 4.41,
+   "price": 1382.24,
+   "changePct": 4.08,
    "prevClose": 1328.0601,
    "high52": 3446.62,
    "low52": 1331.85,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T05:02:05Z"
+   "asOf": "2026-12-06T05:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -695,6 +695,34 @@
  },
  "news": [
   {
+   "title": "Residents want Santa Fe's Code Blue temperature raised",
+   "source": "Santa Fe New Mexican (US)",
+   "summary": "Mike Cannon Next on tap?",
+   "body": "Mike Cannon Next on tap? Just when I was about to let President Donald Trump's latest tirade, verbal slip, or uncalled-for interviewer scolding ruin my day, I remembered that help is on the way. Independent of the positive Democratic midterm election results, CNN anchor Jake Tapper looms on the horizon. Fresh off his successful book Original Sin: President Biden's Decline, Its Cover-Up, and His Disastrous Choice to Run Again, I just know that Tapper, in the interest of fair and balanced reporting, will cover Trump's mental decline with the same vigor he pursued Biden's. I have none, but that's what honorable journalists do. Please tell me I'm not wrong. Why the rush? The legislation…",
+   "sources": [
+    "https://www.santafenewmexican.com/opinion/letters_to_editor/residents-want-santa-fe-s-code-blue-temperature-raised/article_af6588db-34ca-4eaf-8721-c2c72df62be3.html"
+   ],
+   "publishedAt": "2026-12-06T04:46:33Z",
+   "topic": "World",
+   "id": "957E48B23E82A2AC21578A036193474E",
+   "provider": "Bigdata.com",
+   "sentiment": -0.17
+  },
+  {
+   "title": "'From blood diamonds to the military-industrial complex, many gain from war tactics - which fail'",
+   "source": "The Times Of India",
+   "summary": "In recent times, the world has been stuck with the 'war on terror' rhetoric and many painful occur-rences, including the devastation in Gaza, come within its framework.",
+   "body": "In recent times, the world has been stuck with the 'war on terror' rhetoric and many painful occur-rences, including the devastation in Gaza, come within its framework. Many countries also use that rhetoric to prolong their wars, saying the West is in no position to tell them they couldn't do so.' Speaking of the West, as its right-wing claims electoral vict-ories across Europe - Spain, the latest example - and the Unit-ed States struggles to retain its revolutionary soul under a heavy Trumpian hand, TE wonders how Western politics began feeling so embattled? Keen explains, 'In the US, President Trump has repeatedly relied on emergency powers to get around the law. The so-called…",
+   "sources": [
+    "https://timesofindia.indiatimes.com/from-blood-diamonds-to-the-military-industrial-complex-many-gain-from-war-tactics-which-fail/articleshow/136492715.cms"
+   ],
+   "publishedAt": "2026-12-06T04:15:20Z",
+   "topic": "World",
+   "id": "3444E8D5F018D8643A49CDB733598AA4",
+   "provider": "Bigdata.com",
+   "sentiment": -0.12
+  },
+  {
    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
    "source": "AOL.com",
    "summary": "Life post-Trump But within the company war rooms, already talk is turning to what will happen in the 2028 presidential election, two of the people familiar with such conversations say.",
@@ -807,6 +835,20 @@
    "sentiment": -0.38
   },
   {
+   "title": "Turkmennebit exceeds gasoline production target by 18.2% in eleven months",
+   "source": "Trend News Agency",
+   "summary": "in the Lebap region in the North.",
+   "body": "in the Lebap region in the North. The Turkmenbashi refinery, with a design capacity of over 10 million tons of crude oil per year, produces a wide range of petroleum products, including gasoline, diesel fuel, lubricants, polypropylene, bitumen, and liquefied gas, with a significant share of output exported to regional and Asian markets, including China, Türkiye, and Afghanistan. The Seydi refinery, with a capacity of around 6 million tons per year, specializes in processing oil and gas condensate into light petroleum products and plays a key role in supplying domestic demand in eastern Turkmenistan. In recent years, both refineries have undergone modernization programs aimed at…",
+   "sources": [
+    "https://www.trend.az/casia/turkmenistan/4254351.html"
+   ],
+   "publishedAt": "2026-12-05T18:14:00Z",
+   "topic": "Energy",
+   "id": "FBEDF55E92E397C4B004C0FEE71C6409",
+   "provider": "Bigdata.com",
+   "sentiment": 0.25
+  },
+  {
    "title": "Driver Near Denver Is Happy to Finally See Gas Go Below $3, Making Others Jealous",
    "source": "AOL.com",
    "summary": "We have all been left frustrated by gas prices recently, no matter where we are in the world.",
@@ -821,20 +863,6 @@
    "sentiment": -0.28
   },
   {
-   "title": "A fresh look at natural gas in trucking",
-   "source": "Transport Topics (United States)",
-   "summary": "\"I have never seen this level of fuel engagement that we are seeing right now,\" said Adam Comora, co-CEO of RNG supplier Opal Fuels.",
-   "body": "\"I have never seen this level of fuel engagement that we are seeing right now,\" said Adam Comora, co-CEO of RNG supplier Opal Fuels. \"We think the switch is very compelling at $4 diesel. At $6 diesel, it is screaming.\" The average U.S. retail price of diesel has surged this year amid the war with Iran, climbing to a record $6.59 per gallon the week of Sept. 21 and continuing to hover around the $6 mark through November, according to the Energy Information Administration. Natural gas prices have been far more stable, enabling fleets utilizing the fuel to realize significant cost savings, said Tom Driscoll, senior vice president of strategy for natural gas fueling provider Clean Energy.…",
-   "sources": [
-    "https://www.ttnews.com/articles/fresh-look-natural-gas-2026"
-   ],
-   "publishedAt": "2026-12-05T16:11:34Z",
-   "topic": "Energy",
-   "id": "022745B15079666154D96012C76FE2DB",
-   "provider": "Bigdata.com",
-   "sentiment": 0.16
-  },
-  {
    "title": "Newborn Dies from the Cold and a 5-year-old Drowns as Storm Devastates Gaza",
    "source": "Zeteo",
    "summary": "Zeteo’s weekly round-up of the stories you may have missed out of occupied Gaza and the West Bank, as Israel continues its genocidal war and apartheid policies.",
@@ -846,34 +874,6 @@
    "topic": "Independent"
   },
   {
-   "title": "Trump makes claim on Cuba's future as leaflets air-dropped on island",
-   "source": "MSN (International)",
-   "summary": "Donald Trump has claimed Cuba will soon be \" as leaflets calling for the \"independence of the Cuban people \" were dropped over the island in a dramatic aerial stunt.",
-   "body": "Donald Trump has claimed Cuba will soon be \" as leaflets calling for the \"independence of the Cuban people \" were dropped over the island in a dramatic aerial stunt. The US president made the comments during a speech at the annual Reagan National Defense Forum in California, where he suggested the communist-run country was nearing the end of its current political situation. It comes after a plane flew over the island's capital, Havana, scattering pamphlets calling for greater freedoms and political change. The pilot was identified as 37-year-old Canadian Steven Edwin Mylrea, who was flying with his dog, Mexicali. To see more of the stories you love from The Mirror and to find them easily…",
-   "sources": [
-    "https://www.msn.com/en-gb/news/other/trump-makes-claim-on-cuba-s-future-as-leaflets-air-dropped-on-island/ar-AA2iVffm"
-   ],
-   "publishedAt": "2026-12-05T15:07:48Z",
-   "topic": "World",
-   "id": "58C4584D77ABEAB9959ED01E4FC15CA3",
-   "provider": "Bigdata.com",
-   "sentiment": -0.48
-  },
-  {
-   "title": "Cuba-U.S. Tensions Spike After Cuban Airspace Incursion And Trump's Promise Of Freedom 'Coming Soon'",
-   "source": "Yahoo! News",
-   "summary": "Tensions between Cuba and the U.S.",
-   "body": "Tensions between Cuba and the U.S. have risen once again this week, after a plane departing from Florida flew over the Cuban capital of Havana and dropped anti-government leaflets and President Donald Trump reiterated his promise that regime change on the island nation is imminent. \"We ... look forward to the day, coming soon, when Cuba will likewise be free. It's going to happen. They're running very low. And so fitting that [Secretary of State] Marco Rubio's parents were born in Cuba, stayed in Cuba. They were there for a long time ... Marco will probably be the one that gets that assignment. They're calling all the time. They want to make a deal. The country is really at the end,\" the…",
-   "sources": [
-    "https://www.yahoo.com/news/us/articles/cuba-u-tensions-spike-cuban-143931727.html"
-   ],
-   "publishedAt": "2026-12-05T14:45:06Z",
-   "topic": "World",
-   "id": "CA194A04C5586179DF50C8CCB291D714",
-   "provider": "Bigdata.com",
-   "sentiment": -0.59
-  },
-  {
    "title": "Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope",
    "source": "The Intercept",
    "summary": "Jared Kushner’s weak-sauce lawsuit against a new book got assigned to a judge who writes opinions that read like Truth Social posts.",
@@ -883,34 +883,6 @@
    ],
    "publishedAt": "2026-12-05T09:03:00Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Bitcoin sinks towards US$50,000 as investors question AI boom",
-   "source": "Klse I3investor.com",
-   "summary": "The dollar reversed early gains after a highly anticipated report showed the US economy shed 6,000 jobs in November, well below analyst expectations for 90,000 new jobs.",
-   "body": "The dollar reversed early gains after a highly anticipated report showed the US economy shed 6,000 jobs in November, well below analyst expectations for 90,000 new jobs. While investors widely expect the Federal Reserve to raise interest rates by a quarter-point next week, the report could lead them to pause further tightening that could slow growth in the world's biggest economy. \"Unemployment fell to four per cent, but was more driven by a falling participation rate than job creation,\" said James Knightley, an economist at the bank ING. \"Inflation remains above target and the Fed has clearly lost patience after nearly six years of this situation, so a December and January rate hike…",
-   "sources": [
-    "https://klse.i3investor.com/web/news/detail/255221"
-   ],
-   "publishedAt": "2026-12-05T04:45:33Z",
-   "topic": "Markets",
-   "id": "74D5A1063D6A89A39B9385FBEB948CFE",
-   "provider": "Bigdata.com",
-   "sentiment": -0.41
-  },
-  {
-   "title": "Nasdaq Gains 0.2% Weekly as US Payrolls Contract by 6,000 and AI Concerns Intensify",
-   "source": "HDFC Sky",
-   "summary": "Also Read: What Are Fractional Shares?",
-   "body": "Also Read: What Are Fractional Shares? US Dollar Index Gains 0.77% as Elevated Borrowing Costs Pressure Major Global Currencies The US Dollar Index (DXY) extended its winning streak to a sixth consecutive week, advancing 0.77% to 104.82, compared with its opening level of 104.02. The index reached a 20-month high of 105.31, while its weekly low stood at 104.02. Elevated US borrowing costs and expectations of unchanged Federal Reserve interest rates supported the currency. The euro declined 1.2% to $1.0805, recording its seventh consecutive weekly loss. Meanwhile, the US dollar strengthened against the Japanese yen to 161.02, with the yen declining approximately 1% during its weakest week…",
-   "sources": [
-    "https://hdfcsky.com/news/nasdaq-gains-0-2percent-weekly-as-us-payrolls-contract-by-6000-and-ai-concerns-intensify"
-   ],
-   "publishedAt": "2026-12-05T04:22:10Z",
-   "topic": "Markets",
-   "id": "EE4B215E64FC1F02A452063EB2AC7709",
-   "provider": "Bigdata.com",
-   "sentiment": -0.35
   },
   {
    "title": "5 Things to Know About MAGA’s Craziest New Congressman",
@@ -935,6 +907,17 @@
    "topic": "Independent"
   },
   {
+   "title": "Pressing Susan Rice on Democrats, Genocide, and if Trump Is a Traitor",
+   "source": "Zeteo",
+   "summary": "John Harwood asks the ex-security official about Nvidia, Russia, Biden’s Gaza missteps, and whether Democrats will do enough in 2027.",
+   "body": "John Harwood asks the ex-security official about Nvidia, Russia, Biden’s Gaza missteps, and whether Democrats will do enough in 2027.",
+   "sources": [
+    "https://zeteo.com/p/pressing-susan-rice-on-democrats"
+   ],
+   "publishedAt": "2026-12-04T18:08:37Z",
+   "topic": "Independent"
+  },
+  {
    "title": "Palestinian man dies in Israeli prison; Democrats win 260th House seat; Pro-Hezbollah protests grow following weapons probe",
    "source": "Drop Site News",
    "summary": "Drop Site Daily: December 4, 2026.",
@@ -954,6 +937,17 @@
     "https://theintercept.com/2026/12/04/supreme-court-ar-15-gun-control/"
    ],
    "publishedAt": "2026-12-04T13:18:15Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "First Draft: Is Trump Throwing Jensen Huang Under the Bus?",
+   "source": "Zeteo",
+   "summary": "Senate Dems and Republicans could hardly hide their glee as they ripped into the Nvidia CEO over his Chinese spy scandal",
+   "body": "Senate Dems and Republicans could hardly hide their glee as they ripped into the Nvidia CEO over his Chinese spy scandal. In the House, Rep. Haley Stevens wallowed in her own derangement syndrome.",
+   "sources": [
+    "https://zeteo.com/p/is-trump-throwing-jensen-huang-under"
+   ],
+   "publishedAt": "2026-12-04T12:06:32Z",
    "topic": "Independent"
   }
  ],
