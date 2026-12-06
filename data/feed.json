@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T17:02:04Z",
+ "updatedAt": "2026-12-06T17:05:29Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 46516.6016,
-   "changePct": 8.11,
+   "price": 46639.8008,
+   "changePct": 8.4,
    "prevClose": 43027.3203,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1448.23,
-   "changePct": 9.05,
+   "price": 1451.08,
+   "changePct": 9.26,
    "prevClose": 1328.0601,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T17:02:04Z"
+   "asOf": "2026-12-06T17:05:29Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -346,23 +346,14 @@
   "location": "Cornwall-on-Hudson, NY",
   "condition": "cloud",
   "conditionText": "Mostly Cloudy",
-  "temp": 46,
+  "temp": 47,
   "high": 52,
   "low": 46,
   "humidity": 65,
-  "wind": 6,
-  "summary": "Partly sunny. High near 52, with temperatures falling to around 48 in the afternoon. East wind 3 to 9 mph. A slight chance of rain showers between 7pm and 10pm, then rain between 10pm and 1am, then rain and patchy fog. Cloudy. Low around 46, with temperatures rising to around 59 overnight. Southeast wind 8 to 14 mph, with…",
+  "wind": 7,
+  "summary": "Mostly cloudy. High near 52, with temperatures falling to around 48 in the afternoon. Southeast wind around 9 mph. A slight chance of rain showers between 7pm and 10pm, then rain between 10pm and 1am, then rain and patchy fog. Cloudy. Low around 46, with temperatures rising to around 59 overnight. Southeast wind 8 to 14 mph,…",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-06T11:00:00-05:00",
-    "temp": 46,
-    "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
-    "precipPct": 1,
-    "wind": 6,
-    "humidity": 65
-   },
    {
     "time": "2026-12-06T12:00:00-05:00",
     "temp": 47,
@@ -569,6 +560,15 @@
     "precipPct": 23,
     "wind": 16,
     "humidity": 84
+   },
+   {
+    "time": "2026-12-07T11:00:00-05:00",
+    "temp": 66,
+    "condition": "rain",
+    "conditionText": "Slight Chance Rain Showers",
+    "precipPct": 23,
+    "wind": 18,
+    "humidity": 73
    }
   ],
   "daily": [
@@ -576,11 +576,11 @@
     "date": "2026-12-06",
     "high": 52,
     "condition": "cloud",
-    "conditionText": "Partly Sunny",
+    "conditionText": "Mostly Cloudy",
     "precipPct": 3,
     "wind": 9,
-    "windText": "E 3 to 9 mph",
-    "summary": "Partly sunny. High near 52, with temperatures falling to around 48 in the afternoon. East wind 3 to 9 mph.",
+    "windText": "SE 9 mph",
+    "summary": "Mostly cloudy. High near 52, with temperatures falling to around 48 in the afternoon. Southeast wind around 9 mph.",
     "low": 46,
     "night": {
      "low": 46,
@@ -711,6 +711,62 @@
    ],
    "publishedAt": "2026-12-06T16:55:22Z",
    "topic": "Independent"
+  },
+  {
+   "title": "Tatneft Has Introduced a 50-Liter Limit on Gasoline Nationwide and Banned Canisters",
+   "source": "Ground News",
+   "summary": "This is the second major gas station chain to introduce limits in the past week.",
+   "body": "This is the second major gas station chain to introduce limits in the past week.",
+   "sources": [
+    "https://ground.news/article/tatneft-has-introduced-gas-limits-throughout-the-country"
+   ],
+   "publishedAt": "2026-12-06T16:50:15Z",
+   "topic": "Energy",
+   "id": "12F91690C72C0DE4D9406ABFFACB4169",
+   "provider": "Bigdata.com",
+   "sentiment": -0.4
+  },
+  {
+   "title": "National Gas Prices Drop 5-cents since Thanksgiving",
+   "source": "Citizen Tribune",
+   "summary": "By Wade Littleton Tribune Staff Writer The national average for a gallon of regular gasoline dropped to $3.50...",
+   "body": "By Wade Littleton Tribune Staff Writer The national average for a gallon of regular gasoline dropped to $3.50...",
+   "sources": [
+    "https://www.citizentribune.com/news/tn-state-news/2026/12/06/national-gas-prices-drop-5-cents-since-thanksgiving/"
+   ],
+   "publishedAt": "2026-12-06T16:47:29Z",
+   "topic": "Energy",
+   "id": "76D9B140B23ACD0C6ED8C90270DD7A4C",
+   "provider": "Bigdata.com",
+   "sentiment": -0.01
+  },
+  {
+   "title": "Meet the Press - December 6, 2026",
+   "source": "NBC News",
+   "summary": "[END TAPE] KRISTEN WELKER: And on Thursday, join us for an unforgettable night as NBC celebrates its 100th anniversary with a star-studded special honoring a century of must-see TV.",
+   "body": "[END TAPE] KRISTEN WELKER: And on Thursday, join us for an unforgettable night as NBC celebrates its 100th anniversary with a star-studded special honoring a century of must-see TV. Watch NBC 100: The Live Celebration Thursday at 8:00 p.m. Eastern on NBC and Peacock. And when we come back, Chuck Schumer's surprise retirement. A new battle for the future of the Democratic Party. The panel is next. KRISTEN WELKER: Welcome back. The panel is here. Ashley Etienne, former Communications Director to Vice President Harris and Speaker Pelosi. And Marc Short, former Trump White House Director of Legislative Affairs. Welcome to all of you. Amna, I have to start with you on the breaking news. Chuck…",
+   "sources": [
+    "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090"
+   ],
+   "publishedAt": "2026-12-06T16:25:19Z",
+   "topic": "World",
+   "id": "ABEDBDE0BB0228165B3ABC9038DE2694",
+   "provider": "Bigdata.com",
+   "sentiment": -0.12
+  },
+  {
+   "title": "US stock exchanges begin 23/5 trading, extending stock market access as overnight liquidity risks remain",
+   "source": "Hindustan Times",
+   "summary": "US stock exchanges Nasdaq and NYSE Arca are launching 23/5 trading from Sunday, December 6, allowing investors to buy and sell stocks for 23 hours a day, five days a week, according to CNBC.",
+   "body": "US stock exchanges Nasdaq and NYSE Arca are launching 23/5 trading from Sunday, December 6, allowing investors to buy and sell stocks for 23 hours a day, five days a week, according to CNBC. Until now, US stock markets have mainly operated between 9:30 a.m. and 4 p.m. Eastern Time ET , with limited trading available before and after regular market hours. Under the new system, investors will also be able to trade during overnight hours, from 9 p.m. to 4 a.m. ET. Trading will stop for one hour between 8 p.m. and 9 p.m. ET for system maintenance before the next session begins. The move is a major change for US stock markets as exchanges look to make trading available to investors across…",
+   "sources": [
+    "https://www.hindustantimes.com/world-news/us-news/us-stock-exchanges-begin-23-5-trading-extending-stock-market-access-as-overnight-liquidity-risks-remain-101796573035541.html"
+   ],
+   "publishedAt": "2026-12-06T16:14:14Z",
+   "topic": "Markets",
+   "id": "AF57710AB5EFF21D6D36CEF768CF1F2E",
+   "provider": "Bigdata.com",
+   "sentiment": -0.14
   },
   {
    "title": "Witnesses React to Nidal Hasan’s “Surreal” Firing Squad Execution",
@@ -886,20 +942,6 @@
    "sentiment": -0.17
   },
   {
-   "title": "'From blood diamonds to the military-industrial complex, many gain from war tactics - which fail'",
-   "source": "The Times Of India",
-   "summary": "In recent times, the world has been stuck with the 'war on terror' rhetoric and many painful occur-rences, including the devastation in Gaza, come within its framework.",
-   "body": "In recent times, the world has been stuck with the 'war on terror' rhetoric and many painful occur-rences, including the devastation in Gaza, come within its framework. Many countries also use that rhetoric to prolong their wars, saying the West is in no position to tell them they couldn't do so.' Speaking of the West, as its right-wing claims electoral vict-ories across Europe - Spain, the latest example - and the Unit-ed States struggles to retain its revolutionary soul under a heavy Trumpian hand, TE wonders how Western politics began feeling so embattled? Keen explains, 'In the US, President Trump has repeatedly relied on emergency powers to get around the law. The so-called…",
-   "sources": [
-    "https://timesofindia.indiatimes.com/from-blood-diamonds-to-the-military-industrial-complex-many-gain-from-war-tactics-which-fail/articleshow/136492715.cms"
-   ],
-   "publishedAt": "2026-12-06T04:15:20Z",
-   "topic": "World",
-   "id": "3444E8D5F018D8643A49CDB733598AA4",
-   "provider": "Bigdata.com",
-   "sentiment": -0.12
-  },
-  {
    "title": "5 Vehicles That Are Better Rated In GPM (Gallons Per Mile) Instead Of MPG",
    "source": "AOL.com",
    "summary": "Drivers in the U.S.",
@@ -912,48 +954,6 @@
    "id": "4EB118F33D50C9CEF82D619BA3FA1FE8",
    "provider": "Bigdata.com",
    "sentiment": -0.37
-  },
-  {
-   "title": "Is Iran's War Moving Gulf Energy Customers To America?",
-   "source": "EUROPE SAYS",
-   "summary": "Asian buyers are moving more slowly, but in the same direction.",
-   "body": "Asian buyers are moving more slowly, but in the same direction. Bloomberg reported on September 15 that LNG buyers were looking to the US to hedge against future Hormuz disruption. Their worry is the next closure as much as this one. Ken Medlock, senior director of the Center for Energy Studies at Rice University, told Marketplace that \"five years from now, 10 years from now, we're going to see a very different global energy landscape.\" The spring oil surge Gas is the November story. Oil was the spring story. In the week to April 24, US crude exports hit 6.44 million barrels a day, according to Energy Information Administration weekly data, the highest in that series. Total US petroleum…",
-   "sources": [
-    "https://www.europesays.com/3423918/"
-   ],
-   "publishedAt": "2026-12-05T23:39:16Z",
-   "topic": "Energy",
-   "id": "3029E7AEF44386EF0FCA3A0BF911FE7A",
-   "provider": "Bigdata.com",
-   "sentiment": -0.49
-  },
-  {
-   "title": "Oil Prices Dip On Excess Supply Outlook, Brent Posts 5% Weekly Loss",
-   "source": "EUROPE SAYS",
-   "summary": "At Sunday's meeting, seven OPEC+ members, Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman, warned that attacks on energy infrastructure and disruptions to shipping routes threaten global energy…",
-   "body": "At Sunday's meeting, seven OPEC+ members, Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman, warned that attacks on energy infrastructure and disruptions to shipping routes threaten global energy security and increase market volatility. The group agreed to determine production levels for the subsequent period at a meeting scheduled for June 6, 2027, based on the results of its Maximum Sustainable Capacity (MSC) assessment, or earlier if market conditions allow. Supply concerns intensified on Tuesday after Iran's Islamic Revolutionary Guard Corps (IRGC) said three oil tankers had struck naval mines near the Strait of Hormuz, pushing Brent crude prices nearly 5% higher.…",
-   "sources": [
-    "https://www.europesays.com/3423926/"
-   ],
-   "publishedAt": "2026-12-05T23:39:05Z",
-   "topic": "Energy",
-   "id": "99822B74AAABA9C424007C8A9DF10AB3",
-   "provider": "Bigdata.com",
-   "sentiment": -0.61
-  },
-  {
-   "title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
-   "source": "Yahoo! Finance",
-   "summary": "The \"landmark\" agreement touted as also helping global fuel supply has also been questioned.",
-   "body": "The \"landmark\" agreement touted as also helping global fuel supply has also been questioned. Even if Lukoil's three European refineries boost output to their full combined 350,000 barrels per day (bpd) capacity, this would only budge 0.1% of global fuel supply. Hanley noted in his commentary that \"restoring that output would matter much more to southeastern Europe's fuel supply than to global benchmarks.\" France to Announce Eight New Nuclear Reactors in Major Atomic Power Push Indian State Miner IREL to Test Rare Earths from Vietnam Oilprice Intelligence brings you the signals before they become front-page news. This is the same expert analysis read by veteran traders and political…",
-   "sources": [
-    "https://finance.yahoo.com/energy/articles/trump-officials-claim-u-could-220000308.html"
-   ],
-   "publishedAt": "2026-12-05T22:56:04Z",
-   "topic": "Energy",
-   "id": "26756C3C0DAE481C43AADABB2A8D62ED",
-   "provider": "Bigdata.com",
-   "sentiment": -0.29
   },
   {
    "title": "Newborn Dies from the Cold and a 5-year-old Drowns as Storm Devastates Gaza",
