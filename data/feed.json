@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T02:02:04Z",
+ "updatedAt": "2026-12-06T02:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 43468.8984,
-   "changePct": 1.03,
+   "price": 43518.1484,
+   "changePct": 1.14,
    "prevClose": 43027.3203,
    "high52": 97860.6,
    "low52": 41949.04,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1352.0601,
-   "changePct": 1.81,
+   "price": 1357.52,
+   "changePct": 2.22,
    "prevClose": 1328.0601,
    "high52": 3446.62,
    "low52": 1331.85,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T02:02:04Z"
+   "asOf": "2026-12-06T02:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -700,6 +700,20 @@
  },
  "news": [
   {
+   "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+   "source": "AOL.com",
+   "summary": "Life post-Trump But within the company war rooms, already talk is turning to what will happen in the 2028 presidential election, two of the people familiar with such conversations say.",
+   "body": "Life post-Trump But within the company war rooms, already talk is turning to what will happen in the 2028 presidential election, two of the people familiar with such conversations say. Data centres - the water and power-hungry buildings that power AI models and tools - were a major point of contention for voters in the midterms, with dozens of Democrats using promises of slowing or stopping them as part of their election pitch. While Trump still holds the power to veto any proposed federal legislation on AI safety, data centres, or even limits on social media for young people, that control has a clear expiration date. What then? Several tech companies are starting to look at where beyond…",
+   "sources": [
+    "https://www.aol.com/articles/jensen-huangs-senate-grilling-may-010443000.html"
+   ],
+   "publishedAt": "2026-12-06T01:16:56Z",
+   "topic": "World",
+   "id": "9945EF25DC3EE2AC34B11EF7DC47033A",
+   "provider": "Bigdata.com",
+   "sentiment": -0.44
+  },
+  {
    "title": "5 Vehicles That Are Better Rated In GPM (Gallons Per Mile) Instead Of MPG",
    "source": "AOL.com",
    "summary": "Drivers in the U.S.",
@@ -742,6 +756,34 @@
    "sentiment": -0.53
   },
   {
+   "title": "Oil Prices Dip On Excess Supply Outlook, Brent Posts 5% Weekly Loss",
+   "source": "EUROPE SAYS",
+   "summary": "At Sunday's meeting, seven OPEC+ members, Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman, warned that attacks on energy infrastructure and disruptions to shipping routes threaten global energy…",
+   "body": "At Sunday's meeting, seven OPEC+ members, Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman, warned that attacks on energy infrastructure and disruptions to shipping routes threaten global energy security and increase market volatility. The group agreed to determine production levels for the subsequent period at a meeting scheduled for June 6, 2027, based on the results of its Maximum Sustainable Capacity (MSC) assessment, or earlier if market conditions allow. Supply concerns intensified on Tuesday after Iran's Islamic Revolutionary Guard Corps (IRGC) said three oil tankers had struck naval mines near the Strait of Hormuz, pushing Brent crude prices nearly 5% higher.…",
+   "sources": [
+    "https://www.europesays.com/3423926/"
+   ],
+   "publishedAt": "2026-12-05T23:39:05Z",
+   "topic": "Energy",
+   "id": "99822B74AAABA9C424007C8A9DF10AB3",
+   "provider": "Bigdata.com",
+   "sentiment": -0.61
+  },
+  {
+   "title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
+   "source": "Yahoo! Finance",
+   "summary": "The \"landmark\" agreement touted as also helping global fuel supply has also been questioned.",
+   "body": "The \"landmark\" agreement touted as also helping global fuel supply has also been questioned. Even if Lukoil's three European refineries boost output to their full combined 350,000 barrels per day (bpd) capacity, this would only budge 0.1% of global fuel supply. Hanley noted in his commentary that \"restoring that output would matter much more to southeastern Europe's fuel supply than to global benchmarks.\" France to Announce Eight New Nuclear Reactors in Major Atomic Power Push Indian State Miner IREL to Test Rare Earths from Vietnam Oilprice Intelligence brings you the signals before they become front-page news. This is the same expert analysis read by veteran traders and political…",
+   "sources": [
+    "https://finance.yahoo.com/energy/articles/trump-officials-claim-u-could-220000308.html"
+   ],
+   "publishedAt": "2026-12-05T22:56:04Z",
+   "topic": "Energy",
+   "id": "26756C3C0DAE481C43AADABB2A8D62ED",
+   "provider": "Bigdata.com",
+   "sentiment": -0.29
+  },
+  {
    "title": "'STOP THREATENING': Canada's Poilievre Roars At Trump In Washington, Gives POTUS Reality Check",
    "source": "The Times Of India",
    "summary": "'If Trump Has Nothing To Hide...' Schumer Unleashes At Trump Over Epstein Bill; Then Turns To Vance Senate Democratic Leader Chuck Schumer intensified pressure on US President Donald Trump over the release of Jeffrey…",
@@ -768,6 +810,20 @@
    "id": "F4CD7FE126E242006DD1361586C9E504",
    "provider": "Bigdata.com",
    "sentiment": -0.38
+  },
+  {
+   "title": "A fresh look at natural gas in trucking",
+   "source": "Transport Topics (United States)",
+   "summary": "\"I have never seen this level of fuel engagement that we are seeing right now,\" said Adam Comora, co-CEO of RNG supplier Opal Fuels.",
+   "body": "\"I have never seen this level of fuel engagement that we are seeing right now,\" said Adam Comora, co-CEO of RNG supplier Opal Fuels. \"We think the switch is very compelling at $4 diesel. At $6 diesel, it is screaming.\" The average U.S. retail price of diesel has surged this year amid the war with Iran, climbing to a record $6.59 per gallon the week of Sept. 21 and continuing to hover around the $6 mark through November, according to the Energy Information Administration. Natural gas prices have been far more stable, enabling fleets utilizing the fuel to realize significant cost savings, said Tom Driscoll, senior vice president of strategy for natural gas fueling provider Clean Energy.…",
+   "sources": [
+    "https://www.ttnews.com/articles/fresh-look-natural-gas-2026"
+   ],
+   "publishedAt": "2026-12-05T16:11:34Z",
+   "topic": "Energy",
+   "id": "022745B15079666154D96012C76FE2DB",
+   "provider": "Bigdata.com",
+   "sentiment": 0.16
   },
   {
    "title": "Newborn Dies from the Cold and a 5-year-old Drowns as Storm Devastates Gaza",
@@ -809,20 +865,6 @@
    "sentiment": -0.59
   },
   {
-   "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
-   "source": "WFTV 9",
-   "summary": "The Associated Press could not independently verify either claim.",
-   "body": "The Associated Press could not independently verify either claim. US investigates cause of F-16 crash U.S. President Donald Trump said Friday that an F-16 fighter jet crashed in the Middle East, but the pilot is \"fine\" and in \"great shape.\" He added that it's unclear exactly what happened to the plane, whether it was shot down or had mechanical issues. U.S. Central Command said the pilot was rescued after \"an emergency ejection near the coast of Oman.\" It said the cause of the crash is under investigation and the pilot was in good condition. Hezbollah leader challenges Lebanon's handling of weapons case Hezbollah leader Naim Kassem said in a televised speech that Lebanon's government…",
-   "sources": [
-    "https://www.wftv.com/news/world/saudi-arabia-accuses/CUMYUUWJCY4CLPHNQMYLP5W5ZA/"
-   ],
-   "publishedAt": "2026-12-05T14:40:27Z",
-   "topic": "World",
-   "id": "AADD44A33A362F085E1E552C92F25768",
-   "provider": "Bigdata.com",
-   "sentiment": -0.56
-  },
-  {
    "title": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
    "source": "RocketNews",
    "summary": "The total count of active drilling rigs for oil and gas operations in the United States remained unchanged at 607 during the latest reporting period, marking the second week without movement in the metric.",
@@ -837,20 +879,6 @@
    "sentiment": -0.05
   },
   {
-   "title": "Oil Prices Are Expected to Rise Again on Tuesday",
-   "source": "Ground News",
-   "summary": "If the government does not intervene in the taxes by then, a reversal in the movement of regulated petroleum product prices is expected on Tuesday.",
-   "body": "If the government does not intervene in the taxes by then, a reversal in the movement of regulated petroleum product prices is expected on Tuesday. Calculations show that gasoline is expected to increase by 3.2 cents per liter, and diesel and heating oil by 0.2 cents per liter.",
-   "sources": [
-    "https://ground.news/article/a-new-fuel-price-increase-is-possible-from-tuesday-heres-how-much-gasoline-and-diesel-should-cost"
-   ],
-   "publishedAt": "2026-12-05T09:55:02Z",
-   "topic": "Energy",
-   "id": "949129972737AED7D92022BF9171CE13",
-   "provider": "Bigdata.com",
-   "sentiment": -0.05
-  },
-  {
    "title": "Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope",
    "source": "The Intercept",
    "summary": "Jared Kushner’s weak-sauce lawsuit against a new book got assigned to a judge who writes opinions that read like Truth Social posts.",
@@ -860,34 +888,6 @@
    ],
    "publishedAt": "2026-12-05T09:03:00Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Brent Crude Falls 4% Weekly to $91.39: Oil Price Outlook",
-   "source": "EUROPE SAYS",
-   "summary": "The week's dominant bearish catalyst arrived on Wednesday, December 2, when the EIA reported a 3.3 million barrel increase in commercial crude inventories to 422.2 million barrels for the week ended November 27.",
-   "body": "The week's dominant bearish catalyst arrived on Wednesday, December 2, when the EIA reported a 3.3 million barrel increase in commercial crude inventories to 422.2 million barrels for the week ended November 27. Analysts had expected a build of 363,000 barrels, making the actual figure more than nine times the consensus estimate and marking a fourth consecutive weekly increase. Gasoline inventories rose by 1.1 million barrels to 218.8 million barrels, while distillate stocks including diesel added 1.2 million barrels to 106.8 million barrels. Both contributed to the bearish sentiment by signalling softer refined-product demand alongside the crude overhang. The inventory build reinforced…",
-   "sources": [
-    "https://www.europesays.com/3422446/"
-   ],
-   "publishedAt": "2026-12-05T07:44:05Z",
-   "topic": "Energy",
-   "id": "99B55164235E3430E2BCA80844C60DD8",
-   "provider": "Bigdata.com",
-   "sentiment": -0.45
-  },
-  {
-   "title": "Oil falls after US employment declines, crude inventories build",
-   "source": "ARY News",
-   "summary": "A coalition of Israeli parties is seeking to form a new government and oust Prime Minister Benjamin Netanyahu.",
-   "body": "A coalition of Israeli parties is seeking to form a new government and oust Prime Minister Benjamin Netanyahu. For the week, Brent fell about 4%, while WTI was up 0.2%. US OIL STOCKS BUILD Prices came under pressure after the US Energy Information Administration reported on Wednesday higher crude inventories and stronger refinery activity. \"The latest EIA numbers tell the story,\" Phil Flynn, senior analyst with Price Futures Group, wrote &#8288;in a note, pointing out the surge in overall inventories with refining activity at nearly 98% of capacity. Iran has continued attacks on oil and gas tankers transiting the Strait of Hormuz, while Yemen's Houthis have attacked Saudi energy…",
-   "sources": [
-    "https://arynews.tv/oil-falls-after-us-employment-declines-crude-inventories-build"
-   ],
-   "publishedAt": "2026-12-05T05:53:10Z",
-   "topic": "Energy",
-   "id": "F0F84AE47C06519A9CD13A8A529BB1B7",
-   "provider": "Bigdata.com",
-   "sentiment": -0.63
   },
   {
    "title": "Bitcoin sinks towards US$50,000 as investors question AI boom",
