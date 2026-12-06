@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T11:02:04Z",
+ "updatedAt": "2026-12-06T11:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 44990.9414,
-   "changePct": 4.56,
+   "price": 45059.8789,
+   "changePct": 4.72,
    "prevClose": 43027.3203,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1413.62,
-   "changePct": 6.44,
+   "price": 1412.03,
+   "changePct": 6.32,
    "prevClose": 1328.0601,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T11:02:04Z"
+   "asOf": "2026-12-06T11:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -344,25 +344,16 @@
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
-  "condition": "cloud",
-  "conditionText": "Mostly Cloudy",
-  "temp": 39,
+  "condition": "sun",
+  "conditionText": "Mostly Sunny",
+  "temp": 38,
   "high": 52,
   "low": 46,
-  "humidity": 76,
-  "wind": 5,
+  "humidity": 79,
+  "wind": 3,
   "summary": "Partly sunny. High near 52, with temperatures falling to around 48 in the afternoon. East wind 3 to 9 mph. A slight chance of rain showers between 7pm and 10pm, then rain between 10pm and 1am, then rain and patchy fog. Cloudy. Low around 46, with temperatures rising to around 59 overnight. Southeast wind 8 to 14 mph, with…",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-06T05:00:00-05:00",
-    "temp": 39,
-    "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
-    "precipPct": 0,
-    "wind": 5,
-    "humidity": 76
-   },
    {
     "time": "2026-12-06T06:00:00-05:00",
     "temp": 38,
@@ -569,11 +560,27 @@
     "precipPct": 96,
     "wind": 14,
     "humidity": 90
+   },
+   {
+    "time": "2026-12-07T05:00:00-05:00",
+    "temp": 59,
+    "condition": "rain",
+    "conditionText": "Heavy Rain",
+    "precipPct": 96,
+    "wind": 13,
+    "humidity": 90
    }
   ],
   "daily": [
    {
     "date": "2026-12-06",
+    "high": 52,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
+    "precipPct": 3,
+    "wind": 9,
+    "windText": "E 3 to 9 mph",
+    "summary": "Partly sunny. High near 52, with temperatures falling to around 48 in the afternoon. East wind 3 to 9 mph.",
     "low": 46,
     "night": {
      "low": 46,
@@ -581,14 +588,7 @@
      "conditionText": "Rain",
      "summary": "A slight chance of rain showers between 7pm and 10pm, then rain between 10pm and 1am, then rain and patchy fog. Cloudy. Low around 46, with temperatures rising to around 59 overnight. Southeast wind 8 to 14 mph, with gusts as high as 36 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
      "precipPct": 100
-    },
-    "high": 52,
-    "condition": "cloud",
-    "conditionText": "Partly Sunny",
-    "precipPct": 3,
-    "wind": 9,
-    "windText": "E 3 to 9 mph",
-    "summary": "Partly sunny. High near 52, with temperatures falling to around 48 in the afternoon. East wind 3 to 9 mph."
+    }
    },
    {
     "date": "2026-12-07",
@@ -616,7 +616,7 @@
     "precipPct": 0,
     "wind": 6,
     "windText": "W 6 mph",
-    "summary": "Sunny. High near 46, with temperatures falling to around 43 in the afternoon.",
+    "summary": "Sunny. High near 46, with temperatures falling to around 43 in the afternoon. West wind around 6 mph.",
     "low": 30,
     "night": {
      "low": 30,
@@ -689,11 +689,46 @@
     "wind": 8,
     "windText": "W 5 to 8 mph",
     "summary": "Sunny, with a high near 50.",
-    "low": null
+    "low": 33,
+    "night": {
+     "low": 33,
+     "condition": "clearNight",
+     "conditionText": "Mostly Clear",
+     "summary": "Mostly clear, with a low around 33.",
+     "precipPct": 3
+    }
    }
   ]
  },
  "news": [
+  {
+   "title": "Carman: Stuff is about to get real for the Democrats",
+   "source": "Colorado Sun",
+   "summary": "So, even without the inevitable natural disasters and unimaginable challenges, the work ahead is daunting, especially since Trump is still president and has vowed to use the veto and anything else he can find to…",
+   "body": "So, even without the inevitable natural disasters and unimaginable challenges, the work ahead is daunting, especially since Trump is still president and has vowed to use the veto and anything else he can find to throw sand in the gears of the Democrats' policymaking machinery. But regardless of the intransigent Trump, the filibuster or any other obstacles in Washington, the agenda likely could become irrelevant. Those inevitable natural disasters and unimaginable challenges are poised to steal the spotlight. November wasn't just significant because of the midterms. It was also the first time global average temperatures were 2 degrees Celsius above preindustrial levels for 15 days in a…",
+   "sources": [
+    "https://coloradosun.com/2026/12/06/democrats-elections-weiser-opinion-carman/"
+   ],
+   "publishedAt": "2026-12-06T10:55:20Z",
+   "topic": "World",
+   "id": "8A88095FCC61DA67D64C9C18CBE4FDEB",
+   "provider": "Bigdata.com",
+   "sentiment": -0.52
+  },
+  {
+   "title": "Texas Gas Prices December 4: Relief This Holiday Season",
+   "source": "KLAQ 95.5 FM",
+   "summary": "Find the gas prices for other Texas cities here.",
+   "body": "Find the gas prices for other Texas cities here. Texas drivers are spending less to fill up than they were just a few weeks ago, but gasoline prices remain higher than last December,\" said Daniel Armbruster, spokesperson for AAA Texas. \"While seasonal factors are helping bring pump prices down, crude oil prices remain a key factor in how much relief motorists could see before the end of the year. Read More: 5.7 Million Texans Are Hitting the Road for Thanksgiving as Gas Prices Drop According to OilPrice.com, the cost per barrel of Brent crude is $92.87, and $84.36 for WTI crude. Gasoline prices are likely to bottom out soon unless significant new developments emerge, while diesel could…",
+   "sources": [
+    "https://klaq.com/ixp/195/p/texas-gas-prices-1204/"
+   ],
+   "publishedAt": "2026-12-06T10:38:16Z",
+   "topic": "Energy",
+   "id": "736CAAF8CBA45E08F7E64143960773EE",
+   "provider": "Bigdata.com",
+   "sentiment": -0.31
+  },
   {
    "title": "Washington's partners face another outburst as Trump launches a blistering online attack",
    "source": "MSN (International)",
@@ -821,20 +856,6 @@
    "sentiment": -0.37
   },
   {
-   "title": "Dec 5 - The West is a Dumpster Fire",
-   "source": "Henry Makow Blog",
-   "summary": "Please send comments and links to hmakow@gmail.com The West is a Dumpster Fire Let's count the ways: The US President is a child rapist, traitor and thief.",
-   "body": "Please send comments and links to hmakow@gmail.com The West is a Dumpster Fire Let's count the ways: The US President is a child rapist, traitor and thief. The US DOJ has the Epstein Files but fails to act. The DOJ is essentially an accomplice. TPUSA (Toilet Paper USA) murdered Charlie Kirk and the FBI is covering it up. The US Congress has been bought by Zionist billionaires. ZOG is reality. By rebranding the seasonal flu a \"pandemic,\" our governments, media and doctors have poisoned millions of people and are covering this up. All political parties are complicit. All governments have unsupportable debt yet think world war is the way to address it. The Western political and cultural…",
-   "sources": [
-    "https://henrymakow.com/2026/12/dec-5--west-dumpster-fire.html"
-   ],
-   "publishedAt": "2026-12-06T00:14:17Z",
-   "topic": "World",
-   "id": "8FCD7CC7EDE6B27373DD7450BF06DA19",
-   "provider": "Bigdata.com",
-   "sentiment": -0.54
-  },
-  {
    "title": "Is Iran's War Moving Gulf Energy Customers To America?",
    "source": "EUROPE SAYS",
    "summary": "Asian buyers are moving more slowly, but in the same direction.",
@@ -875,20 +896,6 @@
    "id": "26756C3C0DAE481C43AADABB2A8D62ED",
    "provider": "Bigdata.com",
    "sentiment": -0.29
-  },
-  {
-   "title": "AI in Energy & Utilities Market - Global Forecast (2026-2036)",
-   "source": "Research and Markets",
-   "summary": "By end user, the AI in energy & utilities market is segmented into power transmission and distribution utilities, power generation and renewables, oil and gas, and gas and water utilities and energy retailers.",
-   "body": "By end user, the AI in energy & utilities market is segmented into power transmission and distribution utilities, power generation and renewables, oil and gas, and gas and water utilities and energy retailers. Transmission and distribution utilities hold the largest share in 2026, as they face complex grid operations, rising demand and new connection requests, DER integration, aging assets, and weather and wildfire risks, and they invest heavily in grid modernization, smart meters, and digital platforms. However, power generation and renewables is set to grow the fastest, supported by rapid solar, wind, and storage additions, AI for forecasting, performance optimization, maintenance, and…",
-   "sources": [
-    "https://www.researchandmarkets.com/reports/6300446/ai-in-energy-and-utilities-market-global#cat-pos-9"
-   ],
-   "publishedAt": "2026-12-05T20:12:31Z",
-   "topic": "Energy",
-   "id": "97003635D46894FF19743ADDC0951690",
-   "provider": "Bigdata.com",
-   "sentiment": 0.57
   },
   {
    "title": "Newborn Dies from the Cold and a 5-year-old Drowns as Storm Devastates Gaza",
