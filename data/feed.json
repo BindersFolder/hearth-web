@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T20:02:04Z",
+ "updatedAt": "2026-12-06T20:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 46625.9688,
-   "changePct": 8.36,
+   "price": 46663.7109,
+   "changePct": 8.45,
    "prevClose": 43027.3203,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1448.95,
-   "changePct": 9.1,
+   "price": 1449.5699,
+   "changePct": 9.15,
    "prevClose": 1328.0601,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T20:02:04Z"
+   "asOf": "2026-12-06T20:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -746,6 +746,48 @@
  },
  "news": [
   {
+   "title": "AP News Summary at 2:52 p.m. EST",
+   "source": "Ellensburg Daily Record",
+   "summary": "WASHINGTON (AP) - Chuck Schumer has been a dominant force in the Democratic Party and New York politics for decades.",
+   "body": "WASHINGTON (AP) - Chuck Schumer has been a dominant force in the Democratic Party and New York politics for decades. Now the New York senator says it's time \"we pass the baton.\" The 76-year-old Senate Democratic leader said Sunday that he won't seek a sixth term in 2028. He said at a news conference in Manhattan that there's \"an exciting new generation of political leaders poised to do great things\" after the party's big wins in the November midterm elections. His decision sets in motion races for the next Senate Democratic leader and for the Senate seat he's held for nearly three decades. Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South A tornado…",
+   "sources": [
+    "http://www.dailyrecordnews.com/ap_news/us/ap-news-summary-at-2-52-p-m-est/article_00f967e8-4e81-52c9-8526-2e27c2f63904.html"
+   ],
+   "publishedAt": "2026-12-06T20:00:33Z",
+   "topic": "World",
+   "id": "D11263E80121C36CAAEF9F80282E78D3",
+   "provider": "Bigdata.com",
+   "sentiment": -0.49
+  },
+  {
+   "title": "CPC and Formosa to keep prices at pump unchanged",
+   "source": "Taipei Times Online",
+   "summary": "This week, retail gasoline prices in Taiwan are to remain at NT$31.2, NT$32.7 and NT$34.7 per liter for 92, 95 and 98-octane unleaded gasoline respectively at CPC Corp, Taiwan (&#21488;&#28771;&#20013;&#27833;) and…",
+   "body": "This week, retail gasoline prices in Taiwan are to remain at NT$31.2, NT$32.7 and NT$34.7 per liter for 92, 95 and 98-octane unleaded gasoline respectively at CPC Corp, Taiwan (&#21488;&#28771;&#20013;&#27833;) and Formosa Petrochemical Corp (&#21488;&#22609;&#30707;&#21270;) stations, the companies said. Prices of premium diesel would stay at NT$29.9 per liter at CPC stations and NT$29.7 per liter at Formosa pumps, they said. International crude oil prices fluctuated within a narrow range last week amid a mixed bag of positive and negative factors, with Iran's continued attacks on shipping in the Strait of Hormuz and Houthi strikes against Saudi Arabia infrastructure counterbalanced by…",
+   "sources": [
+    "https://www.taipeitimes.com/News/biz/archives/2026/12/07/2003868995"
+   ],
+   "publishedAt": "2026-12-06T19:45:18Z",
+   "topic": "Energy",
+   "id": "2FEFB5FB50E4B0F95763C6EBC0A7EDCA",
+   "provider": "Bigdata.com",
+   "sentiment": -0.31
+  },
+  {
+   "title": "One Month After November 4",
+   "source": "Albanian Daily News",
+   "summary": "By presenting the Trump Administration as a danger to democracy, political and media circles in Europe project the anxieties of their own history and are driven by ideological and personal antipathy; indeed, they…",
+   "body": "By presenting the Trump Administration as a danger to democracy, political and media circles in Europe project the anxieties of their own history and are driven by ideological and personal antipathy; indeed, they unfortunately remained silent in the face of similar or even more serious problems under the Biden Administration. One need not have read Tocqueville to know that the American president and his administration have very limited power in the domestic political life of the USA, and that the counterweights - the legislature, the federal judiciary and the constituent states - are very strong. Comparatively, a head of government in Europe who controls the legislative majority is far…",
+   "sources": [
+    "https://albaniandailynews.com/news/one-month-after-november-4"
+   ],
+   "publishedAt": "2026-12-06T19:25:10Z",
+   "topic": "World",
+   "id": "A90A2A4D8F1814F8E0061D29A72C0AB0",
+   "provider": "Bigdata.com",
+   "sentiment": -0.26
+  },
+  {
    "title": "The post-election 'miracle'",
    "source": "Griffin Daily News",
    "summary": "One month after the disastrous (for Republicans) mid-term elections in which \"affordability\" was a top issue, something astounding occurred.",
@@ -930,20 +972,6 @@
    "topic": "Independent"
   },
   {
-   "title": "Carman: Stuff is about to get real for the Democrats",
-   "source": "Colorado Sun",
-   "summary": "So, even without the inevitable natural disasters and unimaginable challenges, the work ahead is daunting, especially since Trump is still president and has vowed to use the veto and anything else he can find to…",
-   "body": "So, even without the inevitable natural disasters and unimaginable challenges, the work ahead is daunting, especially since Trump is still president and has vowed to use the veto and anything else he can find to throw sand in the gears of the Democrats' policymaking machinery. But regardless of the intransigent Trump, the filibuster or any other obstacles in Washington, the agenda likely could become irrelevant. Those inevitable natural disasters and unimaginable challenges are poised to steal the spotlight. November wasn't just significant because of the midterms. It was also the first time global average temperatures were 2 degrees Celsius above preindustrial levels for 15 days in a…",
-   "sources": [
-    "https://coloradosun.com/2026/12/06/democrats-elections-weiser-opinion-carman/"
-   ],
-   "publishedAt": "2026-12-06T10:55:20Z",
-   "topic": "World",
-   "id": "8A88095FCC61DA67D64C9C18CBE4FDEB",
-   "provider": "Bigdata.com",
-   "sentiment": -0.52
-  },
-  {
    "title": "Texas Gas Prices December 4: Relief This Holiday Season",
    "source": "KLAQ 95.5 FM",
    "summary": "Find the gas prices for other Texas cities here.",
@@ -956,34 +984,6 @@
    "id": "736CAAF8CBA45E08F7E64143960773EE",
    "provider": "Bigdata.com",
    "sentiment": -0.31
-  },
-  {
-   "title": "Wholesale gas prices rise 10 to 11 cents a gallon as Iran steps up tanker attacks",
-   "source": "Yahoo! Finance",
-   "summary": "Wholesale gasoline prices rose 10 to 11 cents a gallon on Dec.",
-   "body": "Wholesale gasoline prices rose 10 to 11 cents a gallon on Dec. 1 as escalating attacks on tankers traversing the Strait of Hormuz threatened to put further pressure on drivers' fuel budgets. A recent TikTok video by energy markets content creator Mr Global ( mrglobaltoo) reported a roughly 17-cent-per-gallon increase in wholesale diesel prices. Oil prices had also climbed about $4 a barrel during the day's trading - the largest daily gain since Oct. 22. Mr Global attributed the price increases to Iranian attacks on shipping. They reported approximately 20 to 25 missile launches on Nov. 30, followed by another 15 to 16 by the time the Dec. 1 video was recorded. The attacks extended to…",
-   "sources": [
-    "https://finance.yahoo.com/energy/articles/wholesale-gas-prices-rise-10-064200008.html"
-   ],
-   "publishedAt": "2026-12-06T07:16:10Z",
-   "topic": "Energy",
-   "id": "6B25A7ECBEB6F9478BE71F29C387B870",
-   "provider": "Bigdata.com",
-   "sentiment": -0.53
-  },
-  {
-   "title": "Living standards are becoming crucial for elections in the US and Europe",
-   "source": "Vijesti Online",
-   "summary": "The US president retains the power of veto, and a two-thirds majority in both houses of Congress is required to override it.",
-   "body": "The US president retains the power of veto, and a two-thirds majority in both houses of Congress is required to override it. Foreign policy remains primarily the responsibility of the executive branch. Presidents who lose their majority in the House of Representatives often turn to foreign policy issues, and a president who no longer has to face voters faces fewer constraints, not more. Americans did not vote for a return to the old policy of international engagement. Only about three in ten voters (29 percent) want the United States to take a more active role in the world, while about four in ten (43 percent) favor less involvement. About half of voters (51 percent) believe that…",
-   "sources": [
-    "https://en.vijesti.me/world-a/globus/839799/Living-standards-are-becoming-crucial-for-elections-in-the-US-and-Europe."
-   ],
-   "publishedAt": "2026-12-06T06:22:05Z",
-   "topic": "World",
-   "id": "FD4A6D273CF64AF271916DF41633224E",
-   "provider": "Bigdata.com",
-   "sentiment": -0.29
   },
   {
    "title": "Tracking Where Noncommercials Are Changing Shorts And Longs Via CoT Report",
