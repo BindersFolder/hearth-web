@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T07:02:04Z",
+ "updatedAt": "2026-12-06T07:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 43579.6602,
-   "changePct": 1.28,
+   "price": 43676.2891,
+   "changePct": 1.51,
    "prevClose": 43027.3203,
    "high52": 97860.6,
-   "low52": 41949.04,
+   "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1389.12,
-   "changePct": 4.6,
+   "price": 1390.21,
+   "changePct": 4.68,
    "prevClose": 1328.0601,
    "high52": 3446.62,
-   "low52": 1331.85,
+   "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -107,7 +107,7 @@
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -129,7 +129,7 @@
    "prevClose": 36.24,
    "note": "Gasoline 20.35 · Diesel 62.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -143,7 +143,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -157,7 +157,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -171,7 +171,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,7 +252,7 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -265,7 +265,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,7 +278,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,7 +304,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -317,7 +317,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-06T07:02:04Z"
+   "asOf": "2026-12-06T07:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -346,23 +346,14 @@
   "location": "Cornwall-on-Hudson, NY",
   "condition": "cloud",
   "conditionText": "Mostly Cloudy",
-  "temp": 44,
-  "high": 37,
-  "low": 37,
+  "temp": 42,
+  "high": 51,
+  "low": 46,
   "humidity": 79,
-  "wind": 7,
-  "summary": "Mostly cloudy, with a low around 37. North wind 3 to 8 mph, with gusts as high as 23 mph. Mostly cloudy, with a low around 37. North wind 3 to 8 mph, with gusts as high as 23 mph. Partly sunny. High near 51, with temperatures falling to around 48 in the afternoon. East wind 2 to 9 mph.",
+  "wind": 6,
+  "summary": "Partly sunny. High near 51, with temperatures falling to around 48 in the afternoon. East wind 2 to 9 mph. Rain after 10pm. Cloudy. Low around 46, with temperatures rising to around 58 overnight. Southeast wind 7 to 14 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter…",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-06T01:00:00-05:00",
-    "temp": 44,
-    "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
-    "precipPct": 0,
-    "wind": 7,
-    "humidity": 79
-   },
    {
     "time": "2026-12-06T02:00:00-05:00",
     "temp": 42,
@@ -569,34 +560,20 @@
     "precipPct": 83,
     "wind": 9,
     "humidity": 89
+   },
+   {
+    "time": "2026-12-07T01:00:00-05:00",
+    "temp": 52,
+    "condition": "rain",
+    "conditionText": "Rain",
+    "precipPct": 100,
+    "wind": 9,
+    "humidity": 93
    }
   ],
   "daily": [
    {
-    "date": "2026-12-05",
-    "low": 37,
-    "night": {
-     "low": 37,
-     "condition": "cloud",
-     "conditionText": "Mostly Cloudy",
-     "summary": "Mostly cloudy, with a low around 37. North wind 3 to 8 mph, with gusts as high as 23 mph.",
-     "precipPct": 0
-    },
-    "high": 37,
-    "conditionText": "Mostly Cloudy",
-    "condition": "cloud",
-    "summary": "Mostly cloudy, with a low around 37. North wind 3 to 8 mph, with gusts as high as 23 mph.",
-    "precipPct": 0
-   },
-   {
     "date": "2026-12-06",
-    "high": 51,
-    "condition": "cloud",
-    "conditionText": "Partly Sunny",
-    "precipPct": 3,
-    "wind": 9,
-    "windText": "E 2 to 9 mph",
-    "summary": "Partly sunny. High near 51, with temperatures falling to around 48 in the afternoon. East wind 2 to 9 mph.",
     "low": 46,
     "night": {
      "low": 46,
@@ -604,7 +581,14 @@
      "conditionText": "Rain",
      "summary": "Rain after 10pm. Cloudy. Low around 46, with temperatures rising to around 58 overnight. Southeast wind 7 to 14 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
      "precipPct": 100
-    }
+    },
+    "high": 51,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
+    "precipPct": 3,
+    "wind": 9,
+    "windText": "E 2 to 9 mph",
+    "summary": "Partly sunny. High near 51, with temperatures falling to around 48 in the afternoon. East wind 2 to 9 mph."
    },
    {
     "date": "2026-12-07",
@@ -695,10 +679,49 @@
      "summary": "A slight chance of rain before 1am. Partly cloudy, with a low around 33.",
      "precipPct": 21
     }
+   },
+   {
+    "date": "2026-12-12",
+    "high": 52,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 8,
+    "wind": 7,
+    "windText": "W 7 mph",
+    "summary": "Sunny, with a high near 52.",
+    "low": null
    }
   ]
  },
  "news": [
+  {
+   "title": "Wholesale gas prices rise 10 to 11 cents a gallon as Iran steps up tanker attacks",
+   "source": "Yahoo! News",
+   "summary": "Wholesale gasoline prices rose 10 to 11 cents a gallon on Dec.",
+   "body": "Wholesale gasoline prices rose 10 to 11 cents a gallon on Dec. 1 as escalating attacks on tankers traversing the Strait of Hormuz threatened to put further pressure on drivers' fuel budgets. A recent TikTok video by energy markets content creator Mr Global (@mrglobaltoo) reported a roughly 17-cent-per-gallon increase in wholesale diesel prices. Oil prices had also climbed about $4 a barrel during the day's trading - the largest daily gain since Oct. 22. Mr Global attributed the price increases to Iranian attacks on shipping. They reported approximately 20 to 25 missile launches on Nov. 30, followed by another 15 to 16 by the time the Dec. 1 video was recorded. The attacks extended to…",
+   "sources": [
+    "https://sg.finance.yahoo.com/news/wholesale-gas-prices-rise-10-064200008.html"
+   ],
+   "publishedAt": "2026-12-06T07:04:08Z",
+   "topic": "Energy",
+   "id": "DCB106E9F1E0A1E50383EA0B6546EFEB",
+   "provider": "Bigdata.com",
+   "sentiment": -0.49
+  },
+  {
+   "title": "Living standards are becoming crucial for elections in the US and Europe",
+   "source": "Vijesti Online",
+   "summary": "The US president retains the power of veto, and a two-thirds majority in both houses of Congress is required to override it.",
+   "body": "The US president retains the power of veto, and a two-thirds majority in both houses of Congress is required to override it. Foreign policy remains primarily the responsibility of the executive branch. Presidents who lose their majority in the House of Representatives often turn to foreign policy issues, and a president who no longer has to face voters faces fewer constraints, not more. Americans did not vote for a return to the old policy of international engagement. Only about three in ten voters (29 percent) want the United States to take a more active role in the world, while about four in ten (43 percent) favor less involvement. About half of voters (51 percent) believe that…",
+   "sources": [
+    "https://en.vijesti.me/world-a/globus/839799/Living-standards-are-becoming-crucial-for-elections-in-the-US-and-Europe."
+   ],
+   "publishedAt": "2026-12-06T06:22:05Z",
+   "topic": "World",
+   "id": "FD4A6D273CF64AF271916DF41633224E",
+   "provider": "Bigdata.com",
+   "sentiment": -0.29
+  },
   {
    "title": "Tracking Where Noncommercials Are Changing Shorts And Longs Via CoT Report",
    "source": "TalkMarkets",
@@ -826,6 +849,20 @@
    "sentiment": -0.61
   },
   {
+   "title": "CPUSA condemns provocations against Cuba! - Communist Party USA",
+   "source": "EUROPE SAYS",
+   "summary": "The Communist Party USA strongly condemns the December 4th U.S.",
+   "body": "The Communist Party USA strongly condemns the December 4th U.S. violation of Cuban airspace, marking a further escalation of the campaign against Cuban sovereignty and potential threat of U.S. military occupation. After intensifying the illegal blockade to impose conditions of starvation on the Cuban people and threatening an invasion of the island, the Trump administration has used force to assert its counter-revolutionary demands through a plane-dropped manifesto. The Trump administration intends to break the will of the Cuban people and their revolutionary process through subversion and by denying their access to basic human needs for survival. The Cuban revolution has withstood more…",
+   "sources": [
+    "https://www.europesays.com/3423814/"
+   ],
+   "publishedAt": "2026-12-05T23:00:20Z",
+   "topic": "World",
+   "id": "6652186E458ECF369D33B0B5B9B70AB3",
+   "provider": "Bigdata.com",
+   "sentiment": -0.76
+  },
+  {
    "title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
    "source": "Yahoo! Finance",
    "summary": "The \"landmark\" agreement touted as also helping global fuel supply has also been questioned.",
@@ -840,34 +877,6 @@
    "sentiment": -0.29
   },
   {
-   "title": "'STOP THREATENING': Canada's Poilievre Roars At Trump In Washington, Gives POTUS Reality Check",
-   "source": "The Times Of India",
-   "summary": "'If Trump Has Nothing To Hide...' Schumer Unleashes At Trump Over Epstein Bill; Then Turns To Vance Senate Democratic Leader Chuck Schumer intensified pressure on US President Donald Trump over the release of Jeffrey…",
-   "body": "'If Trump Has Nothing To Hide...' Schumer Unleashes At Trump Over Epstein Bill; Then Turns To Vance Senate Democratic Leader Chuck Schumer intensified pressure on US President Donald Trump over the release of Jeffrey Epstein's records, questioning why his administration continues to withhold information despite existing disclosure requirements. Schumer's remarks came as the Senate unanimously passed the Epstein Files Transparency Act II on December 2, following an overwhelming 419-4 vote in the House. The bipartisan legislation, spearheaded by Thomas Massie and Ro Khanna, would empower survivors, state prosecutors and members of Congress to take the Justice Department to court over with",
-   "sources": [
-    "https://timesofindia.indiatimes.com/videos/international/stop-threatening-canadas-poilievre-roars-at-trump-in-washington-gives-potus-reality-check/videoshow/136490755.cms"
-   ],
-   "publishedAt": "2026-12-05T22:14:52Z",
-   "topic": "World",
-   "id": "318E8BE1DC1C9EA56D6AD91FD6FF75B3",
-   "provider": "Bigdata.com",
-   "sentiment": -0.55
-  },
-  {
-   "title": "Europe prepared for Trump's next trade attack. It actually came from Congress. - POLITICO",
-   "source": "EUROPE SAYS",
-   "summary": "The prospect of the bill's becoming law has triggered a flurry of diplomatic and corporate lobbying, adding to tensions between Washington and allies already bruised by nearly two years of tariff battles.",
-   "body": "The prospect of the bill's becoming law has triggered a flurry of diplomatic and corporate lobbying, adding to tensions between Washington and allies already bruised by nearly two years of tariff battles. But European efforts to enlist help from the Trump administration haven't gotten them far. One senior EU government official described the situation as \"tricky.\" Brussels raised its concerns with the White House, the official said, only to be told: \"What do you want us to do? It's Congress. We didn't want this. They came up with it.\" \"We will have a lot of conversations with Congress about this,\" the official added, expressing worry that the MATCH Act could pass before Europeans get a…",
-   "sources": [
-    "https://www.europesays.com/europe/197746/"
-   ],
-   "publishedAt": "2026-12-05T21:52:15Z",
-   "topic": "World",
-   "id": "F4CD7FE126E242006DD1361586C9E504",
-   "provider": "Bigdata.com",
-   "sentiment": -0.38
-  },
-  {
    "title": "Turkmennebit exceeds gasoline production target by 18.2% in eleven months",
    "source": "Trend News Agency",
    "summary": "in the Lebap region in the North.",
@@ -880,20 +889,6 @@
    "id": "6A6FF23E569EE4A175D413164EDF3A67",
    "provider": "Bigdata.com",
    "sentiment": 0.25
-  },
-  {
-   "title": "Driver Near Denver Is Happy to Finally See Gas Go Below $3, Making Others Jealous",
-   "source": "AOL.com",
-   "summary": "We have all been left frustrated by gas prices recently, no matter where we are in the world.",
-   "body": "We have all been left frustrated by gas prices recently, no matter where we are in the world. The conflict in Iran and other global events have pushed prices higher and higher. The United States and the UK in particular have felt the effects of the prices at the pump. Thankfully, however, it looks like things are beginning to change. Prices do seem to be slowly coming down to levels that we can afford a bit more easily. And Reddit users have been taking to the social media site to showcase what they are paying. User SativaGummi took to Reddit to show how gas prices were near Denver, and they were relieved, to say the least. In an attached photo, they showed that prices for regular…",
-   "sources": [
-    "https://www.aol.com/articles/driver-near-denver-happy-finally-154908000.html"
-   ],
-   "publishedAt": "2026-12-05T16:13:50Z",
-   "topic": "Energy",
-   "id": "965FEBD6436AC327C998BFA000A6F135",
-   "provider": "Bigdata.com",
-   "sentiment": -0.28
   },
   {
    "title": "Newborn Dies from the Cold and a 5-year-old Drowns as Storm Devastates Gaza",
