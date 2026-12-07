@@ -1,90 +1,90 @@
 {
- "updatedAt": "2026-12-07T15:02:05Z",
+ "updatedAt": "2026-12-07T15:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 723.62,
-   "changePct": -0.07,
+   "price": 723.42,
+   "changePct": -0.1,
    "prevClose": 724.13,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 645.85,
-   "changePct": -0.53,
+   "price": 646.605,
+   "changePct": -0.41,
    "prevClose": 649.2756,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 507.7901,
-   "changePct": 0.19,
+   "price": 506.88,
+   "changePct": 0.02,
    "prevClose": 506.8024,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 274.0,
-   "changePct": -0.39,
+   "price": 273.85,
+   "changePct": -0.45,
    "prevClose": 275.08,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 46737.5781,
-   "changePct": 0.74,
+   "price": 47118.8281,
+   "changePct": 1.57,
    "prevClose": 46392.6992,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1455.22,
+   "price": 1455.3,
    "changePct": 1.69,
    "prevClose": 1431.05,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.27,
-   "changePct": -1.39,
+   "price": 83.19,
+   "changePct": -1.48,
    "prevClose": 84.44,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 92.07,
-   "changePct": -1.04,
+   "price": 91.97,
+   "changePct": -1.15,
    "prevClose": 93.04,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.2,
-   "changePct": -1.64,
+   "price": 34.19,
+   "changePct": -1.67,
    "prevClose": 34.77,
-   "note": "Gasoline 21.00 · Diesel 60.59",
+   "note": "Gasoline 20.92 · Diesel 60.73",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.499,
-   "changePct": -1.24,
+   "price": 3.492,
+   "changePct": -1.44,
    "prevClose": 3.543,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4827,
-   "changePct": -0.75,
+   "price": 2.4787,
+   "changePct": -0.91,
    "prevClose": 2.5015,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.4252,
-   "changePct": -2.47,
+   "price": 3.4266,
+   "changePct": -2.43,
    "prevClose": 3.5121,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,84 +252,84 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3799.1001,
-   "changePct": 0.18,
+   "price": 3803.6001,
+   "changePct": 0.3,
    "prevClose": 3792.1001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 45.295,
-   "changePct": -1.45,
+   "price": 45.4,
+   "changePct": -1.22,
    "prevClose": 45.96,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.57,
-   "changePct": -0.47,
+   "price": 5.563,
+   "changePct": -0.6,
    "prevClose": 5.5965,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 5.028,
-   "changePct": 0.12,
+   "price": 5.018,
+   "changePct": -0.08,
    "prevClose": 5.022,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.652,
-   "changePct": -0.37,
+   "price": 104.727,
+   "changePct": -0.29,
    "prevClose": 105.036,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 22.6,
+   "price": 22.69,
    "changePct": null,
    "prevClose": 21.65,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T15:02:05Z"
+   "asOf": "2026-12-07T15:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -746,6 +746,60 @@
  },
  "news": [
   {
+   "title": "The Dollar finally turns lower, but Gold lags",
+   "source": "Fxstreet",
+   "summary": "Oil is the link.",
+   "body": "Oil is the link. The price of oil moved higher this morning, with Brent at about $92.1, and higher oil prices feed inflation and the expectations of higher interest rates , which support the dollar. The same goes for the stock market, where a different kind of fear is at work. Stocks and the AI scare On Friday, the S&P 500 fell 1.5 percent, to 7,297.07, and the Nasdaq 100 lost 2.6 percent. Nvidia fell 7.8 percent after it delayed its quarterly report, citing material weaknesses in its internal financial controls. There's one more source of anxiety. On Thursday, the US National Security Agency and other US cybersecurity officials said that frontier AI companies had told the government…",
+   "sources": [
+    "https://www.fxstreet.com/analysis/the-dollar-finally-turns-lower-but-gold-lags-202612071450"
+   ],
+   "publishedAt": "2026-12-07T14:58:53Z",
+   "topic": "Markets",
+   "id": "B8F5B49783BDF1341812F7C077DC328F",
+   "provider": "Bigdata.com",
+   "sentiment": -0.69
+  },
+  {
+   "title": "US stock markets launch overnight trading",
+   "source": "ABC 7 News TV",
+   "summary": "NEW YORK -- Major U.S.",
+   "body": "NEW YORK -- Major U.S. financial exchanges will extend trading to overnight hours starting late Sunday in a move mostly intended to serve overseas investors. Overnight trading is already possible through some brokerages and private venues, but the move by the New York Stock Exchange's ARCA platform, the Nasdaq, and others is intended to provide access to deeper and more transparent markets. Investors should see real-time, transparent pricing that isn't currently available, the exchanges say. \"Global investor behavior is changing, and investors increasingly expect access to U.S. markets that aligns with their own time zones and information cycles,\" Nasdaq's Chuck Mack, senior vice…",
+   "sources": [
+    "https://abc7news.com/post/us-stock-markets-launch-overnight-trading-late-sunday/20126657/"
+   ],
+   "publishedAt": "2026-12-07T14:52:00Z",
+   "topic": "Markets",
+   "id": "833D282DD5C6CADFAFADC7492830DED9",
+   "provider": "Bigdata.com",
+   "sentiment": 0.01
+  },
+  {
+   "title": "Vile Rants of Trump's Religious Freedom Pick Cissie Graham Lynch Exposed",
+   "source": "Yahoo! News",
+   "summary": "Lynch has called the LGBTQ+ community \"one of the most dangerous threats to America,\" claiming on her podcast in 2023 that \"they have to recruit because they can't reproduce.\" During that same episode, she revived…",
+   "body": "Lynch has called the LGBTQ+ community \"one of the most dangerous threats to America,\" claiming on her podcast in 2023 that \"they have to recruit because they can't reproduce.\" During that same episode, she revived debunked rumors about a whispered instruction for teenagers to strip in and the word \"sex\" supposedly visible in a cloud of dust during . Utah Republican John Curtis helped advance her nomination in last week's 12-9 party-line vote by the Senate Foreign Relations Committee despite misgivings about remarks she has made about Mormonism. He has not committed to confirming her. Lynch told CNN she would \"advocate, defend and fight for all who are persecuted for their faith around…",
+   "sources": [
+    "https://nz.news.yahoo.com/vile-rants-trump-religious-freedom-132100314.html"
+   ],
+   "publishedAt": "2026-12-07T14:09:32Z",
+   "topic": "World",
+   "id": "37D481301CB6B92C91D6BA1DD6F0D99C",
+   "provider": "Bigdata.com",
+   "sentiment": -0.38
+  },
+  {
+   "title": "Sector Update: Energy",
+   "source": "MT Newswires",
+   "summary": "09:08 AM EST, 12/07/2026 (MT Newswires) -- Energy stocks were advancing premarket Monday, with the State Street Energy Select Sector SPDR ETF (XLE) up 0.6%.",
+   "body": "09:08 AM EST, 12/07/2026 (MT Newswires) -- Energy stocks were advancing premarket Monday, with the State Street Energy Select Sector SPDR ETF (XLE) up 0.6%. The United States Oil Fund (USO) was 0.3% higher and the United States Natural Gas Fund (UNG) was down 1.6%. Front-month US West Texas Intermediate crude oil was 0.4% higher at $83.49 per barrel at the New York Mercantile Exchange. Global benchmark North Sea Brent crude oil rose 0.7% to $92.31 per barrel, and natural gas futures were down 2.7% at $3.49 per 1 million British Thermal Units. BKV (BKV) shares were down more than 6% after the company said it agreed to acquire certain Eagle Ford assets from SM Energy (SM) for $2 billion…",
+   "sources": [],
+   "publishedAt": "2026-12-07T14:08:05Z",
+   "topic": "Energy",
+   "id": "DD8698C8DB175B2EF09D8F929619174E",
+   "provider": "Bigdata.com",
+   "sentiment": -0.05
+  },
+  {
    "title": "Price Increases for Gasoline, Diesel and Heating Oil",
    "source": "Ground News",
    "summary": "At midnight, the prices of all three regulated petroleum products will increase.",
@@ -816,20 +870,6 @@
    "sentiment": -0.29
   },
   {
-   "title": "U.S. investment-grade bond market overtakes mortgages as AI borrowing surges",
-   "source": "Traders Union",
-   "summary": "U.S.",
-   "body": "U.S. investment-grade bond market overtakes mortgages as AI borrowing surges",
-   "sources": [
-    "https://tradersunion.com/news/economic-data/show/4593551-us-bond-market-ai-borrowing/"
-   ],
-   "publishedAt": "2026-12-07T12:41:47Z",
-   "topic": "Markets",
-   "id": "E4639AFEDAE62D41DCAA3F2E9F9F24C8",
-   "provider": "Bigdata.com",
-   "sentiment": -0.32
-  },
-  {
    "title": "First Draft: Will AOC Run for Senate… and AES for President?",
    "source": "Zeteo",
    "summary": "Chuck Schumer’s retirement call set off talk about where Alexandria Ocasio-Cortez and Abdul El-Sayed might aim",
@@ -867,20 +907,6 @@
    "id": "5A053368ADBB0C2BA0B1B738A37CFF12",
    "provider": "Bigdata.com",
    "sentiment": -0.48
-  },
-  {
-   "title": "Trump's New Mouthpiece Explodes Over Embarrassing Leak",
-   "source": "Yahoo! News",
-   "summary": "Donald Trump's new mouthpiece has already lost it in a cringe meltdown.",
-   "body": "Donald Trump's new mouthpiece has already lost it in a cringe meltdown. Mike Waltz hasn't even started his job as White House press secretary yet, but he's already blown up at The Wall Street Journal over its reporting. Waltz will return to Trump's inner circle on Jan. 1, after spending over a year as the U.S. ambassador to the United Nations. He was ousted as Trump's national security adviser in May 2025 in the wake of the SignalGate scandal in which he added a journalist to a group chat with senior government officials discussing U.S. strikes on Houthi militants in Yemen. The Journal cited U.S. officials and people close to the former Florida congressman, who said Waltz viewed his…",
-   "sources": [
-    "https://uk.news.yahoo.com/trump-mouthpiece-explodes-over-embarrassing-112454726.html"
-   ],
-   "publishedAt": "2026-12-07T12:02:14Z",
-   "topic": "World",
-   "id": "1E19FE3114AC98100E0BEF8861801451",
-   "provider": "Bigdata.com",
-   "sentiment": -0.5
   },
   {
    "title": "Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza",
@@ -934,20 +960,6 @@
    "sentiment": 0.02
   },
   {
-   "title": "Russia's Tatneft the latest to limit fuel sales after Ukrainian refinery attacks",
-   "source": "Fidelity",
-   "summary": "Tatneft caps gasoline sales for motorists at 50 litres Ukrainian strikes have prompted fuel crunch Russian gasoline output dropped nearly 25% in November Dec 7 (Reuters) - Russian oil major Tatneft has become the…",
-   "body": "Tatneft caps gasoline sales for motorists at 50 litres Ukrainian strikes have prompted fuel crunch Russian gasoline output dropped nearly 25% in November Dec 7 (Reuters) - Russian oil major Tatneft has become the latest company to introduce nationwide limits on fuel sales, restricting customers to buying 50 litres of gasoline per visit, as Ukrainian strikes on oil refineries disrupt fuel production. A new wave of fuel shortages began to sweep across Russia last month after Ukraine stepped up its attacks on energy infrastructure following a brief lull prompted by US President Donald Trump's announcement of an energy truce between Moscow and Kyiv in October. Earlier this month, Russian oil…",
-   "sources": [
-    "https://www.fidelity.com/news/article/company-news/202612070400RTRSNEWSCOMBINED_L8N47I0IH_1"
-   ],
-   "publishedAt": "2026-12-07T09:45:27Z",
-   "topic": "Energy",
-   "id": "530DF63E84FE53B15675381A0EA56EF5",
-   "provider": "Bigdata.com",
-   "sentiment": -0.75
-  },
-  {
    "title": "Euro holds marginal gains despite downbeat German Factory Orders",
    "source": "FXStreet News",
    "summary": "Later in the day, the focus will be on the final reading of third-quarter Eurozone Gross Domestic Product (GDP).",
@@ -958,20 +970,6 @@
    "id": "F865C794FA7875C6698594A3C4485533",
    "provider": "Bigdata.com",
    "sentiment": 0.12
-  },
-  {
-   "title": "AP Top Financial News at 12:03 a.m. EST",
-   "source": "Yahoo! Finance",
-   "summary": "US stock markets to launch overnight trading late Sunday",
-   "body": "US stock markets to launch overnight trading late Sunday",
-   "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/ap-top-financial-news-12-050000537.html"
-   ],
-   "publishedAt": "2026-12-07T05:27:55Z",
-   "topic": "Markets",
-   "id": "9039DC7B5F4ACE65283F5BC062D93DA5",
-   "provider": "Bigdata.com",
-   "sentiment": 0.04
   },
   {
    "title": "The Trump Era Is Evil: We Should Say It Out Loud",
