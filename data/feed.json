@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T02:02:11Z",
+ "updatedAt": "2026-12-07T02:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 47088.5,
-   "changePct": 1.64,
+   "price": 46831.5508,
+   "changePct": 1.08,
    "prevClose": 46330.0,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1459.73,
-   "changePct": 1.5,
+   "price": 1452.5,
+   "changePct": 1.0,
    "prevClose": 1438.12,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.87,
-   "changePct": 0.87,
+   "price": 84.02,
+   "changePct": 1.05,
    "prevClose": 83.15,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 92.52,
-   "changePct": 0.97,
+   "price": 92.62,
+   "changePct": 1.08,
    "prevClose": 91.63,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.55,
-   "changePct": 0.76,
+   "price": 34.62,
+   "changePct": 0.96,
    "prevClose": 34.29,
-   "note": "Gasoline 20.58 · Diesel 62.50",
+   "note": "Gasoline 20.64 · Diesel 62.59",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.511,
-   "changePct": -2.04,
+   "price": 3.524,
+   "changePct": -1.67,
    "prevClose": 3.584,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4869,
-   "changePct": 0.91,
+   "price": 2.4918,
+   "changePct": 1.11,
    "prevClose": 2.4644,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.485,
-   "changePct": 0.72,
+   "price": 3.4906,
+   "changePct": 0.88,
    "prevClose": 3.46,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3781.7,
-   "changePct": -0.04,
+   "price": 3797.0,
+   "changePct": 0.36,
    "prevClose": 3783.3,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 46.09,
-   "changePct": -0.07,
+   "price": 46.345,
+   "changePct": 0.48,
    "prevClose": 46.123,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.6175,
-   "changePct": -0.67,
+   "price": 5.625,
+   "changePct": -0.54,
    "prevClose": 5.6555,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.972,
-   "changePct": 0.03,
+   "price": 104.997,
+   "changePct": 0.05,
    "prevClose": 104.945,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T02:02:11Z"
+   "asOf": "2026-12-07T02:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -346,12 +346,12 @@
   "location": "Cornwall-on-Hudson, NY",
   "condition": "rain",
   "conditionText": "Chance Light Rain",
-  "temp": 47,
+  "temp": 48,
   "high": 50,
   "low": 47,
-  "humidity": 76,
-  "wind": 9,
-  "summary": "Rain after 7pm. Cloudy. Low around 47, with temperatures rising to around 59 overnight. Southeast wind 9 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible. Rain after 7pm. Cloudy. Low around 47, with temperatures rising to…",
+  "humidity": 80,
+  "wind": 10,
+  "summary": "Rain. Cloudy. Low around 47, with temperatures rising to around 59 overnight. Southeast wind 9 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible. Rain. Cloudy. Low around 47, with temperatures rising to around 59 overnight.…",
   "alerts": [
    {
     "title": "Wind Advisory",
@@ -398,15 +398,6 @@
    }
   ],
   "hourly": [
-   {
-    "time": "2026-12-06T20:00:00-05:00",
-    "temp": 47,
-    "condition": "rain",
-    "conditionText": "Chance Light Rain",
-    "precipPct": 32,
-    "wind": 9,
-    "humidity": 76
-   },
    {
     "time": "2026-12-06T21:00:00-05:00",
     "temp": 48,
@@ -613,6 +604,15 @@
     "precipPct": 0,
     "wind": 13,
     "humidity": 51
+   },
+   {
+    "time": "2026-12-07T20:00:00-05:00",
+    "temp": 43,
+    "condition": "clearNight",
+    "conditionText": "Mostly Clear",
+    "precipPct": 0,
+    "wind": 12,
+    "humidity": 53
    }
   ],
   "daily": [
@@ -623,13 +623,13 @@
      "low": 47,
      "condition": "rain",
      "conditionText": "Heavy Rain",
-     "summary": "Rain after 7pm. Cloudy. Low around 47, with temperatures rising to around 59 overnight. Southeast wind 9 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
+     "summary": "Rain. Cloudy. Low around 47, with temperatures rising to around 59 overnight. Southeast wind 9 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
      "precipPct": 100
     },
     "high": 50,
     "conditionText": "Heavy Rain",
     "condition": "rain",
-    "summary": "Rain after 7pm. Cloudy. Low around 47, with temperatures rising to around 59 overnight. Southeast wind 9 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
+    "summary": "Rain. Cloudy. Low around 47, with temperatures rising to around 59 overnight. Southeast wind 9 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
     "precipPct": 100
    },
    {
@@ -744,18 +744,88 @@
  },
  "news": [
   {
-   "title": "Russian deputy prime minister says domestic fuel market conditions remain difficult following Ukrainian attacks",
-   "source": "EUROPE SAYS",
-   "summary": "On gasoline imports, Novak said they are determined by domestic market needs and adjusted to maintain a supply-demand balance.",
-   "body": "On gasoline imports, Novak said they are determined by domestic market needs and adjusted to maintain a supply-demand balance. \"Gasoline imports are provided depending on the domestic market needs and the balance, depending on the volumes required to supply the domestic market,\" he said. Novak also said that OPEC+ countries will keep their oil production targets unchanged in the first quarter of 2027 pending a new decision. \"Those that are in effect now, nothing is changing,\" he said. He said eight countries have already restored output and that voluntary restrictions no longer apply to them. Russia's fuel market has come under pressure this year as Ukrainian drone attacks have forced…",
+   "title": "Brent Crude Surges Past $92 Per Barrel As Oil Tankers In Strait Of Hormuz Explode",
+   "source": "BQ Prime",
+   "summary": "The kingdom also reduced January prices for buyers in Northwest Europe and the Mediterranean by $1 per barrel.",
+   "body": "The kingdom also reduced January prices for buyers in Northwest Europe and the Mediterranean by $1 per barrel. Prices for North American customers remained unchanged. More crude availability has given Asian buyers greater negotiating power. At the same time, weaker profits from processing crude into products such as diesel and gasoline have reduced refiners' willingness to pay higher prices. Aramco has responded through spot tenders and ship-to-ship transfers to expand sales and regain market share. The kingdom has also restored much of the capacity of its East-West pipeline, allowing crude exports through the Red Sea. Meanwhile, OPEC and its allies have deferred decisions on members'…",
    "sources": [
-    "https://www.europesays.com/russia/98841/"
+    "https://www.ndtvprofit.com/markets/oil-prices-today-brent-crude-surges-past-92-per-barrel-as-tankers-in-strait-of-hormuz-explode-after-attacks-12427033?pfrom=home-business_topstories"
    ],
-   "publishedAt": "2026-12-07T01:03:34Z",
+   "publishedAt": "2026-12-07T01:51:59Z",
    "topic": "Energy",
-   "id": "8FE774FA055AF8913B1584B0C8395EF3",
+   "id": "F24E6180862447587AED8297CACE109B",
    "provider": "Bigdata.com",
-   "sentiment": -0.48
+   "sentiment": -0.11
+  },
+  {
+   "title": "Almonty Industries Inc. - The tungsten surge that hasn't started yet",
+   "source": "PubT",
+   "summary": "Tungsten markets Michael Dornhofer, ISBP - assessment as of 4 November, 2026 The upward trend of tungsten prices continues.",
+   "body": "Tungsten markets Michael Dornhofer, ISBP - assessment as of 4 November, 2026 The upward trend of tungsten prices continues. Meanwhile, an APT price of about USD 3000 (CIF Rotterdam or CIF Baltimore) has become quite normal. And in China, domestic prices are going up again. In recent weeks, I received a lot of questions about whether the outcome of the midterm elections in the US might have any impact on the future tungsten market. I'm not an expert in politics, especially not US politics. But even before the election, I had some doubts whether all the stories about hundreds of millions of dollars \"promised\" by the US government to support tungsten projects could be realistic. I doubted…",
+   "sources": [
+    "https://almonty.com/the-tungsten-surge-that-hasnt-started-yet/"
+   ],
+   "publishedAt": "2026-12-07T01:37:57Z",
+   "topic": "World",
+   "id": "8A10523FFC9E8CC1E4859684CB4D3B93",
+   "provider": "Bigdata.com",
+   "sentiment": -0.13
+  },
+  {
+   "title": "The Short List: What to know about the week ahead",
+   "source": "The Buffalo News",
+   "summary": "It will be another busy week in Western New York.",
+   "body": "It will be another busy week in Western New York. We'll be taking a look at gas prices, the long timeline of the Buffalo Public Schools closure plan and a",
+   "sources": [
+    "https://buffalonews.com/news/local/column/article_eb5a87c0-03e8-4511-a217-e537e69b6787.html"
+   ],
+   "publishedAt": "2026-12-07T01:30:09Z",
+   "topic": "Energy",
+   "id": "6C1E41C31E46381CA3F1960698D83ED2",
+   "provider": "Bigdata.com",
+   "sentiment": -0.17
+  },
+  {
+   "title": "Santos (ASX:STO): ASX 50 Energy Producer Welcomes MidOcean Onto Its Register",
+   "source": "Kalkine Media",
+   "summary": "Crude markets were active through the week.",
+   "body": "Crude markets were active through the week. Brent climbed early on renewed Middle East disruption, then eased as the OPEC + group postponed output-policy decisions amid concern about a supply surplus. By Friday, Brent had finished the week lower and eased again in the final session. For an integrated gas producer, crude movements feed through to oil-linked LNG contracts with a lag, so a softer week does not translate immediately into realised prices. The broader picture of elevated energy-security concern remains the more relevant backdrop for long-dated gas assets, which are typically valued on decades of output rather than a single week of trading. Earlier Corporate Interest in Santos…",
+   "sources": [
+    "https://kalkinemedia.com/au/stocks/oil-gas/santos-asxsto-asx-50-energy-producer-welcomes-midocean-onto-its-register"
+   ],
+   "publishedAt": "2026-12-07T01:23:22Z",
+   "topic": "Energy",
+   "id": "621E3C48C79905E6C5827ED5ADCDE895",
+   "provider": "Bigdata.com",
+   "sentiment": -0.42
+  },
+  {
+   "title": "Oil prices steady after two-day decline as Gulf tensions persist",
+   "source": "Yahoo! Finance",
+   "summary": "The incidents followed a series of attacks on commercial shipping around the UAE coastline, including near Fujairah and Khor Fakkan.",
+   "body": "The incidents followed a series of attacks on commercial shipping around the UAE coastline, including near Fujairah and Khor Fakkan. Oil prices had come under pressure last week after U.S. government data showed commercial crude inventories increased by 3.3 million barrels to 422.2 million barrels in the week ended Nov. 27. Gasoline and distillate inventories also rose, adding to concerns about near-term demand and product availability. A weaker-than-expected U.S. employment report also weighed on prices on Friday, with November payrolls declining by 6,000 against economists' expectations for an increase of 90,000. The data raised questions about the strength of the world's largest oil…",
+   "sources": [
+    "https://finance.yahoo.com/energy/articles/oil-prices-steady-two-day-010509427.html"
+   ],
+   "publishedAt": "2026-12-07T01:22:04Z",
+   "topic": "Energy",
+   "id": "F65240536CCFC86FC4F93965E7882E0E",
+   "provider": "Bigdata.com",
+   "sentiment": -0.66
+  },
+  {
+   "title": "Oil market slips for third session as supply outlook improves",
+   "source": "Traders Union",
+   "summary": "Oil market slips for third session as supply outlook improves",
+   "body": "Oil market slips for third session as supply outlook improves",
+   "sources": [
+    "https://tradersunion.com/news/commodities/show/4584306-oil-market-slips-supply-outlook/"
+   ],
+   "publishedAt": "2026-12-07T01:11:19Z",
+   "topic": "Energy",
+   "id": "68F51E2E1C30A2B2324A7AAC3AB11A3E",
+   "provider": "Bigdata.com",
+   "sentiment": -0.09
   },
   {
    "title": "Oil slips for third session on concerns about rising supplies, US economy",
@@ -828,20 +898,6 @@
    "sentiment": -0.59
   },
   {
-   "title": "A Glance of China Oil Market 20261207",
-   "source": "Mysteel",
-   "summary": "On the demand end, the gasoline consumption is likely to remain flat for the lack of holiday support, but falling retail prices are expected to marginally boost end-market consumption.",
-   "body": "On the demand end, the gasoline consumption is likely to remain flat for the lack of holiday support, but falling retail prices are expected to marginally boost end-market consumption. For gasoil, falling temperature will curb outdoor activities in northern China, while rigid demand still exists in the southern China region.",
-   "sources": [
-    "https://www.mysteel.net/news/5151996-a-glance-of-china-oil-market-20261207"
-   ],
-   "publishedAt": "2026-12-07T00:31:00Z",
-   "topic": "Energy",
-   "id": "0E0683466E3CB4AE0C5B6F9FFEC486A3",
-   "provider": "Bigdata.com",
-   "sentiment": -0.24
-  },
-  {
    "title": "News Analysis: What's behind improving US public views of China?",
    "source": "CGTN",
    "summary": "Political differences also persist, but signs of moderation can be seen across party lines.",
@@ -854,20 +910,6 @@
    "id": "10E0095FA76FAE7ACA1A80CCB3E8B7B3",
    "provider": "Bigdata.com",
    "sentiment": 0.08
-  },
-  {
-   "title": "Motorists in 5 states could face another hit to their wallets as fuel tax breaks expire",
-   "source": "Yahoo! News",
-   "summary": "Gas prices remain above prewar levels Gasoline prices have eased from their recent highs, offering some relief to American motorists.",
-   "body": "Gas prices remain above prewar levels Gasoline prices have eased from their recent highs, offering some relief to American motorists. According to AAA's December 3, 2026, report, the national average for regular gasoline had fallen to approximately $3.50 per gallon. Despite the decline, gasoline remains more expensive than during the same period last year, when the national average dropped below $3. Returning state fuel taxes could offset some recent savings. Holiday travel could become more expensive December is already an expensive month for households, with gift purchases, holiday meal preparation, and visits to relatives. Higher gasoline taxes could add another expense for families…",
-   "sources": [
-    "https://www.yahoo.com/news/us/articles/motorists-5-states-could-face-000000159.html"
-   ],
-   "publishedAt": "2026-12-07T00:04:53Z",
-   "topic": "Energy",
-   "id": "7FF01363906181796ACCB945DA69848F",
-   "provider": "Bigdata.com",
-   "sentiment": -0.36
   },
   {
    "title": "The Trump Era Is Evil: We Should Say It Out Loud",
@@ -893,34 +935,6 @@
    "id": "D73E7F443C3B0779992106CDBB56493D",
    "provider": "Bigdata.com",
    "sentiment": -0.65
-  },
-  {
-   "title": "The post-election 'miracle'",
-   "source": "The Express",
-   "summary": "One month after the disastrous (for Republicans) mid-term elections in which\"affordability\" was a top issue, something astounding occurred.",
-   "body": "One month after the disastrous (for Republicans) mid-term elections in which\"affordability\" was a top issue, something astounding occurred. Without the help of Democrats, who have yet to assume congressional majoritystatus, prices on some things are coming down. I was in Louisiana last week and to my surprise a gallon of regular gasoline at one station was $2.68. Mid-grade was just over $3 and premium was well below $4. Diesel prices were just under $5. Diesel is still higher than it was a year ago, but less than what Democrats were screaming about before the election, which they blamed on President Trump. When gas and other prices were much higher during the Biden administration,…",
-   "sources": [
-    "https://www.lockhaven.com/opinion/columns/2026/12/the-post-election-miracle/"
-   ],
-   "publishedAt": "2026-12-06T21:55:57Z",
-   "topic": "Energy",
-   "id": "94D2A26C28A6D792C0FE40C5A4429D7D",
-   "provider": "Bigdata.com",
-   "sentiment": -0.22
-  },
-  {
-   "title": "CPC and Formosa to keep prices at pump unchanged",
-   "source": "Taipei Times Online",
-   "summary": "This week, retail gasoline prices in Taiwan are to remain at NT$31.2, NT$32.7 and NT$34.7 per liter for 92, 95 and 98-octane unleaded gasoline respectively at CPC Corp, Taiwan (&#21488;&#28771;&#20013;&#27833;) and…",
-   "body": "This week, retail gasoline prices in Taiwan are to remain at NT$31.2, NT$32.7 and NT$34.7 per liter for 92, 95 and 98-octane unleaded gasoline respectively at CPC Corp, Taiwan (&#21488;&#28771;&#20013;&#27833;) and Formosa Petrochemical Corp (&#21488;&#22609;&#30707;&#21270;) stations, the companies said. Prices of premium diesel would stay at NT$29.9 per liter at CPC stations and NT$29.7 per liter at Formosa pumps, they said. International crude oil prices fluctuated within a narrow range last week amid a mixed bag of positive and negative factors, with Iran's continued attacks on shipping in the Strait of Hormuz and Houthi strikes against Saudi Arabia infrastructure counterbalanced by…",
-   "sources": [
-    "https://www.taipeitimes.com/News/biz/archives/2026/12/07/2003868995"
-   ],
-   "publishedAt": "2026-12-06T19:45:18Z",
-   "topic": "Energy",
-   "id": "2FEFB5FB50E4B0F95763C6EBC0A7EDCA",
-   "provider": "Bigdata.com",
-   "sentiment": -0.31
   },
   {
    "title": "One Month After November 4",
@@ -982,20 +996,6 @@
    "id": "2DB01F6EAEB70A73F21445456726FF1E",
    "provider": "Bigdata.com",
    "sentiment": -0.56
-  },
-  {
-   "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-   "source": "CNBC.com",
-   "summary": "Overnight trading will then begin at 9 p.m.",
-   "body": "Overnight trading will then begin at 9 p.m. ET this Sunday. \"Consumers increasingly expect access on demand,\" Morgan Stanley analyst Michael Cyprys said in a note this week. \"One can order something on Amazon at midnight, send money instantly, or access almost any other digital service when needed, yet financial markets still operate around more limited hours. U.S. equities are beginning to catch up.\" The shift reflects pressure from the 24/7 cryptocurrency market and the longer-term potential of tokenized securities. While 24/7 blockchain-based markets represent a more fundamental change to financial infrastructure, 23/5 trading is a nearer-term evolution within the existing U.S. equity…",
-   "sources": [
-    "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
-   ],
-   "publishedAt": "2026-12-06T14:05:22Z",
-   "topic": "Markets",
-   "id": "A97588B70A7663E117A0DCFC461C7629",
-   "provider": "Bigdata.com",
-   "sentiment": -0.09
   },
   {
    "title": "MAGA Fanatic With a “Messiah Complex”: The Pilot Who Invaded Cuba’s Airspace",
