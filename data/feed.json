@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T08:02:04Z",
+ "updatedAt": "2026-12-07T08:05:39Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 48058.9414,
-   "changePct": 3.59,
-   "prevClose": 46392.6992,
+   "price": 48064.8203,
+   "changePct": 3.61,
+   "prevClose": 46388.3984,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1494.17,
-   "changePct": 4.41,
-   "prevClose": 1431.05,
+   "price": 1496.8101,
+   "changePct": 4.61,
+   "prevClose": 1430.8101,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 84.41,
-   "changePct": 0.23,
-   "prevClose": 84.22,
+   "price": 84.43,
+   "changePct": -0.01,
+   "prevClose": 84.44,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 92.85,
-   "changePct": -0.03,
-   "prevClose": 92.88,
+   "price": 92.9,
+   "changePct": -0.15,
+   "prevClose": 93.04,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.77,
-   "changePct": 0.0,
+   "price": 34.7,
+   "changePct": -0.2,
    "prevClose": 34.77,
-   "note": "Gasoline 20.65 · Diesel 63.01",
+   "note": "Gasoline 20.63 · Diesel 62.84",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.496,
-   "changePct": -0.85,
-   "prevClose": 3.526,
+   "price": 3.494,
+   "changePct": -1.38,
+   "prevClose": 3.543,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5015,
-   "changePct": 0.16,
-   "prevClose": 2.4975,
+   "price": 2.5014,
+   "changePct": -0.0,
+   "prevClose": 2.5015,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.51,
-   "changePct": 0.16,
-   "prevClose": 3.5045,
+   "price": 3.5065,
+   "changePct": -0.16,
+   "prevClose": 3.5121,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3796.5,
-   "changePct": -0.13,
-   "prevClose": 3801.6001,
+   "price": 3794.6001,
+   "changePct": 0.07,
+   "prevClose": 3792.1001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 46.01,
-   "changePct": -0.62,
-   "prevClose": 46.295,
+   "price": 45.965,
+   "changePct": 0.01,
+   "prevClose": 45.96,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.6005,
-   "changePct": -0.22,
-   "prevClose": 5.613,
+   "price": 5.5985,
+   "changePct": 0.04,
+   "prevClose": 5.5965,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.937,
-   "changePct": -0.08,
-   "prevClose": 105.025,
+   "price": 104.921,
+   "changePct": -0.11,
+   "prevClose": 105.036,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T08:02:04Z"
+   "asOf": "2026-12-07T08:05:39Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -345,13 +345,13 @@
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "rain",
-  "conditionText": "Heavy Rain",
-  "temp": 52,
-  "high": 46,
-  "low": 46,
-  "humidity": 100,
-  "wind": 13,
-  "summary": "Rain. Cloudy. Low around 46, with temperatures rising to around 58 overnight. Southeast wind 12 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible. Rain. Cloudy. Low around 46, with temperatures rising to around 58 overnight.…",
+  "conditionText": "Light Rain",
+  "temp": 58,
+  "high": 68,
+  "low": 33,
+  "humidity": 87,
+  "wind": 14,
+  "summary": "Rain likely before 1pm. Mostly sunny. High near 68, with temperatures falling to around 47 in the afternoon. Southwest wind 12 to 23 mph, with gusts as high as 44 mph. Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible. Mostly clear. Low around 33, with temperatures rising to…",
   "alerts": [
    {
     "title": "Wind Advisory",
@@ -399,47 +399,38 @@
   ],
   "hourly": [
    {
-    "time": "2026-12-07T02:00:00-05:00",
-    "temp": 52,
-    "condition": "rain",
-    "conditionText": "Heavy Rain",
-    "precipPct": 100,
-    "wind": 13,
-    "humidity": 100
-   },
-   {
     "time": "2026-12-07T03:00:00-05:00",
-    "temp": 55,
+    "temp": 58,
     "condition": "rain",
-    "conditionText": "Heavy Rain",
+    "conditionText": "Light Rain",
     "precipPct": 100,
     "wind": 14,
-    "humidity": 96
+    "humidity": 87
    },
    {
     "time": "2026-12-07T04:00:00-05:00",
-    "temp": 57,
+    "temp": 59,
     "condition": "rain",
-    "conditionText": "Heavy Rain",
-    "precipPct": 79,
+    "conditionText": "Light Rain Likely",
+    "precipPct": 70,
     "wind": 15,
-    "humidity": 93
+    "humidity": 87
    },
    {
     "time": "2026-12-07T05:00:00-05:00",
-    "temp": 58,
+    "temp": 59,
     "condition": "rain",
-    "conditionText": "Heavy Rain",
-    "precipPct": 79,
+    "conditionText": "Light Rain Likely",
+    "precipPct": 70,
     "wind": 14,
-    "humidity": 93
+    "humidity": 90
    },
    {
     "time": "2026-12-07T06:00:00-05:00",
     "temp": 59,
     "condition": "rain",
-    "conditionText": "Heavy Rain Likely",
-    "precipPct": 56,
+    "conditionText": "Light Rain Likely",
+    "precipPct": 70,
     "wind": 13,
     "humidity": 93
    },
@@ -447,8 +438,8 @@
     "time": "2026-12-07T07:00:00-05:00",
     "temp": 60,
     "condition": "rain",
-    "conditionText": "Chance Rain Showers",
-    "precipPct": 49,
+    "conditionText": "Chance Light Rain",
+    "precipPct": 50,
     "wind": 12,
     "humidity": 93
    },
@@ -456,95 +447,95 @@
     "time": "2026-12-07T08:00:00-05:00",
     "temp": 60,
     "condition": "rain",
-    "conditionText": "Chance Rain Showers",
-    "precipPct": 49,
+    "conditionText": "Chance Light Rain",
+    "precipPct": 50,
     "wind": 12,
-    "humidity": 100
+    "humidity": 96
    },
    {
     "time": "2026-12-07T09:00:00-05:00",
     "temp": 64,
     "condition": "rain",
-    "conditionText": "Chance Rain Showers",
-    "precipPct": 46,
+    "conditionText": "Chance Light Rain",
+    "precipPct": 50,
     "wind": 13,
     "humidity": 87
    },
    {
     "time": "2026-12-07T10:00:00-05:00",
-    "temp": 67,
+    "temp": 66,
     "condition": "rain",
-    "conditionText": "Chance Rain Showers",
-    "precipPct": 33,
+    "conditionText": "Slight Chance Light Rain",
+    "precipPct": 24,
     "wind": 14,
     "humidity": 78
    },
    {
     "time": "2026-12-07T11:00:00-05:00",
-    "temp": 66,
+    "temp": 64,
     "condition": "rain",
-    "conditionText": "Chance Rain Showers",
-    "precipPct": 33,
+    "conditionText": "Slight Chance Light Rain",
+    "precipPct": 24,
     "wind": 17,
-    "humidity": 73
+    "humidity": 70
    },
    {
     "time": "2026-12-07T12:00:00-05:00",
-    "temp": 65,
+    "temp": 62,
     "condition": "rain",
-    "conditionText": "Chance Rain Showers",
-    "precipPct": 33,
+    "conditionText": "Slight Chance Light Rain",
+    "precipPct": 24,
     "wind": 21,
-    "humidity": 65
+    "humidity": 60
    },
    {
     "time": "2026-12-07T13:00:00-05:00",
-    "temp": 63,
+    "temp": 59,
     "condition": "sun",
     "conditionText": "Mostly Sunny",
-    "precipPct": 8,
+    "precipPct": 0,
     "wind": 23,
-    "humidity": 58
+    "humidity": 55
    },
    {
     "time": "2026-12-07T14:00:00-05:00",
-    "temp": 58,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
-    "precipPct": 8,
-    "wind": 23,
-    "humidity": 57
-   },
-   {
-    "time": "2026-12-07T15:00:00-05:00",
     "temp": 55,
     "condition": "sun",
-    "conditionText": "Mostly Sunny",
-    "precipPct": 8,
+    "conditionText": "Sunny",
+    "precipPct": 0,
     "wind": 23,
     "humidity": 53
    },
    {
+    "time": "2026-12-07T15:00:00-05:00",
+    "temp": 53,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 0,
+    "wind": 23,
+    "humidity": 50
+   },
+   {
     "time": "2026-12-07T16:00:00-05:00",
-    "temp": 52,
+    "temp": 50,
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 0,
     "wind": 21,
-    "humidity": 50
+    "humidity": 48
    },
    {
     "time": "2026-12-07T17:00:00-05:00",
-    "temp": 49,
+    "temp": 47,
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 0,
     "wind": 18,
-    "humidity": 50
+    "humidity": 49
    },
    {
     "time": "2026-12-07T18:00:00-05:00",
-    "temp": 46,
+    "temp": 45,
     "condition": "clearNight",
     "conditionText": "Mostly Clear",
     "precipPct": 0,
@@ -553,7 +544,7 @@
    },
    {
     "time": "2026-12-07T19:00:00-05:00",
-    "temp": 45,
+    "temp": 44,
     "condition": "clearNight",
     "conditionText": "Mostly Clear",
     "precipPct": 0,
@@ -562,36 +553,36 @@
    },
    {
     "time": "2026-12-07T20:00:00-05:00",
-    "temp": 43,
-    "condition": "clearNight",
-    "conditionText": "Mostly Clear",
-    "precipPct": 0,
-    "wind": 12,
-    "humidity": 53
-   },
-   {
-    "time": "2026-12-07T21:00:00-05:00",
     "temp": 42,
     "condition": "clearNight",
     "conditionText": "Mostly Clear",
     "precipPct": 0,
-    "wind": 10,
-    "humidity": 53
+    "wind": 12,
+    "humidity": 55
    },
    {
-    "time": "2026-12-07T22:00:00-05:00",
+    "time": "2026-12-07T21:00:00-05:00",
     "temp": 41,
     "condition": "clearNight",
-    "conditionText": "Mostly Clear",
+    "conditionText": "Clear",
     "precipPct": 0,
     "wind": 10,
     "humidity": 55
    },
    {
-    "time": "2026-12-07T23:00:00-05:00",
+    "time": "2026-12-07T22:00:00-05:00",
     "temp": 40,
     "condition": "clearNight",
     "conditionText": "Mostly Clear",
+    "precipPct": 0,
+    "wind": 10,
+    "humidity": 57
+   },
+   {
+    "time": "2026-12-07T23:00:00-05:00",
+    "temp": 39,
+    "condition": "clearNight",
+    "conditionText": "Clear",
     "precipPct": 0,
     "wind": 9,
     "humidity": 57
@@ -600,7 +591,7 @@
     "time": "2026-12-08T00:00:00-05:00",
     "temp": 38,
     "condition": "clearNight",
-    "conditionText": "Mostly Clear",
+    "conditionText": "Clear",
     "precipPct": 0,
     "wind": 9,
     "humidity": 59
@@ -613,42 +604,35 @@
     "precipPct": 0,
     "wind": 8,
     "humidity": 61
+   },
+   {
+    "time": "2026-12-08T02:00:00-05:00",
+    "temp": 37,
+    "condition": "clearNight",
+    "conditionText": "Clear",
+    "precipPct": 0,
+    "wind": 7,
+    "humidity": 61
    }
   ],
   "daily": [
    {
-    "date": "2026-12-06",
-    "low": 46,
-    "night": {
-     "low": 46,
-     "condition": "rain",
-     "conditionText": "Heavy Rain",
-     "summary": "Rain. Cloudy. Low around 46, with temperatures rising to around 58 overnight. Southeast wind 12 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
-     "precipPct": 100
-    },
-    "high": 46,
-    "conditionText": "Heavy Rain",
-    "condition": "rain",
-    "summary": "Rain. Cloudy. Low around 46, with temperatures rising to around 58 overnight. Southeast wind 12 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
-    "precipPct": 100
-   },
-   {
     "date": "2026-12-07",
-    "high": 69,
-    "condition": "rain",
-    "conditionText": "Heavy Rain Likely then Chance Rain Showers",
-    "precipPct": 56,
-    "wind": 23,
-    "windText": "SW 12 to 23 mph",
-    "summary": "Rain likely before 7am, then a chance of rain showers between 7am and 1pm. Partly sunny. High near 69, with temperatures falling to around 49 in the afternoon. Southwest wind 12 to 23 mph, with gusts as high as 44 mph. Chance of precipitation is 60%. New rainfall amounts between a quarter and half of an inch possible.",
     "low": 33,
     "night": {
      "low": 33,
      "condition": "clearNight",
      "conditionText": "Mostly Clear",
-     "summary": "Mostly clear, with a low around 33. Northwest wind 7 to 15 mph, with gusts as high as 37 mph.",
+     "summary": "Mostly clear. Low around 33, with temperatures rising to around 35 overnight. Northwest wind 7 to 15 mph, with gusts as high as 37 mph.",
      "precipPct": 0
-    }
+    },
+    "high": 68,
+    "condition": "rain",
+    "conditionText": "Light Rain Likely",
+    "precipPct": 70,
+    "wind": 23,
+    "windText": "SW 12 to 23 mph",
+    "summary": "Rain likely before 1pm. Mostly sunny. High near 68, with temperatures falling to around 47 in the afternoon. Southwest wind 12 to 23 mph, with gusts as high as 44 mph. Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible."
    },
    {
     "date": "2026-12-08",
@@ -674,75 +658,140 @@
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 0,
-    "wind": 6,
-    "windText": "W 1 to 6 mph",
-    "summary": "Sunny. High near 49, with temperatures falling to around 45 in the afternoon.",
-    "low": 30,
+    "wind": 7,
+    "windText": "W 2 to 7 mph",
+    "summary": "Sunny. High near 49, with temperatures falling to around 44 in the afternoon.",
+    "low": 28,
     "night": {
-     "low": 30,
+     "low": 28,
      "condition": "clearNight",
      "conditionText": "Partly Cloudy",
-     "summary": "Partly cloudy, with a low around 30.",
-     "precipPct": 5
+     "summary": "Partly cloudy, with a low around 28.",
+     "precipPct": 1
     }
    },
    {
     "date": "2026-12-10",
-    "high": 47,
-    "condition": "snow",
-    "conditionText": "Chance Rain And Snow",
-    "precipPct": 36,
+    "high": 48,
+    "condition": "rain",
+    "conditionText": "Partly Sunny then Slight Chance Light Rain",
+    "precipPct": 21,
     "wind": 2,
-    "windText": "N 2 mph",
-    "summary": "A chance of rain and snow after 7am. Partly sunny, with a high near 47. Chance of precipitation is 40%.",
-    "low": 34,
+    "windText": "E 2 mph",
+    "summary": "A slight chance of rain after 1pm. Partly sunny, with a high near 48.",
+    "low": 33,
     "night": {
-     "low": 34,
-     "condition": "rain",
-     "conditionText": "Chance Light Rain",
-     "summary": "A chance of rain. Mostly cloudy, with a low around 34. Chance of precipitation is 50%.",
-     "precipPct": 52
+     "low": 33,
+     "condition": "snow",
+     "conditionText": "Chance Light Rain then Chance Rain And Snow",
+     "summary": "A chance of rain before 4am, then a chance of rain and snow. Mostly cloudy, with a low around 33. Chance of precipitation is 50%.",
+     "precipPct": 53
     }
    },
    {
     "date": "2026-12-11",
     "high": 47,
     "condition": "snow",
-    "conditionText": "Slight Chance Rain And Snow",
-    "precipPct": 50,
-    "wind": 12,
-    "windText": "NW 3 to 12 mph",
-    "summary": "A chance of rain before 7am, then a slight chance of rain and snow between 7am and 1pm. Partly sunny, with a high near 47. Chance of precipitation is 50%.",
+    "conditionText": "Chance Rain And Snow",
+    "precipPct": 53,
+    "wind": 10,
+    "windText": "NW 3 to 10 mph",
+    "summary": "A chance of rain and snow before 1pm. Partly sunny, with a high near 47. Chance of precipitation is 50%.",
     "low": 33,
     "night": {
      "low": 33,
      "condition": "clearNight",
      "conditionText": "Partly Cloudy",
      "summary": "Partly cloudy, with a low around 33.",
-     "precipPct": 9
+     "precipPct": 13
     }
    },
    {
     "date": "2026-12-12",
-    "high": 51,
+    "high": 50,
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 1,
     "wind": 8,
     "windText": "W 5 to 8 mph",
-    "summary": "Sunny, with a high near 51.",
-    "low": 33,
+    "summary": "Sunny, with a high near 50.",
+    "low": 32,
     "night": {
-     "low": 33,
+     "low": 32,
      "condition": "clearNight",
      "conditionText": "Mostly Clear",
-     "summary": "Mostly clear, with a low around 33.",
+     "summary": "Mostly clear, with a low around 32.",
      "precipPct": 0
     }
+   },
+   {
+    "date": "2026-12-13",
+    "high": 56,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 3,
+    "wind": 7,
+    "windText": "S 2 to 7 mph",
+    "summary": "Sunny, with a high near 56.",
+    "low": null
    }
   ]
  },
  "news": [
+  {
+   "title": "AP News Summary at 2:22 a.m. EST",
+   "source": "Beloit Daily News",
+   "summary": "US stock markets to launch overnight trading late Sunday WASHINGTON (AP) - Major U.S.",
+   "body": "US stock markets to launch overnight trading late Sunday WASHINGTON (AP) - Major U.S. financial exchanges will extend trading to overnight hours starting late Sunday in a move mostly intended to serve overseas investors. Overnight trading is already possible through some brokerages and private venues, but the move by the New York Stock Exchange's ARCA platform, the Nasdaq, and others, is intended to provide access to deeper and more transparent markets. Investors should see real-time, transparent pricing that isn't currently available, the exchanges say. Georgia, Utah, Notre Dame and Wake Forest top College Football Playoff bracket; USC, Tide left out Georgia heads into the College…",
+   "sources": [
+    "https://www.beloitdailynews.com/news/national-news/ap-news-summary-at-2-22-a-m-est/article_f8f84ec1-a40c-5b74-a9aa-3d4903895f28.html"
+   ],
+   "publishedAt": "2026-12-07T07:47:40Z",
+   "topic": "Markets",
+   "id": "D48B120103491B0ADBB76DB74D86F961",
+   "provider": "Bigdata.com",
+   "sentiment": 0.03
+  },
+  {
+   "title": "Year Ender 2026 | From Trump's Midterm Setback To Balen Shah's Rise: 11 Polls That Reshaped Global Politics",
+   "source": "ABP Live",
+   "summary": "First, anti-incumbency remained a powerful electoral force.",
+   "body": "First, anti-incumbency remained a powerful electoral force. Trump's Republicans lost control of Congress, Orban's Fidesz was removed from power after 16 years, and Nepal's traditional political parties suffered substantial defeats. Second, political newcomers and alternative political movements gained ground. Peter Magyar's TISZA Party in Hungary and Balen Shah's Rastriya Swatantra Party in Nepal demonstrated how emerging political forces could challenge established parties and secure decisive electoral mandates. Third, the results highlighted the growing importance of coalition politics. Elections in Denmark, Sweden and Israel demonstrated that emerging as the largest party does not…",
+   "sources": [
+    "https://news.abplive.com/news/world/year-ender-2026-11-elections-that-reshaped-global-politics-trump-balen-shah-viktor-orban-1878808"
+   ],
+   "publishedAt": "2026-12-07T07:37:59Z",
+   "topic": "World",
+   "id": "399E097B2AEF0D8FA9DC86AFCFB5A197",
+   "provider": "Bigdata.com",
+   "sentiment": -0.23
+  },
+  {
+   "title": "Euro holds marginal gains despite downbeat German Factory Orders",
+   "source": "FXStreet News",
+   "summary": "Later in the day, the focus will be on the final reading of third-quarter Eurozone Gross Domestic Product (GDP).",
+   "body": "Later in the day, the focus will be on the final reading of third-quarter Eurozone Gross Domestic Product (GDP). Preliminary estimates revealed 0.4% quarterly growth and 1.3% year-over-year growth. At the same time, the Sentix Consumer Price Index will complete the Eurozone calendar Fed tightening hopes remain unchanged despite NFP dismay Meanwhile, the US Dollar holds ground just below 21-month highs against a basket of currencies, with investors wary of selling USD ahead of the Federal Reserve monetary policy decision, due next Wednesday. Recent US data has highlighted a strong US macroeconomic outlook, despite the Nonfarm Payrolls disappointment last week, with inflation at levels…",
+   "sources": [],
+   "publishedAt": "2026-12-07T07:25:34Z",
+   "topic": "Markets",
+   "id": "F865C794FA7875C6698594A3C4485533",
+   "provider": "Bigdata.com",
+   "sentiment": 0.12
+  },
+  {
+   "title": "Oil price hike set December 8",
+   "source": "Sun Star Network",
+   "summary": "FOLLOWING four consecutive weeks of oil price rollbacks, prices of fuel products are set to increase anew on Tuesday, December 8, 2026.",
+   "body": "FOLLOWING four consecutive weeks of oil price rollbacks, prices of fuel products are set to increase anew on Tuesday, December 8, 2026. In separate advisories, Pilipinas Shell and Seaoil announced the following adjustments per liter: Gasoline: P2.90/liter increase Diesel: P1.30/liter increase Kerosene: P0.65/liter increase In a press conference, Energy Secretary Sharon Garin attributed the hikes to continued disruptions in Russian oil exports, the shutdown of a major Thai oil refinery until January 8 due to a fire, and attacks on shipping and energy infrastructure in the Middle East. Garin also cited increased holiday travel demand amid supply constraints and continued uncertainty in the…",
+   "sources": [
+    "https://www.sunstar.com.ph/manila/oil-price-hike-set-december-8"
+   ],
+   "publishedAt": "2026-12-07T07:14:46Z",
+   "topic": "Energy",
+   "id": "7E0517172CCEFD46D4B15116A38CDE26",
+   "provider": "Bigdata.com",
+   "sentiment": -0.43
+  },
   {
    "title": "Stop Fanning the Flames: A Scientist's 48-Hour Rule After Political Violence",
    "source": "The Fulcrum",
@@ -866,20 +915,6 @@
    "sentiment": 0.1
   },
   {
-   "title": "Petrol, Diesel Prices Today, December 7, 2026: Check Latest Rates in Delhi, Mumbai, Chennai, Kolkata, Bengaluru and Other Cities",
-   "source": "HDFC Sky",
-   "summary": "Mumbai, December 7: Petrol and diesel prices today, December 7: Petrol prices remained largely unchanged across major Indian cities, with Chennai recording a marginal 2-paise-per-litre increase.",
-   "body": "Mumbai, December 7: Petrol and diesel prices today, December 7: Petrol prices remained largely unchanged across major Indian cities, with Chennai recording a marginal 2-paise-per-litre increase. Diesel prices remained steady across all listed cities. Crude oil prices rose on Monday, December 7 after declining for two consecutive sessions. Brent crude futures rose 1.4% to $92.9 a barrel, after falling 1.4% in the previous session. US West Texas Intermediate (WTI) crude futures rose the same to $84.3 a barrel, following a 1.43% decline on Friday. This comes after the US unexpectedly reported job losses in November, raising concerns about the health of the world's largest economy and its…",
-   "sources": [
-    "https://hdfcsky.com/news/petrol-and-diesel-prices-today-december-7-2026-check-fuel-rates-in-delhi-mumbai-chennai-bengaluru-hyderabad-kolkata-noida"
-   ],
-   "publishedAt": "2026-12-07T04:22:05Z",
-   "topic": "Energy",
-   "id": "DB5B1F58B97CB6C5564A9B22E3BBE5CC",
-   "provider": "Bigdata.com",
-   "sentiment": -0.59
-  },
-  {
    "title": "Dollar steady as Fed rate decision looms, crypto hit by security fears",
    "source": "Ticker News",
    "summary": "The U.S.",
@@ -894,34 +929,6 @@
    "sentiment": 0.01
   },
   {
-   "title": "Rupee, bonds to take cues from Fed rate call, portfolio flows",
-   "source": "The Economic Times",
-   "summary": "KEY INDICATORS: US** October international trade - December 8, Tuesday (7:00 p.m.",
-   "body": "KEY INDICATORS: US** October international trade - December 8, Tuesday (7:00 p.m. IST)** November existing home sales - December 9, Wednesday (8:30 p.m. IST)** Federal Reserve monetary policy decision - December 10, Thursday (12:30 a.m. IST)** November consumer price, core inflation data - December 10, Thursday (7:00 p.m. IST) (Reuters poll: 2.9%)** Initial weekly jobless claims for week to December 5 - December 10, Thursday (7:00 p.m. IST)(Reporting by Dharamraj Dhutia and Jaspreet Kalra; Editing by Janane Venkatraman and Harikrishnan Nair)",
-   "sources": [
-    "https://bfsi.economictimes.indiatimes.com/articles/rupee-bonds-to-take-cues-from-fed-rate-call-portfolio-flows/136513184"
-   ],
-   "publishedAt": "2026-12-07T03:11:20Z",
-   "topic": "Markets",
-   "id": "515C0A9B9F8A047929B6095F3E4C4EEE",
-   "provider": "Bigdata.com",
-   "sentiment": 0.0
-  },
-  {
-   "title": "US stocks begin 23-hour trading in new era for Wall Street",
-   "source": "Devdiscourse",
-   "summary": "US stocks opened for their first 23-hour session on Monday in Asia, ushering in a new era of round-the-clock trading in the world's biggest stock markets.",
-   "body": "US stocks opened for their first 23-hour session on Monday in Asia, ushering in a new era of round-the-clock trading in the world's biggest stock markets. The move is meant to help investors react more quickly to news that breaks outside US market hours, though many on Wall Street remain sceptical it will gain traction. Market participants say the expansion from 16 hours a day previously, including pre- and post-market sessions, is likely to herald a global shift towards always-on, 24/7 stock trading. \"We've obviously seen massive global interest in US capital markets,\" said Kevin Tyrrell, chief product officer at the New York Stock Exchange at an NYSE bell ringing ceremony in Hong Kong.…",
-   "sources": [
-    "https://www.devdiscourse.com/article/international/4017444-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street"
-   ],
-   "publishedAt": "2026-12-07T02:34:26Z",
-   "topic": "Markets",
-   "id": "991943F99F0C79E91405BEBA7D908894",
-   "provider": "Bigdata.com",
-   "sentiment": -0.47
-  },
-  {
    "title": "Almonty Industries Inc. - The tungsten surge that hasn't started yet",
    "source": "PubT",
    "summary": "Tungsten markets Michael Dornhofer, ISBP - assessment as of 4 November, 2026 The upward trend of tungsten prices continues.",
@@ -934,20 +941,6 @@
    "id": "8A10523FFC9E8CC1E4859684CB4D3B93",
    "provider": "Bigdata.com",
    "sentiment": -0.13
-  },
-  {
-   "title": "News Analysis: What's behind improving US public views of China?",
-   "source": "CGTN",
-   "summary": "Political differences also persist, but signs of moderation can be seen across party lines.",
-   "body": "Political differences also persist, but signs of moderation can be seen across party lines. A Brookings-Chicago Council survey found that 67% of Americans considered avoiding a military conflict with China a very important goal, including majorities of Democrats, Republicans and independents. Economic interests provide another basis for engagement. A YouGov survey in May found that 83% of Americans considered trade with China important to the US economy, while 49% said such trade makes the United States better off. The survey also found that 33% viewed China as more scientifically advanced than the United States. Together, the findings point to shared interests in avoiding conflict,…",
-   "sources": [
-    "https://news.cgtn.com/news/2026-12-07/News-Analysis-What-s-behind-improving-US-public-views-of-China--1SEtPL1UvQY/p.html"
-   ],
-   "publishedAt": "2026-12-07T00:10:40Z",
-   "topic": "World",
-   "id": "10E0095FA76FAE7ACA1A80CCB3E8B7B3",
-   "provider": "Bigdata.com",
-   "sentiment": 0.08
   },
   {
    "title": "The Trump Era Is Evil: We Should Say It Out Loud",
