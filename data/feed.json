@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T01:02:11Z",
+ "updatedAt": "2026-12-07T01:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 46023.1992,
-   "changePct": -0.66,
+   "price": 46280.2188,
+   "changePct": -0.11,
    "prevClose": 46330.0,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1425.4301,
-   "changePct": -0.88,
+   "price": 1435.5,
+   "changePct": -0.18,
    "prevClose": 1438.12,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.25,
-   "changePct": 0.12,
+   "price": 83.22,
+   "changePct": 0.08,
    "prevClose": 83.15,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 91.76,
-   "changePct": 0.14,
+   "price": 91.8,
+   "changePct": 0.19,
    "prevClose": 91.63,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.27,
-   "changePct": -0.06,
+   "price": 34.21,
+   "changePct": -0.23,
    "prevClose": 34.29,
-   "note": "Gasoline 20.42 · Diesel 61.98",
+   "note": "Gasoline 20.39 · Diesel 61.86",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.503,
-   "changePct": -2.26,
+   "price": 3.502,
+   "changePct": -2.29,
    "prevClose": 3.584,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4684,
-   "changePct": 0.16,
+   "price": 2.4668,
+   "changePct": 0.1,
    "prevClose": 2.4644,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.4578,
-   "changePct": -0.06,
+   "price": 3.4542,
+   "changePct": -0.17,
    "prevClose": 3.46,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3834.7,
-   "changePct": 1.36,
+   "price": 3817.8999,
+   "changePct": 0.91,
    "prevClose": 3783.3,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 47.045,
-   "changePct": 2.0,
+   "price": 46.635,
+   "changePct": 1.11,
    "prevClose": 46.123,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.688,
-   "changePct": 0.57,
+   "price": 5.632,
+   "changePct": -0.42,
    "prevClose": 5.6555,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.954,
-   "changePct": 0.01,
+   "price": 104.885,
+   "changePct": -0.06,
    "prevClose": 104.945,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T01:02:11Z"
+   "asOf": "2026-12-07T01:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -349,9 +349,9 @@
   "temp": 47,
   "high": 50,
   "low": 47,
-  "humidity": 76,
+  "humidity": 74,
   "wind": 9,
-  "summary": "Rain after 7pm. Cloudy. Low around 47, with temperatures rising to around 59 overnight. Southeast wind 9 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible. Rain after 7pm. Cloudy. Low around 47, with temperatures rising to…",
+  "summary": "Rain. Cloudy. Low around 47, with temperatures rising to around 59 overnight. Southeast wind 9 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible. Rain. Cloudy. Low around 47, with temperatures rising to around 59 overnight.…",
   "alerts": [
    {
     "title": "Wind Advisory",
@@ -398,6 +398,15 @@
    }
   ],
   "hourly": [
+   {
+    "time": "2026-12-06T19:00:00-05:00",
+    "temp": 47,
+    "condition": "rain",
+    "conditionText": "Chance Light Rain",
+    "precipPct": 32,
+    "wind": 9,
+    "humidity": 74
+   },
    {
     "time": "2026-12-06T20:00:00-05:00",
     "temp": 47,
@@ -604,15 +613,6 @@
     "precipPct": 0,
     "wind": 15,
     "humidity": 51
-   },
-   {
-    "time": "2026-12-07T19:00:00-05:00",
-    "temp": 45,
-    "condition": "clearNight",
-    "conditionText": "Mostly Clear",
-    "precipPct": 0,
-    "wind": 13,
-    "humidity": 51
    }
   ],
   "daily": [
@@ -623,13 +623,13 @@
      "low": 47,
      "condition": "rain",
      "conditionText": "Heavy Rain",
-     "summary": "Rain after 7pm. Cloudy. Low around 47, with temperatures rising to around 59 overnight. Southeast wind 9 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
+     "summary": "Rain. Cloudy. Low around 47, with temperatures rising to around 59 overnight. Southeast wind 9 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
      "precipPct": 100
     },
     "high": 50,
     "conditionText": "Heavy Rain",
     "condition": "rain",
-    "summary": "Rain after 7pm. Cloudy. Low around 47, with temperatures rising to around 59 overnight. Southeast wind 9 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
+    "summary": "Rain. Cloudy. Low around 47, with temperatures rising to around 59 overnight. Southeast wind 9 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible.",
     "precipPct": 100
    },
    {
@@ -744,6 +744,118 @@
  },
  "news": [
   {
+   "title": "Russian deputy prime minister says domestic fuel market conditions remain difficult following Ukrainian attacks",
+   "source": "EUROPE SAYS",
+   "summary": "On gasoline imports, Novak said they are determined by domestic market needs and adjusted to maintain a supply-demand balance.",
+   "body": "On gasoline imports, Novak said they are determined by domestic market needs and adjusted to maintain a supply-demand balance. \"Gasoline imports are provided depending on the domestic market needs and the balance, depending on the volumes required to supply the domestic market,\" he said. Novak also said that OPEC+ countries will keep their oil production targets unchanged in the first quarter of 2027 pending a new decision. \"Those that are in effect now, nothing is changing,\" he said. He said eight countries have already restored output and that voluntary restrictions no longer apply to them. Russia's fuel market has come under pressure this year as Ukrainian drone attacks have forced…",
+   "sources": [
+    "https://www.europesays.com/russia/98841/"
+   ],
+   "publishedAt": "2026-12-07T01:03:34Z",
+   "topic": "Energy",
+   "id": "8FE774FA055AF8913B1584B0C8395EF3",
+   "provider": "Bigdata.com",
+   "sentiment": -0.48
+  },
+  {
+   "title": "Oil slips for third session on concerns about rising supplies, US economy",
+   "source": "Fidelity",
+   "summary": "SINGAPORE Dec 7 (Reuters) - Oil prices slipped for a third straight session on Monday as investors focused on improved supplies and concerns about US economic growth despite the ongoing conflict in the Middle East…",
+   "body": "SINGAPORE Dec 7 (Reuters) - Oil prices slipped for a third straight session on Monday as investors focused on improved supplies and concerns about US economic growth despite the ongoing conflict in the Middle East Brent crude futures inched down 3 cents to a barrel at 0024 GMT after falling 1.4% on Friday. US West Texas Intermediate crude was at a barrel, down 5 cents , following a 1.43% loss in the previous session, after the US unexpectedly reported job losses in November. \"Traders appear to be reluctant to build aggressive positions, which has seen liquidity fall sharply,\" ANZ analysts said in a note. Oil loadings from the Middle East held above 80% of prewar levels in November while…",
+   "sources": [
+    "https://www.fidelity.com/news/article/top-news/202612061954RTRSNEWSCOMBINED_KBN3XC02L-OUSBS_1"
+   ],
+   "publishedAt": "2026-12-07T01:00:29Z",
+   "topic": "Energy",
+   "id": "495CD780DAFD195E830301E81E941CE1",
+   "provider": "Bigdata.com",
+   "sentiment": -0.49
+  },
+  {
+   "title": "Taiwan Stock Market May Open In The Red On Monday",
+   "source": "Nasdaq",
+   "summary": "With Nvidia (NVDA) leading the way lower, semiconductor stocks showed a substantial move to the downside, dragging the Philadelphia Semiconductor Index down by 6.4 percent.",
+   "body": "With Nvidia (NVDA) leading the way lower, semiconductor stocks showed a substantial move to the downside, dragging the Philadelphia Semiconductor Index down by 6.4 percent. Computer hardware and software stocks also saw considerable weakness. In U.S. economic news, the Labor Department unexpectedly noted a modest decrease in U.S. employment in November versus expectations for a large gain. While the Federal Reserve is still widely expected to raise interest rates by a quarter point this week, the data may ease concerns about the central bank continuing to aggressively raise rates in the months ahead. Crude oil prices tumbled on Friday as traders weigh the implications of the current rise…",
+   "sources": [
+    "https://www.nasdaq.com/articles/taiwan-stock-market-may-open-red-monday"
+   ],
+   "publishedAt": "2026-12-07T00:46:32Z",
+   "topic": "Markets",
+   "id": "47295855E66CC852E11951253186491B",
+   "provider": "Bigdata.com",
+   "sentiment": -0.63
+  },
+  {
+   "title": "Singapore Stock Market May Give Up 5,000-Point Level",
+   "source": "Nasdaq",
+   "summary": "With Nvidia (NVDA) leading the way lower, semiconductor stocks showed a substantial move to the downside, dragging the Philadelphia Semiconductor Index down by 6.4 percent.",
+   "body": "With Nvidia (NVDA) leading the way lower, semiconductor stocks showed a substantial move to the downside, dragging the Philadelphia Semiconductor Index down by 6.4 percent. Computer hardware and software stocks also saw considerable weakness. In U.S. economic news, the Labor Department unexpectedly noted a modest decrease in U.S. employment in November versus expectations for a large gain. While the Federal Reserve is still widely expected to raise interest rates by a quarter point this week, the data may ease concerns about the central bank continuing to aggressively raise rates in the months ahead. Crude oil prices tumbled on Friday as traders weigh the implications of the current rise…",
+   "sources": [
+    "https://www.nasdaq.com/articles/singapore-stock-market-may-give-5000-point-level"
+   ],
+   "publishedAt": "2026-12-07T00:46:32Z",
+   "topic": "Markets",
+   "id": "10F3AEB0044BE043D5329688FCD74516",
+   "provider": "Bigdata.com",
+   "sentiment": -0.6
+  },
+  {
+   "title": "U.S. Stock Market Opens 23-Hour Trading Era as Wall Street Remains Wary",
+   "source": "Chosun",
+   "summary": "Asian retail investors drive demand, but institutional players cite low volume and operational burdens U.S.",
+   "body": "Asian retail investors drive demand, but institutional players cite low volume and operational burdens U.S. stock markets have entered an era where stocks can be bought and sold 23 hours a day. As major exchanges keep their doors open overnight after the regular daily trading session ends, Asian investors, including those in South Korea, can now trade U.S. stocks even in the middle of the day. But Wall Street's large financial firms are showing a lukewarm response. The reason is that few investors participate in overnight trading, which could lead to sharp price swings, and the manpower and cost burden of all-night trading is significant. NYSE Arca, an electronic exchange under the U.S.…",
+   "sources": [
+    "https://www.chosun.com/english/world-en/2026/12/07/ZESBEQVHDRD6ZLWY3FNAJDVOCI/"
+   ],
+   "publishedAt": "2026-12-07T00:39:24Z",
+   "topic": "Markets",
+   "id": "1A83B1B5E62EC48F80D710622EECB421",
+   "provider": "Bigdata.com",
+   "sentiment": -0.12
+  },
+  {
+   "title": "Northern Star (ASX:NST) Shines as ASX Chases an Eighth Win",
+   "source": "Kalkine Media",
+   "summary": "The question now is whether local buying can keep going while overseas markets wobble.",
+   "body": "The question now is whether local buying can keep going while overseas markets wobble. Why the Streak Matters A run this long usually reflects more than one good headline. Several things have helped at once: rate-hike expectations have eased, gold has rebounded, and bank shares have been steady. The local index is close to its record territory from earlier in the year, so traders will be watching the opening hour closely. Wall Street's Tech Wobble The overnight lead from the US was not friendly. Technology shares fell sharply as fresh doubts about artificial intelligence spending hit some of the market's biggest names. Chipmakers led the declines. Nvidia came under pressure after reports…",
+   "sources": [
+    "https://kalkinemedia.com/au/news/market-updates/northern-star-asxnst-shines-as-asx-chases-an-eighth-win"
+   ],
+   "publishedAt": "2026-12-07T00:36:53Z",
+   "topic": "Markets",
+   "id": "7EEF6E31B7FB579BE3B8F23F757F8C5A",
+   "provider": "Bigdata.com",
+   "sentiment": -0.59
+  },
+  {
+   "title": "A Glance of China Oil Market 20261207",
+   "source": "Mysteel",
+   "summary": "On the demand end, the gasoline consumption is likely to remain flat for the lack of holiday support, but falling retail prices are expected to marginally boost end-market consumption.",
+   "body": "On the demand end, the gasoline consumption is likely to remain flat for the lack of holiday support, but falling retail prices are expected to marginally boost end-market consumption. For gasoil, falling temperature will curb outdoor activities in northern China, while rigid demand still exists in the southern China region.",
+   "sources": [
+    "https://www.mysteel.net/news/5151996-a-glance-of-china-oil-market-20261207"
+   ],
+   "publishedAt": "2026-12-07T00:31:00Z",
+   "topic": "Energy",
+   "id": "0E0683466E3CB4AE0C5B6F9FFEC486A3",
+   "provider": "Bigdata.com",
+   "sentiment": -0.24
+  },
+  {
+   "title": "News Analysis: What's behind improving US public views of China?",
+   "source": "CGTN",
+   "summary": "Political differences also persist, but signs of moderation can be seen across party lines.",
+   "body": "Political differences also persist, but signs of moderation can be seen across party lines. A Brookings-Chicago Council survey found that 67% of Americans considered avoiding a military conflict with China a very important goal, including majorities of Democrats, Republicans and independents. Economic interests provide another basis for engagement. A YouGov survey in May found that 83% of Americans considered trade with China important to the US economy, while 49% said such trade makes the United States better off. The survey also found that 33% viewed China as more scientifically advanced than the United States. Together, the findings point to shared interests in avoiding conflict,…",
+   "sources": [
+    "https://news.cgtn.com/news/2026-12-07/News-Analysis-What-s-behind-improving-US-public-views-of-China--1SEtPL1UvQY/p.html"
+   ],
+   "publishedAt": "2026-12-07T00:10:40Z",
+   "topic": "World",
+   "id": "10E0095FA76FAE7ACA1A80CCB3E8B7B3",
+   "provider": "Bigdata.com",
+   "sentiment": 0.08
+  },
+  {
    "title": "Motorists in 5 states could face another hit to their wallets as fuel tax breaks expire",
    "source": "Yahoo! News",
    "summary": "Gas prices remain above prewar levels Gasoline prices have eased from their recent highs, offering some relief to American motorists.",
@@ -825,20 +937,6 @@
    "sentiment": -0.26
   },
   {
-   "title": "Santa Rally 2026: The Setup Is There. The Timing Isn't Yet.",
-   "source": "TalkMarkets",
-   "summary": "With respect to Thursday's CPI report, this is the market's second test.",
-   "body": "With respect to Thursday's CPI report, this is the market's second test. October's report showed headline prices up 0.4% and core up 0.3%. A repeat would harden the case for further tightening. However, a cooler print would let the market treat Wednesday's hike as the last one for a while. With oil and gasoline prices falling, the case for a cooler inflation print is growing. The Fed's blackout ends after the meeting. Chicago Fed President Austan Goolsbee and Governor Lisa Cook are the first officials scheduled to speak, both on Friday. Earnings add a second AI test on the same night as the Fed. Broadcom (AVGO), a $1.6 trillion bellwether for AI chips and custom accelerators, reports…",
-   "sources": [
-    "https://talkmarkets.com/article/santa-rally-2026-the-setup-is-there-the-timing-isnt-yet"
-   ],
-   "publishedAt": "2026-12-06T18:56:17Z",
-   "topic": "Energy",
-   "id": "8F96B90FBFE08089520608FBE6DA0E14",
-   "provider": "Bigdata.com",
-   "sentiment": -0.07
-  },
-  {
    "title": "Inside the Secret Grand Jury Fishing for Info on Fergie Chambers’s Posts About Gaza",
    "source": "The Intercept",
    "summary": "Before the grand jury, a federal prosecutor asked two witnesses about Fergie Chambers’s social media posts and his ties to protests against Israel’s genocide in Gaza.",
@@ -848,34 +946,6 @@
    ],
    "publishedAt": "2026-12-06T16:55:22Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Tatneft Has Introduced a 50-Liter Limit on Gasoline Nationwide and Banned Canisters",
-   "source": "Ground News",
-   "summary": "This is the second major gas station chain to introduce limits in the past week.",
-   "body": "This is the second major gas station chain to introduce limits in the past week.",
-   "sources": [
-    "https://ground.news/article/tatneft-has-introduced-gas-limits-throughout-the-country"
-   ],
-   "publishedAt": "2026-12-06T16:50:15Z",
-   "topic": "Energy",
-   "id": "12F91690C72C0DE4D9406ABFFACB4169",
-   "provider": "Bigdata.com",
-   "sentiment": -0.4
-  },
-  {
-   "title": "National Gas Prices Drop 5-cents since Thanksgiving",
-   "source": "Citizen Tribune",
-   "summary": "By Wade Littleton Tribune Staff Writer The national average for a gallon of regular gasoline dropped to $3.50...",
-   "body": "By Wade Littleton Tribune Staff Writer The national average for a gallon of regular gasoline dropped to $3.50...",
-   "sources": [
-    "https://www.citizentribune.com/news/tn-state-news/2026/12/06/national-gas-prices-drop-5-cents-since-thanksgiving/"
-   ],
-   "publishedAt": "2026-12-06T16:47:29Z",
-   "topic": "Energy",
-   "id": "76D9B140B23ACD0C6ED8C90270DD7A4C",
-   "provider": "Bigdata.com",
-   "sentiment": -0.01
   },
   {
    "title": "Witnesses React to Nidal Hasan’s “Surreal” Firing Squad Execution",
@@ -936,70 +1006,6 @@
     "https://www.dropsitenews.com/p/cuba-flight-leaflets-steven-mylrea"
    ],
    "publishedAt": "2026-12-06T13:02:20Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Carman: Stuff is about to get real for the Democrats",
-   "source": "Colorado Sun",
-   "summary": "So, even without the inevitable natural disasters and unimaginable challenges, the work ahead is daunting, especially since Trump is still president and has vowed to use the veto and anything else he can find to…",
-   "body": "So, even without the inevitable natural disasters and unimaginable challenges, the work ahead is daunting, especially since Trump is still president and has vowed to use the veto and anything else he can find to throw sand in the gears of the Democrats' policymaking machinery. But regardless of the intransigent Trump, the filibuster or any other obstacles in Washington, the agenda likely could become irrelevant. Those inevitable natural disasters and unimaginable challenges are poised to steal the spotlight. November wasn't just significant because of the midterms. It was also the first time global average temperatures were 2 degrees Celsius above preindustrial levels for 15 days in a…",
-   "sources": [
-    "https://coloradosun.com/2026/12/06/democrats-elections-weiser-opinion-carman/"
-   ],
-   "publishedAt": "2026-12-06T10:55:20Z",
-   "topic": "World",
-   "id": "8A88095FCC61DA67D64C9C18CBE4FDEB",
-   "provider": "Bigdata.com",
-   "sentiment": -0.52
-  },
-  {
-   "title": "Living standards are becoming crucial for elections in the US and Europe",
-   "source": "Vijesti Online",
-   "summary": "The US president retains the power of veto, and a two-thirds majority in both houses of Congress is required to override it.",
-   "body": "The US president retains the power of veto, and a two-thirds majority in both houses of Congress is required to override it. Foreign policy remains primarily the responsibility of the executive branch. Presidents who lose their majority in the House of Representatives often turn to foreign policy issues, and a president who no longer has to face voters faces fewer constraints, not more. Americans did not vote for a return to the old policy of international engagement. Only about three in ten voters (29 percent) want the United States to take a more active role in the world, while about four in ten (43 percent) favor less involvement. About half of voters (51 percent) believe that…",
-   "sources": [
-    "https://en.vijesti.me/world-a/globus/839799/Living-standards-are-becoming-crucial-for-elections-in-the-US-and-Europe."
-   ],
-   "publishedAt": "2026-12-06T06:22:05Z",
-   "topic": "World",
-   "id": "FD4A6D273CF64AF271916DF41633224E",
-   "provider": "Bigdata.com",
-   "sentiment": -0.29
-  },
-  {
-   "title": "'From blood diamonds to the military-industrial complex, many gain from war tactics - which fail'",
-   "source": "The Times Of India",
-   "summary": "In recent times, the world has been stuck with the 'war on terror' rhetoric and many painful occur-rences, including the devastation in Gaza, come within its framework.",
-   "body": "In recent times, the world has been stuck with the 'war on terror' rhetoric and many painful occur-rences, including the devastation in Gaza, come within its framework. Many countries also use that rhetoric to prolong their wars, saying the West is in no position to tell them they couldn't do so.' Speaking of the West, as its right-wing claims electoral vict-ories across Europe - Spain, the latest example - and the Unit-ed States struggles to retain its revolutionary soul under a heavy Trumpian hand, TE wonders how Western politics began feeling so embattled? Keen explains, 'In the US, President Trump has repeatedly relied on emergency powers to get around the law. The so-called…",
-   "sources": [
-    "https://timesofindia.indiatimes.com/from-blood-diamonds-to-the-military-industrial-complex-many-gain-from-war-tactics-which-fail/articleshow/136492715.cms"
-   ],
-   "publishedAt": "2026-12-06T04:15:20Z",
-   "topic": "World",
-   "id": "3444E8D5F018D8643A49CDB733598AA4",
-   "provider": "Bigdata.com",
-   "sentiment": -0.12
-  },
-  {
-   "title": "Newborn Dies from the Cold and a 5-year-old Drowns as Storm Devastates Gaza",
-   "source": "Zeteo",
-   "summary": "Zeteo’s weekly round-up of the stories you may have missed out of occupied Gaza and the West Bank, as Israel continues its genocidal war and apartheid policies.",
-   "body": "Zeteo’s weekly round-up of the stories you may have missed out of occupied Gaza and the West Bank, as Israel continues its genocidal war and apartheid policies.",
-   "sources": [
-    "https://zeteo.com/p/newborn-dies-from-the-cold-and-a"
-   ],
-   "publishedAt": "2026-12-05T16:10:26Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope",
-   "source": "The Intercept",
-   "summary": "Jared Kushner’s weak-sauce lawsuit against a new book got assigned to a judge who writes opinions that read like Truth Social posts.",
-   "body": "Jared Kushner’s weak-sauce lawsuit against a new book got assigned to a judge who writes opinions that read like Truth Social posts.",
-   "sources": [
-    "https://theintercept.com/2026/12/05/kushner-lawsuit-matthew-cole-trump-judge/"
-   ],
-   "publishedAt": "2026-12-05T09:03:00Z",
    "topic": "Independent"
   }
  ],
