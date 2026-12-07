@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T13:02:04Z",
+ "updatedAt": "2026-12-07T13:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 46797.6797,
-   "changePct": 0.87,
+   "price": 46494.6211,
+   "changePct": 0.22,
    "prevClose": 46392.6992,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1464.24,
-   "changePct": 2.32,
+   "price": 1456.91,
+   "changePct": 1.81,
    "prevClose": 1431.05,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.06,
-   "changePct": -1.63,
+   "price": 83.12,
+   "changePct": -1.56,
    "prevClose": 84.44,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 91.93,
-   "changePct": -1.19,
+   "price": 91.9,
+   "changePct": -1.23,
    "prevClose": 93.04,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.84,
-   "changePct": 0.2,
+   "price": 34.65,
+   "changePct": -0.35,
    "prevClose": 34.77,
-   "note": "Gasoline 21.41 · Diesel 61.68",
+   "note": "Gasoline 21.19 · Diesel 61.59",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.481,
-   "changePct": -1.75,
+   "price": 3.516,
+   "changePct": -0.76,
    "prevClose": 3.543,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4874,
-   "changePct": -0.56,
+   "price": 2.4835,
+   "changePct": -0.72,
    "prevClose": 2.5015,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.4463,
-   "changePct": -1.87,
+   "price": 3.4455,
+   "changePct": -1.9,
    "prevClose": 3.5121,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3781.3999,
-   "changePct": -0.28,
+   "price": 3783.3,
+   "changePct": -0.23,
    "prevClose": 3792.1001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 45.16,
-   "changePct": -1.74,
+   "price": 45.305,
+   "changePct": -1.43,
    "prevClose": 45.96,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.563,
-   "changePct": -0.6,
+   "price": 5.573,
+   "changePct": -0.42,
    "prevClose": 5.5965,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.686,
+   "price": 104.688,
    "changePct": -0.33,
    "prevClose": 105.036,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 22.78,
+   "price": 22.76,
    "changePct": null,
    "prevClose": 21.65,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T13:02:04Z"
+   "asOf": "2026-12-07T13:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -349,7 +349,7 @@
   "temp": 60,
   "high": 68,
   "low": 33,
-  "humidity": 93,
+  "humidity": 96,
   "wind": 12,
   "summary": "A chance of rain before 1pm. Mostly sunny. High near 68, with temperatures falling to around 47 in the afternoon. Southwest wind 12 to 23 mph, with gusts as high as 44 mph. Chance of precipitation is 50%. Mostly clear. Low around 33, with temperatures rising to around 35 overnight. Northwest wind 7 to 15 mph, with gusts as…",
   "alerts": [
@@ -398,15 +398,6 @@
    }
   ],
   "hourly": [
-   {
-    "time": "2026-12-07T07:00:00-05:00",
-    "temp": 60,
-    "condition": "rain",
-    "conditionText": "Chance Light Rain",
-    "precipPct": 50,
-    "wind": 12,
-    "humidity": 93
-   },
    {
     "time": "2026-12-07T08:00:00-05:00",
     "temp": 60,
@@ -613,6 +604,15 @@
     "precipPct": 0,
     "wind": 7,
     "humidity": 66
+   },
+   {
+    "time": "2026-12-08T07:00:00-05:00",
+    "temp": 33,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 0,
+    "wind": 5,
+    "humidity": 69
    }
   ],
   "daily": [
@@ -746,7 +746,35 @@
  },
  "news": [
   {
-   "title": "Will AOC Run for Senate… and AES for President?",
+   "title": "Trump demands 'giant' Fed rate cut, days before an expected hike",
+   "source": "NBC Philadelphia",
+   "summary": "The last two inflation readings have shown that prices continue rising at a notable clip, with the consumer price index rising 0.6% in September, , both on a month-over-month basis.",
+   "body": "The last two inflation readings have shown that prices continue rising at a notable clip, with the consumer price index rising 0.6% in September, , both on a month-over-month basis. Market odds for a rate hike currently sit at more than 95%. The war in Iran, which Trump and Israel initiated in late February, sent the price of oil, gas and diesel fuel skyrocketing. In recent weeks, prices have declined significantly but still remain sharply higher compared to before the war and last year. On Sunday, is 17% higher than Feb. 28, while the price of diesel fuel, a critical input for every consumer sector of the economy, is still almost 50% higher. Diesel is used to transport goods, such as…",
+   "sources": [
+    "https://www.nbcphiladelphia.com/news/national-international/trump-demands-fed-rate-cut-before-expected-hike/4508446/"
+   ],
+   "publishedAt": "2026-12-07T12:57:53Z",
+   "topic": "Energy",
+   "id": "21B7795C9FE7CAE93F51934651830A1B",
+   "provider": "Bigdata.com",
+   "sentiment": -0.29
+  },
+  {
+   "title": "U.S. investment-grade bond market overtakes mortgages as AI borrowing surges",
+   "source": "Traders Union",
+   "summary": "U.S.",
+   "body": "U.S. investment-grade bond market overtakes mortgages as AI borrowing surges",
+   "sources": [
+    "https://tradersunion.com/news/economic-data/show/4593551-us-bond-market-ai-borrowing/"
+   ],
+   "publishedAt": "2026-12-07T12:41:47Z",
+   "topic": "Markets",
+   "id": "E4639AFEDAE62D41DCAA3F2E9F9F24C8",
+   "provider": "Bigdata.com",
+   "sentiment": -0.32
+  },
+  {
+   "title": "First Draft: Will AOC Run for Senate… and AES for President?",
    "source": "Zeteo",
    "summary": "Chuck Schumer’s retirement call set off talk about where Alexandria Ocasio-Cortez and Abdul El-Sayed might aim",
    "body": "Chuck Schumer’s retirement call set off talk about where Alexandria Ocasio-Cortez and Abdul El-Sayed might aim. In Israel, Gadi Eisenkot said he’d formed a government while Netanyahu hit a new low.",
@@ -755,6 +783,34 @@
    ],
    "publishedAt": "2026-12-07T12:15:45Z",
    "topic": "Independent"
+  },
+  {
+   "title": "Higher fuel prices take effect today",
+   "source": "Sun Star Network",
+   "summary": "DOMESTIC fuel prices will increase effective Tuesday, Dec.",
+   "body": "DOMESTIC fuel prices will increase effective Tuesday, Dec. 8, 2026, after four consecutive weeks of decline due to supply concerns overseas. Energy Secretary Sharon Garin, in a briefing Monday, Dec. 7, said gasoline prices will rise by P2.90 per liter, diesel by P1.30 per liter and kerosene by P0.65 per liter for the week covering Dec. 8 to 14. She attributed this to continued disruptions in oil exports from Russia and Thailand - with the latter due to a fire at an oil refinery ordered to remain closed until Jan. 8, 2027 - rising diesel demand in Indonesia and Thailand affecting Asia's supply and attacks on shipping and energy infrastructure in the Middle East. \"Supply is down, demand is…",
+   "sources": [
+    "https://www.sunstar.com.ph/cebu/higher-fuel-prices-take-effect-today"
+   ],
+   "publishedAt": "2026-12-07T12:14:22Z",
+   "topic": "Energy",
+   "id": "7CD72494015823978DB3E39836FDE795",
+   "provider": "Bigdata.com",
+   "sentiment": -0.54
+  },
+  {
+   "title": "New Congress must lift fuel blockade against Cuba | Opinion",
+   "source": "South Florida Sun Sentinel",
+   "summary": "The Democrats' top priorities for the incoming Congress are likely to be accountability and affordability at home, but the 120th Congress also has an opportunity to address one of the Trump administration's most…",
+   "body": "The Democrats' top priorities for the incoming Congress are likely to be accountability and affordability at home, but the 120th Congress also has an opportunity to address one of the Trump administration's most disastrous legacies abroad: a preventable humanitarian emergency driven by an illegal fuel blockade on Cuba. The U.S. embargo has stifled the Cuban economy for well over half a century. President Barack Obama took historic, popular steps toward easing sanctions and normalizing relations with the island, with bipartisan support. But the first Trump administration quickly reversed these gains, fueling an economic crisis marked by soaring inflation, food shortages and outbreaks of…",
+   "sources": [
+    "https://www.sun-sentinel.com/2026/12/07/new-congress-must-lift-fuel-blockade-against-cuba-opinion/"
+   ],
+   "publishedAt": "2026-12-07T12:06:20Z",
+   "topic": "World",
+   "id": "7B87C1C148F529EC72F4C66672ACD8E2",
+   "provider": "Bigdata.com",
+   "sentiment": -0.72
   },
   {
    "title": "Crude Oil Outlook: Why Tanker Attacks Haven't Lifted Brent Yet",
@@ -878,34 +934,6 @@
    "sentiment": -0.75
   },
   {
-   "title": "IGP: Smugglers paid RM5,000 per bag to move drugs on RMAF flights; syndicate active since 2024",
-   "source": "Yahoo! News",
-   "summary": "Oil rises almost 2% on supply concerns, tanker attacks By Stephanie Kelly LONDON, Dec 7 (Reuters) - Oil prices rose nearly 2% on Monday after initially slipping as investors focused on tightening supply and tanker…",
-   "body": "Oil rises almost 2% on supply concerns, tanker attacks By Stephanie Kelly LONDON, Dec 7 (Reuters) - Oil prices rose nearly 2% on Monday after initially slipping as investors focused on tightening supply and tanker attacks in the Middle East. Syasya Rizal annoyed by haters urging her to take off her hijab The former DOLLA member expresses ire after being criticised for still jumping and dancing as a hijabi Russia's Tatneft the latest to limit fuel sales after Ukrainian refinery attacks Dec 7 (Reuters) - Russian oil major Tatneft has become the latest company to introduce nationwide limits on fuel sales, restricting customers to buying 50 litres of gasoline per visit, as Ukrainian…",
-   "sources": [
-    "https://malaysia.news.yahoo.com/igp-smugglers-paid-rm5-000-093000823.html"
-   ],
-   "publishedAt": "2026-12-07T09:40:03Z",
-   "topic": "Energy",
-   "id": "77AB77CE2273A81F0038AA876BC0AEEA",
-   "provider": "Bigdata.com",
-   "sentiment": -0.53
-  },
-  {
-   "title": "BBC Kyrgios denies Cash claims of misogynistic abuse",
-   "source": "Yahoo! News",
-   "summary": "Oil rises almost 2% on supply concerns, tanker attacks By Stephanie Kelly LONDON, Dec 7 (Reuters) - Oil prices rose nearly 2% on Monday after initially slipping as investors focused on tightening supply and tanker…",
-   "body": "Oil rises almost 2% on supply concerns, tanker attacks By Stephanie Kelly LONDON, Dec 7 (Reuters) - Oil prices rose nearly 2% on Monday after initially slipping as investors focused on tightening supply and tanker attacks in the Middle East. Syasya Rizal annoyed by haters urging her to take off her hijab The former DOLLA member expresses ire after being criticised for still jumping and dancing as a hijabi Russia's Tatneft the latest to limit fuel sales after Ukrainian refinery attacks Dec 7 (Reuters) - Russian oil major Tatneft has become the latest company to introduce nationwide limits on fuel sales, restricting customers to buying 50 litres of gasoline per visit, as Ukrainian…",
-   "sources": [
-    "https://malaysia.news.yahoo.com/kyrgios-denies-cash-claims-misogynistic-091838141.html"
-   ],
-   "publishedAt": "2026-12-07T09:36:03Z",
-   "topic": "Energy",
-   "id": "69153754CC0A2C52E6FB6B0CFBC1FC55",
-   "provider": "Bigdata.com",
-   "sentiment": -0.53
-  },
-  {
    "title": "Trump: Cuba Will Soon Be Free The US president claims the island nation is \"running very low\"",
    "source": "AlahedNews",
    "summary": "US President Donald Trump says he expects Cuba to \"soon be free,\" as tensions between the two nations rise over an anti-government leaflet campaign on the island.",
@@ -918,34 +946,6 @@
    "id": "390690745D87EE97F5F3E559DF828FBD",
    "provider": "Bigdata.com",
    "sentiment": -0.59
-  },
-  {
-   "title": "US stock markets launch overnight trading",
-   "source": "MSN (International)",
-   "summary": "US stock markets launch overnight trading",
-   "body": "US stock markets launch overnight trading",
-   "sources": [
-    "https://www.msn.com/en-us/money/top-stocks/us-stock-markets-launch-overnight-trading/vi-AA2j0ifb?ocid=finance-verthp-feeds"
-   ],
-   "publishedAt": "2026-12-07T07:55:46Z",
-   "topic": "Markets",
-   "id": "56925AF560E4BF12DC22F36802894BBC",
-   "provider": "Bigdata.com",
-   "sentiment": 0.01
-  },
-  {
-   "title": "Year Ender 2026 | From Trump's Midterm Setback To Balen Shah's Rise: 11 Polls That Reshaped Global Politics",
-   "source": "ABP Live",
-   "summary": "First, anti-incumbency remained a powerful electoral force.",
-   "body": "First, anti-incumbency remained a powerful electoral force. Trump's Republicans lost control of Congress, Orban's Fidesz was removed from power after 16 years, and Nepal's traditional political parties suffered substantial defeats. Second, political newcomers and alternative political movements gained ground. Peter Magyar's TISZA Party in Hungary and Balen Shah's Rastriya Swatantra Party in Nepal demonstrated how emerging political forces could challenge established parties and secure decisive electoral mandates. Third, the results highlighted the growing importance of coalition politics. Elections in Denmark, Sweden and Israel demonstrated that emerging as the largest party does not…",
-   "sources": [
-    "https://news.abplive.com/news/world/year-ender-2026-11-elections-that-reshaped-global-politics-trump-balen-shah-viktor-orban-1878808"
-   ],
-   "publishedAt": "2026-12-07T07:37:59Z",
-   "topic": "World",
-   "id": "399E097B2AEF0D8FA9DC86AFCFB5A197",
-   "provider": "Bigdata.com",
-   "sentiment": -0.23
   },
   {
    "title": "Euro holds marginal gains despite downbeat German Factory Orders",
