@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T07:02:04Z",
+ "updatedAt": "2026-12-07T07:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 48163.1484,
-   "changePct": 3.82,
+   "price": 48108.0508,
+   "changePct": 3.7,
    "prevClose": 46392.6992,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1491.58,
-   "changePct": 4.23,
+   "price": 1491.0699,
+   "changePct": 4.19,
    "prevClose": 1431.05,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 84.27,
-   "changePct": 0.06,
+   "price": 84.47,
+   "changePct": 0.3,
    "prevClose": 84.22,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 92.89,
-   "changePct": 0.01,
+   "price": 93.15,
+   "changePct": 0.29,
    "prevClose": 92.88,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.76,
-   "changePct": -0.03,
+   "price": 34.59,
+   "changePct": -0.52,
    "prevClose": 34.77,
-   "note": "Gasoline 20.73 · Diesel 62.83",
+   "note": "Gasoline 20.61 · Diesel 62.54",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.535,
-   "changePct": 0.26,
+   "price": 3.518,
+   "changePct": -0.23,
    "prevClose": 3.526,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5,
-   "changePct": 0.1,
+   "price": 2.5019,
+   "changePct": 0.18,
    "prevClose": 2.4975,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.5023,
-   "changePct": -0.06,
+   "price": 3.5002,
+   "changePct": -0.12,
    "prevClose": 3.5045,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,20 +252,20 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3791.0,
-   "changePct": -0.28,
+   "price": 3793.3,
+   "changePct": -0.22,
    "prevClose": 3801.6001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "SILVER",
@@ -278,20 +278,20 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.595,
-   "changePct": -0.32,
+   "price": 5.604,
+   "changePct": -0.16,
    "prevClose": 5.613,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.928,
+   "price": 104.926,
    "changePct": -0.09,
    "prevClose": 105.025,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-07T07:02:04Z"
+   "asOf": "2026-12-07T07:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -744,6 +744,48 @@
  },
  "news": [
   {
+   "title": "Stop Fanning the Flames: A Scientist's 48-Hour Rule After Political Violence",
+   "source": "The Fulcrum",
+   "summary": "Trust in government is even worse.",
+   "body": "Trust in government is even worse. In September 2025, only 17 percent of Americans said they trusted the federal government to do what is right always or most of the time. Our politics works against both kinds of trust. We have organized a country of more than 340 million people into two enormous political coalitions that increasingly define themselves against each other. Red America fears Blue America and vice versa. Each presidential election determines which side gets the power to make national policy on guns, abortion, immigration, religion, education, environmental regulation, policing and other questions millions of Americans regard as fundamental. Cable news and social media…",
+   "sources": [
+    "https://thefulcrum.us/bridging-common-ground/addressing-political-violence-in-america"
+   ],
+   "publishedAt": "2026-12-07T06:40:38Z",
+   "topic": "World",
+   "id": "DC75A54EE8AEE29B2646E5991D6254CF",
+   "provider": "Bigdata.com",
+   "sentiment": -0.49
+  },
+  {
+   "title": "Lame Duck or Loose Cannon? The Implications of the US Midterm Results for Europe - Bloomsbury Intelligence and Security Institute (BISI)",
+   "source": "EUROPE SAYS",
+   "summary": "Finally, the midterm result also sends a political message within Europe.",
+   "body": "Finally, the midterm result also sends a political message within Europe. Coming after Viktor Orbán's defeat in Hungary in April 2026, it further weakens the image of Trump as a winning model for Europe's populist right. Spanish Prime Minister Pedro Sánchez, who faces an election on 29 November, presented the US midterm vote as a setback for the international far right, while Alternative for Germany (AfD) co-leader Alice Weidel blamed the defeat on Trump's foreign policy. The midterm result will likely lead to changes in the platforms of right-populist candidates in upcoming elections in countries like France, Poland, and Slovakia, as they try to distance themselves from unpopular…",
+   "sources": [
+    "https://www.europesays.com/europe/198187/"
+   ],
+   "publishedAt": "2026-12-07T06:32:29Z",
+   "topic": "World",
+   "id": "D5E29B8F0B28D90BB8871B3FEE19404B",
+   "provider": "Bigdata.com",
+   "sentiment": -0.52
+  },
+  {
+   "title": "Fuel prices go up on Tuesday, December 8",
+   "source": "GMA News Online",
+   "summary": "Motorists will now have to spend more money as pump prices will go up starting Tuesday, December 8 following weeks of price rollbacks.",
+   "body": "Motorists will now have to spend more money as pump prices will go up starting Tuesday, December 8 following weeks of price rollbacks. According to the Department of Energy (DOE) and retailers, gasoline prices will go up by P1.30 per liter. Meanwhile, diesel prices will also increase by P2.90 per liter. Kerosene will also see an increase of P0.60 per liter. An industry source earlier said that the price hike is due to \"lingering Middle East supply risks\" that \"temper expectations of a growing global oil surplus.\"",
+   "sources": [
+    "https://www.gmanetwork.com/news/money/companies/1011884/oil-price-hike-on-tuesday-december-8-2026-for-gasoline-diesel-kerosene/story/"
+   ],
+   "publishedAt": "2026-12-07T06:15:24Z",
+   "topic": "Energy",
+   "id": "442C0AAE2F2C78F359905369FDBA1A17",
+   "provider": "Bigdata.com",
+   "sentiment": -0.35
+  },
+  {
    "title": "GLOBAL BRIEFING: Ukraine says Russia to continue targeting civilians",
    "source": "Alliance News",
    "summary": "THURSDAY: Earnings from big box retailer Costco are usually a good guide as to the health of the US consumer.",
@@ -838,20 +880,6 @@
    "sentiment": -0.59
   },
   {
-   "title": "Fuel prices rise on December 8, ending weeks of rollbacks",
-   "source": "Rappler",
-   "summary": "MANILA, Philippines - Fuel prices are going up again starting Tuesday, December 8, ending four consecutive weeks of rollback.",
-   "body": "MANILA, Philippines - Fuel prices are going up again starting Tuesday, December 8, ending four consecutive weeks of rollback. The Department of Energy (DOE) announced the following permitted price adjustments for December 8 to 14: Gasoline - maximum price increase of P2.90 per liter Diesel - increase of P1.30 per liter Kerosene - increase of P0.65 liter The adjustments follow last week's rollbacks of P2.40 to P3.90 per liter for gasoline, P1.60 to P3.10 for diesel, and P1.50 to P3 for kerosene. Energy Secretary Sharon Garin outlined three reasons for the price increase. The first was tighter supply due to reduced output from Russian and Thai refineries. The second was higher demand due…",
-   "sources": [
-    "https://www.rappler.com/business/fuel-prices-adjustments-december-8-2026/"
-   ],
-   "publishedAt": "2026-12-07T04:08:26Z",
-   "topic": "Energy",
-   "id": "A7974119C5B85A74CF73CE7EDC8D2566",
-   "provider": "Bigdata.com",
-   "sentiment": -0.53
-  },
-  {
    "title": "Dollar steady as Fed rate decision looms, crypto hit by security fears",
    "source": "Ticker News",
    "summary": "The U.S.",
@@ -922,20 +950,6 @@
    "sentiment": 0.08
   },
   {
-   "title": "Canadians may be ready to give America another chance: The surprising poll results",
-   "source": "MSN (International)",
-   "summary": "However, despite the negativity that Canadians currently feel toward the United States, almost half (44%) reported that the latest midterm election results have made them more optimistic that the US-Canada…",
-   "body": "However, despite the negativity that Canadians currently feel toward the United States, almost half (44%) reported that the latest midterm election results have made them more optimistic that the US-Canada relationship could go back to what it was before Trump returned to office. Conservatives were a lot less likely to see the US as an enemy with just 16% saying so, revising the deep divides currently underpinning views on Canada's southern neighbor. Ipsos pointed out in a report on its latest findings that the loss of control over the House and Senate, as well as the loss of governorships in key states, left 49% of respondents optimistic that Canada will be able to sign a new trade deal…",
-   "sources": [
-    "https://www.msn.com/en-sg/news/other/canadians-may-be-ready-to-give-america-another-chance-the-surprising-poll-results/ss-AA2ix9HC"
-   ],
-   "publishedAt": "2026-12-06T23:55:50Z",
-   "topic": "World",
-   "id": "0DCFC7B7884910C37067BC6686C3C859",
-   "provider": "Bigdata.com",
-   "sentiment": -0.19
-  },
-  {
    "title": "The Trump Era Is Evil: We Should Say It Out Loud",
    "source": "Zeteo",
    "summary": "Read an excerpt from renowned philosopher Susan Neiman’s new book, ‘Call it Evil,’ on why it’s time we use the word.",
@@ -945,20 +959,6 @@
    ],
    "publishedAt": "2026-12-06T23:04:30Z",
    "topic": "Independent"
-  },
-  {
-   "title": "F-16 crashed in the Mideast after 'incorrect targeting' by another U.S. aircraft, military says",
-   "source": "Anchorage Daily News",
-   "summary": "\"Going forward, the Department will use 'Incorrect Targeting' to describe the engagement of U.S.",
-   "body": "\"Going forward, the Department will use 'Incorrect Targeting' to describe the engagement of U.S. or allied forces by friendly units,\" he said on X. U.S. Central Command, which oversees operations in the Middle East, also announced Sunday that it disabled a commercial tanker in the Gulf of Oman that was trying to breach the U.S. blockade of Iranian ports. A U.S. military aircraft used \"precision munitions\" against the Angola-flagged M/T Fogas, which tried to evade U.S. forces multiple times after departing an Iranian port, it said on social media. There were no reported injuries among the crew, it added. Intermittent military action from both the U.S. and Iran has raised the stakes for…",
-   "sources": [
-    "https://www.adn.com/nation-world/2026/12/06/f-16-crashed-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft-military-says/"
-   ],
-   "publishedAt": "2026-12-06T22:57:42Z",
-   "topic": "World",
-   "id": "D73E7F443C3B0779992106CDBB56493D",
-   "provider": "Bigdata.com",
-   "sentiment": -0.65
   },
   {
    "title": "Inside the Secret Grand Jury Fishing for Info on Fergie Chambers’s Posts About Gaza",
