@@ -1,90 +1,90 @@
 {
- "updatedAt": "2026-12-08T17:02:04Z",
+ "updatedAt": "2026-12-08T17:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 722.76,
-   "changePct": 0.45,
+   "price": 721.925,
+   "changePct": 0.33,
    "prevClose": 719.54,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 647.595,
-   "changePct": 0.75,
+   "price": 646.33,
+   "changePct": 0.55,
    "prevClose": 642.7677,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 505.71,
-   "changePct": 0.42,
+   "price": 505.3,
+   "changePct": 0.34,
    "prevClose": 503.59,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 269.67,
-   "changePct": -0.4,
+   "price": 269.475,
+   "changePct": -0.47,
    "prevClose": 270.74,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 46389.2305,
-   "changePct": -2.13,
+   "price": 46354.8516,
+   "changePct": -2.2,
    "prevClose": 47399.8906,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1412.27,
-   "changePct": -2.07,
+   "price": 1409.1,
+   "changePct": -2.29,
    "prevClose": 1442.14,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 81.67,
-   "changePct": 0.54,
+   "price": 81.54,
+   "changePct": 0.38,
    "prevClose": 81.23,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 89.9,
-   "changePct": 0.36,
+   "price": 89.82,
+   "changePct": 0.27,
    "prevClose": 89.58,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 35.01,
-   "changePct": 4.01,
+   "price": 34.93,
+   "changePct": 3.77,
    "prevClose": 33.66,
-   "note": "Gasoline 22.10 · Diesel 60.84",
+   "note": "Gasoline 21.99 · Diesel 60.83",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.639,
-   "changePct": 3.76,
+   "price": 3.645,
+   "changePct": 3.93,
    "prevClose": 3.507,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4707,
-   "changePct": 1.83,
+   "price": 2.4649,
+   "changePct": 1.59,
    "prevClose": 2.4264,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3931,
-   "changePct": 1.18,
+   "price": 3.3897,
+   "changePct": 1.08,
    "prevClose": 3.3536,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,84 +252,84 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3794.7,
-   "changePct": -0.13,
+   "price": 3795.6001,
+   "changePct": -0.11,
    "prevClose": 3799.6001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 45.16,
-   "changePct": -1.74,
+   "price": 45.185,
+   "changePct": -1.69,
    "prevClose": 45.96,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.5775,
-   "changePct": -0.86,
+   "price": 5.5745,
+   "changePct": -0.92,
    "prevClose": 5.626,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 4.983,
-   "changePct": -0.42,
+   "price": 4.987,
+   "changePct": -0.34,
    "prevClose": 5.004,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.685,
-   "changePct": -0.07,
+   "price": 104.711,
+   "changePct": -0.05,
    "prevClose": 104.761,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 22.85,
+   "price": 22.3,
    "changePct": null,
    "prevClose": 23.26,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T17:02:04Z"
+   "asOf": "2026-12-08T17:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -346,23 +346,14 @@
   "location": "Cornwall-on-Hudson, NY",
   "condition": "sun",
   "conditionText": "Sunny",
-  "temp": 44,
+  "temp": 46,
   "high": 48,
   "low": 32,
-  "humidity": 43,
+  "humidity": 42,
   "wind": 9,
   "summary": "Sunny. High near 48, with temperatures falling to around 44 in the afternoon. West wind 3 to 10 mph. Partly cloudy. Low around 32, with temperatures rising to around 34 overnight. Southwest wind around 3 mph. Sunny. High near 50, with temperatures falling to around 43 in the afternoon. West wind 2 to 7 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-08T11:00:00-05:00",
-    "temp": 44,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 9,
-    "humidity": 43
-   },
    {
     "time": "2026-12-08T12:00:00-05:00",
     "temp": 46,
@@ -569,6 +560,15 @@
     "precipPct": 0,
     "wind": 6,
     "humidity": 63
+   },
+   {
+    "time": "2026-12-09T11:00:00-05:00",
+    "temp": 48,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 0,
+    "wind": 7,
+    "humidity": 58
    }
   ],
   "daily": [
@@ -702,6 +702,34 @@
  },
  "news": [
   {
+   "title": "Crude Oil Prices Pressured by Dollar Strength and Risk-Off Sentiment",
+   "source": "Stoneybrook Elevators Corporate Website",
+   "summary": "January WTI crude oil (CLF27) is down -0.25 (-0.31%) today, and January RBOB gasoline (RBF27) is up +0.0228 (+0.94%).",
+   "body": "January WTI crude oil (CLF27) is down -0.25 (-0.31%) today, and January RBOB gasoline (RBF27) is up +0.0228 (+0.94%). Crude oil and gasoline prices gave up an early advance today and are mixed. Crude prices erased early gains and moved lower as the dollar strengthened and after stocks turned lower, sparking risk-off sentiment in asset markets. Crude prices initially moved higher today on signs of stronger Chinese demand and as attacks on tankers in the Middle East heightened concerns about disruption to the region's energy supplies. Concerns over disruptions to Middle East crude supplies are supportive for prices after the Joint Maritime Information Center said that due to six Iranian…",
+   "sources": [
+    "https://stoneybrookelevators.ca/news/story/9190585/crude-oil-prices-pressured-by-dollar-strength-and-risk-off-sentiment"
+   ],
+   "publishedAt": "2026-12-08T16:43:09Z",
+   "topic": "Energy",
+   "id": "BF47A36C3006E4F4E4853133A52A31E3",
+   "provider": "Bigdata.com",
+   "sentiment": -0.43
+  },
+  {
+   "title": "U.S. Stocks Pull Back Near Unchanged Line After Seeing Early Strength",
+   "source": "FinanzNachrichten News",
+   "summary": "The Commerce Department said the trade deficit grew to $120.3 billion in October from a revised $104.5 billion in September.",
+   "body": "The Commerce Department said the trade deficit grew to $120.3 billion in October from a revised $104.5 billion in September. Economists had expected the trade deficit to increase to $119.0 billion from the $105.0 billion originally reported for the previous month. The wider trade deficit came as the value of imports spiked by 5.8 percent to $451.6 billion, while the value of exports surged by 2.8 percent to $331.4 billion. Airline stocks are extending the sell-off seen in the previous session, with the NYSE Arca Airline Index plunging by 3.5 percent to its lowest intraday level in over a month. Significant weakness has also emerged among housing stocks, as reflected by the 1.9 percent…",
+   "sources": [
+    "https://www.finanznachrichten.de/nachrichten-2026-12/70334768-u-s-stocks-pull-back-near-unchanged-line-after-seeing-early-strength-020.htm"
+   ],
+   "publishedAt": "2026-12-08T16:37:51Z",
+   "topic": "Markets",
+   "id": "BC5A283C282540ECE5E9AB962511C6AD",
+   "provider": "Bigdata.com",
+   "sentiment": -0.42
+  },
+  {
    "title": "AOC announces Senate run; 13 Palestinians in Gaza die from severe weather; Far-right wins German state election, a first since Nazi era",
    "source": "Drop Site News",
    "summary": "Drop Site Daily: December 8, 2026.",
@@ -820,18 +848,6 @@
    "sentiment": 0.25
   },
   {
-   "title": "Biofuels Update: Ethanol, Soybean Oil Slip on Biofuel Policy Uncertainties",
-   "source": "MT Newswires - Global Energy",
-   "summary": "08:44 AM EST, 12/08/2026 (MT Newswires) -- Ethanol and soybean oil retreated early in the week due to lower renewable identification number prices and biofuel policy uncertainties in the US.",
-   "body": "08:44 AM EST, 12/08/2026 (MT Newswires) -- Ethanol and soybean oil retreated early in the week due to lower renewable identification number prices and biofuel policy uncertainties in the US. The Nymex January ethanol contract dipped by a further 2.41% to $1.62 per gallon on Monday despite a draft US Farm Bill proposing year-round sales of E15, a gasoline grade with a 15% ethanol blend. The January soybean oil contract on the Chicago Board of Trade traded sideways at around 57.40 cents per pound in early trade on Tuesday following a 3.38% plunge in the previous session. \"Soybean oil has been in a steady downtrend since early September, falling on Monday to new lows for the selloff -…",
-   "sources": [],
-   "publishedAt": "2026-12-08T13:44:52Z",
-   "topic": "Energy",
-   "id": "5F1A9088B52D974299771D280A66A902",
-   "provider": "Bigdata.com",
-   "sentiment": -0.64
-  },
-  {
    "title": "\"Monarchy Is Underrated\": Elon Musk Questions Democracy, Says A Confident King Would Be 'Awesome'",
    "source": "NDTV",
    "summary": "The Tesla and SpaceX chief also questioned the nature of the American political system, describing the United States as a \"partial democracy\" rather than a \"proper democracy\".",
@@ -933,20 +949,6 @@
    "id": "D244E07D61D32F109156928537E3E442",
    "provider": "Bigdata.com",
    "sentiment": -0.45
-  },
-  {
-   "title": "Japan 30-year bond yield falls ahead of auction, tracks US Treasuries",
-   "source": "The Economic Times",
-   "summary": "(What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets.",
-   "body": "(What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets. Also, ETMarkets.com is now on Telegram. For fastest news alerts on financial markets, investment strategies and stocks alerts, subscribe to our Telegram feeds .) Subscribe to ET Prime and read the Economic Times ePaper Online.and Sensex Today. Top Trending Stocks: SBI Share Price, Axis Bank Share Price, HDFC Bank Share Price, Infosys Share Price, Wipro Share Price, NTPC Share Price",
-   "sources": [
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/japan-30-year-bond-yield-falls-ahead-of-auction-tracks-us-treasuries/articleshow/136547816.cms"
-   ],
-   "publishedAt": "2026-12-08T04:39:17Z",
-   "topic": "Markets",
-   "id": "7A82B230F6C039C30460EACC5475FA69",
-   "provider": "Bigdata.com",
-   "sentiment": 0.1
   },
   {
    "title": "Andreas Malm’s Deportation From France Is an All-Out Attack on the Left",
