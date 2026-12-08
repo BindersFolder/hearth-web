@@ -1,90 +1,90 @@
 {
- "updatedAt": "2026-12-08T18:02:04Z",
+ "updatedAt": "2026-12-08T18:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 723.7,
+   "price": 723.695,
    "changePct": 0.58,
    "prevClose": 719.54,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 649.42,
-   "changePct": 1.03,
+   "price": 649.23,
+   "changePct": 1.01,
    "prevClose": 642.7677,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 505.98,
-   "changePct": 0.47,
+   "price": 506.02,
+   "changePct": 0.48,
    "prevClose": 503.59,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 269.915,
-   "changePct": -0.3,
+   "price": 270.21,
+   "changePct": -0.2,
    "prevClose": 270.74,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 46946.6797,
-   "changePct": -0.96,
+   "price": 47437.4688,
+   "changePct": 0.08,
    "prevClose": 47399.8906,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1427.54,
-   "changePct": -1.01,
+   "price": 1437.0699,
+   "changePct": -0.35,
    "prevClose": 1442.14,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 81.8,
-   "changePct": 0.7,
+   "price": 81.81,
+   "changePct": 0.71,
    "prevClose": 81.23,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 90.0,
-   "changePct": 0.47,
+   "price": 90.08,
+   "changePct": 0.56,
    "prevClose": 89.58,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.81,
-   "changePct": 3.42,
+   "price": 34.88,
+   "changePct": 3.62,
    "prevClose": 33.66,
-   "note": "Gasoline 21.93 · Diesel 60.57",
+   "note": "Gasoline 22.00 · Diesel 60.66",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.643,
-   "changePct": 3.88,
+   "price": 3.634,
+   "changePct": 3.62,
    "prevClose": 3.507,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4698,
-   "changePct": 1.79,
+   "price": 2.4716,
+   "changePct": 1.86,
    "prevClose": 2.4264,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3897,
-   "changePct": 1.08,
+   "price": 3.3921,
+   "changePct": 1.15,
    "prevClose": 3.3536,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,84 +252,84 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3796.3,
-   "changePct": -0.09,
+   "price": 3794.2,
+   "changePct": -0.14,
    "prevClose": 3799.6001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 45.24,
-   "changePct": -1.57,
+   "price": 45.235,
+   "changePct": -1.58,
    "prevClose": 45.96,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.578,
-   "changePct": -0.85,
+   "price": 5.575,
+   "changePct": -0.91,
    "prevClose": 5.626,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 4.985,
-   "changePct": -0.38,
+   "price": 4.975,
+   "changePct": -0.58,
    "prevClose": 5.004,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.707,
-   "changePct": -0.05,
+   "price": 104.735,
+   "changePct": -0.02,
    "prevClose": 104.761,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 22.1,
+   "price": 21.91,
    "changePct": null,
    "prevClose": 23.26,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T18:02:04Z"
+   "asOf": "2026-12-08T18:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -702,6 +702,90 @@
  },
  "news": [
   {
+   "title": "EIA sees global oil stocks increasing amidst shifting dynamics for global oil trade",
+   "source": "Energy Information Administration",
+   "summary": "Shares of U.S.",
+   "body": "Shares of U.S. electricity generation Conventional hydropower 6% 6% 6% Other energy sources 1% 1% 1% U.S. GDP (percentage change) 2.3% 2.4% 2.5% U.S. CO2 emissions (billion metric tons) 4.9 4.8 4.9 Data source: U.S. Energy Information Administration, Short-Term Energy Outlook, December 2026 Note: Values in this table are rounded and may not match values in other tables in this report. Gasoline prices. EIA forecasts that falling crude oil prices will help reduce gasoline prices. In the December forecast, U.S. regular gasoline prices average $3.52 per gallon in 2027, down from $3.84 in 2026. Wholesale electricity prices. Average U.S. wholesale prices are set to fall 6% this winter,…",
+   "sources": [
+    "http://www.eia.gov/pressroom/releases/press595.php"
+   ],
+   "publishedAt": "2026-12-08T18:00:46Z",
+   "topic": "Energy",
+   "id": "1E2FF4F02FB4F43482DC6CF1AEC9CC32",
+   "provider": "Bigdata.com",
+   "sentiment": -0.27
+  },
+  {
+   "title": "Stocks inch higher in choppy trading; US dollar up before Fed decision",
+   "source": "Fresno Bee",
+   "summary": "The dollar index, which measures the US currency against a basket of currencies, was trading 0.2% higher at 104.89.",
+   "body": "The dollar index, which measures the US currency against a basket of currencies, was trading 0.2% higher at 104.89. The euro weakened 0.3% to $1.084, and the British pound dipped 0.1% to $1.299. The yen fell 0.2% to 160.63 per dollar. Weakening past the 160 mark typically alerts traders to the prospect of intervention. Japan may intervene in the currency market if the yen weakens well past 160 per dollar, though any such action is likely to be unilateral rather than coordinated with Washington, former central bank board member Sayuri Shirai said. Japan's economy contracted more than first estimated in the July-September quarter, but the revision was largely due to technical data tweaks,…",
+   "sources": [
+    "https://www.fresnobee.com/news/business/article318446494.html#storylink=mainstage_card"
+   ],
+   "publishedAt": "2026-12-08T17:58:21Z",
+   "topic": "Markets",
+   "id": "BBFDE35C59081FBC9E86C5373F0B2F8A",
+   "provider": "Bigdata.com",
+   "sentiment": -0.16
+  },
+  {
+   "title": "Cyber Stocks Rebound, Charter Soars 13.1%: Stock Market Today",
+   "source": "Benzinga",
+   "summary": "Read Also: Earnings Volatility Watch: Broadcom Tests The AI Trade, But 5 Stocks Are Priced For Bigger Swings This Week Treasuries Firmed Ahead of 10-year Auction The 10-year Treasury yield fell 2 basis points to…",
+   "body": "Read Also: Earnings Volatility Watch: Broadcom Tests The AI Trade, But 5 Stocks Are Priced For Bigger Swings This Week Treasuries Firmed Ahead of 10-year Auction The 10-year Treasury yield fell 2 basis points to 4.98%, and the 30-year yield also eased 2 basis points to 5.34%. The 2-year yield was little changed at 4.80%. Gold rose 0.3% to $3,797 an ounce and silver gained 0.3% to $45.20. West Texas Intermediate crude was flat at $81.60 a barrel and Brent held at $89.92. Natural gas jumped 4.9% to $3.65. Bitcoin (CRYPTO: BTC) slid 2.2% to $46,348. On the data front, the U.S. trade deficit widened to $120.3 billion in October from $104.5 billion in September, slightly wider than the $119.4…",
+   "sources": [
+    "https://www.benzinga.com/node/63965912?utm_campaign=partner_feed&utm_medium=feed&utm_source=ravenpack"
+   ],
+   "publishedAt": "2026-12-08T17:37:01Z",
+   "topic": "Markets",
+   "id": "AEDEC32A92DAE22569531D88351699E1",
+   "provider": "Bigdata.com",
+   "sentiment": 0.05
+  },
+  {
+   "title": "New York reports 365 measles cases as outbreak spreads",
+   "source": "Yahoo! News",
+   "summary": "By Tim Reid WASHINGTON, Dec 8 (Reuters) - Fresh from their sweeping midterm election victory, Democrats are looking ahead to the 2028 presidential race, with a potentially sprawling field of US charges person working…",
+   "body": "By Tim Reid WASHINGTON, Dec 8 (Reuters) - Fresh from their sweeping midterm election victory, Democrats are looking ahead to the 2028 presidential race, with a potentially sprawling field of US charges person working on behalf of Megaspeed with diverting Nvidia technology to China Dec 8 (Reuters) - The US Justice Department said on Tuesday it had charged a person with conspiring to divert computer servers with Nvidia technology to China, in violation of US export control laws. Two Ukrainian cities in blackout as Russia steps up energy strikes KYIV, Dec 8 (Reuters) - Hundreds of thousands of Ukrainians were without power on Tuesday after Russian attacks caused blackouts in two cities,…",
+   "sources": [
+    "https://malaysia.news.yahoo.com/york-reports-365-measles-cases-172917661.html"
+   ],
+   "publishedAt": "2026-12-08T17:36:31Z",
+   "topic": "World",
+   "id": "A9F5C97D22854B790E73911EA9900F1B",
+   "provider": "Bigdata.com",
+   "sentiment": -0.79
+  },
+  {
+   "title": "U.S. Stocks Pull Back Near Unchanged Line After Seeing Early Strength",
+   "source": "Nasdaq",
+   "summary": "The Commerce Department said the trade deficit grew to $120.3 billion in October from a revised $104.5 billion in September.",
+   "body": "The Commerce Department said the trade deficit grew to $120.3 billion in October from a revised $104.5 billion in September. Economists had expected the trade deficit to increase to $119.0 billion from the $105.0 billion originally reported for the previous month. The wider trade deficit came as the value of imports spiked by 5.8 percent to $451.6 billion, while the value of exports surged by 2.8 percent to $331.4 billion. Airline stocks are extending the sell-off seen in the previous session, with the NYSE Arca Airline Index plunging by 3.5 percent to its lowest intraday level in over a month. Significant weakness has also emerged among housing stocks, as reflected by the 1.9 percent…",
+   "sources": [
+    "https://www.nasdaq.com/articles/us-stocks-pull-back-near-unchanged-line-after-seeing-early-strength"
+   ],
+   "publishedAt": "2026-12-08T17:13:21Z",
+   "topic": "Markets",
+   "id": "D1896C1061FC72562014C19EA09AB06F",
+   "provider": "Bigdata.com",
+   "sentiment": -0.42
+  },
+  {
+   "title": "Trump's Threat Amid Govt Shutdown Fear Raises Doubts Over US 'Military Aid' To Ukraine, Here's How",
+   "source": "Odisha Bytes",
+   "summary": "\"I think that we need this unity between Europe and the United States.",
+   "body": "\"I think that we need this unity between Europe and the United States. And I hope that we will not lose it and [that] Russia will not be successful in dividing Europe and the United States,\" Zelenskyy said, according to Reuters. He made the remarks during a joint news conference with Finnish Prime Minister Petteri Orpo. Political deadlock over government funding Republicans currently control both chambers of Congress but require support from some Democratic lawmakers to pass a federal funding agreement. Democrats won both the House and Senate in the November midterm elections and are set to take control early next month. Any temporary funding agreement reached before the deadline would…",
+   "sources": [
+    "https://odishabytes.com/trumps-threat-amid-govt-shutdown-fear-raises-doubts-over-us-military-aid-to-ukraine-heres-how/"
+   ],
+   "publishedAt": "2026-12-08T17:13:07Z",
+   "topic": "World",
+   "id": "641AE1171A9B9844FFC802123C7AD202",
+   "provider": "Bigdata.com",
+   "sentiment": -0.45
+  },
+  {
    "title": "Crude Oil Prices Pressured by Dollar Strength and Risk-Off Sentiment",
    "source": "Stoneybrook Elevators Corporate Website",
    "summary": "January WTI crude oil (CLF27) is down -0.25 (-0.31%) today, and January RBOB gasoline (RBF27) is up +0.0228 (+0.94%).",
@@ -714,20 +798,6 @@
    "id": "BF47A36C3006E4F4E4853133A52A31E3",
    "provider": "Bigdata.com",
    "sentiment": -0.43
-  },
-  {
-   "title": "U.S. Stocks Pull Back Near Unchanged Line After Seeing Early Strength",
-   "source": "FinanzNachrichten News",
-   "summary": "The Commerce Department said the trade deficit grew to $120.3 billion in October from a revised $104.5 billion in September.",
-   "body": "The Commerce Department said the trade deficit grew to $120.3 billion in October from a revised $104.5 billion in September. Economists had expected the trade deficit to increase to $119.0 billion from the $105.0 billion originally reported for the previous month. The wider trade deficit came as the value of imports spiked by 5.8 percent to $451.6 billion, while the value of exports surged by 2.8 percent to $331.4 billion. Airline stocks are extending the sell-off seen in the previous session, with the NYSE Arca Airline Index plunging by 3.5 percent to its lowest intraday level in over a month. Significant weakness has also emerged among housing stocks, as reflected by the 1.9 percent…",
-   "sources": [
-    "https://www.finanznachrichten.de/nachrichten-2026-12/70334768-u-s-stocks-pull-back-near-unchanged-line-after-seeing-early-strength-020.htm"
-   ],
-   "publishedAt": "2026-12-08T16:37:51Z",
-   "topic": "Markets",
-   "id": "BC5A283C282540ECE5E9AB962511C6AD",
-   "provider": "Bigdata.com",
-   "sentiment": -0.42
   },
   {
    "title": "AOC announces Senate run; 13 Palestinians in Gaza die from severe weather; Far-right wins German state election, a first since Nazi era",
@@ -808,34 +878,6 @@
    "sentiment": -0.71
   },
   {
-   "title": "US issues fresh Iran sanctions",
-   "source": "Yahoo! News",
-   "summary": "Add Yahoo as a preferred source to see more of our stories on Google.",
-   "body": "Add Yahoo as a preferred source to see more of our stories on Google. WASHINGTON, Dec 8 (Reuters) - The United States on Tuesday issued fresh Iran-related sanctions, targeting dozens of people, entities &#8288;and vessels, according to &#8288;the US Treasury Department website. Among those hit with Iran-related sanctions were several entities based in the United Kingdom, Moldova and Hong Kong, as well as three Ukrainian nationals, among others. AdvertisementOcasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field WASHINGTON, Dec 8 (Reuters) - Progressive US Representative Alexandria Ocasio-Cortez said on Tuesday she would run for the US Senate in 2028, reshaping…",
-   "sources": [
-    "https://malaysia.news.yahoo.com/us-issues-fresh-iran-sanctions-141306300.html"
-   ],
-   "publishedAt": "2026-12-08T14:20:16Z",
-   "topic": "World",
-   "id": "14AE2232D31AFE26CB05572EF7AFCE68",
-   "provider": "Bigdata.com",
-   "sentiment": -0.61
-  },
-  {
-   "title": "Gas prices dip nationwide but jump in Indiana and North Carolina",
-   "source": "Consumer Affairs",
-   "summary": "The fewer consumers use diesel fuel, its decline is good news.",
-   "body": "The fewer consumers use diesel fuel, its decline is good news. Food prices, in particular, rose this years because of the sharp rise in diesel prices. Ohio has the lowest average gas price Ohio had the countrys lowest average for regular gasoline at $2.86 a gallon, followed by Oklahoma at $2.88 and Texas at $2.97. Hawaii had the highest average at $5.51, followed by California at $5.28 and Nevada at $4.46. Among the biggest weekly declines, Wyoming fell 24.7 cents, Utah dropped 20.9 cents and West Virginia fell 20.3 cents. Diesel prices have more room to fall Diesel prices fell in nearly every state, led by a 40.9-cent decline in Montana and a 33.9-cent drop in Colorado. De Haan said…",
-   "sources": [
-    "http://www.consumeraffairs.com/news/gas-prices-dip-nationwide-but-jump-in-indiana-and-north-carolina-120826.html"
-   ],
-   "publishedAt": "2026-12-08T14:16:34Z",
-   "topic": "Energy",
-   "id": "720288C0AC1650E60FB8B4052F88B6D1",
-   "provider": "Bigdata.com",
-   "sentiment": -0.41
-  },
-  {
    "title": "Sector Update: Energy",
    "source": "MT Newswires",
    "summary": "09:07 AM EST, 12/08/2026 (MT Newswires) -- Energy stocks were rising pre-bell Tuesday, with the State Street Energy Select Sector SPDR ETF (XLE) advancing by 0.1%.",
@@ -898,34 +940,6 @@
    "topic": "Independent"
   },
   {
-   "title": "Europe today: Marco Rubio warns war in Ukraine might spread beyond the country",
-   "source": "MSN (International)",
-   "summary": "On today's show US Secretary of State Marco Rubio was in Brussels for a crucial meeting with NATO allies, as tensions grow on both sides of the Atlantic over the future of European security.",
-   "body": "On today's show US Secretary of State Marco Rubio was in Brussels for a crucial meeting with NATO allies, as tensions grow on both sides of the Atlantic over the future of European security. Our correspondent Shona Murray followed the story at NATO. Yemen is facing one of the world's worst humanitarian crises. But behind the headlines of hunger, displacement and collapsing healthcare lies another devastating emergency: the widespread threat of sexual and gender-based violence against women and girls. Francesco Galtieri, the United Nations Population Fund Representative in Yemen speaks about Yemen's reality. When and where to watch Europe Today? You can join Euronews' Stefan Grobe live on…",
-   "sources": [
-    "https://www.msn.com/en-au/news/other/europe-today-marco-rubio-warns-war-in-ukraine-might-spread-beyond-the-country/ar-AA2iL1Si"
-   ],
-   "publishedAt": "2026-12-08T11:59:08Z",
-   "topic": "World",
-   "id": "EE2465C5BD483D640B9B376F082B1BE0",
-   "provider": "Bigdata.com",
-   "sentiment": -0.02
-  },
-  {
-   "title": "US Treasury yields turn higher; Eurozone bond yields fall on German data, fading supply",
-   "source": "MSN (International)",
-   "summary": "US Treasury yields turn higher; Eurozone bond yields fall on German data, fading supply",
-   "body": "US Treasury yields turn higher; Eurozone bond yields fall on German data, fading supply",
-   "sources": [
-    "https://www.msn.com/en-us/money/general/us-treasury-yields-turn-higher-eurozone-bond-yields-fall-on-german-data-fading-supply/ar-AA2j4Nz6?ocid=finance-verthp-feeds"
-   ],
-   "publishedAt": "2026-12-08T11:19:11Z",
-   "topic": "Markets",
-   "id": "15F66CEA033087CFD3D7977B583AD20D",
-   "provider": "Bigdata.com",
-   "sentiment": -0.34
-  },
-  {
    "title": "Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?",
    "source": "The Intercept",
    "summary": "A judge ruled journalists could report on sealed court records",
@@ -935,20 +949,6 @@
    ],
    "publishedAt": "2026-12-08T11:10:00Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Asian shares edge higher as AI concerns weigh on investors; oil, Aussie dollar fall",
-   "source": "Straits Times",
-   "summary": "On the US economic front, the Census Bureau is expected to report on Dec 8 that the US trade deficit widened to US$119.3 billion (S$153.9 billion) in October from US$105 billion in September.",
-   "body": "On the US economic front, the Census Bureau is expected to report on Dec 8 that the US trade deficit widened to US$119.3 billion (S$153.9 billion) in October from US$105 billion in September. On Dec 10, the US Labor Department will release its latest consumer price index report, which could be key for future Fed decisions. Oil prices continued their decline after the International Energy Agency forecast the global oil market would return to a surplus this quarter. But violence in the Middle East continued, with Iran saying on Dec 7 that four oil tankers struck naval mines and caught fire in the Strait of Hormuz, after earlier reporting that one tanker had hit a mine there. US crude fell…",
-   "sources": [
-    "https://www.straitstimes.com/business/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall"
-   ],
-   "publishedAt": "2026-12-08T08:23:49Z",
-   "topic": "Markets",
-   "id": "D244E07D61D32F109156928537E3E442",
-   "provider": "Bigdata.com",
-   "sentiment": -0.45
   },
   {
    "title": "Andreas Malm’s Deportation From France Is an All-Out Attack on the Left",
