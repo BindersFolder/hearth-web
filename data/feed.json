@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T10:02:05Z",
+ "updatedAt": "2026-12-08T10:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 47523.2305,
-   "changePct": 0.26,
+   "price": 47558.5703,
+   "changePct": 0.33,
    "prevClose": 47399.8906,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1442.2,
-   "changePct": 0.0,
+   "price": 1444.5601,
+   "changePct": 0.17,
    "prevClose": 1442.14,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 81.84,
-   "changePct": 0.75,
+   "price": 81.91,
+   "changePct": 0.84,
    "prevClose": 81.23,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 89.97,
-   "changePct": 0.44,
+   "price": 90.11,
+   "changePct": 0.59,
    "prevClose": 89.58,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.31,
-   "changePct": 1.93,
+   "price": 34.08,
+   "changePct": 1.25,
    "prevClose": 33.66,
-   "note": "Gasoline 21.25 · Diesel 60.43",
+   "note": "Gasoline 21.05 · Diesel 60.13",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.608,
-   "changePct": 2.88,
+   "price": 3.606,
+   "changePct": 2.82,
    "prevClose": 3.507,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4546,
-   "changePct": 1.16,
+   "price": 2.4515,
+   "changePct": 1.03,
    "prevClose": 2.4264,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3873,
-   "changePct": 1.0,
+   "price": 3.3819,
+   "changePct": 0.84,
    "prevClose": 3.3536,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,33 +252,33 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3806.8,
-   "changePct": 0.19,
+   "price": 3807.2,
+   "changePct": 0.2,
    "prevClose": 3799.6001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 45.95,
-   "changePct": -0.02,
+   "price": 45.865,
+   "changePct": -0.21,
    "prevClose": 45.96,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "COPPER",
@@ -291,7 +291,7 @@
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.852,
-   "changePct": 0.09,
+   "price": 104.816,
+   "changePct": 0.05,
    "prevClose": 104.761,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 22.03,
+   "price": 22.24,
    "changePct": null,
    "prevClose": 23.26,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T10:02:05Z"
+   "asOf": "2026-12-08T10:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -695,6 +695,48 @@
  },
  "news": [
   {
+   "title": "Trump will pull troops from Europe and cut Ukraine aid if Democrats trigger government shutdown",
+   "source": "MSN (International)",
+   "summary": "Trump is pushing for a giant $1.5 trillion defense budget, but the Democrats are using the threat of a looming shutdown to push his administration to wind down the Iran war.",
+   "body": "Trump is pushing for a giant $1.5 trillion defense budget, but the Democrats are using the threat of a looming shutdown to push his administration to wind down the Iran war. The US leader has already halted the authorization of new military aid for Ukraine, and Washington says European countries are now funding the delivery of American-made weapons for Kyiv. His administration has also delayed the delivery of several shipments of weapons for Ukraine including missile interceptors vital for its defense against Russian strikes. In both of his presidential terms, Trump has repeatedly threatened to withdraw troops from Europe and Asia as part of an 'America First' worldview that sees…",
+   "sources": [
+    "https://www.msn.com/en-in/news/other/trump-will-pull-troops-from-europe-and-cut-ukraine-aid-if-democrats-trigger-government-shutdown/ar-AA2j5dyx?ocid=Peregrine"
+   ],
+   "publishedAt": "2026-12-08T09:44:16Z",
+   "topic": "World",
+   "id": "176EB37AE47F15F2C90F1E4E93B89713",
+   "provider": "Bigdata.com",
+   "sentiment": -0.62
+  },
+  {
+   "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
+   "source": "Central Charts",
+   "summary": "Trump threatens troop and Ukraine cuts if US government shuts down Speaking at the Reagan National Defense Forum on Friday ...",
+   "body": "Trump threatens troop and Ukraine cuts if US government shuts down Speaking at the Reagan National Defense Forum on Friday ... Around the clock, our team of 500 journalists of more than 30 different nationalities gathers news with impartial perspective, beyond the headlines content and voices from across Europe and the world. Our YouTube channel has all this and more, bringing you selected and original content from the world's most trusted news source. Our mission is to empower people to form their own opinion. We trust in people's intelligence and ability to make up their own mind and seek to provide our audience with the greatest diversity of viewpoints through journalism that is…",
+   "sources": [
+    "https://www.centralcharts.com/en/news/5890576-trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
+   ],
+   "publishedAt": "2026-12-08T09:30:26Z",
+   "topic": "World",
+   "id": "D32DD5796B76AC457D85206460EA9A5D",
+   "provider": "Bigdata.com",
+   "sentiment": -0.03
+  },
+  {
+   "title": "US Administration Weighs Ending Ukraine Aid, Withdrawing Thousands of Troops from Europe",
+   "source": "UrduPoint",
+   "summary": "According to the report, Trump has requested a US Defense Department budget of $1.5 trillion for 2027, while Congress approved about $901 billion for 2026.",
+   "body": "According to the report, Trump has requested a US Defense Department budget of $1.5 trillion for 2027, while Congress approved about $901 billion for 2026. The proposed increase has also raised concerns within the Republican Party. A reduction in the US military presence and a suspension of aid to Ukraine could raise significant questions about European security and the future of NATO. US intelligence, military equipment and logistical support are important to Ukraine's defense strategy against Russia. If the proposed measures are implemented, they could affect Ukraine's defense capabilities and increase pressure on European countries to raise defense spending and take on greater…",
+   "sources": [
+    "https://www.urdupoint.com/en/pakistan/us-weighs-ending-ukraine-aid-withdrawing-troops-europe-2306853.html"
+   ],
+   "publishedAt": "2026-12-08T09:10:27Z",
+   "topic": "World",
+   "id": "57F6F6823D22E942F33EFE1B8B9D431F",
+   "provider": "Bigdata.com",
+   "sentiment": -0.58
+  },
+  {
    "title": "Asian shares edge higher as AI concerns weigh on investors; oil, Aussie dollar fall",
    "source": "Straits Times",
    "summary": "On the US economic front, the Census Bureau is expected to report on Dec 8 that the US trade deficit widened to US$119.3 billion (S$153.9 billion) in October from US$105 billion in September.",
@@ -751,20 +793,6 @@
    "sentiment": 0.1
   },
   {
-   "title": "US-Iran war, at 2026-end: Trump's wait-and-watch strategy and the year ahead",
-   "source": "Hindustan Times",
-   "summary": "Araghchi was in Doha last weekend for the Doha Forum, where he set out the two-day offer.",
-   "body": "Araghchi was in Doha last weekend for the Doha Forum, where he set out the two-day offer. Qatar has said it remains hopeful of a breakthrough, but there has been little indication that one is imminent. A standoff that could stretch into 2027 A prolonged standoff remains a possibility if neither side is willing to make concessions. Large-scale fighting has declined, but the underlying disagreements remain unresolved, and the two sides have been in an impasse since the September talks. The US continues to restrict Iranian oil exports, while Iran retains the ability to threaten shipping through the strait, so periodic attacks and incidents could continue even without a full-scale air…",
-   "sources": [
-    "https://www.hindustantimes.com/ht-explainers/us-iran-war-2026-trump-strategy-blockade-2027-outlook-101796644255402.html"
-   ],
-   "publishedAt": "2026-12-08T04:04:34Z",
-   "topic": "World",
-   "id": "A1346D8A8F1C87FAA66A733B80FEFC44",
-   "provider": "Bigdata.com",
-   "sentiment": -0.57
-  },
-  {
    "title": "China's November refined oil export shipments surge 60% MoM despite weak arbitrage",
    "source": "Mysteel",
    "summary": "China Gasoline and Gasoil Export Arbitrage By product, gasoil exports were expected to decline as domestic supply remained tight and domestic demand was prioritized.",
@@ -793,20 +821,6 @@
    "sentiment": -0.32
   },
   {
-   "title": "22 hrs ago Incoming White House press secretary says China chip exports 'banned by law'",
-   "source": "Prokerala",
-   "summary": "On the press secretary job itself, Waltz said, \"Well, I guess the president figured if I can arm-wrestle with the Cubans and the North Koreans, the Iranians, and take on terrorists in combat, then maybe I can handle…",
-   "body": "On the press secretary job itself, Waltz said, \"Well, I guess the president figured if I can arm-wrestle with the Cubans and the North Koreans, the Iranians, and take on terrorists in combat, then maybe I can handle the media in the press briefing room. But in all seriousness, he wants a fighter in that room. He made that very clear. But he also wants someone who can bring the depth, the strategic context. You know, there's talking about what's happening, but then there's talking about why.\" He later added, \"Maybe we can clean up a pretty biased and aggressive media. So we'll see.\" When asked about Ukraine and Russia, he said the notion that President Trump hasn't been tough on Russia,…",
-   "sources": [
-    "https://www.prokerala.com/news/articles/a1845610.html"
-   ],
-   "publishedAt": "2026-12-08T01:18:03Z",
-   "topic": "World",
-   "id": "CD22F5C2B3E019FEB4F0D4BC2A818DEB",
-   "provider": "Bigdata.com",
-   "sentiment": -0.33
-  },
-  {
    "title": "Asian Markets Today: Nikkei, Kospi Fall As Nvidia Concerns Rattle Stocks",
    "source": "BQ Prime",
    "summary": "Tesla was among the biggest drags, with its shares plunging more than 10% after discussions over a possible combination with SpaceX broke down.",
@@ -819,20 +833,6 @@
    "id": "E30FCC547F5250B3ADE99FA4118C7F06",
    "provider": "Bigdata.com",
    "sentiment": -0.63
-  },
-  {
-   "title": "Trump threatens to pull US troops from Asia, Europe and cut Ukraine aid if govt shuts down",
-   "source": "Malay Mail",
-   "summary": "It was unclear how realistic Trump's threats are, as some of the funding he referred to would already be included in multi-year commitments that have been approved by Congress.",
-   "body": "It was unclear how realistic Trump's threats are, as some of the funding he referred to would already be included in multi-year commitments that have been approved by Congress. Both parties are working to avoid a shutdown, which happens when Congress fails to agree on funding for the federal government and leads to hundreds of thousands of workers being furloughed. Trump is pushing for a giant US$1.5 trillion (RM6.2 trillion) defence budget, but the Democrats are using the threat of a looming shutdown to push his administration to wind down the Iran war. The US leader has already halted the authorization of new military aid for Ukraine, and Washington says European countries are now…",
-   "sources": [
-    "https://www.malaymail.com/news/world/2026/12/08/trump-threatens-to-pull-us-troops-from-asia-europe-and-cut-ukraine-aid-if-govt-shuts-down/246389"
-   ],
-   "publishedAt": "2026-12-08T01:07:19Z",
-   "topic": "World",
-   "id": "7A87AC9B552DFCABF3BDDD7BF1D9F2DC",
-   "provider": "Bigdata.com",
-   "sentiment": -0.61
   },
   {
    "title": "Market Broadens Beyond Tech Amid Fed Overreach, Legislative Uncertainty, And New AI Anxieties",
@@ -863,6 +863,20 @@
    "sentiment": 0.2
   },
   {
+   "title": "Bradford gas prices fall, lag regional declines",
+   "source": "The Bradford Era",
+   "summary": "Diesel prices also continued their downward trend, with the national average falling 15.6 cents to $5.462 per gallon.",
+   "body": "Diesel prices also continued their downward trend, with the national average falling 15.6 cents to $5.462 per gallon. \"Gasoline prices fell in a majority of states over the last week, though prices surged in Indiana and North Carolina as gas tax suspensions ended, while diesel fell in nearly every state, with 10 states seeing declines of 25 cents per gallon or more,\" said Patrick De Haan, GasBuddy's head of petroleum analysis. \"Relief at the diesel pump is likely to outpace gasoline declines, and that relief may continue in the days ahead. For gasoline, we may see slightly lower prices, but stability in the low-to-mid $3 range is likely for the time being.\" De Haan cautioned that renewed…",
+   "sources": [
+    "https://www.bradfordera.com/2026/12/07/bradford-gas-prices-fall-lag-regional-declines/?ta_paidstory"
+   ],
+   "publishedAt": "2026-12-07T22:19:19Z",
+   "topic": "Energy",
+   "id": "78AE749F0B1532D2DE52837F33C3E2A8",
+   "provider": "Bigdata.com",
+   "sentiment": -0.47
+  },
+  {
    "title": "Trading Day: AI, Nvidia jitters set gloomy tone",
    "source": "Yahoo! News",
    "summary": "ECB's next boss de Cos backs 'measured' tightening Today's Key Market Moves US futures point to a lower open on Tuesday.",
@@ -886,18 +900,6 @@
    ],
    "publishedAt": "2026-12-07T21:33:49Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Sector Update: Energy",
-   "source": "MT Newswires",
-   "summary": "03:44 PM EST, 12/07/2026 (MT Newswires) -- Energy stocks were mixed late Monday afternoon, with the NYSE Energy Sector Index adding 0.1% and the State Street Energy Select Sector SPDR ETF (XLE) down 0.5%.",
-   "body": "03:44 PM EST, 12/07/2026 (MT Newswires) -- Energy stocks were mixed late Monday afternoon, with the NYSE Energy Sector Index adding 0.1% and the State Street Energy Select Sector SPDR ETF (XLE) down 0.5%. The Philadelphia Oil Service Sector Index dropped 0.7%, and the Dow Jones US Utilities Index shed 0.9%. West Texas Intermediate crude oil fell 2.1% to $81.39 a barrel, and global benchmark Brent declined 2.2% to $89.62 a barrel. Henry Hub natural gas futures dropped 2.3% to $3.50 per 1 million BTU. In corporate news, Equinor (EQNR) shares were easing 0.2% after it said Friday it has agreed to sell a 30% stake in the Bay du Nord project to Malaysia's Petronas.",
-   "sources": [],
-   "publishedAt": "2026-12-07T20:44:25Z",
-   "topic": "Energy",
-   "id": "FE98D2F6B74B3FEF4D9C1F27D37D39A3",
-   "provider": "Bigdata.com",
-   "sentiment": -0.36
   },
   {
    "title": "Andreas Malm’s Deportation From France Is an All-Out Attack on the Left",
