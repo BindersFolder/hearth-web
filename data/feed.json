@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T11:02:04Z",
+ "updatedAt": "2026-12-08T11:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 47647.2617,
-   "changePct": 0.52,
+   "price": 47868.6992,
+   "changePct": 0.99,
    "prevClose": 47399.8906,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1452.97,
-   "changePct": 0.75,
+   "price": 1461.92,
+   "changePct": 1.37,
    "prevClose": 1442.14,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 82.28,
-   "changePct": 1.29,
+   "price": 82.47,
+   "changePct": 1.53,
    "prevClose": 81.23,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 90.45,
-   "changePct": 0.97,
+   "price": 90.67,
+   "changePct": 1.22,
    "prevClose": 89.58,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 33.93,
-   "changePct": 0.8,
+   "price": 33.87,
+   "changePct": 0.62,
    "prevClose": 33.66,
-   "note": "Gasoline 20.92 · Diesel 59.96",
+   "note": "Gasoline 20.95 · Diesel 59.71",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.64,
-   "changePct": 3.79,
+   "price": 3.626,
+   "changePct": 3.39,
    "prevClose": 3.507,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4571,
-   "changePct": 1.27,
+   "price": 2.4625,
+   "changePct": 1.49,
    "prevClose": 2.4264,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3866,
-   "changePct": 0.98,
+   "price": 3.3852,
+   "changePct": 0.94,
    "prevClose": 3.3536,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3802.2,
-   "changePct": 0.07,
+   "price": 3806.8,
+   "changePct": 0.19,
    "prevClose": 3799.6001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 45.7,
-   "changePct": -0.57,
+   "price": 45.71,
+   "changePct": -0.54,
    "prevClose": 45.96,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.6105,
-   "changePct": -0.28,
+   "price": 5.614,
+   "changePct": -0.21,
    "prevClose": 5.626,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.793,
-   "changePct": 0.03,
+   "price": 104.757,
+   "changePct": -0.0,
    "prevClose": 104.761,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 22.47,
+   "price": 22.45,
    "changePct": null,
    "prevClose": 23.26,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T11:02:04Z"
+   "asOf": "2026-12-08T11:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -344,25 +344,16 @@
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
-  "condition": "clearNight",
-  "conditionText": "Clear",
-  "temp": 34,
+  "condition": "sun",
+  "conditionText": "Sunny",
+  "temp": 33,
   "high": 48,
   "low": 32,
-  "humidity": 69,
+  "humidity": 72,
   "wind": 7,
   "summary": "Sunny. High near 48, with temperatures falling to around 44 in the afternoon. West wind 3 to 10 mph. Partly cloudy. Low around 32, with temperatures rising to around 34 overnight. Southwest wind around 3 mph. Sunny. High near 50, with temperatures falling to around 43 in the afternoon. West wind 2 to 7 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-08T05:00:00-05:00",
-    "temp": 34,
-    "condition": "clearNight",
-    "conditionText": "Clear",
-    "precipPct": 0,
-    "wind": 7,
-    "humidity": 69
-   },
    {
     "time": "2026-12-08T06:00:00-05:00",
     "temp": 33,
@@ -569,11 +560,27 @@
     "precipPct": 0,
     "wind": 2,
     "humidity": 82
+   },
+   {
+    "time": "2026-12-09T05:00:00-05:00",
+    "temp": 34,
+    "condition": "clearNight",
+    "conditionText": "Mostly Clear",
+    "precipPct": 0,
+    "wind": 3,
+    "humidity": 75
    }
   ],
   "daily": [
    {
     "date": "2026-12-08",
+    "high": 48,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 0,
+    "wind": 10,
+    "windText": "W 3 to 10 mph",
+    "summary": "Sunny. High near 48, with temperatures falling to around 44 in the afternoon. West wind 3 to 10 mph.",
     "low": 32,
     "night": {
      "low": 32,
@@ -581,14 +588,7 @@
      "conditionText": "Partly Cloudy",
      "summary": "Partly cloudy. Low around 32, with temperatures rising to around 34 overnight. Southwest wind around 3 mph.",
      "precipPct": 0
-    },
-    "high": 48,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 10,
-    "windText": "W 3 to 10 mph",
-    "summary": "Sunny. High near 48, with temperatures falling to around 44 in the afternoon. West wind 3 to 10 mph."
+    }
    },
    {
     "date": "2026-12-09",
@@ -616,13 +616,13 @@
     "precipPct": 5,
     "wind": 2,
     "windText": "E 2 mph",
-    "summary": "Partly sunny. High near 47, with temperatures falling to around 45 in the afternoon.",
+    "summary": "Partly sunny. High near 47, with temperatures falling to around 45 in the afternoon. East wind around 2 mph.",
     "low": 34,
     "night": {
      "low": 34,
      "condition": "rain",
      "conditionText": "Chance Light Rain",
-     "summary": "A chance of rain after 7pm. Mostly cloudy, with a low around 34. Chance of precipitation is 40%.",
+     "summary": "A chance of rain after 7pm. Mostly cloudy. Low around 34, with temperatures rising to around 36 overnight. Chance of precipitation is 40%.",
      "precipPct": 41
     }
    },
@@ -688,23 +688,83 @@
     "precipPct": 85,
     "wind": 5,
     "windText": "S 1 to 5 mph",
-    "summary": "Rain. Mostly cloudy, with a high near 56.",
-    "low": null
+    "summary": "Rain. Mostly cloudy, with a high near 56. Chance of precipitation is 90%.",
+    "low": 42,
+    "night": {
+     "low": 42,
+     "condition": "rain",
+     "conditionText": "Light Rain",
+     "summary": "Rain. Mostly cloudy, with a low around 42.",
+     "precipPct": 85
+    }
    }
   ]
  },
  "news": [
+  {
+   "title": "Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?",
+   "source": "The Intercept",
+   "summary": "A judge ruled journalists could report on sealed court records",
+   "body": "A judge ruled journalists could report on sealed court records. But the documents should never have been sealed in the first place.",
+   "sources": [
+    "https://theintercept.com/2026/12/08/pornhub-sealed-court-records-lawsuit/"
+   ],
+   "publishedAt": "2026-12-08T11:10:00Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "Trump's troop withdrawal threat raises questions over US military priorities - analysis",
+   "source": "The Jerusalem Post",
+   "summary": "The threats by the Trump administration have raised concerns about US support for Ukraine and also the US long-term plan to shift forces to focus on China and the Asian sphere.",
+   "body": "The threats by the Trump administration have raised concerns about US support for Ukraine and also the US long-term plan to shift forces to focus on China and the Asian sphere. US President Donald Trump posted on Truth Social that he would consider withdrawing troops from various places in the world if a new budget is not passed. \"If the Democrats force a Shutdown, we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World.\" Notably, the list did not include the Middle East, where the US is engaged in an almost year-long war with Iran. That conflict most recently saw an incident of friendly fire where an American F-16 was…",
+   "sources": [
+    "https://www.jpost.com/middle-east/article-917493"
+   ],
+   "publishedAt": "2026-12-08T10:56:14Z",
+   "topic": "World",
+   "id": "B3B13EC4106A85F67185F1DF6CF03154",
+   "provider": "Bigdata.com",
+   "sentiment": -0.62
+  },
+  {
+   "title": "Putin's annual press conference: Five things to watch",
+   "source": "Yahoo! News",
+   "summary": "The Kremlin has since said it wants to keep Europeans out of US-led Ukraine talks, despite Washington indicating last month there was consensus to bring them in.",
+   "body": "The Kremlin has since said it wants to keep Europeans out of US-led Ukraine talks, despite Washington indicating last month there was consensus to bring them in. Moscow this autumn revived its push for a review of Europe's security architecture, renewing 2021 demands for NATO to pull-back troops from Eastern Europe. Russia's main negotiator has said Moscow wants a \"new Yalta\", referring to the 1945 conference that divided Europe into spheres of influence. Asked about that idea -- slammed in Ukraine and the West -- Putin said: \"What was wrong with Yalta?\" Trump ties - Putin will speak four days before skipping the Miami G20, to which US President Donald Trump had invited him. The Russian…",
+   "sources": [
+    "https://www.yahoo.com/news/world/articles/putins-annual-press-conference-five-104527611.html"
+   ],
+   "publishedAt": "2026-12-08T10:55:30Z",
+   "topic": "World",
+   "id": "92466DEBF4FA23ED9DF5FE8949CEA692",
+   "provider": "Bigdata.com",
+   "sentiment": -0.43
+  },
+  {
+   "title": "The Right Way to Wield American Power",
+   "source": "Foreign Affairs",
+   "summary": "Out With the Old The United States' new crop of leaders must come to terms with the profound changes underway in their country and around the world.",
+   "body": "Out With the Old The United States' new crop of leaders must come to terms with the profound changes underway in their country and around the world. Americans have clearly rejected the unfettered globalization that eviscerated once-thriving communities such as Johnstown, Pennsylvania, and Middletown, Ohio. Between 1998 and 2021, the United States lost an estimated five million manufacturing jobs and 70,000 factories as Washington favored Wall Street financiers over workers. The resulting economic and societal trauma produced an intense backlash against elites in both major U.S. parties and helped propel Trump to power in 2016. The public dissatisfaction with policies that aggravate…",
+   "sources": [
+    "https://www.foreignaffairs.com/united-states/right-way-wield-american-power"
+   ],
+   "publishedAt": "2026-12-08T10:05:28Z",
+   "topic": "World",
+   "id": "CB07D8C1F9F4C81AF25BFAB440FCD8ED",
+   "provider": "Bigdata.com",
+   "sentiment": -0.67
+  },
   {
    "title": "Trump will pull troops from Europe and cut Ukraine aid if Democrats trigger government shutdown",
    "source": "MSN (International)",
    "summary": "Trump is pushing for a giant $1.5 trillion defense budget, but the Democrats are using the threat of a looming shutdown to push his administration to wind down the Iran war.",
    "body": "Trump is pushing for a giant $1.5 trillion defense budget, but the Democrats are using the threat of a looming shutdown to push his administration to wind down the Iran war. The US leader has already halted the authorization of new military aid for Ukraine, and Washington says European countries are now funding the delivery of American-made weapons for Kyiv. His administration has also delayed the delivery of several shipments of weapons for Ukraine including missile interceptors vital for its defense against Russian strikes. In both of his presidential terms, Trump has repeatedly threatened to withdraw troops from Europe and Asia as part of an 'America First' worldview that sees…",
    "sources": [
-    "https://www.msn.com/en-in/news/other/trump-will-pull-troops-from-europe-and-cut-ukraine-aid-if-democrats-trigger-government-shutdown/ar-AA2j5dyx?ocid=Peregrine"
+    "https://www.msn.com/en-gb/news/other/trump-will-pull-troops-from-europe-and-cut-ukraine-aid-if-democrats-trigger-government-shutdown/ar-AA2j5qag"
    ],
-   "publishedAt": "2026-12-08T09:44:16Z",
+   "publishedAt": "2026-12-08T10:05:00Z",
    "topic": "World",
-   "id": "176EB37AE47F15F2C90F1E4E93B89713",
+   "id": "0BB849CF7EEF3DC22B73A89E8862C906",
    "provider": "Bigdata.com",
    "sentiment": -0.62
   },
@@ -723,20 +783,6 @@
    "sentiment": -0.03
   },
   {
-   "title": "US Administration Weighs Ending Ukraine Aid, Withdrawing Thousands of Troops from Europe",
-   "source": "UrduPoint",
-   "summary": "According to the report, Trump has requested a US Defense Department budget of $1.5 trillion for 2027, while Congress approved about $901 billion for 2026.",
-   "body": "According to the report, Trump has requested a US Defense Department budget of $1.5 trillion for 2027, while Congress approved about $901 billion for 2026. The proposed increase has also raised concerns within the Republican Party. A reduction in the US military presence and a suspension of aid to Ukraine could raise significant questions about European security and the future of NATO. US intelligence, military equipment and logistical support are important to Ukraine's defense strategy against Russia. If the proposed measures are implemented, they could affect Ukraine's defense capabilities and increase pressure on European countries to raise defense spending and take on greater…",
-   "sources": [
-    "https://www.urdupoint.com/en/pakistan/us-weighs-ending-ukraine-aid-withdrawing-troops-europe-2306853.html"
-   ],
-   "publishedAt": "2026-12-08T09:10:27Z",
-   "topic": "World",
-   "id": "57F6F6823D22E942F33EFE1B8B9D431F",
-   "provider": "Bigdata.com",
-   "sentiment": -0.58
-  },
-  {
    "title": "Asian shares edge higher as AI concerns weigh on investors; oil, Aussie dollar fall",
    "source": "Straits Times",
    "summary": "On the US economic front, the Census Bureau is expected to report on Dec 8 that the US trade deficit widened to US$119.3 billion (S$153.9 billion) in October from US$105 billion in September.",
@@ -749,34 +795,6 @@
    "id": "D244E07D61D32F109156928537E3E442",
    "provider": "Bigdata.com",
    "sentiment": -0.45
-  },
-  {
-   "title": "Trump, Hegseth threaten to pull Ukraine support",
-   "source": "Press Enterprise",
-   "summary": "WASHINGTON- Pentagon chief Pete Hegseth prepared a directive ordering U.S.",
-   "body": "WASHINGTON- Pentagon chief Pete Hegseth prepared a directive ordering U.S. European Command... Wandering the cold, social media forest searching for truth? Warm up with us. Press Enterprise has been the area's trusted daily news source since 1902. Subscribe to discover what you've been missing!",
-   "sources": [
-    "https://www.pressenterpriseonline.com/news/2026/12/08/8/trump-hegseth-threaten-pull-ukraine-support"
-   ],
-   "publishedAt": "2026-12-08T08:21:02Z",
-   "topic": "World",
-   "id": "92176A462CBA3023895EBFD210101745",
-   "provider": "Bigdata.com",
-   "sentiment": -0.02
-  },
-  {
-   "title": "Ukraine-Russia war latest: Pentagon prepares order to pull out of Europe and end aid to Kyiv after Trump threat",
-   "source": "EUROPE SAYS",
-   "summary": "Ms Tokunova &#8288;said she ran to reach the square in front of St Sofia monastery on Sunday where the 16-metre installation was erected, worried that she might miss the lights being turned &#8288;on.",
-   "body": "Ms Tokunova &#8288;said she ran to reach the square in front of St Sofia monastery on Sunday where the 16-metre installation was erected, worried that she might miss the lights being turned &#8288;on. \"And I thought, what if the power goes out?\" She need not have worried. The tree - which is next &#8288;to a festive children's train and fairground house - runs on its own power bank and has a backup generator to keep the lights running if needed, said its designer Ihor Dobrutskyi. Scores of people - singly, or in hugging, singing groups - stood before the tree's golden glow to have their photo taken. People visit Ukraine's main Christmas tree, illuminated with strings of lights, on Saint…",
-   "sources": [
-    "https://www.europesays.com/ukraine/81228/"
-   ],
-   "publishedAt": "2026-12-08T07:10:44Z",
-   "topic": "World",
-   "id": "696411CFEC93FD7CAC111A80C23FE0DA",
-   "provider": "Bigdata.com",
-   "sentiment": -0.51
   },
   {
    "title": "Japan 30-year bond yield falls ahead of auction, tracks US Treasuries",
@@ -910,17 +928,6 @@
     "https://theintercept.com/2026/12/07/andreas-malm-arrest-deportation-france/"
    ],
    "publishedAt": "2026-12-07T18:23:26Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians",
-   "source": "The Intercept",
-   "summary": "“Everything about these attacks is criminal,” a defense official said.",
-   "body": "“Everything about these attacks is criminal,” a defense official said. “And one day, Hegseth is going to be forced to answer for it.”",
-   "sources": [
-    "https://theintercept.com/2026/12/07/boat-strike-250-deaths/"
-   ],
-   "publishedAt": "2026-12-07T17:25:21Z",
    "topic": "Independent"
   },
   {
