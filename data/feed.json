@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T09:02:04Z",
+ "updatedAt": "2026-12-08T09:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,56 +35,56 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
    "price": 271.44,
-   "changePct": -1.32,
-   "prevClose": 275.08,
+   "changePct": 0.19,
+   "prevClose": 270.92,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 47842.5586,
-   "changePct": 0.93,
+   "price": 47890.6797,
+   "changePct": 1.04,
    "prevClose": 47399.8906,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1448.95,
-   "changePct": 0.47,
+   "price": 1450.51,
+   "changePct": 0.58,
    "prevClose": 1442.14,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 81.91,
-   "changePct": 0.82,
+   "price": 81.85,
+   "changePct": 0.75,
    "prevClose": 81.24,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 90.15,
-   "changePct": 0.65,
+   "price": 90.08,
+   "changePct": 0.57,
    "prevClose": 89.57,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -127,9 +127,9 @@
    "price": 34.05,
    "changePct": 1.16,
    "prevClose": 33.66,
-   "note": "Gasoline 21.08 · Diesel 59.99",
+   "note": "Gasoline 20.95 · Diesel 60.24",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.606,
-   "changePct": 2.82,
+   "price": 3.597,
+   "changePct": 2.57,
    "prevClose": 3.507,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4521,
-   "changePct": 1.04,
+   "price": 2.4477,
+   "changePct": 0.86,
    "prevClose": 2.4268,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3785,
-   "changePct": 0.74,
+   "price": 3.3831,
+   "changePct": 0.88,
    "prevClose": 3.3537,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3801.6001,
-   "changePct": -0.05,
+   "price": 3802.3999,
+   "changePct": -0.03,
    "prevClose": 3803.6001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 45.795,
-   "changePct": -0.38,
+   "price": 45.93,
+   "changePct": -0.09,
    "prevClose": 45.97,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.623,
-   "changePct": -0.09,
+   "price": 5.6305,
+   "changePct": 0.04,
    "prevClose": 5.628,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.803,
-   "changePct": 0.07,
+   "price": 104.817,
+   "changePct": 0.08,
    "prevClose": 104.729,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 22.29,
+   "price": 22.12,
    "changePct": null,
    "prevClose": 23.26,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T09:02:04Z"
+   "asOf": "2026-12-08T09:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -695,6 +695,34 @@
  },
  "news": [
   {
+   "title": "Asian shares edge higher as AI concerns weigh on investors; oil, Aussie dollar fall",
+   "source": "Straits Times",
+   "summary": "On the US economic front, the Census Bureau is expected to report on Dec 8 that the US trade deficit widened to US$119.3 billion (S$153.9 billion) in October from US$105 billion in September.",
+   "body": "On the US economic front, the Census Bureau is expected to report on Dec 8 that the US trade deficit widened to US$119.3 billion (S$153.9 billion) in October from US$105 billion in September. On Dec 10, the US Labor Department will release its latest consumer price index report, which could be key for future Fed decisions. Oil prices continued their decline after the International Energy Agency forecast the global oil market would return to a surplus this quarter. But violence in the Middle East continued, with Iran saying on Dec 7 that four oil tankers struck naval mines and caught fire in the Strait of Hormuz, after earlier reporting that one tanker had hit a mine there. US crude fell…",
+   "sources": [
+    "https://www.straitstimes.com/business/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall"
+   ],
+   "publishedAt": "2026-12-08T08:23:49Z",
+   "topic": "Markets",
+   "id": "D244E07D61D32F109156928537E3E442",
+   "provider": "Bigdata.com",
+   "sentiment": -0.45
+  },
+  {
+   "title": "Trump, Hegseth threaten to pull Ukraine support",
+   "source": "Press Enterprise",
+   "summary": "WASHINGTON- Pentagon chief Pete Hegseth prepared a directive ordering U.S.",
+   "body": "WASHINGTON- Pentagon chief Pete Hegseth prepared a directive ordering U.S. European Command... Wandering the cold, social media forest searching for truth? Warm up with us. Press Enterprise has been the area's trusted daily news source since 1902. Subscribe to discover what you've been missing!",
+   "sources": [
+    "https://www.pressenterpriseonline.com/news/2026/12/08/8/trump-hegseth-threaten-pull-ukraine-support"
+   ],
+   "publishedAt": "2026-12-08T08:21:02Z",
+   "topic": "World",
+   "id": "92176A462CBA3023895EBFD210101745",
+   "provider": "Bigdata.com",
+   "sentiment": -0.02
+  },
+  {
    "title": "Ukraine-Russia war latest: Pentagon prepares order to pull out of Europe and end aid to Kyiv after Trump threat",
    "source": "EUROPE SAYS",
    "summary": "Ms Tokunova &#8288;said she ran to reach the square in front of St Sofia monastery on Sunday where the 16-metre installation was erected, worried that she might miss the lights being turned &#8288;on.",
@@ -749,20 +777,6 @@
    "id": "15DFBB9A94C8FCC179D90A9FEFBEE969",
    "provider": "Bigdata.com",
    "sentiment": -0.31
-  },
-  {
-   "title": "Global civil rights index rates US as 'obstructed' for second year in a row",
-   "source": "AOL.com",
-   "summary": "\"The First Amendment does not protect violent rioting, obstructing law enforcement, or assaulting law enforcement,\" Bis said.",
-   "body": "\"The First Amendment does not protect violent rioting, obstructing law enforcement, or assaulting law enforcement,\" Bis said. \"President Trump has been clear: anyone who assaults or obstructs law enforcement will be arrested and prosecuted to the fullest extent of the law.\" CIVICUS dropped scores for countries across the Americas, including Canada, Jamaica, Trinidad and Tobago and Ecuador. The former three moved from \"open\" to \"narrowed,\" leaving just 0.4 percent of the population in the Americas in an \"open\" country, the group said. The top violation CIVICUS reported in the Americas was attacks on journalists, which it says was recorded in 16 countries in 2026. Other groups which track…",
-   "sources": [
-    "https://www.aol.com/articles/global-civil-rights-index-rates-002526000.html"
-   ],
-   "publishedAt": "2026-12-08T03:09:07Z",
-   "topic": "World",
-   "id": "146FDC064E1C22D6B56475D469160016",
-   "provider": "Bigdata.com",
-   "sentiment": -0.63
   },
   {
    "title": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
@@ -863,20 +877,6 @@
    "sentiment": -0.16
   },
   {
-   "title": "Stocks Now Trade 23 Hours a Day: What Experts Recommend Before Placing Your First Overnight Order",
-   "source": "AOL.com",
-   "summary": "Key Takeaways Nasdaq and NYSE Arca now let investors trade U.S.",
-   "body": "Key Takeaways Nasdaq and NYSE Arca now let investors trade U.S. stocks 23 hours a day, five days a week. With fewer traders overnight, trading usually costs more, and smaller stocks can swing more than big ones. Experts suggest setting limit prices carefully, sticking to heavily traded stocks and ETFs, and checking what your broker offers. Two of America's biggest stock exchanges are now open almost around the clock. On Sunday night, Nasdaq and NYSE Arca began running an overnight session from 9 p.m. to 4 a.m. ET, letting investors trade U.S. stocks 23 hours a day, five days a week. The change makes it easier for regular investors to react to earnings, economic data, or breaking news.…",
-   "sources": [
-    "https://www.aol.com/articles/stocks-now-trade-23-hours-212553000.html"
-   ],
-   "publishedAt": "2026-12-07T21:33:57Z",
-   "topic": "Markets",
-   "id": "C36C321FC317532F5C712F47FE1B5491",
-   "provider": "Bigdata.com",
-   "sentiment": 0.01
-  },
-  {
    "title": "Germany Moves to Deport Journalist for Covering Pro-Palestine Protests",
    "source": "Drop Site News",
    "summary": "Ignacio Rosaslanda was notified last month that Germany intends to deport him to Mexico for being associated with the “pro-Palestinian scene” and endangering the state’s “significant interests.”.",
@@ -888,18 +888,16 @@
    "topic": "Independent"
   },
   {
-   "title": "Nvidia and other tech stocks drag Wall Street lower as Tesla tumbles 10%",
-   "source": "The Globe And Mail",
-   "summary": "The latest update on consumer prices will be released Thursday and economists expect it to show that prices broadly rose at a rate of 3.7% in November.",
-   "body": "The latest update on consumer prices will be released Thursday and economists expect it to show that prices broadly rose at a rate of 3.7% in November. Inflation has been rising sharply since March, fueled by the U.S. war with Iran and its impact on global oil supplies. The war, which was launched in February, slashed oil shipments. That boosted gasoline prices and put a direct squeeze on households. It also meant higher costs on anything being shipped. The price for a barrel of Brent crude, the international standard, fell 1.5% to $90.24. Prices have been swinging between roughly $72 and $114 since February. Treasury yields held relatively steady in the bond market. The yield on the…",
-   "sources": [
-    "https://www.theglobeandmail.com/investing/markets/indices/NASX/pressreleases/9164215/nvidia-and-other-tech-stocks-drag-wall-street-lower-as-tesla-tumbles-10/"
-   ],
-   "publishedAt": "2026-12-07T21:20:07Z",
+   "title": "Sector Update: Energy",
+   "source": "MT Newswires",
+   "summary": "03:44 PM EST, 12/07/2026 (MT Newswires) -- Energy stocks were mixed late Monday afternoon, with the NYSE Energy Sector Index adding 0.1% and the State Street Energy Select Sector SPDR ETF (XLE) down 0.5%.",
+   "body": "03:44 PM EST, 12/07/2026 (MT Newswires) -- Energy stocks were mixed late Monday afternoon, with the NYSE Energy Sector Index adding 0.1% and the State Street Energy Select Sector SPDR ETF (XLE) down 0.5%. The Philadelphia Oil Service Sector Index dropped 0.7%, and the Dow Jones US Utilities Index shed 0.9%. West Texas Intermediate crude oil fell 2.1% to $81.39 a barrel, and global benchmark Brent declined 2.2% to $89.62 a barrel. Henry Hub natural gas futures dropped 2.3% to $3.50 per 1 million BTU. In corporate news, Equinor (EQNR) shares were easing 0.2% after it said Friday it has agreed to sell a 30% stake in the Bay du Nord project to Malaysia's Petronas.",
+   "sources": [],
+   "publishedAt": "2026-12-07T20:44:25Z",
    "topic": "Energy",
-   "id": "C0B2BEB4BDC788E43CFE9F4FDDCB783F",
+   "id": "FE98D2F6B74B3FEF4D9C1F27D37D39A3",
    "provider": "Bigdata.com",
-   "sentiment": -0.47
+   "sentiment": -0.36
   },
   {
    "title": "Andreas Malm’s Deportation From France Is an All-Out Attack on the Left",
