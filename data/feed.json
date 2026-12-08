@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T12:02:04Z",
+ "updatedAt": "2026-12-08T12:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 47713.6406,
-   "changePct": 0.66,
+   "price": 47897.0898,
+   "changePct": 1.05,
    "prevClose": 47399.8906,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1455.16,
-   "changePct": 0.9,
+   "price": 1455.71,
+   "changePct": 0.94,
    "prevClose": 1442.14,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 82.48,
-   "changePct": 1.54,
+   "price": 82.38,
+   "changePct": 1.42,
    "prevClose": 81.23,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 90.68,
-   "changePct": 1.23,
+   "price": 90.6,
+   "changePct": 1.14,
    "prevClose": 89.58,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 33.81,
-   "changePct": 0.45,
+   "price": 33.88,
+   "changePct": 0.65,
    "prevClose": 33.66,
-   "note": "Gasoline 21.08 · Diesel 59.27",
+   "note": "Gasoline 21.07 · Diesel 59.51",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.58,
-   "changePct": 2.08,
+   "price": 3.571,
+   "changePct": 1.82,
    "prevClose": 3.507,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4658,
-   "changePct": 1.62,
+   "price": 2.463,
+   "changePct": 1.51,
    "prevClose": 2.4264,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3751,
-   "changePct": 0.64,
+   "price": 3.3783,
+   "changePct": 0.74,
    "prevClose": 3.3536,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3809.1001,
-   "changePct": 0.25,
+   "price": 3804.0,
+   "changePct": 0.12,
    "prevClose": 3799.6001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 45.805,
-   "changePct": -0.34,
+   "price": 45.715,
+   "changePct": -0.53,
    "prevClose": 45.96,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.6165,
-   "changePct": -0.17,
+   "price": 5.615,
+   "changePct": -0.2,
    "prevClose": 5.626,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.919,
-   "changePct": 0.15,
+   "price": 104.888,
+   "changePct": 0.12,
    "prevClose": 104.761,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 22.2,
+   "price": 22.21,
    "changePct": null,
    "prevClose": 23.26,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-08T12:02:04Z"
+   "asOf": "2026-12-08T12:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -702,6 +702,59 @@
  },
  "news": [
   {
+   "title": "Saudi-Led Coalition Strikes on Yemen’s Ports Are Threatening Food and Fuel Supplies",
+   "source": "Drop Site News",
+   "summary": "Last month, the Saudi-led coalition ramped up airstrikes targeting the ports of Hodeidah, Ras Isa, and Saleef that act as Yemen’s principal entry point of food and fuel serving millions of people.",
+   "body": "Last month, the Saudi-led coalition ramped up airstrikes targeting the ports of Hodeidah, Ras Isa, and Saleef that act as Yemen’s principal entry point of food and fuel serving millions of people.",
+   "sources": [
+    "https://www.dropsitenews.com/p/yemen-hodeidah-ports-saudi-coalition-strikes-food-fuel"
+   ],
+   "publishedAt": "2026-12-08T12:02:40Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "Europe today: Marco Rubio warns war in Ukraine might spread beyond the country",
+   "source": "MSN (International)",
+   "summary": "On today's show US Secretary of State Marco Rubio was in Brussels for a crucial meeting with NATO allies, as tensions grow on both sides of the Atlantic over the future of European security.",
+   "body": "On today's show US Secretary of State Marco Rubio was in Brussels for a crucial meeting with NATO allies, as tensions grow on both sides of the Atlantic over the future of European security. Our correspondent Shona Murray followed the story at NATO. Yemen is facing one of the world's worst humanitarian crises. But behind the headlines of hunger, displacement and collapsing healthcare lies another devastating emergency: the widespread threat of sexual and gender-based violence against women and girls. Francesco Galtieri, the United Nations Population Fund Representative in Yemen speaks about Yemen's reality. When and where to watch Europe Today? You can join Euronews' Stefan Grobe live on…",
+   "sources": [
+    "https://www.msn.com/en-au/news/other/europe-today-marco-rubio-warns-war-in-ukraine-might-spread-beyond-the-country/ar-AA2iL1Si"
+   ],
+   "publishedAt": "2026-12-08T11:59:08Z",
+   "topic": "World",
+   "id": "EE2465C5BD483D640B9B376F082B1BE0",
+   "provider": "Bigdata.com",
+   "sentiment": -0.02
+  },
+  {
+   "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+   "source": "Al Jazeera",
+   "summary": "Why could the US be facing a shutdown?",
+   "body": "Why could the US be facing a shutdown? Government funding expires on Friday, and Congress has not agreed on a spending plan. Without one, new money stops flowing to many government agencies. Democrats, emboldened after defeating Republicans in last month's midterm elections, are using the deadline to press the administration to wind down the war on Iran. Meanwhile, Republicans need some of their votes in the Senate to keep the government functioning.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid       "
+   ],
+   "publishedAt": "2026-12-08T11:38:49Z",
+   "topic": "World",
+   "id": "1EA9BD26DF3372B8517BDFB77E481144",
+   "provider": "Bigdata.com",
+   "sentiment": -0.3
+  },
+  {
+   "title": "US Treasury yields turn higher; Eurozone bond yields fall on German data, fading supply",
+   "source": "MSN (International)",
+   "summary": "US Treasury yields turn higher; Eurozone bond yields fall on German data, fading supply",
+   "body": "US Treasury yields turn higher; Eurozone bond yields fall on German data, fading supply",
+   "sources": [
+    "https://www.msn.com/en-us/money/general/us-treasury-yields-turn-higher-eurozone-bond-yields-fall-on-german-data-fading-supply/ar-AA2j4Nz6?ocid=finance-verthp-feeds"
+   ],
+   "publishedAt": "2026-12-08T11:19:11Z",
+   "topic": "Markets",
+   "id": "15F66CEA033087CFD3D7977B583AD20D",
+   "provider": "Bigdata.com",
+   "sentiment": -0.34
+  },
+  {
    "title": "Pornhub Fought to Keep Its Records Secret. What Else Are Courts Hiding Under Seal?",
    "source": "The Intercept",
    "summary": "A judge ruled journalists could report on sealed court records",
@@ -711,6 +764,20 @@
    ],
    "publishedAt": "2026-12-08T11:10:00Z",
    "topic": "Independent"
+  },
+  {
+   "title": "Putin's annual press conference: Five things to watch",
+   "source": "Yahoo! News",
+   "summary": "The Kremlin has since said it wants to keep Europeans out of US-led Ukraine talks, despite Washington indicating last month there was consensus to bring them in.",
+   "body": "The Kremlin has since said it wants to keep Europeans out of US-led Ukraine talks, despite Washington indicating last month there was consensus to bring them in. Moscow this autumn revived its push for a review of Europe's security architecture, renewing 2021 demands for NATO to pull-back troops from Eastern Europe. Russia's main negotiator has said Moscow wants a \"new Yalta\", referring to the 1945 conference that divided Europe into spheres of influence. Asked about that idea -- slammed in Ukraine and the West -- Putin said: \"What was wrong with Yalta?\" Trump ties - Putin will speak four days before skipping the Miami G20, to which US President Donald Trump had invited him. The Russian…",
+   "sources": [
+    "https://sg.news.yahoo.com/putins-annual-press-conference-five-104527032.html"
+   ],
+   "publishedAt": "2026-12-08T11:05:16Z",
+   "topic": "World",
+   "id": "3CB8BFEA60BDCDA3B1789ACFE4F68AE3",
+   "provider": "Bigdata.com",
+   "sentiment": -0.43
   },
   {
    "title": "Trump's troop withdrawal threat raises questions over US military priorities - analysis",
@@ -727,20 +794,6 @@
    "sentiment": -0.62
   },
   {
-   "title": "Putin's annual press conference: Five things to watch",
-   "source": "Yahoo! News",
-   "summary": "The Kremlin has since said it wants to keep Europeans out of US-led Ukraine talks, despite Washington indicating last month there was consensus to bring them in.",
-   "body": "The Kremlin has since said it wants to keep Europeans out of US-led Ukraine talks, despite Washington indicating last month there was consensus to bring them in. Moscow this autumn revived its push for a review of Europe's security architecture, renewing 2021 demands for NATO to pull-back troops from Eastern Europe. Russia's main negotiator has said Moscow wants a \"new Yalta\", referring to the 1945 conference that divided Europe into spheres of influence. Asked about that idea -- slammed in Ukraine and the West -- Putin said: \"What was wrong with Yalta?\" Trump ties - Putin will speak four days before skipping the Miami G20, to which US President Donald Trump had invited him. The Russian…",
-   "sources": [
-    "https://www.yahoo.com/news/world/articles/putins-annual-press-conference-five-104527611.html"
-   ],
-   "publishedAt": "2026-12-08T10:55:30Z",
-   "topic": "World",
-   "id": "92466DEBF4FA23ED9DF5FE8949CEA692",
-   "provider": "Bigdata.com",
-   "sentiment": -0.43
-  },
-  {
    "title": "The Right Way to Wield American Power",
    "source": "Foreign Affairs",
    "summary": "Out With the Old The United States' new crop of leaders must come to terms with the profound changes underway in their country and around the world.",
@@ -753,34 +806,6 @@
    "id": "CB07D8C1F9F4C81AF25BFAB440FCD8ED",
    "provider": "Bigdata.com",
    "sentiment": -0.67
-  },
-  {
-   "title": "Trump will pull troops from Europe and cut Ukraine aid if Democrats trigger government shutdown",
-   "source": "MSN (International)",
-   "summary": "Trump is pushing for a giant $1.5 trillion defense budget, but the Democrats are using the threat of a looming shutdown to push his administration to wind down the Iran war.",
-   "body": "Trump is pushing for a giant $1.5 trillion defense budget, but the Democrats are using the threat of a looming shutdown to push his administration to wind down the Iran war. The US leader has already halted the authorization of new military aid for Ukraine, and Washington says European countries are now funding the delivery of American-made weapons for Kyiv. His administration has also delayed the delivery of several shipments of weapons for Ukraine including missile interceptors vital for its defense against Russian strikes. In both of his presidential terms, Trump has repeatedly threatened to withdraw troops from Europe and Asia as part of an 'America First' worldview that sees…",
-   "sources": [
-    "https://www.msn.com/en-gb/news/other/trump-will-pull-troops-from-europe-and-cut-ukraine-aid-if-democrats-trigger-government-shutdown/ar-AA2j5qag"
-   ],
-   "publishedAt": "2026-12-08T10:05:00Z",
-   "topic": "World",
-   "id": "0BB849CF7EEF3DC22B73A89E8862C906",
-   "provider": "Bigdata.com",
-   "sentiment": -0.62
-  },
-  {
-   "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
-   "source": "Central Charts",
-   "summary": "Trump threatens troop and Ukraine cuts if US government shuts down Speaking at the Reagan National Defense Forum on Friday ...",
-   "body": "Trump threatens troop and Ukraine cuts if US government shuts down Speaking at the Reagan National Defense Forum on Friday ... Around the clock, our team of 500 journalists of more than 30 different nationalities gathers news with impartial perspective, beyond the headlines content and voices from across Europe and the world. Our YouTube channel has all this and more, bringing you selected and original content from the world's most trusted news source. Our mission is to empower people to form their own opinion. We trust in people's intelligence and ability to make up their own mind and seek to provide our audience with the greatest diversity of viewpoints through journalism that is…",
-   "sources": [
-    "https://www.centralcharts.com/en/news/5890576-trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
-   ],
-   "publishedAt": "2026-12-08T09:30:26Z",
-   "topic": "World",
-   "id": "D32DD5796B76AC457D85206460EA9A5D",
-   "provider": "Bigdata.com",
-   "sentiment": -0.03
   },
   {
    "title": "Asian shares edge higher as AI concerns weigh on investors; oil, Aussie dollar fall",
@@ -895,20 +920,6 @@
    "sentiment": -0.47
   },
   {
-   "title": "Trading Day: AI, Nvidia jitters set gloomy tone",
-   "source": "Yahoo! News",
-   "summary": "ECB's next boss de Cos backs 'measured' tightening Today's Key Market Moves US futures point to a lower open on Tuesday.",
-   "body": "ECB's next boss de Cos backs 'measured' tightening Today's Key Market Moves US futures point to a lower open on Tuesday. SECTORS/SHARES: Every sector in the S&P 500 falls except comms services, which ends up 1.5%. Tech, industrials, consumer cyclicals down ~2%. FX: Dollar dips for second day. Israeli shekel biggest decliner, -1%. BONDS: US yields flat to 2 bps lower. 3-year auction draws strong demand, highest bid/cover ratio in over a year. COMMODITIES/METALS: Oil -2%; gold -1%, silver -3%. Today's Talking Points: Uh, the deal? Mega IPOs, deals, and mergers on Wall Street are often indicators of a stock market top. We've seen a few examples of those this year, most notably Anthropic's…",
-   "sources": [
-    "https://malaysia.news.yahoo.com/trading-day-ai-nvidia-jitters-220724401.html"
-   ],
-   "publishedAt": "2026-12-07T22:15:16Z",
-   "topic": "Markets",
-   "id": "10ABE45C03A8A1687CECFA6885CBCF08",
-   "provider": "Bigdata.com",
-   "sentiment": -0.16
-  },
-  {
    "title": "Germany Moves to Deport Journalist for Covering Pro-Palestine Protests",
    "source": "Drop Site News",
    "summary": "Ignacio Rosaslanda was notified last month that Germany intends to deport him to Mexico for being associated with the “pro-Palestinian scene” and endangering the state’s “significant interests.”.",
@@ -928,17 +939,6 @@
     "https://theintercept.com/2026/12/07/andreas-malm-arrest-deportation-france/"
    ],
    "publishedAt": "2026-12-07T18:23:26Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Eisenkot announces formation of new Israeli government; Storms damage 103,000+ Gaza tents; U.S. admits shooting down F16 near Hormuz",
-   "source": "Drop Site News",
-   "summary": "Drop Site Daily: December 7, 2026.",
-   "body": "Drop Site Daily: December 7, 2026",
-   "sources": [
-    "https://www.dropsitenews.com/p/eisenkot-israeli-government-gaza-storms-united-states-f16-hormuz"
-   ],
-   "publishedAt": "2026-12-07T16:07:10Z",
    "topic": "Independent"
   },
   {
