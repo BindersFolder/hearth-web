@@ -541,14 +541,26 @@
       : eta.toLocaleDateString([], { weekday: days < 7 ? 'long' : 'short', month: days < 7 ? undefined : 'short', day: days < 7 ? undefined : 'numeric' });
     return (status === 'out' ? 'Out for delivery · ' : '') + word + (str(p.window) ? ' · ' + str(p.window) : '');
   }
-  // Live tracking: the title opens the carrier's own tracking page (only the hosts the box links to),
-  // and the latest carrier scan shows under the delivery day when the box has one.
-  const TRACK_HOSTS = ['www.amazon.com', 'tools.usps.com', 'www.ups.com'];
-  function packageTitle(p) {
+  // Tracking (signed-in owner only; the box strips these from the shared tier): tap a package to open
+  // its steps right here. The carrier's own page is a link at the bottom (only the hosts the box links to).
+  const TRACK_HOSTS = { 'www.amazon.com': 'Amazon', 'tools.usps.com': 'USPS', 'www.ups.com': 'UPS' };
+  function packageDetail(p) {
+    const out = [];
+    const steps = arr(p.events).map(obj).filter((e) => e && str(e.text));
+    if (steps.length) {
+      out.push(el('ol', { class: 'pk-steps' }, steps.map((e) => {
+        const at = e.at ? new Date(e.at) : null;
+        const when = at && !isNaN(at) ? at.toLocaleString([], { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) : '';
+        return el('li', null, el('span', { class: 'pk-step', text: str(e.text) }),
+          (str(e.place) || when) ? el('span', { class: 'pk-step-meta', text: [str(e.place), when].filter(Boolean).join(' · ') }) : null);
+      })));
+    }
     const url = safeUrl(p.link);
-    return url && url.protocol === 'https:' && TRACK_HOSTS.includes(url.hostname)
-      ? el('a', { href: url.href, target: '_blank', rel: 'noopener noreferrer' }, str(p.title), el('span', { class: 'visually-hidden', text: ' (opens tracking in new tab)' }))
-      : str(p.title);
+    if (url && url.protocol === 'https:' && TRACK_HOSTS[url.hostname]) {
+      out.push(el('a', { class: 'pk-open', href: url.href, target: '_blank', rel: 'noopener noreferrer' }, `Open on ${TRACK_HOSTS[url.hostname]}`,
+        el('span', { class: 'visually-hidden', text: ' (new tab)' })));
+    }
+    return out.length ? out : [el('p', { class: 'faint', text: 'No tracking steps yet.' })];
   }
   function packageScan(p) {
     const s = obj(p.scan);
@@ -617,13 +629,17 @@
     }
     for (const p of items) {
       const soon = str(p.status) === 'out' || str(p.eta) === todayISO;
+      const cls = (soon ? ' pk-soon' : '') + (str(p.status) === 'delivered' ? ' pk-done' : '');
       const main = el('div', { class: 'exp-main' },
-        el('div', { class: 'hl-title' }, packageTitle(p)),
+        el('div', { class: 'hl-title', text: str(p.title) }),
         el('div', { class: 'hl-detail', text: packageWhen(p) }));
       const scan = packageScan(p);
       if (scan) main.append(el('div', { class: 'hl-detail pk-scan', text: scan }));
-      list.append(el('div', { class: 'card hl-item' + (soon ? ' pk-soon' : '') + (str(p.status) === 'delivered' ? ' pk-done' : '') },
-        el('span', { class: 'hl-icon' }, svg(KIND.package)), main));
+      const icon = el('span', { class: 'hl-icon' }, svg(KIND.package));
+      // Rows with steps or a tracking page open in place; the wall and shared tier keep plain cards.
+      list.append(arr(p.events).length || p.link
+        ? expander('pkg:' + str(p.title) + '|' + str(p.source), { header: [icon, main], detail: () => packageDetail(p), className: 'pk-row' + cls })
+        : el('div', { class: 'card hl-item' + cls }, icon, main));
     }
     if (!list.childNodes.length) list.append(el('p', { class: 'empty', text: signedIn() ? 'No packages on the way.' : 'Nothing on the way.' }));
     return [el('h3', { class: 'section-label', text: 'Packages' }), list];

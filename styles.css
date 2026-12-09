@@ -149,6 +149,16 @@ button { cursor: pointer; }
 .pk-soon .hl-detail.pk-scan { color: var(--text-2); font-weight: 400; }
 .pk-done { opacity: 0.6; }
 .hl-title a { color: inherit; }
+.pk-row .exp-btn { align-items: flex-start; }
+.pk-steps { list-style: none; margin: 0; padding: 0 0 0 16px; border-left: 2px solid var(--line); }
+.pk-steps li { position: relative; padding: 0 0 12px 14px; }
+.pk-steps li:last-child { padding-bottom: 0; }
+.pk-steps li::before { content: ''; position: absolute; left: -23px; top: 5px; width: 12px; height: 12px; border-radius: 50%;
+  background: var(--card); border: 2px solid var(--text-3); }
+.pk-steps li:first-child::before { background: var(--accent); border-color: var(--accent); }
+.pk-step { display: block; font-weight: 600; }
+.pk-step-meta { display: block; color: var(--text-2); font-size: 0.85rem; }
+.pk-open { display: inline-block; font-weight: 600; color: var(--accent); }
 .glp-news { list-style: none; margin: 10px 2px 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.94rem; }
 .glp-news a { color: var(--text); }
 .glp-note { margin: 10px 2px 0; }
