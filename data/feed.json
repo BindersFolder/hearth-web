@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T12:17:07Z",
+ "updatedAt": "2026-12-09T12:32:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 48713.2109,
-   "changePct": 3.02,
+   "price": 48958.2188,
+   "changePct": 3.54,
    "prevClose": 47283.6211,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1445.65,
-   "changePct": 1.22,
+   "price": 1454.04,
+   "changePct": 1.81,
    "prevClose": 1428.1899,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 82.23,
-   "changePct": -0.29,
+   "price": 82.41,
+   "changePct": -0.07,
    "prevClose": 82.47,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 88.26,
-   "changePct": -0.44,
+   "price": 88.37,
+   "changePct": -0.32,
    "prevClose": 88.65,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.12,
-   "changePct": -2.82,
+   "price": 34.23,
+   "changePct": -2.51,
    "prevClose": 35.11,
-   "note": "Gasoline 22.30 · Diesel 57.75",
+   "note": "Gasoline 22.31 · Diesel 58.07",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.555,
-   "changePct": -0.95,
+   "price": 3.536,
+   "changePct": -1.48,
    "prevClose": 3.589,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4888,
-   "changePct": -0.31,
+   "price": 2.4934,
+   "changePct": -0.12,
    "prevClose": 2.4965,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3328,
-   "changePct": -2.13,
+   "price": 3.3447,
+   "changePct": -1.78,
    "prevClose": 3.4054,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3799.0,
-   "changePct": -0.19,
+   "price": 3795.5,
+   "changePct": -0.28,
    "prevClose": 3806.1001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 45.28,
-   "changePct": -0.69,
+   "price": 45.245,
+   "changePct": -0.77,
    "prevClose": 45.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.619,
-   "changePct": 0.24,
+   "price": 5.613,
+   "changePct": 0.13,
    "prevClose": 5.6055,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.707,
-   "changePct": -0.03,
+   "price": 104.724,
+   "changePct": -0.01,
    "prevClose": 104.739,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 22.66,
+   "price": 22.6,
    "changePct": null,
    "prevClose": 21.83,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T12:17:07Z"
+   "asOf": "2026-12-09T12:32:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -346,7 +346,7 @@
   "location": "Cornwall-on-Hudson, NY",
   "condition": "sun",
   "conditionText": "Sunny",
-  "temp": 33,
+  "temp": 32,
   "high": 50,
   "low": 29,
   "humidity": 75,
@@ -354,15 +354,6 @@
   "summary": "Sunny. High near 50, with temperatures falling to around 43 in the afternoon. West wind 2 to 7 mph. Partly cloudy, with a low around 29. Northwest wind around 1 mph. Partly sunny. High near 49, with temperatures falling to around 44 in the afternoon. Northeast wind around 2 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-09T06:00:00-05:00",
-    "temp": 33,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 3,
-    "humidity": 75
-   },
    {
     "time": "2026-12-09T07:00:00-05:00",
     "temp": 32,
@@ -569,6 +560,15 @@
     "precipPct": 0,
     "wind": 0,
     "humidity": 96
+   },
+   {
+    "time": "2026-12-10T06:00:00-05:00",
+    "temp": 31,
+    "condition": "cloud",
+    "conditionText": "Mostly Cloudy",
+    "precipPct": 0,
+    "wind": 0,
+    "humidity": 92
    }
   ],
   "daily": [
@@ -701,6 +701,17 @@
   ]
  },
  "news": [
+  {
+   "title": "Leading Pro-Israel Democrat Takes Back Outrageous Lie About Child Amputee in Gaza",
+   "source": "Zeteo",
+   "summary": "Jared Moskowitz tells Zeteo it was a ‘mistake’ to call a girl who lost her leg from an Israeli bomb ‘fictional,’ while Congress appears ready to keep funding Trump’s disastrous Iran war.",
+   "body": "Jared Moskowitz tells Zeteo it was a ‘mistake’ to call a girl who lost her leg from an Israeli bomb ‘fictional,’ while Congress appears ready to keep funding Trump’s disastrous Iran war.",
+   "sources": [
+    "https://zeteo.com/p/leading-pro-israel-democrat-takes"
+   ],
+   "publishedAt": "2026-12-09T12:19:19Z",
+   "topic": "Independent"
+  },
   {
    "title": "U.S. Stock Futures Slip With Focus on Nvidia Filing and Fed Decision",
    "source": "Petersen Custom Farming",
@@ -928,17 +939,6 @@
     "https://theintercept.com/2026/12/08/iran-war-offensive-funding-democrats-republicans/"
    ],
    "publishedAt": "2026-12-08T23:08:42Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "India Is So Afraid of Pakistan, It Won’t Even Let Indians Watch a Netflix Show",
-   "source": "Zeteo",
-   "summary": "Netflix’s first Pakistani series, ‘All the Love Our Hearts Carry,’ is the latest victim in the longstanding fight between the two countries.",
-   "body": "Netflix’s first Pakistani series, ‘All the Love Our Hearts Carry,’ is the latest victim in the longstanding fight between the two countries.",
-   "sources": [
-    "https://zeteo.com/p/india-pakistan-jo-bachay-netflix-fight"
-   ],
-   "publishedAt": "2026-12-08T19:10:31Z",
    "topic": "Independent"
   },
   {
