@@ -1,150 +1,150 @@
 {
- "updatedAt": "2026-12-09T16:02:04Z",
+ "updatedAt": "2026-12-09T16:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 725.47,
-   "changePct": 0.52,
+   "price": 725.07,
+   "changePct": 0.46,
    "prevClose": 721.74,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 653.8,
-   "changePct": 1.13,
+   "price": 653.49,
+   "changePct": 1.09,
    "prevClose": 646.47,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 507.825,
-   "changePct": 0.38,
+   "price": 507.61,
+   "changePct": 0.33,
    "prevClose": 505.92,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 272.405,
-   "changePct": 0.98,
+   "price": 271.935,
+   "changePct": 0.81,
    "prevClose": 269.75,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 75.065,
-   "changePct": 1.23,
+   "price": 74.85,
+   "changePct": 0.94,
    "prevClose": 74.15,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 269.23,
-   "changePct": 1.14,
+   "price": 269.1369,
+   "changePct": 1.1,
    "prevClose": 266.202,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 296.295,
-   "changePct": 0.13,
+   "price": 296.605,
+   "changePct": 0.24,
    "prevClose": 295.9,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 111.425,
-   "changePct": 0.06,
+   "price": 111.365,
+   "changePct": 0.0,
    "prevClose": 111.36,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 117.22,
-   "changePct": 0.03,
+   "price": 117.08,
+   "changePct": -0.09,
    "prevClose": 117.19,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 50549.7188,
-   "changePct": 6.91,
+   "price": 50643.7305,
+   "changePct": 7.11,
    "prevClose": 47283.6211,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1526.16,
-   "changePct": 6.86,
+   "price": 1521.99,
+   "changePct": 6.57,
    "prevClose": 1428.1899,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 82.32,
-   "changePct": -0.18,
+   "price": 82.54,
+   "changePct": 0.08,
    "prevClose": 82.47,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -152,22 +152,22 @@
    "group": "Energy",
    "unit": "$/bbl",
    "price": 86.72,
-   "changePct": 3.2,
+   "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-04T18:10:06Z"
+   "asOf": "2026-12-09T16:10:16Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 88.23,
-   "changePct": -0.47,
+   "price": 88.46,
+   "changePct": -0.21,
    "prevClose": 88.65,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -175,21 +175,21 @@
    "group": "Energy",
    "unit": "$/bbl",
    "price": 98.28,
-   "changePct": 2.3,
+   "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-04T18:10:06Z"
+   "asOf": "2026-12-09T16:10:16Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.82,
-   "changePct": -0.83,
+   "price": 34.94,
+   "changePct": -0.48,
    "prevClose": 35.11,
-   "note": "Gasoline 22.73 · Diesel 59.01",
+   "note": "Gasoline 22.87 · Diesel 59.08",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.609,
-   "changePct": 0.56,
+   "price": 3.599,
+   "changePct": 0.28,
    "prevClose": 3.589,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5012,
-   "changePct": 0.19,
+   "price": 2.5098,
+   "changePct": 0.53,
    "prevClose": 2.4965,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3649,
-   "changePct": -1.19,
+   "price": 3.3718,
+   "changePct": -0.99,
    "prevClose": 3.4054,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -239,10 +239,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.46,
-   "changePct": -4.4,
+   "price": 3.36,
+   "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-04T18:10:06Z"
+   "asOf": "2026-12-09T16:10:16Z"
   },
   {
    "symbol": "JET",
@@ -251,9 +251,9 @@
    "unit": "$/gal",
    "decimals": 3,
    "price": 3.34,
-   "changePct": -1.8,
+   "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-04T18:10:06Z"
+   "asOf": "2026-12-09T16:10:16Z"
   },
   {
    "symbol": "PROPANE",
@@ -262,9 +262,9 @@
    "unit": "$/gal",
    "decimals": 3,
    "price": 1.02,
-   "changePct": 4.1,
+   "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-04T18:10:06Z"
+   "asOf": "2026-12-09T16:10:16Z"
   },
   {
    "symbol": "US-REG",
@@ -272,11 +272,11 @@
    "group": "Pump",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.4956,
-   "changePct": -0.21,
-   "note": "Week ago 3.5476 · Year ago 2.9906",
+   "price": 3.519,
+   "changePct": -0.06,
+   "note": "Week ago 3.503 · Year ago 3.687",
    "source": "AAA",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -284,11 +284,11 @@
    "group": "Pump",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.8606,
-   "changePct": -0.42,
-   "note": "Week ago 3.9451 · Year ago 3.1308",
+   "price": 3.659,
+   "changePct": 0.08,
+   "note": "Week ago 3.665 · Year ago 3.79",
    "source": "AAA",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -296,11 +296,11 @@
    "group": "Pump",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 5.5425,
-   "changePct": -0.48,
-   "note": "Week ago 5.7048 · Year ago 3.7256",
+   "price": 3.825,
+   "changePct": -0.16,
+   "note": "Week ago 3.841 · Year ago 3.921",
    "source": "AAA",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -308,98 +308,98 @@
    "group": "Pump",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 6.077,
-   "changePct": -0.24,
-   "note": "Week ago 6.1651 · Year ago 3.9335",
+   "price": 4.533,
+   "changePct": 0.11,
+   "note": "Week ago 4.546 · Year ago 4.549",
    "source": "AAA",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3815.8999,
-   "changePct": 0.26,
+   "price": 3812.1001,
+   "changePct": 0.16,
    "prevClose": 3806.1001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 46.235,
-   "changePct": 1.4,
+   "price": 46.105,
+   "changePct": 1.12,
    "prevClose": 45.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.675,
-   "changePct": 1.24,
+   "price": 5.6675,
+   "changePct": 1.11,
    "prevClose": 5.6055,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 4.977,
-   "changePct": -0.54,
+   "price": 4.973,
+   "changePct": -0.62,
    "prevClose": 5.004,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.634,
-   "changePct": -0.1,
+   "price": 104.665,
+   "changePct": -0.07,
    "prevClose": 104.739,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 21.26,
+   "price": 21.19,
    "changePct": null,
    "prevClose": 21.83,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T16:02:04Z"
+   "asOf": "2026-12-09T16:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
    "name": "Fear & Greed",
    "group": "Macro",
-   "price": 40.5,
+   "price": 30.2,
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-04T18:10:06Z"
+   "asOf": "2026-12-09T16:10:16Z"
   }
  ],
  "weather": {
@@ -773,6 +773,18 @@
    "topic": "Independent"
   },
   {
+   "title": "Gasoline and diesel stockpiles surge well above forecasts",
+   "source": "The Fly",
+   "summary": "U.S.",
+   "body": "U.S. distillate inventories, which include diesel and heating oil, jumped 5.9M barrels in the week ended Dec. 4, the Energy Information Administration said, far more than the 1.3M increase expected on average in a Wall Street Journal survey. Gasoline stocks rose 4.4M barrels against forecasts of about 1.7M, and commercial crude inventories climbed 2.4M barrels to 424.6M, topping the 1.5M build economists expected. Total commercial petroleum stocks increased 6.6M barrels. Refineries ran at 97.7% of capacity, processing 17.4M barrels a day, while crude imports rose 740,000 barrels a day to 6.4M. On Tuesday, the American Petroleum Institute, an industry group, had reported builds of 2.23M…",
+   "sources": [],
+   "publishedAt": "2026-12-09T15:31:53Z",
+   "topic": "Energy",
+   "id": "AD5800272E15EBD4FAA7F6D26D73F602",
+   "provider": "Bigdata.com",
+   "sentiment": 0.2
+  },
+  {
    "title": "Eisenkot vows Israeli military dominance; House releases $1.15 trillion defense bill; RSF raids kill 14 in Sudan’s South Kordofan",
    "source": "Drop Site News",
    "summary": "Drop Site Daily: December 9, 2026.",
@@ -784,18 +796,88 @@
    "topic": "Independent"
   },
   {
+   "title": "US crude oil inventories (DOE) increased more than expected last week",
+   "source": "Finwire",
+   "summary": "US crude oil inventories, excluding strategic reserves, increased by 2.4 million barrels last week.",
+   "body": "US crude oil inventories, excluding strategic reserves, increased by 2.4 million barrels last week. According to Bloomberg, the market expected an increase of 0.8 million barrels. The previous week's reading was 3.3. Gasoline inventories increased by 4.4 million barrels. The market expected an increase of 1.8 million barrels. The previous week's reading was 1.1. Distillate inventories increased by 5.9 million barrels. The market expected an increase of 1.5 million barrels. The previous week's reading was 1.2. The statistics are presented by the US Department of Energy, DOE. |USA|v49|Consensus|v48| |---|---|---|---| |DOE crude oil inventories, change|2.4|0.8|3.3| |DOE gasoline…",
+   "sources": [
+    "http://media.finwire.com/media/FWE0105973-table-1"
+   ],
+   "publishedAt": "2026-12-09T15:30:49Z",
+   "topic": "Energy",
+   "id": "F934D0788554C6DB80C7D1D08CA8DA6B",
+   "provider": "Bigdata.com",
+   "sentiment": -0.04
+  },
+  {
+   "title": "FIBA presses ahead with Basketball World Cup in Qatar despite US travel warning",
+   "source": "MSN (International)",
+   "summary": "Also going on right now in Qatar: the men's Under-17 World Cup, a soccer tournament that is going on without a team from the U.S.",
+   "body": "Also going on right now in Qatar: the men's Under-17 World Cup, a soccer tournament that is going on without a team from the U.S. FIFA said the Americans pulled out of that event citing the State Department's travel warning, one that noted attacks in nearby Saudi Arabia by Iranian-backed Houthi rebels. \"We're communicating with other international federations. We have the highest collaborations here in place. I'm very confident about them, \" Zagklis said. \"And we're not (having) any thought of moving the event away from Qatar. I would like to be categorical in that.\" The U.S. has picked a coaching staff for the World Cup and the 2028 Los Angeles Olympics - Miami's Erik Spoelstra is the…",
+   "sources": [
+    "https://www.msn.com/en-ca/news/other/fiba-presses-ahead-with-basketball-world-cup-in-qatar-despite-us-travel-warning/ar-AA2jcK6f"
+   ],
+   "publishedAt": "2026-12-09T15:22:56Z",
+   "topic": "World",
+   "id": "67FAC542639DB20E797BAA6315AC279A",
+   "provider": "Bigdata.com",
+   "sentiment": -0.43
+  },
+  {
+   "title": "Factbox-What are EU plans to cut high-risk reliance on countries like China?",
+   "source": "Yahoo! News",
+   "summary": "Wall St opens lower after tech recovery; Fed awaited Dec 9 (Reuters) - Wall Street's main indexes opened lower on Wednesday after a tech-led rebound in the previous session, as investors turned cautious ahead of the…",
+   "body": "Wall St opens lower after tech recovery; Fed awaited Dec 9 (Reuters) - Wall Street's main indexes opened lower on Wednesday after a tech-led rebound in the previous session, as investors turned cautious ahead of the Federal Reserve's policy decision. Factbox-US troops based in Europe Dec 9 () - US President Donald Trump has threatened to withdraw support from Ukraine and move troops out of Europe, a stance backed by Defense Secretary Pete Hegseth according to a draft memo seen by , if Congress fails to secure a spending package to avert a government shutdown. Here are some key details on US military presence in Europe. Líderes de la UE prevén reunirse con Xi, de China, en G-20 por la…",
+   "sources": [
+    "https://malaysia.news.yahoo.com/factbox-eu-plans-cut-high-150816440.html"
+   ],
+   "publishedAt": "2026-12-09T15:15:45Z",
+   "topic": "World",
+   "id": "7ACFEF4EE3AC9F8095F76F660966258A",
+   "provider": "Bigdata.com",
+   "sentiment": -0.55
+  },
+  {
+   "title": "Wall Street opens lower ahead of Fed rate decision",
+   "source": "Chosun Biz",
+   "summary": "The New York Stock Exchange.",
+   "body": "The New York Stock Exchange. /Courtesy of AFP Yonhap News U.S. stocks opened lower in New York ahead of the Federal Reserve's benchmark interest rate decision. On the 9th, at the New York Stock Exchange (NYSE), the Dow Jones Industrial Average of blue-chip stocks was down 0.03% (15.07 points) from the previous close at 50,723.73. The Standard & Poor's (S&P) 500 index was down 0.05% (3.99 points) at 7,253.09, while the Nasdaq Composite was down 0.06% (15.5 points) at 24,010.61. The Fed's interest rate decision is the biggest factor for New York stocks that day. Markets expect the Fed to raise rates by 0.25 percentage points to 4.25%. Investors are also watching to see whether Fed Chair…",
+   "sources": [
+    "https://biz.chosun.com/en/en-international/2026/12/10/SQC3I7EBEVH5TKA34Q22L7DMYY/"
+   ],
+   "publishedAt": "2026-12-09T15:15:28Z",
+   "topic": "Markets",
+   "id": "4E70A0C748EE90DFA5CF51D02504E31E",
+   "provider": "Bigdata.com",
+   "sentiment": -0.01
+  },
+  {
+   "title": "Drone wreckage found on Polish beach near Russian border, local media report",
+   "source": "Yahoo! News",
+   "summary": "Wall St opens lower after tech recovery; Fed awaited Dec 9 (Reuters) - Wall Street's main indexes opened lower on Wednesday after a tech-led rebound in the previous session, as investors turned cautious ahead of the…",
+   "body": "Wall St opens lower after tech recovery; Fed awaited Dec 9 (Reuters) - Wall Street's main indexes opened lower on Wednesday after a tech-led rebound in the previous session, as investors turned cautious ahead of the Federal Reserve's policy decision. Factbox-US troops based in Europe Dec 9 () - US President Donald Trump has threatened to withdraw support from Ukraine and move troops out of Europe, a stance backed by Defense Secretary Pete Hegseth according to a draft memo seen by , if Congress fails to secure a spending package to avert a government shutdown. Here are some key details on US military presence in Europe. Líderes de la UE prevén reunirse con Xi, de China, en G-20 por la…",
+   "sources": [
+    "https://malaysia.news.yahoo.com/drone-wreckage-found-polish-beach-150454232.html"
+   ],
+   "publishedAt": "2026-12-09T15:10:03Z",
+   "topic": "World",
+   "id": "42D6BB9E670A242AC570FF45EF7B36C2",
+   "provider": "Bigdata.com",
+   "sentiment": -0.55
+  },
+  {
    "title": "Oil prices face difficult outlook as Hormuz attacks persist",
-   "source": "Biloxi Sun Herald",
+   "source": "Charlotte Observer",
    "summary": "Burning tankers in the Strait of Hormuz would normally send crude prices soaring.",
    "body": "Burning tankers in the Strait of Hormuz would normally send crude prices soaring. Instead, oil held near a two-week low on Dec. 8, with Brent crude down 8 cents at $89.81 a barrel and U.S. West Texas Intermediate down 6 cents at $81.53 by early afternoon in New York. This comes as global economic worries offset fears of fresh supply disruptions, Reuters reported. The two standards are on track for a second straight lowest close since Nov. 23, after a number of losing sessions in which signs of rising output outweighed anxiety over shipping. Earlier in the day, prices were on course for a fourth straight losing session. Traders are betting that recovering supply will matter more than the…",
    "sources": [
-    "https://www.sunherald.com/news/business/article318470909.html#storylink=partnerdigest_the"
+    "https://www.charlotteobserver.com/news/business/article318470909.html#storylink=partnerdigest_the"
    ],
-   "publishedAt": "2026-12-09T15:04:36Z",
+   "publishedAt": "2026-12-09T15:08:42Z",
    "topic": "Energy",
-   "id": "CDCD20ACFF36847816216300F1F86ABE",
+   "id": "3C771AFBFDF659058A3F36DC393ED901",
    "provider": "Bigdata.com",
-   "sentiment": -0.27
+   "sentiment": -0.44
   },
   {
    "title": "US Stock Market Today: S&P 500, Dow In Red On Fed Jitters; Nasdaq Flat As Chip Stocks Edge Higher",
@@ -894,34 +976,6 @@
    "sentiment": -0.03
   },
   {
-   "title": "Oil prices fall as US crude inventories rise more than expected, Strait of Hormuz shipping risks limit losses",
-   "source": "Hindustan Times",
-   "summary": "The increase was higher than market expectations.",
-   "body": "The increase was higher than market expectations. Seven analysts surveyed by Reuters had expected US crude inventories to rise by an average of around 1.3 million barrels during the week. US gasoline inventories also increased by 5.15 million barrels, while stocks of distillate fuels rose by 5.06 million barrels compared with the previous week, according to the API data. The rise in crude oil and fuel inventories suggests that more supplies are available in the US market. Higher inventories can put pressure on oil prices because they indicate that supply is keeping up with or exceeding demand. Oil supply remains high despite market tensions Tamas Varga, an analyst at PVM Oil, said the…",
-   "sources": [
-    "https://www.hindustantimes.com/world-news/us-news/oil-prices-fall-as-us-crude-inventories-rise-more-than-expected-strait-of-hormuz-shipping-risks-limit-losses-101796818870261.html"
-   ],
-   "publishedAt": "2026-12-09T12:39:12Z",
-   "topic": "Energy",
-   "id": "798C323F6AFC40BE72CE261403D7316C",
-   "provider": "Bigdata.com",
-   "sentiment": -0.31
-  },
-  {
-   "title": "Trump isn't Canada's only problem: A new threat is gaining momentum",
-   "source": "MSN (International)",
-   "summary": "As of November 5th, it looked like Mississippi and Alaska would also go blue; in addition to key Senate race wins in Maine, North Carolina, and Michigan, the Democrats might end up with as many as 56 Senate seats,…",
-   "body": "As of November 5th, it looked like Mississippi and Alaska would also go blue; in addition to key Senate race wins in Maine, North Carolina, and Michigan, the Democrats might end up with as many as 56 Senate seats, which would be a major victory. Interestingly, nearly half (49%) of those surveyed reported that their financial situations had gotten worse during the second Trump administration. The cost of living in the US has risen precipitously under Trump. The problem has not been helped by the tariffs that Trump has imposed throughout his second term, nor the war he started with Iran. Energy prices have risen to record levels since Trump attacked Iran in February 2026, which might help…",
-   "sources": [
-    "https://www.msn.com/en-xl/news/other/trump-isn-t-canada-s-only-problem-a-new-threat-is-gaining-momentum/ss-AA2h2prp"
-   ],
-   "publishedAt": "2026-12-09T12:23:50Z",
-   "topic": "World",
-   "id": "86A9BE05A7C23FE1F69E09627A1A0F8B",
-   "provider": "Bigdata.com",
-   "sentiment": -0.35
-  },
-  {
    "title": "First Draft: Leading Pro-Israel Democrat Takes Back Outrageous Lie About Child Amputee in Gaza",
    "source": "Zeteo",
    "summary": "Jared Moskowitz tells Zeteo it was a ‘mistake’ to call a girl who lost her leg from an Israeli bomb ‘fictional,’ while Congress appears ready to keep funding Trump’s disastrous Iran war.",
@@ -931,62 +985,6 @@
    ],
    "publishedAt": "2026-12-09T12:19:19Z",
    "topic": "Independent"
-  },
-  {
-   "title": "U.S. Stock Futures Slip With Focus on Nvidia Filing and Fed Decision",
-   "source": "Petersen Custom Farming",
-   "summary": "German export and import data were released today.",
-   "body": "German export and import data were released today. Germany's October exports fell -2.1% m/m, weaker than expectations of -0.1% m/m. Germany's October imports unexpectedly rose +0.4% m/m, stronger than expectations of -0.4% m/m. Asian stock markets settled in the red today. China's Shanghai Composite Index ($CHSC) closed down -0.12%, and Japan's Nikkei 225 Stock Index ($NKY) closed down -1.10%.",
-   "sources": [
-    "https://petersencustomfarming.ca/news/story/9202845/u-s-stock-futures-slip-with-focus-on-nvidia-filing-and-fed-decision"
-   ],
-   "publishedAt": "2026-12-09T11:49:10Z",
-   "topic": "Markets",
-   "id": "8F03E37782EFFEFCC7C27EFCDF7BB800",
-   "provider": "Bigdata.com",
-   "sentiment": -0.28
-  },
-  {
-   "title": "Daily Market Outlook - Wednesday, Dec. 9",
-   "source": "TalkMarkets",
-   "summary": "Cross-asset pricing underscored persistent macro tension.",
-   "body": "Cross-asset pricing underscored persistent macro tension. In China, November CPI slowed to 0.6% y/y (core 0.8%) alongside easing PPI (5.3% vs. 5.7% prior), confirming entrenched domestic deflationary drag despite record export surpluses. Meanwhile, Brent crude stabilized near $90.80/bbl (WTI ~$82.30/bbl) as resilient Gulf exports offset Middle East shipping risks, while spot Gold held near $3,770/oz on event-risk hedging. Elevated US 10-year Treasury yields (~5.02%) and a firm US Dollar kept USD/JPY pinned near the intervention-sensitive 161.00 mark. Across the channel, weak real BRC retail sales and one-year-low UK household confidence continue to give Bank of England swing voters cover…",
-   "sources": [
-    "https://talkmarkets.com/article/daily-market-outlook-wednesday-dec-9"
-   ],
-   "publishedAt": "2026-12-09T11:30:44Z",
-   "topic": "Markets",
-   "id": "5A84035998079B4914B09754FE282440",
-   "provider": "Bigdata.com",
-   "sentiment": -0.56
-  },
-  {
-   "title": "Trump must not be allowed to continue damaging America | Letters",
-   "source": "AOL.com",
-   "summary": "The new Congress in 2027 will have a litany of important things to address.",
-   "body": "The new Congress in 2027 will have a litany of important things to address. Inflation, tariffs, ICE, understanding and controlling AI and ending the Iran war are certainly among them. But the root of most of the aforementioned problems is President Donald J. Trump. Since the start of his term in January, 2025, not a week goes by without some new act of offensive behavior, compulsive lying, initiation of policies (both domestic and foreign) which are hurting America and what's left of the free world. Every week that he is allowed to remain in office continues to weaken the United States and our global standing. Congress must make impeachment a priority. I certainly don't take this…",
-   "sources": [
-    "https://www.aol.com/articles/trump-must-not-allowed-continue-110308000.html"
-   ],
-   "publishedAt": "2026-12-09T11:20:13Z",
-   "topic": "World",
-   "id": "3C94756861D9C1479A2C1B2B3F5C2FCE",
-   "provider": "Bigdata.com",
-   "sentiment": -0.52
-  },
-  {
-   "title": "Trump has 'set the table' for World War III: ex-GOP strategist",
-   "source": "MSN (UK Edition)",
-   "summary": "Schmidt believes that Democrats will be in charge of the House for years to come, and he believes that they will increase their majority in the Senate in 2028, and also win the presidency.",
-   "body": "Schmidt believes that Democrats will be in charge of the House for years to come, and he believes that they will increase their majority in the Senate in 2028, and also win the presidency. He thinks there will be more Democratic governors and state legislators as well. Americans have had a good long look at what Donald Trump does with power, he writes, and the election showed a growing resolve to take that power away from him. But two years is a long time for a country , Schmidt warns. And if you think that what has happened so far is bad, and also fast, consider what a president who cannot abide losing power might be able to do with the power he still possesses. Every aggression of the…",
-   "sources": [
-    "https://www.msn.com/en-gb/news/other/trump-has-set-the-table-for-world-war-iii-ex-gop-strategist/ar-AA2j7oiJ"
-   ],
-   "publishedAt": "2026-12-09T11:12:32Z",
-   "topic": "World",
-   "id": "14534DDA30EF0579BE3782AA348C8863",
-   "provider": "Bigdata.com",
-   "sentiment": -0.43
   },
   {
    "title": "Trading Away Our Humanity to Artificial Intelligence",
