@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T23:02:06Z",
+ "updatedAt": "2026-12-09T23:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "XLY",
@@ -107,44 +107,44 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 50336.0898,
-   "changePct": 6.46,
+   "price": 50343.4883,
+   "changePct": 6.47,
    "prevClose": 47283.6211,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1508.65,
-   "changePct": 5.63,
+   "price": 1507.64,
+   "changePct": 5.56,
    "prevClose": 1428.1899,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 82.35,
-   "changePct": -0.15,
+   "price": 82.32,
+   "changePct": -0.18,
    "prevClose": 82.47,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -154,20 +154,20 @@
    "price": 84.21,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T22:10:03Z"
+   "asOf": "2026-12-09T23:10:02Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 88.13,
-   "changePct": -0.59,
+   "price": 87.99,
+   "changePct": -0.74,
    "prevClose": 88.65,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -177,19 +177,19 @@
    "price": 101.36,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T22:10:03Z"
+   "asOf": "2026-12-09T23:10:02Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.88,
-   "changePct": -0.66,
+   "price": 34.7,
+   "changePct": -1.17,
    "prevClose": 35.11,
-   "note": "Gasoline 22.28 · Diesel 60.09",
+   "note": "Gasoline 22.00 · Diesel 60.12",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.678,
-   "changePct": 2.48,
+   "price": 3.69,
+   "changePct": 2.81,
    "prevClose": 3.589,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4912,
-   "changePct": -0.21,
+   "price": 2.4837,
+   "changePct": -0.51,
    "prevClose": 2.4965,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -231,7 +231,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -240,9 +240,9 @@
    "unit": "$/gal",
    "decimals": 3,
    "price": 3.22,
-   "changePct": -5.0,
+   "changePct": -4.5,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T22:10:03Z"
+   "asOf": "2026-12-09T23:10:02Z"
   },
   {
    "symbol": "JET",
@@ -253,7 +253,7 @@
    "price": 2.96,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T22:10:03Z"
+   "asOf": "2026-12-09T23:10:02Z"
   },
   {
    "symbol": "PROPANE",
@@ -264,7 +264,7 @@
    "price": 0.96,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T22:10:03Z"
+   "asOf": "2026-12-09T23:10:02Z"
   },
   {
    "symbol": "US-REG",
@@ -272,11 +272,11 @@
    "group": "Pump",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.519,
-   "changePct": -0.06,
-   "note": "Week ago 3.503 · Year ago 3.687",
+   "price": 3.4609,
+   "changePct": 0.04,
+   "note": "Week ago 3.4961 · Year ago 2.9451",
    "source": "AAA",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": 0.08,
    "note": "Week ago 3.665 · Year ago 3.79",
    "source": "AAA",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -296,11 +296,11 @@
    "group": "Pump",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.825,
-   "changePct": -0.16,
-   "note": "Week ago 3.841 · Year ago 3.921",
+   "price": 5.4111,
+   "changePct": -0.56,
+   "note": "Week ago 5.5961 · Year ago 3.6884",
    "source": "AAA",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,46 +312,46 @@
    "changePct": 0.11,
    "note": "Week ago 4.546 · Year ago 4.549",
    "source": "AAA",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3858.8,
-   "changePct": 1.38,
+   "price": 3853.1001,
+   "changePct": 1.23,
    "prevClose": 3806.1001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 47.155,
-   "changePct": 3.42,
+   "price": 47.11,
+   "changePct": 3.32,
    "prevClose": 45.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.6905,
-   "changePct": 1.52,
+   "price": 5.683,
+   "changePct": 1.38,
    "prevClose": 5.6055,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -364,7 +364,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "DXY",
@@ -377,7 +377,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "VIX",
@@ -389,7 +389,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T23:02:06Z"
+   "asOf": "2026-12-09T23:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -399,30 +399,21 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-09T22:10:03Z"
+   "asOf": "2026-12-09T23:10:02Z"
   }
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
-  "condition": "sun",
-  "conditionText": "Sunny",
-  "temp": 42,
-  "high": 50,
+  "condition": "clearNight",
+  "conditionText": "Clear",
+  "temp": 40,
+  "high": 40,
   "low": 30,
-  "humidity": 68,
-  "wind": 2,
-  "summary": "Sunny. High near 50, with temperatures falling to around 42 in the afternoon. Northwest wind around 2 mph. Mostly cloudy, with a low around 30. Northwest wind around 1 mph. Partly sunny. High near 49, with temperatures falling to around 43 in the afternoon. East wind around 2 mph.",
+  "humidity": 73,
+  "wind": 1,
+  "summary": "Mostly cloudy, with a low around 30. Northwest wind around 1 mph. Mostly cloudy, with a low around 30. Northwest wind around 1 mph. Partly sunny. High near 49, with temperatures falling to around 43 in the afternoon. East wind around 2 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-09T17:00:00-05:00",
-    "temp": 42,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 68
-   },
    {
     "time": "2026-12-09T18:00:00-05:00",
     "temp": 40,
@@ -629,18 +620,20 @@
     "precipPct": 2,
     "wind": 1,
     "humidity": 69
+   },
+   {
+    "time": "2026-12-10T17:00:00-05:00",
+    "temp": 43,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
+    "precipPct": 2,
+    "wind": 0,
+    "humidity": 77
    }
   ],
   "daily": [
    {
     "date": "2026-12-09",
-    "high": 50,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 2,
-    "windText": "NW 2 mph",
-    "summary": "Sunny. High near 50, with temperatures falling to around 42 in the afternoon. Northwest wind around 2 mph.",
     "low": 30,
     "night": {
      "low": 30,
@@ -648,7 +641,12 @@
      "conditionText": "Mostly Cloudy",
      "summary": "Mostly cloudy, with a low around 30. Northwest wind around 1 mph.",
      "precipPct": 0
-    }
+    },
+    "high": 40,
+    "conditionText": "Mostly Cloudy",
+    "condition": "cloud",
+    "summary": "Mostly cloudy, with a low around 30. Northwest wind around 1 mph.",
+    "precipPct": 0
    },
    {
     "date": "2026-12-10",
@@ -682,7 +680,7 @@
      "low": 34,
      "condition": "rain",
      "conditionText": "Slight Chance Light Rain then Partly Cloudy",
-     "summary": "A slight chance of rain before 7pm. Partly cloudy, with a low around 34.",
+     "summary": "A slight chance of rain before 7pm. Partly cloudy, with a low around 34. Northwest wind around 6 mph. Chance of precipitation is 20%.",
      "precipPct": 21
     }
    },
@@ -694,7 +692,7 @@
     "precipPct": 0,
     "wind": 7,
     "windText": "NW 2 to 7 mph",
-    "summary": "Sunny, with a high near 46.",
+    "summary": "Sunny. High near 46, with temperatures falling to around 42 in the afternoon.",
     "low": 28,
     "night": {
      "low": 28,
@@ -754,7 +752,7 @@
      "low": 35,
      "condition": "snow",
      "conditionText": "Chance Light Rain then Chance Rain And Snow",
-     "summary": "A chance of rain before 4am, then a chance of rain and snow. Partly cloudy, with a low around 35.",
+     "summary": "A chance of rain before 4am, then a chance of rain and snow. Partly cloudy, with a low around 35. Chance of precipitation is 30%.",
      "precipPct": 27
     }
    }
@@ -773,6 +771,62 @@
    "topic": "Independent"
   },
   {
+   "title": "Energy Summary for Dec. 9, 2026",
+   "source": "Stockwatch",
+   "summary": "This item is part of Stockwatch's value added news feed and is only available to Stockwatch subscribers.",
+   "body": "This item is part of Stockwatch's value added news feed and is only available to Stockwatch subscribers. Here is a sample of this item: by Stockwatch Business ReporterWest Texas Intermediate crude for January delivery lost 28 cents to $82.01, while Brent for February lost $1.05 to $89.70 (all figures in this para U.S.). Western Canadian Select traded at a discount of $23.70 to WTI, up from a discount of $24.50. Natural gas for January added four cents to $3.64. The TSX energy index added 4.97 points to close at 441.21. Oil prices edged lower as traders weighed persistent violence against resilient exports in the Middle East. Meanwhile, the U.S. Energy Information Administration (EIA)…",
+   "sources": [
+    "https://www.stockwatch.com/News/Item/Z-C!~MKTOIL-3892036/C/~MKTOIL"
+   ],
+   "publishedAt": "2026-12-09T22:49:56Z",
+   "topic": "Energy",
+   "id": "CE84A220E39D3A72FD45FF17B0B09AAB",
+   "provider": "Bigdata.com",
+   "sentiment": -0.33
+  },
+  {
+   "title": "Trumpism after Trump, longer Wall Street opening hours, and millions of stars",
+   "source": "SWI swissinfo.ch",
+   "summary": "Welcome to our press review of events in the United States.",
+   "body": "Welcome to our press review of events in the United States. Every Wednesday we look at how the Swiss media have reported and reacted to three major stories in the US - in politics, finance and science. +Switzerland's position on world affairs There's no talk of Jensen Huang, AI or the crypto apocalypse in this week's press review, I promise. Instead, we contemplate the first awe-inspiring images taken by the Nancy Grace Roman Space Telescope, named after NASA's first female executive and first Chief of Astronomy. Donald Trump is learning the lesson that every political movement ultimately fails because of its own contradictions, according to the Neue Zürcher Zeitung (NZZ). \"But anyone…",
+   "sources": [
+    "https://www.swissinfo.ch/eng/various/trumpism-after-trump-longer-wall-street-opening-times-and-millions-of-stars/92498137"
+   ],
+   "publishedAt": "2026-12-09T22:38:28Z",
+   "topic": "World",
+   "id": "01FD77407D33D31BF3255F1252E20916",
+   "provider": "Bigdata.com",
+   "sentiment": 0.0
+  },
+  {
+   "title": "U.S. Bank Increases Prime Lending Rate to 7.25 Percent",
+   "source": "Quantisnow",
+   "summary": "Small caps moving 5% or more, every halt, and the biggest news, called out as they land.",
+   "body": "Small caps moving 5% or more, every halt, and the biggest news, called out as they land. Live calls are on Core and up. 17:31:00MOVEMNO8new high, up 44% on the daySample 17:29:25MOVEQRS3down 18% in 10 minutes, new lowSample 17:27:50RESUMETUV7resumes tradingSample",
+   "sources": [
+    "https://www.quantisnow.com/insight/us-bank-increases-prime-lending-rate-to-725-percent-6823092"
+   ],
+   "publishedAt": "2026-12-09T22:32:41Z",
+   "topic": "Markets",
+   "id": "2A05D990677317745649F7795CF5774A",
+   "provider": "Bigdata.com",
+   "sentiment": 0.14
+  },
+  {
+   "title": "US markets trade mixed in morning session ahead of key Federal Reserve policy decision",
+   "source": "BrazilSun.com",
+   "summary": "New York [US], December 9 (ANI): US stock markets traded mixed in morning trade on Wednesday as investors awaited the Federal Reserve's key policy decision later in the day, with the Dow Jones Industrial Average…",
+   "body": "New York [US], December 9 (ANI): US stock markets traded mixed in morning trade on Wednesday as investors awaited the Federal Reserve's key policy decision later in the day, with the Dow Jones Industrial Average edging lower while the Nasdaq and S&P 500 posted marginal gains. The Dow Jones was trading at 50,734.31, down 4.49 points or 0.01 per cent. The Nasdaq Composite gained 28.78 points or 0.12 per cent to 24,054.88, while the S&P 500 rose 3.85 points or 0.05 per cent to 7,260.93. Among the Dow Jones constituents, Nvidia was the top gainer, rising 2.07 per cent to USD 132.55. American Express gained 1.54 per cent to USD 314.64, while Intel advanced 1.32 per cent to USD 56.08. On the…",
+   "sources": [
+    "https://www.brazilsun.com/news/279493476/us-markets-trade-mixed-in-morning-session-ahead-of-key-federal-reserve-policy-decision"
+   ],
+   "publishedAt": "2026-12-09T22:30:19Z",
+   "topic": "Markets",
+   "id": "416B25E16FB36E0B1CB7C6DBD10305C9",
+   "provider": "Bigdata.com",
+   "sentiment": -0.16
+  },
+  {
    "title": "Voters Betrayed: Democratic and Republican Hawks Deal Blow to End Iran War",
    "source": "Zeteo",
    "summary": "Voters rejected Trump’s war",
@@ -782,6 +836,20 @@
    ],
    "publishedAt": "2026-12-09T22:08:50Z",
    "topic": "Independent"
+  },
+  {
+   "title": "The Independent Real Madrid show Arsenal what they're missing in brutal Champions League lesson",
+   "source": "Yahoo! News",
+   "summary": "Crocodiles found at alleged gang property in Ecuador QUITO, Dec 9 (Reuters) - Officials found around 10 crocodiles at a property suspected of being used by an Ecuadorean gang, the country's defense ministry said in a…",
+   "body": "Crocodiles found at alleged gang property in Ecuador QUITO, Dec 9 (Reuters) - Officials found around 10 crocodiles at a property suspected of being used by an Ecuadorean gang, the country's defense ministry said in a statement on Wednesday. Trump Could Stack This Crucial Bipartisan Agency With Nothing But Republicans Confirmation of Trump's latest EEOC pick would enable him to fire its last remaining Democrat, moving the agency even further from its mission. US House votes to avert shutdown as Senate struggles to align on strategy WASHINGTON, Dec 9 (Reuters) - The US House of Representatives overwhelmingly approved a spending bill on Wednesday to avert a weekend government shutdown, but…",
+   "sources": [
+    "https://malaysia.news.yahoo.com/real-madrid-show-arsenal-missing-220025367.html"
+   ],
+   "publishedAt": "2026-12-09T22:06:00Z",
+   "topic": "World",
+   "id": "C4E73B8FF3433511C189D6340ED176C0",
+   "provider": "Bigdata.com",
+   "sentiment": -0.48
   },
   {
    "title": "TREASURIES-US yields drop after Fed raises interest rates",
@@ -821,20 +889,6 @@
    ],
    "publishedAt": "2026-12-09T21:30:15Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Brent Above $90, Swinging on Hormuz Risk and Surplus Worry",
-   "source": "Progressive Farmer",
-   "summary": "January RBOB gasoline jumped $0.0491, or 2.01%, to settle at $2.4876 gallon after trading between $2.4193 and $2.4910.",
-   "body": "January RBOB gasoline jumped $0.0491, or 2.01%, to settle at $2.4876 gallon after trading between $2.4193 and $2.4910. In currency trading, the U.S. Dollar Index was up 0.070 points, or 0.07%, at 104.700 against a basket of major currencies in late afternoon trade. Traders weighed persistent Strait of Hormuz tanker and mine hazards against rising Persian Gulf exports, which reached over 80% of pre-war levels in November. Saudi Aramco's decision to slash January crude prices for Asian buyers to multi-decade lows and OPEC+ plans to hold quotas into 2027 kept longer-term surplus expectations intact. A jump in Chinese November crude imports to 12.24 million barrels per day (bpd) offered…",
-   "sources": [
-    "https://www.dtnpf.com/agriculture/web/Ag/news/world-policy/article/2026/12/08/brent-90-swinging-hormuz-risk-worry"
-   ],
-   "publishedAt": "2026-12-09T21:24:44Z",
-   "topic": "Energy",
-   "id": "464BE867BFFF646871481EAC8E581636",
-   "provider": "Bigdata.com",
-   "sentiment": -0.33
   },
   {
    "title": "Russian bombardments continue in Ukraine as Trump threatens to pull U.S. support",
@@ -886,34 +940,6 @@
    "id": "6604A99D23601C079155B3347D00DD37",
    "provider": "Bigdata.com",
    "sentiment": -0.18
-  },
-  {
-   "title": "US markets trade mixed in morning session ahead of key Federal Reserve policy decision",
-   "source": "CentralAmericaNews.net",
-   "summary": "New York [US], December 9 (ANI): US stock markets traded mixed in morning trade on Wednesday as investors awaited the Federal Reserve's key policy decision later in the day, with the Dow Jones Industrial Average…",
-   "body": "New York [US], December 9 (ANI): US stock markets traded mixed in morning trade on Wednesday as investors awaited the Federal Reserve's key policy decision later in the day, with the Dow Jones Industrial Average edging lower while the Nasdaq and S&P 500 posted marginal gains. The Dow Jones was trading at 50,734.31, down 4.49 points or 0.01 per cent. The Nasdaq Composite gained 28.78 points or 0.12 per cent to 24,054.88, while the S&P 500 rose 3.85 points or 0.05 per cent to 7,260.93. Among the Dow Jones constituents, Nvidia was the top gainer, rising 2.07 per cent to USD 132.55. American Express gained 1.54 per cent to USD 314.64, while Intel advanced 1.32 per cent to USD 56.08. On the…",
-   "sources": [
-    "https://www.centralamericanews.net/news/279493476/us-markets-trade-mixed-in-morning-session-ahead-of-key-federal-reserve-policy-decision"
-   ],
-   "publishedAt": "2026-12-09T18:13:01Z",
-   "topic": "Markets",
-   "id": "BB06463A2E70210F2DD4348EFB49BCD8",
-   "provider": "Bigdata.com",
-   "sentiment": -0.16
-  },
-  {
-   "title": "Oil prices face difficult outlook as Hormuz attacks persist",
-   "source": "AOL.com",
-   "summary": "Burning tankers in the Strait of Hormuz would normally send crude prices soaring.",
-   "body": "Burning tankers in the Strait of Hormuz would normally send crude prices soaring. Instead, oil held near a two-week low on Dec. 8, with Brent crude down 8 cents at $89.81 a barrel and U.S. West Texas Intermediate down 6 cents at $81.53 by early afternoon in New York. This comes as global economic worries offset fears of fresh supply disruptions, Reuters reported. The two standards are on track for a second straight lowest close since Nov. 23, after a number of losing sessions in which signs of rising output outweighed anxiety over shipping. Earlier in the day, prices were on course for a fourth straight losing session. Traders are betting that recovering supply will matter more than the…",
-   "sources": [
-    "https://www.aol.com/articles/oil-prices-face-difficult-outlook-144700000.html"
-   ],
-   "publishedAt": "2026-12-09T18:05:09Z",
-   "topic": "Energy",
-   "id": "04A9354A975767EF499204BA719E5E2C",
-   "provider": "Bigdata.com",
-   "sentiment": -0.28
   },
   {
    "title": "US STOCKS-Wall Street steadies before Fed; chips offset tech weakness",
@@ -970,34 +996,6 @@
    "id": "7CC5C0BEF513076095257428E05E5E0E",
    "provider": "Bigdata.com",
    "sentiment": -0.21
-  },
-  {
-   "title": "U.S. Stocks Lack Direction Ahead Of Fed Announcement",
-   "source": "Nasdaq",
-   "summary": "Fed officials are also due to provide their latest economic projections, including their forecasts for where rates will be at the end of 2027.",
-   "body": "Fed officials are also due to provide their latest economic projections, including their forecasts for where rates will be at the end of 2027. CME Group's FedWatch Tool is currently indicating a 94.9 percent chance of a quarter point rate hike today and a 67.0 percent chance of another quarter point rate hike in January. In U.S. economic news, a report released by the National Association of Realtors showed an extended nosedive in existing home sales in the U.S. in the month of November. NAR said existing home sales plunged by 6.2 percent to an annual rate of 3.49 million in November after plummeting by 6.3 percent to a revised rate of 3.72 million in October. Economists had expected…",
-   "sources": [
-    "https://www.nasdaq.com/articles/us-stocks-lack-direction-ahead-fed-announcement"
-   ],
-   "publishedAt": "2026-12-09T16:42:09Z",
-   "topic": "Markets",
-   "id": "903BBF181EFAB6BC89DC4F0CA7F2BB75",
-   "provider": "Bigdata.com",
-   "sentiment": -0.55
-  },
-  {
-   "title": "US market edges higher as chip stocks gain ahead of Fed decision; Nvidia rebounds",
-   "source": "The Economic Times",
-   "summary": "Add as a Reliable and Trusted News Source (What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets.",
-   "body": "Add as a Reliable and Trusted News Source (What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets. Also, ETMarkets.com is now on Telegram. For fastest news alerts on financial markets, investment strategies and stocks alerts, subscribe to our Telegram feeds .) Subscribe to ET Prime and read the Economic Times ePaper Online.and Sensex Today. Top Trending Stocks: SBI Share Price, Axis Bank Share Price, HDFC Bank Share Price, Infosys Share Price, Wipro Share Price, NTPC Share Price",
-   "sources": [
-    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-market-edges-higher-as-chip-stocks-gain-ahead-of-fed-decision-nvidia-rebounds/articleshow/136598877.cms"
-   ],
-   "publishedAt": "2026-12-09T16:19:09Z",
-   "topic": "Markets",
-   "id": "886449B1721148EFF5C73B2974190962",
-   "provider": "Bigdata.com",
-   "sentiment": 0.11
   },
   {
    "title": "Ava DuVernay on ‘Evil’ Trump and Why Abdul El-Sayed Should Run For President",
