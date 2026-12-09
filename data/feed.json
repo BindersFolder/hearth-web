@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T01:02:05Z",
+ "updatedAt": "2026-12-09T01:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,31 +47,31 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 47346.8203,
-   "changePct": -0.66,
-   "prevClose": 47662.1797,
+   "price": 47485.1211,
+   "changePct": 0.43,
+   "prevClose": 47283.6211,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1427.39,
-   "changePct": -0.44,
-   "prevClose": 1433.76,
+   "price": 1428.41,
+   "changePct": 0.02,
+   "prevClose": 1428.1899,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "WTI",
@@ -84,7 +84,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 90.59,
-   "changePct": 1.13,
+   "price": 90.6,
+   "changePct": 1.14,
    "prevClose": 89.58,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 35.02,
-   "changePct": 4.04,
+   "price": 35.06,
+   "changePct": 4.16,
    "prevClose": 33.66,
-   "note": "Gasoline 22.37 · Diesel 60.32",
+   "note": "Gasoline 22.38 · Diesel 60.42",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.6,
-   "changePct": 2.65,
+   "price": 3.598,
+   "changePct": 2.59,
    "prevClose": 3.507,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4872,
+   "price": 2.4874,
    "changePct": 2.51,
    "prevClose": 2.4264,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3907,
-   "changePct": 1.11,
+   "price": 3.3931,
+   "changePct": 1.18,
    "prevClose": 3.3536,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3794.8,
-   "changePct": -0.13,
+   "price": 3778.3,
+   "changePct": -0.56,
    "prevClose": 3799.6001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 45.355,
-   "changePct": -1.32,
+   "price": 44.765,
+   "changePct": -2.6,
    "prevClose": 45.96,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.573,
-   "changePct": -0.94,
+   "price": 5.55,
+   "changePct": -1.35,
    "prevClose": 5.626,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.777,
+   "price": 104.778,
    "changePct": 0.02,
    "prevClose": 104.761,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T01:02:05Z"
+   "asOf": "2026-12-09T01:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -700,6 +700,20 @@
  },
  "news": [
   {
+   "title": "EIA sees global oil stocks rising, lowers forecast for 2027 U.S. retail gasoline prices",
+   "source": "Seeking Alpha",
+   "summary": "The U.S.",
+   "body": "The U.S. Energy Information Administration lowered its projection Tuesday for domestic retail gasoline prices in 2027 to an average of $3.52/gal, down from $3.73/gal forecast last month, citing declining crude oil prices, while expecting Brent crude to trade at an average of $85/bbl in 2027. The EIA lowered its 2027 U.S. retail gasoline price forecast to $3.52 per gallon from $3.73, citing declining crude prices. Consumption declined by 2.3 million barrels per day this year, largely due to lower consumption in China and reduced economic activity and air travel in the Middle East. The EIA forecasts demand to rise by 1.9 million barrels per day in 2027. Escalating attacks on tankers raised…",
+   "sources": [
+    "https://seekingalpha.com/news/4680581-eia-sees-global-oil-stocks-rising-lowers-forecast-for-2027-u-s-retail-gasoline-prices"
+   ],
+   "publishedAt": "2026-12-09T01:01:56Z",
+   "topic": "Energy",
+   "id": "8A012003A34CF503D3EAA560424FCD6A",
+   "provider": "Bigdata.com",
+   "sentiment": -0.6
+  },
+  {
    "title": "Why Trump is threatening Ukraine and Europe",
    "source": "Vox Media",
    "summary": "How would that impact Europe and Ukraine?",
@@ -792,34 +806,6 @@
    "sentiment": 0.05
   },
   {
-   "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
-   "source": "WHEC TV-10",
-   "summary": "Strong recent economic data, along with inflation going into next year, make it likely the Fed will hike its benchmark interest rate several more times in 2027, said Michael Hanson, chief U.S.",
-   "body": "Strong recent economic data, along with inflation going into next year, make it likely the Fed will hike its benchmark interest rate several more times in 2027, said Michael Hanson, chief U.S. economist at Mizuho Americas, in a research note. \"Risks currently appear roughly balanced around that view, with the upcoming inflation data likely to determine how rapidly the Fed will tighten next year,\" he said. The rate of inflation has been growing most of the year, fueled by the U.S. war with Iran and its impact on oil prices. President Donald Trump's trade conflict with much of the world has also added pressure to prices. The latest update on consumer prices will be released Thursday, and…",
-   "sources": [
-    "https://www.whec.com/ap-top-news/technology-stocks-rebound-pushing-the-sp-500-dow-and-nasdaq-higher/"
-   ],
-   "publishedAt": "2026-12-08T21:20:21Z",
-   "topic": "Energy",
-   "id": "08B72BAB0B014267A73BF39CD2830381",
-   "provider": "Bigdata.com",
-   "sentiment": -0.25
-  },
-  {
-   "title": "Wall Street gains ground as big technology companies shake off a two-day sell-off",
-   "source": "The Globe And Mail",
-   "summary": "Strong recent economic data, along with inflation going into next year, make it likely the Fed will hike its benchmark interest rate several more times in 2027, said Michael Hanson, chief U.S.",
-   "body": "Strong recent economic data, along with inflation going into next year, make it likely the Fed will hike its benchmark interest rate several more times in 2027, said Michael Hanson, chief U.S. economist at Mizuho Americas, in a research note. \"Risks currently appear roughly balanced around that view, with the upcoming inflation data likely to determine how rapidly the Fed will tighten next year,\" he said. The rate of inflation has been growing most of the year, fueled by the U.S. war with Iran and its impact on oil prices. President Donald Trump's trade conflict with much of the world has also added pressure to prices. The latest update on consumer prices will be released Thursday, and…",
-   "sources": [
-    "https://www.theglobeandmail.com/investing/markets/indices/NASX/pressreleases/9179345/technology-stocks-rebound-pushing-the-sp-500-dow-and-nasdaq-higher/"
-   ],
-   "publishedAt": "2026-12-08T21:14:58Z",
-   "topic": "Energy",
-   "id": "8C839E9467FEC6FE0F83DBBCBC1F43DB",
-   "provider": "Bigdata.com",
-   "sentiment": -0.25
-  },
-  {
    "title": "There’s No Time to Mourn President AOC",
    "source": "The Intercept",
    "summary": "With Rep",
@@ -857,6 +843,20 @@
    "id": "82EC6398CDF4C8F81D371052FE76351A",
    "provider": "Bigdata.com",
    "sentiment": 0.07
+  },
+  {
+   "title": "Corn Futures Slide in Tentative Trading Ahead of WASDE - Daily Grain Highlights Provided by Dow Jones",
+   "source": "Morningstar",
+   "summary": "Macro Picture: Wider markets spent the day biding time ahead of the Federal Reserve's interest rate decision, while also bracing for a potential government shutdown.",
+   "body": "Macro Picture: Wider markets spent the day biding time ahead of the Federal Reserve's interest rate decision, while also bracing for a potential government shutdown. The Fed is expected to raise interest rates tomorrow but markets diverge about the outlook. Inflation is forecast to remain above target, while some analysts see signs of economic slowdown that would warrant a pause on hikes. President Trump threatens to suspend foreign aid in case Congress fails to approve funding by Friday night, which would trigger a shutdown. Historically High: Analysts surveyed by Dow Jones forecast average ethanol production to mostly rise from historically high levels reported the prior week. Analysts…",
+   "sources": [
+    "https://www.morningstar.com/news/dow-jones/202612086837/corn-futures-slide-in-tentative-trading-ahead-of-wasde-daily-grain-highlights"
+   ],
+   "publishedAt": "2026-12-08T20:26:38Z",
+   "topic": "Energy",
+   "id": "5559D0F1D5B657C1AFE381E94464B051",
+   "provider": "Bigdata.com",
+   "sentiment": -0.3
   },
   {
    "title": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
