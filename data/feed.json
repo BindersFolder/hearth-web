@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T11:02:04Z",
+ "updatedAt": "2026-12-09T11:17:11Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 48653.3281,
-   "changePct": 2.9,
+   "price": 48557.0586,
+   "changePct": 2.69,
    "prevClose": 47283.6211,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1449.1899,
-   "changePct": 1.47,
+   "price": 1445.23,
+   "changePct": 1.19,
    "prevClose": 1428.1899,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 81.94,
-   "changePct": -0.64,
+   "price": 82.08,
+   "changePct": -0.47,
    "prevClose": 82.47,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 87.93,
-   "changePct": -0.81,
+   "price": 88.08,
+   "changePct": -0.64,
    "prevClose": 88.65,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.58,
-   "changePct": -1.51,
+   "price": 34.53,
+   "changePct": -1.65,
    "prevClose": 35.11,
-   "note": "Gasoline 22.38 · Diesel 58.97",
+   "note": "Gasoline 22.45 · Diesel 58.69",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.583,
-   "changePct": -0.17,
+   "price": 3.576,
+   "changePct": -0.36,
    "prevClose": 3.589,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4838,
-   "changePct": -0.51,
+   "price": 2.4888,
+   "changePct": -0.31,
    "prevClose": 2.4965,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.355,
-   "changePct": -1.48,
+   "price": 3.3517,
+   "changePct": -1.58,
    "prevClose": 3.4054,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3806.3999,
-   "changePct": 0.01,
+   "price": 3802.3,
+   "changePct": -0.1,
    "prevClose": 3806.1001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 45.415,
-   "changePct": -0.39,
+   "price": 45.35,
+   "changePct": -0.54,
    "prevClose": 45.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.618,
-   "changePct": 0.22,
+   "price": 5.6235,
+   "changePct": 0.32,
    "prevClose": 5.6055,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "US10Y",
@@ -304,32 +304,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.77,
-   "changePct": 0.03,
+   "price": 104.765,
+   "changePct": 0.02,
    "prevClose": 104.739,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 22.9,
+   "price": 22.63,
    "changePct": null,
    "prevClose": 21.83,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T11:02:04Z"
+   "asOf": "2026-12-09T11:17:11Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -574,6 +574,13 @@
   "daily": [
    {
     "date": "2026-12-09",
+    "high": 50,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 0,
+    "wind": 7,
+    "windText": "W 2 to 7 mph",
+    "summary": "Sunny. High near 50, with temperatures falling to around 43 in the afternoon. West wind 2 to 7 mph.",
     "low": 29,
     "night": {
      "low": 29,
@@ -581,14 +588,7 @@
      "conditionText": "Partly Cloudy",
      "summary": "Partly cloudy, with a low around 29. Northwest wind around 1 mph.",
      "precipPct": 0
-    },
-    "high": 50,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 7,
-    "windText": "W 2 to 7 mph",
-    "summary": "Sunny. High near 50, with temperatures falling to around 43 in the afternoon. West wind 2 to 7 mph."
+    }
    },
    {
     "date": "2026-12-10",
@@ -616,7 +616,7 @@
     "precipPct": 51,
     "wind": 7,
     "windText": "NW 1 to 7 mph",
-    "summary": "A chance of rain before 1pm. Mostly cloudy. High near 47, with temperatures falling to around 45 in the afternoon. Chance of precipitation is 50%.",
+    "summary": "A chance of rain before 1pm. Mostly cloudy. High near 47, with temperatures falling to around 45 in the afternoon. Northwest wind 1 to 7 mph. Chance of precipitation is 50%.",
     "low": 34,
     "night": {
      "low": 34,
@@ -688,12 +688,44 @@
     "precipPct": 64,
     "wind": 9,
     "windText": "W 6 to 9 mph",
-    "summary": "Rain likely. Partly sunny, with a high near 60.",
-    "low": null
+    "summary": "Rain likely. Partly sunny, with a high near 60. Chance of precipitation is 60%.",
+    "low": 37,
+    "night": {
+     "low": 37,
+     "condition": "rain",
+     "conditionText": "Slight Chance Light Rain",
+     "summary": "A slight chance of rain. Partly cloudy, with a low around 37.",
+     "precipPct": 20
+    }
    }
   ]
  },
  "news": [
+  {
+   "title": "Trading Away Our Humanity to Artificial Intelligence",
+   "source": "The Intercept",
+   "summary": "Our constant awareness — and my wariness — of a future mediated by AI technology.",
+   "body": "Our constant awareness — and my wariness — of a future mediated by AI technology.",
+   "sources": [
+    "https://theintercept.com/2026/12/09/humanity-artificial-intelligence/"
+   ],
+   "publishedAt": "2026-12-09T11:04:00Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "Oil Prices Hold Steady as Rising US Inventories Offset Middle East Supply Concerns",
+   "source": "Yahoo! Finance",
+   "summary": "Oil prices were largely unchanged on Wednesday as investors assessed larger-than-expected increases in US crude and fuel inventories alongside continuing security risks affecting commercial shipping through the…",
+   "body": "Oil prices were largely unchanged on Wednesday as investors assessed larger-than-expected increases in US crude and fuel inventories alongside continuing security risks affecting commercial shipping through the Strait of Hormuz. At 07:11 GMT, Brent crude futures were down 3 cents, or 0.03%, at $90.72 per barrel, while US West Texas Intermediate (WTI) crude futures slipped 1 cent to $82.28. Both benchmarks had advanced during the previous session, with Brent gaining 1% and WTI rising 0.9%. US Crude and Fuel Inventories Rise Above Expectations US crude oil inventories increased by 2.23 million barrels in the week ended December 4, according to sources citing American Petroleum Institute…",
+   "sources": [
+    "https://finance.yahoo.com/energy/articles/oil-prices-hold-steady-rising-102026778.html"
+   ],
+   "publishedAt": "2026-12-09T10:44:05Z",
+   "topic": "Energy",
+   "id": "79FC0FF5F1E5343AAD2F6312B64B35E1",
+   "provider": "Bigdata.com",
+   "sentiment": -0.28
+  },
   {
    "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
    "source": "Yahoo! Finance",
@@ -807,20 +839,6 @@
    "sentiment": -0.5
   },
   {
-   "title": "Oil Prices Inch up Amid Shipping Risks, Even as US Crude Stocks Rise",
-   "source": "Asharq Al-Awsat",
-   "summary": "Oil prices crawled higher on Wednesday, adding to gains in the previous session, as investors weighed continued shipping risks through the Strait of Hormuz against industry data showing bigger builds than expected in…",
-   "body": "Oil prices crawled higher on Wednesday, adding to gains in the previous session, as investors weighed continued shipping risks through the Strait of Hormuz against industry data showing bigger builds than expected in US crude and fuel stocks. Brent crude futures rose 9 cents, or 0.1%, to $90.84 a barrel at 0429 GMT, while US West Texas Intermediate crude futures gained 6 cents, or 0.06%, to $82.35. Both benchmarks had slipped in early trade. On Tuesday, Brent rose 1% and WTI gained 0.9%. Geopolitics remains a significant upside risk to prices, said Phillip Nova's head of market insights Priyanka Sachdeva. \"A fresh Houthi attack ⁠on a Saudi ⁠gas facility, continued threats to commercial…",
-   "sources": [
-    "https://english.aawsat.com/business/5350702-oil-prices-inch-amid-shipping-risks-even-us-crude-stocks-rise"
-   ],
-   "publishedAt": "2026-12-09T06:00:00Z",
-   "topic": "Energy",
-   "id": "FCEDF2496E0F0801A1DD340B3ED28972",
-   "provider": "Bigdata.com",
-   "sentiment": -0.49
-  },
-  {
    "title": "FALLING IN LINE: Nets FAWN Over AOC, Hype Just-Announced Senate Run",
    "source": "NewsBusters",
    "summary": "SANDERS: Well, I think it says that the media is busy worrying about the candidates.",
@@ -911,17 +929,6 @@
    "id": "9B8B1787CC4C293CBC126CB3C69693AF",
    "provider": "Bigdata.com",
    "sentiment": 0.05
-  },
-  {
-   "title": "There’s No Time to Mourn President AOC",
-   "source": "The Intercept",
-   "summary": "With Rep",
-   "body": "With Rep. Alexandria Ocasio-Cortez running for Senate, the left has to seize an urgent opportunity that may not come again.",
-   "sources": [
-    "https://theintercept.com/2026/12/08/aoc-senate-2028-democrats-president/"
-   ],
-   "publishedAt": "2026-12-08T21:09:52Z",
-   "topic": "Independent"
   },
   {
    "title": "India Is So Afraid of Pakistan, It Won’t Even Let Indians Watch a Netflix Show",
