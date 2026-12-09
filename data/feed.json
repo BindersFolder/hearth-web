@@ -1,150 +1,150 @@
 {
- "updatedAt": "2026-12-09T17:02:05Z",
+ "updatedAt": "2026-12-09T17:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 722.92,
-   "changePct": 0.16,
+   "price": 722.85,
+   "changePct": 0.15,
    "prevClose": 721.74,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 650.81,
-   "changePct": 0.67,
+   "price": 650.56,
+   "changePct": 0.63,
    "prevClose": 646.47,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 506.5,
-   "changePct": 0.11,
+   "price": 506.55,
+   "changePct": 0.12,
    "prevClose": 505.92,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 271.565,
-   "changePct": 0.67,
+   "price": 271.15,
+   "changePct": 0.52,
    "prevClose": 269.75,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 74.905,
-   "changePct": 1.02,
+   "price": 74.815,
+   "changePct": 0.9,
    "prevClose": 74.15,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 267.94,
-   "changePct": 0.65,
+   "price": 267.85,
+   "changePct": 0.62,
    "prevClose": 266.202,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 293.39,
-   "changePct": -0.85,
+   "price": 293.48,
+   "changePct": -0.82,
    "prevClose": 295.9,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 110.94,
-   "changePct": -0.38,
+   "price": 110.88,
+   "changePct": -0.43,
    "prevClose": 111.36,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 116.92,
-   "changePct": -0.23,
+   "price": 116.89,
+   "changePct": -0.26,
    "prevClose": 117.19,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 50718.8086,
-   "changePct": 7.27,
+   "price": 50977.8516,
+   "changePct": 7.81,
    "prevClose": 47283.6211,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1508.47,
-   "changePct": 5.62,
+   "price": 1512.28,
+   "changePct": 5.89,
    "prevClose": 1428.1899,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 82.27,
-   "changePct": -0.24,
+   "price": 82.18,
+   "changePct": -0.35,
    "prevClose": 82.47,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -154,20 +154,20 @@
    "price": 86.72,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T16:10:20Z"
+   "asOf": "2026-12-09T17:10:03Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 88.05,
-   "changePct": -0.68,
+   "price": 87.89,
+   "changePct": -0.86,
    "prevClose": 88.65,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -177,19 +177,19 @@
    "price": 98.28,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T16:10:20Z"
+   "asOf": "2026-12-09T17:10:03Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.52,
-   "changePct": -1.68,
+   "price": 34.45,
+   "changePct": -1.88,
    "prevClose": 35.11,
-   "note": "Gasoline 22.53 · Diesel 58.49",
+   "note": "Gasoline 22.37 · Diesel 58.61",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.601,
-   "changePct": 0.33,
+   "price": 3.618,
+   "changePct": 0.81,
    "prevClose": 3.589,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4953,
-   "changePct": -0.05,
+   "price": 2.4892,
+   "changePct": -0.29,
    "prevClose": 2.4965,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3515,
-   "changePct": -1.58,
+   "price": 3.3522,
+   "changePct": -1.56,
    "prevClose": 3.4054,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -242,7 +242,7 @@
    "price": 3.36,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T16:10:20Z"
+   "asOf": "2026-12-09T17:10:03Z"
   },
   {
    "symbol": "JET",
@@ -253,7 +253,7 @@
    "price": 3.34,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T16:10:20Z"
+   "asOf": "2026-12-09T17:10:03Z"
   },
   {
    "symbol": "PROPANE",
@@ -264,7 +264,7 @@
    "price": 1.02,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T16:10:20Z"
+   "asOf": "2026-12-09T17:10:03Z"
   },
   {
    "symbol": "US-REG",
@@ -276,7 +276,7 @@
    "changePct": -0.06,
    "note": "Week ago 3.503 · Year ago 3.687",
    "source": "AAA",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": 0.08,
    "note": "Week ago 3.665 · Year ago 3.79",
    "source": "AAA",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.16,
    "note": "Week ago 3.841 · Year ago 3.921",
    "source": "AAA",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,94 +312,94 @@
    "changePct": 0.11,
    "note": "Week ago 4.546 · Year ago 4.549",
    "source": "AAA",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3816.7,
-   "changePct": 0.28,
+   "price": 3811.7,
+   "changePct": 0.15,
    "prevClose": 3806.1001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 46.055,
-   "changePct": 1.01,
+   "price": 45.995,
+   "changePct": 0.88,
    "prevClose": 45.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.6605,
-   "changePct": 0.98,
+   "price": 5.6625,
+   "changePct": 1.02,
    "prevClose": 5.6055,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 4.971,
-   "changePct": -0.66,
+   "price": 4.967,
+   "changePct": -0.74,
    "prevClose": 5.004,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.68,
-   "changePct": -0.06,
+   "price": 104.694,
+   "changePct": -0.04,
    "prevClose": 104.739,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 21.21,
+   "price": 21.74,
    "changePct": null,
    "prevClose": 21.83,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T17:02:05Z"
+   "asOf": "2026-12-09T17:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
    "name": "Fear & Greed",
    "group": "Macro",
-   "price": 30.2,
+   "price": 30,
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-09T16:10:20Z"
+   "asOf": "2026-12-09T17:10:03Z"
   }
  ],
  "weather": {
@@ -762,6 +762,76 @@
  },
  "news": [
   {
+   "title": "Crude Oil Prices Gain on Escalation of Attacks on Tankers in the Persian Gulf",
+   "source": "Petersen Custom Farming",
+   "summary": "January WTI crude oil (CLF27) is up +0.10 (+0.12%) today, and January RBOB gasoline (RBF27) is up +0.0093 (+0.37%).",
+   "body": "January WTI crude oil (CLF27) is up +0.10 (+0.12%) today, and January RBOB gasoline (RBF27) is up +0.0093 (+0.37%). Crude oil and gasoline prices are climbing today as escalating attacks on tankers in the Middle East are raising concerns about disruptions to energy exports. Crude prices fell from their best level on a bearish EIA inventory report. Recent attacks on ships attempting to transit the Strait of Hormuz are showing signs of disrupting energy shipments. According to tanker-tracking data compiled by Bloomberg, Vortexa and Kpler, observed crude and condensate exports from the United Arab Emirates fell to a 3-month low of 3.15 million bpd in November, down from 3.86 million bpd in…",
+   "sources": [
+    "https://www.petersencustomfarming.ca/news/story/9210215/crude-oil-prices-gain-on-escalation-of-attacks-on-tankers-in-the-persian-gulf"
+   ],
+   "publishedAt": "2026-12-09T17:03:07Z",
+   "topic": "Energy",
+   "id": "ACE0A16841BBE42142BC173B4C9FFF07",
+   "provider": "Bigdata.com",
+   "sentiment": -0.54
+  },
+  {
+   "title": "A rising superpower is threatening America's military advantage",
+   "source": "MSN (International)",
+   "summary": "The threat of a Chinese invasion of Taiwan and the destabilization of the Middle East are two problems that could lead to global conflict.",
+   "body": "The threat of a Chinese invasion of Taiwan and the destabilization of the Middle East are two problems that could lead to global conflict. The political sphere is also problematic. The return of Donald Trump to power has shaken up the Western world order in a way that may not be good. \"The U.S. has 1,791 compared with China's 1,443, a lead of roughly 24%,\" Conte explained. \"This highlights how much of America's overall aircraft advantage comes from other types of military aircraft.\" When combined with the other categories, it's easy to see why the United States is currently the world's greatest military power. Xi said he was visiting the United States ready to \"hold an in-depth dialogue…",
+   "sources": [
+    "https://www.msn.com/en-sg/news/other/a-rising-superpower-is-threatening-america-s-military-advantage/ss-AA2gjRo5"
+   ],
+   "publishedAt": "2026-12-09T16:55:52Z",
+   "topic": "World",
+   "id": "E7DC81EC8C3DB795692933B89068BD5F",
+   "provider": "Bigdata.com",
+   "sentiment": -0.36
+  },
+  {
+   "title": "U.S. Crude Oil Inventories Rise by 2.4 Million barrels in Week to Dec. 4 Provided by Dow Jones",
+   "source": "Morningstar",
+   "summary": "Inventories for U.S.",
+   "body": "Inventories for U.S. crude oil, gasoline, and distillates increased more than expected last week, according to data released Wednesday by the Energy Information Administration. Commercial crude-oil stockpiles, excluding the Strategic Petroleum Reserve, rose by 2.4 million barrels to 424.6 million barrels in the week ended Dec. 4, the EIA said. It's 1% below the five-year average. Analysts surveyed by The Wall Street Journal had predicted crude stockpiles would rise by 700,000 barrels. Oil stored at the Cushing, Okla., Nymex delivery hub fell 500,000 barrels to 24.5 million, the EIA said. Gasoline stockpiles rose by 4.4 million barrels to 223.2 million barrels, and were 1% above the…",
+   "sources": [
+    "https://www.morningstar.com/news/dow-jones/202612095691/us-crude-oil-inventories-rise-by-24-million-barrels-in-week-to-dec-4"
+   ],
+   "publishedAt": "2026-12-09T16:47:22Z",
+   "topic": "Energy",
+   "id": "7CC5C0BEF513076095257428E05E5E0E",
+   "provider": "Bigdata.com",
+   "sentiment": -0.21
+  },
+  {
+   "title": "U.S. Stocks Lack Direction Ahead Of Fed Announcement",
+   "source": "Nasdaq",
+   "summary": "Fed officials are also due to provide their latest economic projections, including their forecasts for where rates will be at the end of 2027.",
+   "body": "Fed officials are also due to provide their latest economic projections, including their forecasts for where rates will be at the end of 2027. CME Group's FedWatch Tool is currently indicating a 94.9 percent chance of a quarter point rate hike today and a 67.0 percent chance of another quarter point rate hike in January. In U.S. economic news, a report released by the National Association of Realtors showed an extended nosedive in existing home sales in the U.S. in the month of November. NAR said existing home sales plunged by 6.2 percent to an annual rate of 3.49 million in November after plummeting by 6.3 percent to a revised rate of 3.72 million in October. Economists had expected…",
+   "sources": [
+    "https://www.nasdaq.com/articles/us-stocks-lack-direction-ahead-fed-announcement"
+   ],
+   "publishedAt": "2026-12-09T16:42:09Z",
+   "topic": "Markets",
+   "id": "903BBF181EFAB6BC89DC4F0CA7F2BB75",
+   "provider": "Bigdata.com",
+   "sentiment": -0.55
+  },
+  {
+   "title": "US market edges higher as chip stocks gain ahead of Fed decision; Nvidia rebounds",
+   "source": "The Economic Times",
+   "summary": "Add as a Reliable and Trusted News Source (What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets.",
+   "body": "Add as a Reliable and Trusted News Source (What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets. Also, ETMarkets.com is now on Telegram. For fastest news alerts on financial markets, investment strategies and stocks alerts, subscribe to our Telegram feeds .) Subscribe to ET Prime and read the Economic Times ePaper Online.and Sensex Today. Top Trending Stocks: SBI Share Price, Axis Bank Share Price, HDFC Bank Share Price, Infosys Share Price, Wipro Share Price, NTPC Share Price",
+   "sources": [
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-market-edges-higher-as-chip-stocks-gain-ahead-of-fed-decision-nvidia-rebounds/articleshow/136598877.cms"
+   ],
+   "publishedAt": "2026-12-09T16:19:09Z",
+   "topic": "Markets",
+   "id": "886449B1721148EFF5C73B2974190962",
+   "provider": "Bigdata.com",
+   "sentiment": 0.11
+  },
+  {
    "title": "Ava DuVernay on ‘Evil’ Trump and Why Abdul El-Sayed Should Run For President",
    "source": "Zeteo",
    "summary": "The BAFTA and Emmy-winning filmmaker speaks with Mehdi about her new documentary on the 14th Amendment and why Trump wants to shred it; and also Hollywood’s censorship around Gaza.",
@@ -808,20 +878,6 @@
    "id": "F934D0788554C6DB80C7D1D08CA8DA6B",
    "provider": "Bigdata.com",
    "sentiment": -0.04
-  },
-  {
-   "title": "FIBA presses ahead with Basketball World Cup in Qatar despite US travel warning",
-   "source": "MSN (International)",
-   "summary": "Also going on right now in Qatar: the men's Under-17 World Cup, a soccer tournament that is going on without a team from the U.S.",
-   "body": "Also going on right now in Qatar: the men's Under-17 World Cup, a soccer tournament that is going on without a team from the U.S. FIFA said the Americans pulled out of that event citing the State Department's travel warning, one that noted attacks in nearby Saudi Arabia by Iranian-backed Houthi rebels. \"We're communicating with other international federations. We have the highest collaborations here in place. I'm very confident about them, \" Zagklis said. \"And we're not (having) any thought of moving the event away from Qatar. I would like to be categorical in that.\" The U.S. has picked a coaching staff for the World Cup and the 2028 Los Angeles Olympics - Miami's Erik Spoelstra is the…",
-   "sources": [
-    "https://www.msn.com/en-ca/news/other/fiba-presses-ahead-with-basketball-world-cup-in-qatar-despite-us-travel-warning/ar-AA2jcK6f"
-   ],
-   "publishedAt": "2026-12-09T15:22:56Z",
-   "topic": "World",
-   "id": "67FAC542639DB20E797BAA6315AC279A",
-   "provider": "Bigdata.com",
-   "sentiment": -0.43
   },
   {
    "title": "Factbox-What are EU plans to cut high-risk reliance on countries like China?",
@@ -920,60 +976,6 @@
    "id": "9BBF0C783F8800EC8F00137A45F40DC2",
    "provider": "Bigdata.com",
    "sentiment": -0.45
-  },
-  {
-   "title": "A year for course correction: Five priorities for the next Congress",
-   "source": "International Business Times",
-   "summary": "Trump admits Iran war played role in Republican defeat in 2026 US midterm electionsIANS This December the world prepares to bid farewell to another eventful year.",
-   "body": "Trump admits Iran war played role in Republican defeat in 2026 US midterm electionsIANS This December the world prepares to bid farewell to another eventful year. Like so many years before it, 2026 was marked by war, carnage, political tumult and economic uncertainty. Yet it was also a year that reminded us of one of humanity's most enduring characteristics: its capacity for resilience, renewal and self-correction. In the United States, few developments illustrated the possibilities of democratic self-correction more vividly than the November midterm elections. President Donald Trump began the year with an air of near invincibility. He will end it with his political authority…",
-   "sources": [
-    "https://www.ibtimes.co.in/year-course-correction-five-priorities-next-congress-909019"
-   ],
-   "publishedAt": "2026-12-09T13:55:08Z",
-   "topic": "World",
-   "id": "019920B26D7647314C363EA1EB49F8E5",
-   "provider": "Bigdata.com",
-   "sentiment": -0.3
-  },
-  {
-   "title": "US Stock Market Today: S&P 500 Futures Slip As Traders Brace For Fed Hike",
-   "source": "Yahoo! Finance",
-   "summary": "Energy & Oil and Gas: Strong year, but rates and oil both in play Energy and Oil and Gas show flat to slightly softer 7 day returns after a strong 12 month run, even as incidents around tanker traffic, US sanctions…",
-   "body": "Energy & Oil and Gas: Strong year, but rates and oil both in play Energy and Oil and Gas show flat to slightly softer 7 day returns after a strong 12 month run, even as incidents around tanker traffic, US sanctions on Iranian exports and fresh offshore exploration announcements keep supply risk on screens. At the same time, Morgan Stanley's lower Brent forecast for early 2027 and Kinder Morgan's guide for roughly stable adjusted EPS next year remind investors that earnings expectations are already fairly muted, despite recent share performance. If you hold US producers, pipeline operators or LNG related stocks, focus on tonight's Fed statement and today's crude inventory data together.…",
-   "sources": [
-    "https://uk.finance.yahoo.com/news/us-stock-market-today-p-131335723.html"
-   ],
-   "publishedAt": "2026-12-09T13:33:58Z",
-   "topic": "Energy",
-   "id": "F70DFF37DE344D9987D171FB637F5A95",
-   "provider": "Bigdata.com",
-   "sentiment": -0.21
-  },
-  {
-   "title": "Refined fuel supplies pile up ahead of government data",
-   "source": "The Fly",
-   "summary": "U.S.",
-   "body": "U.S. gasoline inventories rose 5.15M barrels in the week ended Dec. 4 and distillate stocks, mostly diesel, climbed 5.06M, according to American Petroleum Institute figures cited by Reuters. Crude stocks increased 2.23M barrels, above the average forecast of about 1.3M in a Reuters poll. January West Texas Intermediate futures are up 0.2% at $82.49 a barrel on CME, and February Brent is 0.2% higher at $90.91 on ICE. Haitong Futures analyst Yang An, quoted by Reuters, said repeated larger-than-expected builds would add pressure on prices. Treasury Secretary Scott Bessent said no Iranian oil cargoes were at sea, a first since the country began selling crude abroad more than a century ago,…",
-   "sources": [],
-   "publishedAt": "2026-12-09T13:33:13Z",
-   "topic": "Energy",
-   "id": "79FCFB152FA5E7FCCA714DE2F8D1CC63",
-   "provider": "Bigdata.com",
-   "sentiment": -0.09
-  },
-  {
-   "title": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Decline Ahead of Fed Rate Decision - MOD, SNPS, CASY in Focus (UPDATED)",
-   "source": "Benzinga",
-   "summary": "Upcoming Economic Data Here's what investors will be keeping an eye on Wednesday.",
-   "body": "Upcoming Economic Data Here's what investors will be keeping an eye on Wednesday. Existing Home Sales (MoM) data will be released by 10:00 a.m. ET. Crude Oil Inventories and Cushing Crude Oil Inventories data will be released by 10:30 a.m. ET. Interest Rate Projection - 3rd Yr, Interest Rate Projection - Longer, and Interest Rate Projection - Current data will be released by 2:00 p.m. ET. The Fed Interest Rate Decision is scheduled for 2:00 p.m. ET. The FOMC Press Conference is scheduled for 2:30 p.m. ET. Commodities, Crypto, And Global Equity Markets Crude Oil WTI futures were trading lower by 0.17% in the early New York session to hover around $82.15 per barrel. Meanwhile, Brent…",
-   "sources": [
-    "https://www.benzinga.com/node/63983966?utm_campaign=partner_feed&utm_medium=feed&utm_source=ravenpack"
-   ],
-   "publishedAt": "2026-12-09T13:31:46Z",
-   "topic": "Markets",
-   "id": "D0E32F1250A7D3B324B3004E0267A44C",
-   "provider": "Bigdata.com",
-   "sentiment": -0.03
   },
   {
    "title": "First Draft: Leading Pro-Israel Democrat Takes Back Outrageous Lie About Child Amputee in Gaza",
