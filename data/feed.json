@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T05:02:04Z",
+ "updatedAt": "2026-12-09T05:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,44 +47,44 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 47520.8203,
-   "changePct": 0.5,
+   "price": 47451.8516,
+   "changePct": 0.36,
    "prevClose": 47283.6211,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1422.26,
-   "changePct": -0.42,
+   "price": 1417.1801,
+   "changePct": -0.77,
    "prevClose": 1428.1899,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 82.45,
-   "changePct": 1.5,
-   "prevClose": 81.23,
+   "price": 82.41,
+   "changePct": 0.37,
+   "prevClose": 82.11,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -101,13 +101,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 88.53,
-   "changePct": -1.17,
-   "prevClose": 89.58,
+   "price": 88.5,
+   "changePct": -2.31,
+   "prevClose": 90.59,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -124,12 +124,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 35.04,
-   "changePct": 4.1,
-   "prevClose": 33.66,
-   "note": "Gasoline 22.35 · Diesel 60.40",
+   "price": 35.1,
+   "changePct": 0.31,
+   "prevClose": 34.99,
+   "note": "Gasoline 22.42 · Diesel 60.46",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -137,13 +137,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.59,
-   "changePct": 2.37,
-   "prevClose": 3.507,
+   "price": 3.583,
+   "changePct": -0.56,
+   "prevClose": 3.603,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -151,13 +151,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4953,
-   "changePct": 2.84,
-   "prevClose": 2.4264,
+   "price": 2.4959,
+   "changePct": 0.38,
+   "prevClose": 2.4865,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -165,13 +165,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.4013,
-   "changePct": 1.42,
-   "prevClose": 3.3536,
+   "price": 3.4016,
+   "changePct": 0.31,
+   "prevClose": 3.3912,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -216,7 +216,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5476 · Year ago 2.9906",
    "source": "AAA",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -228,7 +228,7 @@
    "changePct": -0.42,
    "note": "Week ago 3.9451 · Year ago 3.1308",
    "source": "AAA",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -240,7 +240,7 @@
    "changePct": -0.48,
    "note": "Week ago 5.7048 · Year ago 3.7256",
    "source": "AAA",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -252,46 +252,46 @@
    "changePct": -0.24,
    "note": "Week ago 6.1651 · Year ago 3.9335",
    "source": "AAA",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3805.1,
-   "changePct": 0.14,
-   "prevClose": 3799.6001,
+   "price": 3798.6001,
+   "changePct": 0.12,
+   "prevClose": 3794.0,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 45.585,
-   "changePct": -0.82,
-   "prevClose": 45.96,
+   "price": 45.495,
+   "changePct": 0.35,
+   "prevClose": 45.335,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.608,
-   "changePct": -0.32,
-   "prevClose": 5.626,
+   "price": 5.6075,
+   "changePct": 0.66,
+   "prevClose": 5.5705,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -304,20 +304,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 104.743,
-   "changePct": -0.02,
-   "prevClose": 104.761,
+   "price": 104.749,
+   "changePct": -0.03,
+   "prevClose": 104.782,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -329,7 +329,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T05:02:04Z"
+   "asOf": "2026-12-09T05:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -347,22 +347,13 @@
   "condition": "clearNight",
   "conditionText": "Mostly Clear",
   "temp": 36,
-  "high": 36,
-  "low": 31,
-  "humidity": 69,
-  "wind": 3,
-  "summary": "Partly cloudy, with a low around 31. Southwest wind around 3 mph. Partly cloudy, with a low around 31. Southwest wind around 3 mph. Sunny. High near 50, with temperatures falling to around 44 in the afternoon. West wind 2 to 7 mph.",
+  "high": 50,
+  "low": 29,
+  "humidity": 72,
+  "wind": 2,
+  "summary": "Sunny. High near 50, with temperatures falling to around 44 in the afternoon. West wind 2 to 7 mph. Mostly clear, with a low around 29. Northwest wind around 1 mph. Mostly sunny. High near 48, with temperatures falling to around 44 in the afternoon. East wind around 2 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-08T23:00:00-05:00",
-    "temp": 36,
-    "condition": "clearNight",
-    "conditionText": "Mostly Clear",
-    "precipPct": 0,
-    "wind": 3,
-    "humidity": 69
-   },
    {
     "time": "2026-12-09T00:00:00-05:00",
     "temp": 36,
@@ -569,34 +560,20 @@
     "precipPct": 0,
     "wind": 0,
     "humidity": 78
+   },
+   {
+    "time": "2026-12-09T23:00:00-05:00",
+    "temp": 33,
+    "condition": "clearNight",
+    "conditionText": "Mostly Clear",
+    "precipPct": 0,
+    "wind": 0,
+    "humidity": 82
    }
   ],
   "daily": [
    {
-    "date": "2026-12-08",
-    "low": 31,
-    "night": {
-     "low": 31,
-     "condition": "clearNight",
-     "conditionText": "Partly Cloudy",
-     "summary": "Partly cloudy, with a low around 31. Southwest wind around 3 mph.",
-     "precipPct": 0
-    },
-    "high": 36,
-    "conditionText": "Partly Cloudy",
-    "condition": "clearNight",
-    "summary": "Partly cloudy, with a low around 31. Southwest wind around 3 mph.",
-    "precipPct": 0
-   },
-   {
     "date": "2026-12-09",
-    "high": 50,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 7,
-    "windText": "W 2 to 7 mph",
-    "summary": "Sunny. High near 50, with temperatures falling to around 44 in the afternoon. West wind 2 to 7 mph.",
     "low": 29,
     "night": {
      "low": 29,
@@ -604,7 +581,14 @@
      "conditionText": "Mostly Clear",
      "summary": "Mostly clear, with a low around 29. Northwest wind around 1 mph.",
      "precipPct": 0
-    }
+    },
+    "high": 50,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 0,
+    "wind": 7,
+    "windText": "W 2 to 7 mph",
+    "summary": "Sunny. High near 50, with temperatures falling to around 44 in the afternoon. West wind 2 to 7 mph."
    },
    {
     "date": "2026-12-10",
@@ -695,10 +679,77 @@
      "summary": "Rain. Mostly cloudy, with a low around 46. Chance of precipitation is 90%.",
      "precipPct": 87
     }
+   },
+   {
+    "date": "2026-12-15",
+    "high": 59,
+    "condition": "rain",
+    "conditionText": "Chance Light Rain",
+    "precipPct": 52,
+    "wind": 7,
+    "windText": "W 7 mph",
+    "summary": "A chance of rain before 1pm. Partly sunny, with a high near 59.",
+    "low": null
    }
   ]
  },
  "news": [
+  {
+   "title": "US House set to consider defence Bill with new China chip restrictions",
+   "source": "Straits Times",
+   "summary": "WASHINGTON - A senior House Republican released the text of a more than 4,000-page annual defence Bill on Dec 8 that would tighten China's access to AI chips and write into law a ban on Chinese vehicles in the United…",
+   "body": "WASHINGTON - A senior House Republican released the text of a more than 4,000-page annual defence Bill on Dec 8 that would tighten China's access to AI chips and write into law a ban on Chinese vehicles in the United States. The Bill, which the House could vote on as soon as this week, also includes aviation safety legislation that would require planes to be equipped with key anti-collision technology. Lawmakers drafted those measures after the deadliest US air crash in more than two decades. Three chip-related measures gained momentum after lawmakers scrutinised China's access to US AI chips. It followed revelations that chief executive officer Jensen Huang of chipmaker Nvidia had an…",
+   "sources": [
+    "https://www.straitstimes.com/world/united-states/us-house-set-to-consider-defence-bill-with-new-china-chip-restrictions"
+   ],
+   "publishedAt": "2026-12-09T04:49:50Z",
+   "topic": "World",
+   "id": "0FB2CBDFFEC6884885A65C5243997475",
+   "provider": "Bigdata.com",
+   "sentiment": -0.72
+  },
+  {
+   "title": "Oil prices inch up amid shipping risks, even as US crude stocks rise",
+   "source": "Channel NewsAsia",
+   "summary": "Dec 9 : Oil prices crawled higher on Wednesday, adding to gains in the previous session, as investors weighed continued shipping risks through the Strait of Hormuz against industry data showing bigger builds than…",
+   "body": "Dec 9 : Oil prices crawled higher on Wednesday, adding to gains in the previous session, as investors weighed continued shipping risks through the Strait of Hormuz against industry data showing bigger builds than expected in US crude and fuel stocks. Brent crude futures rose 9 cents, or 0.1 per cent, to $90.84 a barrel at 0429 GMT, while US West Texas Intermediate crude futures gained 6 cents, or 0.06 per cent, to $82.35. Both benchmarks had slipped in early trade. On Tuesday, Brent rose 1 per cent and WTI gained 0.9 per cent. Geopolitics remains a significant upside risk to prices, said Phillip Nova's head of market insights Priyanka Sachdeva. \"A fresh Houthi attack on a Saudi gas…",
+   "sources": [
+    "https://www.channelnewsasia.com/business/oil-prices-inch-up-amid-shipping-risks-even-us-crude-stocks-rise-6642226"
+   ],
+   "publishedAt": "2026-12-09T04:48:50Z",
+   "topic": "Energy",
+   "id": "4ED3F8B7EB0CACA456A0212BF9BADBEE",
+   "provider": "Bigdata.com",
+   "sentiment": -0.53
+  },
+  {
+   "title": "Oil Slips as US Crude, Fuel Inventories Rise",
+   "source": "News Central",
+   "summary": "Oil prices dipped on Wednesday morning after data pointed to rising US crude and fuel inventories while traders balanced supply prospects against shipping threats near the Strait of Hormuz.",
+   "body": "Oil prices dipped on Wednesday morning after data pointed to rising US crude and fuel inventories while traders balanced supply prospects against shipping threats near the Strait of Hormuz. At 0109 GMT, Brent crude futures slipped 22 cents, or 0.24 per cent, to $90.53 a barrel, and US West Texas Intermediate crude futures dropped 26 cents, or 0.32 per cent, to $82.03. Sources citing American Petroleum Institute figures said on Tuesday that US crude stocks climbed by 2.23 million barrels in the week ended December 4, topping the roughly 1.3-million-barrel average increase forecast by seven analysts polled by Reuters. Gasoline inventories gained 5.15 million barrels, and distillate stocks…",
+   "sources": [
+    "https://newscentraltv.com/oil-slips-as-us-crude-fuel-inventories-rise/"
+   ],
+   "publishedAt": "2026-12-09T04:30:49Z",
+   "topic": "Energy",
+   "id": "CEE71F88B02326DA64E4C70D0A6D6068",
+   "provider": "Bigdata.com",
+   "sentiment": -0.54
+  },
+  {
+   "title": "Oil edges lower",
+   "source": "Bdnews24.com",
+   "summary": "Oil prices edged lower on Wednesday morning as data showed US crude and fuel stocks rose and investors weighed improving supply against risks to shipping through the Strait of Hormuz.",
+   "body": "Oil prices edged lower on Wednesday morning as data showed US crude and fuel stocks rose and investors weighed improving supply against risks to shipping through the Strait of Hormuz. Brent crude futures fell 22 cents, or 0.24 percent, to $90.53 a barrel at 0109 GMT, while US West Texas Intermediate crude futures fell 26 cents, or 0.32percent, to $82.03. US crude inventories rose by 2.23 million barrels in the week ended Dec 4, sources said on Tuesday, citing American Petroleum Institute data. Gasoline stocks rose by 5.15 million barrels, while distillate inventories increased by5.06 million barrels from a week earlier. Seven analysts polled by Reuters had forecast an average increase of…",
+   "sources": [
+    "https://bdnews24.com/business/0zcf3n9quq"
+   ],
+   "publishedAt": "2026-12-09T04:20:32Z",
+   "topic": "Energy",
+   "id": "53DE5EA6C679F8F29430CC65022476E6",
+   "provider": "Bigdata.com",
+   "sentiment": -0.47
+  },
   {
    "title": "Oil steadies as traders weigh tanker attacks against supply glut concerns",
    "source": "Yahoo! Finance",
@@ -740,34 +791,6 @@
    "id": "055FCA0515110D9E6F46E7EDC2D1EB57",
    "provider": "Bigdata.com",
    "sentiment": -0.41
-  },
-  {
-   "title": "Oil Edges Lower as US Crude and Fuel Inventories Rise",
-   "source": "US News & World Report",
-   "summary": "BEIJING, Dec 9 - Oil prices edged lower on Wednesday morning &#8288;as &#8288;data showed US crude and fuel &#8288;stocks rose and investors weighed improving supply against risks to shipping through the Strait of…",
-   "body": "BEIJING, Dec 9 - Oil prices edged lower on Wednesday morning &#8288;as &#8288;data showed US crude and fuel &#8288;stocks rose and investors weighed improving supply against risks to shipping through the Strait of Hormuz. Brent crude futures fell 22 cents, or 0.24%, to $90.53 a barrel at 0109 GMT, while US West Texas Intermediate crude futures fell 26 cents, or 0.32%, to $82.03. US crude inventories rose by 2.23 million barrels in the week ended December 4, sources said on &#8288;Tuesday, citing American &#8288;Petroleum Institute data. Gasoline stocks rose by 5.15 million barrels, while distillate inventories increased by 5.06 million barrels from a week earlier. Seven analysts polled…",
-   "sources": [
-    "https://money.usnews.com/investing/news/articles/2026-12-08/oil-edges-lower-as-us-crude-and-fuel-inventories-rise"
-   ],
-   "publishedAt": "2026-12-09T01:36:46Z",
-   "topic": "Energy",
-   "id": "7090DFB85C7E3821BB211FE27F838DA7",
-   "provider": "Bigdata.com",
-   "sentiment": -0.46
-  },
-  {
-   "title": "Oregon Gas Prices Drop Below $4 A Gallon",
-   "source": "iHeartRadio",
-   "summary": "Crude prices are determined in international markets, based on global supply and demand, and are impacted by economic news as well as geopolitical events around the world including the conflict with Iran and…",
-   "body": "Crude prices are determined in international markets, based on global supply and demand, and are impacted by economic news as well as geopolitical events around the world including the conflict with Iran and disruptions in the Strait of Hormuz and the Red Sea, economic uncertainty, the situation in Venezuela, tensions over Greenland, sanctions on Iran's oil, the conflict between Israel and Hamas, and the war between Russia and Ukraine. Russia is a top global oil producer, behind the U.S. and Saudi Arabia. Crude oil is the main ingredient in gasoline and diesel, so pump prices are impacted by crude prices on the global markets. On average, about 52% of what we pay for in a gallon of…",
-   "sources": [
-    "https://1059thebrew.iheart.com/content/2026-12-08-oregon-gas-prices-drop-below-4-a-gallon/"
-   ],
-   "publishedAt": "2026-12-09T01:19:44Z",
-   "topic": "Energy",
-   "id": "854D0C5BB481CC98D63283B008538C5B",
-   "provider": "Bigdata.com",
-   "sentiment": -0.43
   },
   {
    "title": "The biggest loser: Trump's war on the world is not going to plan",
@@ -818,20 +841,6 @@
    ],
    "publishedAt": "2026-12-08T23:08:42Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Concerns Over Middle East Supply Disruptions Lift Crude Oil Prices",
-   "source": "Nasdaq",
-   "summary": "January WTI crude oil (CLF27) closed up +0.70 (+0.86%) on Tuesday, and January RBOB gasoline (RBF27) closed up +0.0491 (+2.01%).",
-   "body": "January WTI crude oil (CLF27) closed up +0.70 (+0.86%) on Tuesday, and January RBOB gasoline (RBF27) closed up +0.0491 (+2.01%). Crude oil and gasoline prices fluctuated between gains and losses on Tuesday before settling higher. Crude found support Tuesday on signs of stronger Chinese demand, while attacks on tankers in the Middle East heightened concerns about disruption to the region's energy supplies. Crude gains were limited on Tuesday as the dollar strengthened. Don't Miss a Day: From crude oil to coffee, sign up free for Barchart's best-in-class commodity analysis. Concerns over disruptions to Middle East crude supplies are supportive for prices after the Joint Maritime…",
-   "sources": [
-    "https://www.nasdaq.com/articles/concerns-over-middle-east-supply-disruptions-lift-crude-oil-prices"
-   ],
-   "publishedAt": "2026-12-08T22:16:22Z",
-   "topic": "Energy",
-   "id": "4DB02E560D5FA17D6B8E01850A25E253",
-   "provider": "Bigdata.com",
-   "sentiment": -0.3
   },
   {
    "title": "US STOCKS-Wall Street indexes advance as tech rebounds, investors await Fed decision",
@@ -924,17 +933,6 @@
    "id": "E4E2B945633B5567AA504403DB483F16",
    "provider": "Bigdata.com",
    "sentiment": 0.09
-  },
-  {
-   "title": "NYC Museum Backs Out Last Minute From Event for Book About Israel Lobby",
-   "source": "The Intercept",
-   "summary": "The Museum of the City of New York said the event was “outside the scope” of its programming, but it’s hosted plenty of pro-Israel events.",
-   "body": "The Museum of the City of New York said the event was “outside the scope” of its programming, but it’s hosted plenty of pro-Israel events.",
-   "sources": [
-    "https://theintercept.com/2026/12/08/museum-city-new-york-israel-lobby-book/"
-   ],
-   "publishedAt": "2026-12-08T18:27:21Z",
-   "topic": "Independent"
   },
   {
    "title": "AOC announces Senate run; 13 Palestinians in Gaza die from severe weather; Far-right wins German state election, a first since Nazi era",
