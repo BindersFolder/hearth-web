@@ -1,65 +1,65 @@
 {
- "updatedAt": "2026-12-09T21:02:05Z",
+ "updatedAt": "2026-12-09T21:17:06Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 724.53,
-   "changePct": 0.39,
+   "price": 724.75,
+   "changePct": 0.42,
    "prevClose": 721.74,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 653.83,
-   "changePct": 1.14,
+   "price": 653.69,
+   "changePct": 1.12,
    "prevClose": 646.47,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 507.54,
-   "changePct": 0.32,
+   "price": 507.6,
+   "changePct": 0.33,
    "prevClose": 505.92,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 272.47,
+   "price": 272.48,
    "changePct": 1.01,
    "prevClose": 269.75,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 76.15,
-   "changePct": 2.7,
+   "price": 76.13,
+   "changePct": 2.67,
    "prevClose": 74.15,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "QQQM",
@@ -71,19 +71,19 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 292.435,
-   "changePct": -1.17,
+   "price": 292.24,
+   "changePct": -1.24,
    "prevClose": 295.9,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "XLC",
@@ -95,101 +95,101 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 116.73,
-   "changePct": -0.39,
+   "price": 116.71,
+   "changePct": -0.41,
    "prevClose": 117.19,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 50161.6992,
-   "changePct": 6.09,
+   "price": 50274.75,
+   "changePct": 6.33,
    "prevClose": 47283.6211,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1507.33,
-   "changePct": 5.54,
+   "price": 1511.9301,
+   "changePct": 5.86,
    "prevClose": 1428.1899,
    "high52": 3446.62,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 82.08,
-   "changePct": -0.47,
+   "price": 82.19,
+   "changePct": -0.34,
    "prevClose": 82.47,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "WTI-SPOT",
    "name": "WTI spot",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 86.72,
+   "price": 84.21,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T20:10:03Z"
+   "asOf": "2026-12-09T21:10:09Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 87.87,
-   "changePct": -0.88,
+   "price": 87.97,
+   "changePct": -0.77,
    "prevClose": 88.65,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "BRENT-SPOT",
    "name": "Brent spot",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 98.28,
+   "price": 101.36,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T20:10:03Z"
+   "asOf": "2026-12-09T21:10:09Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.67,
-   "changePct": -1.25,
+   "price": 34.73,
+   "changePct": -1.08,
    "prevClose": 35.11,
-   "note": "Gasoline 22.25 · Diesel 59.51",
+   "note": "Gasoline 22.26 · Diesel 59.67",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.693,
-   "changePct": 2.9,
+   "price": 3.7,
+   "changePct": 3.09,
    "prevClose": 3.589,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.484,
-   "changePct": -0.5,
+   "price": 2.4868,
+   "changePct": -0.39,
    "prevClose": 2.4965,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3711,
-   "changePct": -1.01,
+   "price": 3.3777,
+   "changePct": -0.81,
    "prevClose": 3.4054,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "DIESEL",
@@ -239,10 +239,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.37,
-   "changePct": 0.0,
+   "price": 3.22,
+   "changePct": -4.5,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T20:10:03Z"
+   "asOf": "2026-12-09T21:10:09Z"
   },
   {
    "symbol": "JET",
@@ -250,10 +250,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.34,
+   "price": 2.96,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T20:10:03Z"
+   "asOf": "2026-12-09T21:10:09Z"
   },
   {
    "symbol": "PROPANE",
@@ -261,10 +261,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 1.02,
+   "price": 0.96,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T20:10:03Z"
+   "asOf": "2026-12-09T21:10:09Z"
   },
   {
    "symbol": "US-REG",
@@ -276,7 +276,7 @@
    "changePct": -0.06,
    "note": "Week ago 3.503 · Year ago 3.687",
    "source": "AAA",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": 0.08,
    "note": "Week ago 3.665 · Year ago 3.79",
    "source": "AAA",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.16,
    "note": "Week ago 3.841 · Year ago 3.921",
    "source": "AAA",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,46 +312,46 @@
    "changePct": 0.11,
    "note": "Week ago 4.546 · Year ago 4.549",
    "source": "AAA",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3867.8,
-   "changePct": 1.62,
+   "price": 3864.2,
+   "changePct": 1.53,
    "prevClose": 3806.1001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 47.175,
-   "changePct": 3.47,
+   "price": 47.25,
+   "changePct": 3.63,
    "prevClose": 45.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.6785,
-   "changePct": 1.3,
+   "price": 5.6875,
+   "changePct": 1.46,
    "prevClose": 5.6055,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "US10Y",
@@ -364,7 +364,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "DXY",
@@ -377,52 +377,43 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 21.52,
+   "price": 20.5,
    "changePct": null,
    "prevClose": 21.83,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-09T21:02:05Z"
+   "asOf": "2026-12-09T21:17:06Z"
   },
   {
    "symbol": "FEAR_GREED",
    "name": "Fear & Greed",
    "group": "Macro",
-   "price": 29,
+   "price": 27.9,
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-09T20:10:03Z"
+   "asOf": "2026-12-09T21:10:09Z"
   }
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "sun",
   "conditionText": "Sunny",
-  "temp": 49,
+  "temp": 47,
   "high": 50,
   "low": 30,
-  "humidity": 50,
-  "wind": 6,
-  "summary": "Sunny. High near 50, with temperatures falling to around 42 in the afternoon. Northwest wind 2 to 6 mph. Mostly cloudy, with a low around 30. Northwest wind around 1 mph. Partly sunny. High near 49, with temperatures falling to around 43 in the afternoon. East wind around 2 mph.",
+  "humidity": 55,
+  "wind": 3,
+  "summary": "Sunny. High near 50, with temperatures falling to around 42 in the afternoon. Northwest wind around 3 mph. Mostly cloudy, with a low around 30. Northwest wind around 1 mph. Partly sunny. High near 49, with temperatures falling to around 43 in the afternoon. East wind around 2 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-09T15:00:00-05:00",
-    "temp": 49,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 6,
-    "humidity": 50
-   },
    {
     "time": "2026-12-09T16:00:00-05:00",
     "temp": 47,
@@ -629,6 +620,15 @@
     "precipPct": 2,
     "wind": 2,
     "humidity": 63
+   },
+   {
+    "time": "2026-12-10T15:00:00-05:00",
+    "temp": 48,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
+    "precipPct": 2,
+    "wind": 2,
+    "humidity": 66
    }
   ],
   "daily": [
@@ -638,9 +638,9 @@
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 0,
-    "wind": 6,
-    "windText": "NW 2 to 6 mph",
-    "summary": "Sunny. High near 50, with temperatures falling to around 42 in the afternoon. Northwest wind 2 to 6 mph.",
+    "wind": 3,
+    "windText": "NW 3 mph",
+    "summary": "Sunny. High near 50, with temperatures falling to around 42 in the afternoon. Northwest wind around 3 mph.",
     "low": 30,
     "night": {
      "low": 30,
@@ -763,15 +763,15 @@
  "news": [
   {
    "title": "Russian bombardments continue in Ukraine as Trump threatens to pull U.S. support",
-   "source": "WUFT",
+   "source": "WLRN",
    "summary": "Russia continues to bombard Ukrainian cities, destroying homes and infrastructure, as President Trump threatens on Truth Social to pull U.S.",
    "body": "Russia continues to bombard Ukrainian cities, destroying homes and infrastructure, as President Trump threatens on Truth Social to pull U.S. support from Ukraine if Congress fails to prevent a government shutdown. Meanwhile, Ukrainian President Volodymyr Zelenskyy told Politico that the Trump administration doesn't want a Ukrainian victory in the war. CNN chief international security correspondent Nick Paton Walsh speaks with Here & Now's Robin Young about the latest developments.",
    "sources": [
-    "https://www.wuft.org/2026-12-09/russian-bombardments-continue-in-ukraine-as-trump-threatens-to-pull-u-s-support"
+    "https://www.wlrn.org/npr-breaking-news/2026-12-09/russian-bombardments-continue-in-ukraine-as-trump-threatens-to-pull-u-s-support"
    ],
-   "publishedAt": "2026-12-09T19:53:47Z",
+   "publishedAt": "2026-12-09T20:35:49Z",
    "topic": "World",
-   "id": "9C185549F456A5AFB3EA6B19980C22B1",
+   "id": "B188E06E1D712256C89CCC0474C958F2",
    "provider": "Bigdata.com",
    "sentiment": -0.62
   },
