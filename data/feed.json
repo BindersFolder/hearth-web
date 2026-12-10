@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T21:02:05Z",
+ "updatedAt": "2026-12-10T21:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,19 +47,19 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 73.006,
+   "price": 73.01,
    "changePct": -3.43,
    "prevClose": 75.6,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "QQQM",
@@ -71,80 +71,80 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 279.4,
-   "changePct": -4.92,
+   "price": 279.39,
+   "changePct": -4.93,
    "prevClose": 293.8651,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 109.52,
+   "price": 109.53,
    "changePct": -1.63,
    "prevClose": 111.34,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 114.34,
-   "changePct": -2.19,
+   "price": 114.36,
+   "changePct": -2.17,
    "prevClose": 116.9,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 47328.1914,
+   "price": 47325.8594,
    "changePct": -6.15,
    "prevClose": 50428.75,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1463.03,
-   "changePct": -3.09,
+   "price": 1461.3,
+   "changePct": -3.2,
    "prevClose": 1509.65,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 81.54,
-   "changePct": -0.68,
+   "price": 81.42,
+   "changePct": -0.83,
    "prevClose": 82.1,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -152,22 +152,22 @@
    "group": "Energy",
    "unit": "$/bbl",
    "price": 84.21,
-   "changePct": -3.6,
+   "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-10T20:10:02Z"
+   "asOf": "2026-12-10T21:10:11Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 89.79,
-   "changePct": 2.07,
+   "price": 89.65,
+   "changePct": 1.91,
    "prevClose": 87.97,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -175,21 +175,21 @@
    "group": "Energy",
    "unit": "$/bbl",
    "price": 101.36,
-   "changePct": -0.4,
+   "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-10T20:10:02Z"
+   "asOf": "2026-12-10T21:10:11Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.21,
-   "changePct": -1.36,
+   "price": 34.16,
+   "changePct": -1.5,
    "prevClose": 34.68,
-   "note": "Gasoline 22.23 · Diesel 58.17",
+   "note": "Gasoline 22.16 · Diesel 58.16",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 4.024,
-   "changePct": 9.38,
+   "price": 4.032,
+   "changePct": 9.6,
    "prevClose": 3.679,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4707,
-   "changePct": -0.46,
+   "price": 2.4662,
+   "changePct": -0.64,
    "prevClose": 2.482,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3265,
-   "changePct": -1.51,
+   "price": 3.3234,
+   "changePct": -1.6,
    "prevClose": 3.3775,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -240,9 +240,9 @@
    "unit": "$/gal",
    "decimals": 3,
    "price": 3.34,
-   "changePct": -7.5,
+   "changePct": 3.7,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-10T20:10:02Z"
+   "asOf": "2026-12-10T21:10:11Z"
   },
   {
    "symbol": "JET",
@@ -251,9 +251,9 @@
    "unit": "$/gal",
    "decimals": 3,
    "price": 2.96,
-   "changePct": -10.0,
+   "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-10T20:10:02Z"
+   "asOf": "2026-12-10T21:10:11Z"
   },
   {
    "symbol": "PROPANE",
@@ -262,9 +262,9 @@
    "unit": "$/gal",
    "decimals": 3,
    "price": 0.96,
-   "changePct": -5.9,
+   "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-10T20:10:02Z"
+   "asOf": "2026-12-10T21:10:11Z"
   },
   {
    "symbol": "US-REG",
@@ -276,7 +276,7 @@
    "changePct": 0.04,
    "note": "Week ago 3.4961 · Year ago 2.9451",
    "source": "AAA",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.46,
    "note": "Week ago 3.8606 · Year ago 3.1127",
    "source": "AAA",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.56,
    "note": "Week ago 5.5961 · Year ago 3.6884",
    "source": "AAA",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,46 +312,46 @@
    "changePct": -0.3,
    "note": "Week ago 6.077 · Year ago 3.927",
    "source": "AAA",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3718.6001,
-   "changePct": -2.62,
+   "price": 3717.1001,
+   "changePct": -2.66,
    "prevClose": 3818.8,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.775,
-   "changePct": -4.69,
+   "price": 43.695,
+   "changePct": -4.87,
    "prevClose": 45.93,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.526,
-   "changePct": -1.79,
+   "price": 5.5205,
+   "changePct": -1.89,
    "prevClose": 5.627,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "US10Y",
@@ -364,42 +364,42 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 105.7,
-   "changePct": 0.96,
+   "price": 105.753,
+   "changePct": 1.01,
    "prevClose": 104.7,
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 25.71,
+   "price": 26.35,
    "changePct": null,
    "prevClose": 20.71,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T21:02:05Z"
+   "asOf": "2026-12-10T21:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
    "name": "Fear & Greed",
    "group": "Macro",
-   "price": 25.8,
+   "price": 25.5,
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-10T20:10:02Z"
+   "asOf": "2026-12-10T21:10:11Z"
   }
  ],
  "weather": {
@@ -762,6 +762,34 @@
  },
  "news": [
   {
+   "title": "Higher rate expectations boost US dollar",
+   "source": "Livemint",
+   "summary": "NEW YORK, - The dollar strengthened against major currencies on Thursday as investors adjusted to the prospect of higher US interest rates following the Federal Reserve's latest rate hike.",
+   "body": "NEW YORK, - The dollar strengthened against major currencies on Thursday as investors adjusted to the prospect of higher US interest rates following the Federal Reserve's latest rate hike. The dollar's gains persisted despite softer US inflation data, as expectations of higher interest rates continued to underpin the currency. Labor Department data showed consumer prices fell 0.1% in November, in line with economists' expectations in a Reuters poll. The euro resumed its descent against the dollar, dropping to its lowest level since March 2025 and on track for its biggest daily percentage loss since July 2025. It was last down 1.23% at $1.0761. The pound was last down 1.1% at $1.2911,…",
+   "sources": [
+    "https://www.livemint.com/market/higher-rate-expectations-boost-us-dollar-11796936377872.html"
+   ],
+   "publishedAt": "2026-12-10T21:03:10Z",
+   "topic": "Markets",
+   "id": "9C5DE4B0C53734FFD9141A7854D3F473",
+   "provider": "Bigdata.com",
+   "sentiment": -0.3
+  },
+  {
+   "title": "Here's What Nannies Want You To Know While You Eat Up The Nicky Hilton Lobster Salad Story",
+   "source": "Yahoo! News",
+   "summary": "Anec prevé aumento del 37,5% de exportaciones de maíz de Brasil en diciembre SÃO PAULO, 10 dic () - Las exportaciones de maíz de Brasil en diciembre sumarían 8,3 millones de toneladas, lo que supondría un aumento del…",
+   "body": "Anec prevé aumento del 37,5% de exportaciones de maíz de Brasil en diciembre SÃO PAULO, 10 dic () - Las exportaciones de maíz de Brasil en diciembre sumarían 8,3 millones de toneladas, lo que supondría un aumento del 37,5% respecto al mismo periodo del año pasado, según la primera previsión de la &#8288;Asociación Nacional de Exportadores de Cereales (Anec) para el &#8288;mes dada a conocer el jueves. Los envíos de soja de Brasil, que ya incluyen los volúmenes remanentes de la cosecha del primer semestre, se prevén en unas 3 millones de toneladas, prácticamente estables en l Stocks slump, dollar jumps as inflation boosts US rate hike bets Stocks fell sharply Thursday and the dollar…",
+   "sources": [
+    "https://malaysia.news.yahoo.com/heres-nannies-want-know-while-205036104.html"
+   ],
+   "publishedAt": "2026-12-10T21:00:09Z",
+   "topic": "Markets",
+   "id": "2B94659BD56A568AA28E51872C889194",
+   "provider": "Bigdata.com",
+   "sentiment": 0.03
+  },
+  {
    "title": "Good Riddance to Bibi, Who Genocided Palestinians, Made Jews Less Safe, and Wrecked Israel’s Alliance with America",
    "source": "Zeteo",
    "summary": "Former Israeli peace negotiator Daniel Levy on 5 key ways we should look at – and remember – outgoing Israeli Prime Minister Benjamin Netanyahu’s horrid legacy.",
@@ -784,6 +812,34 @@
    "topic": "Independent"
   },
   {
+   "title": "Putin's year-end news conference: What are the key takeaways? | Russia-Ukraine war News",
+   "source": "EUROPE SAYS",
+   "summary": "Russian President Vladimir Putin has sat down for his annual nationally televised news conference to air his views on domestic and global developments, including the war in Ukraine and the \"stable\" economy.",
+   "body": "Russian President Vladimir Putin has sat down for his annual nationally televised news conference to air his views on domestic and global developments, including the war in Ukraine and the \"stable\" economy. First held by Putin in 2001, the highly orchestrated conference on Thursday features questions from journalists and the public as the nearly five-year-long full-scale invasion of Ukraine increasingly strains the economy. Recommended Stories list of 4 itemsend of list The 74-year-old Russian president used the approximately four-hour-long broadcast to speak about a wide range of matters, such as Russia's economic performance and the fighting in Ukraine, claiming that Moscow has…",
+   "sources": [
+    "https://www.europesays.com/ukraine/82282/"
+   ],
+   "publishedAt": "2026-12-10T20:20:41Z",
+   "topic": "World",
+   "id": "D38408655A1545918EDE0E7446DB5B6A",
+   "provider": "Bigdata.com",
+   "sentiment": -0.52
+  },
+  {
+   "title": "Large-cap US stocks holding gains as broader market sells off",
+   "source": "Yahoo! Finance",
+   "summary": "Investing.com While US stocks broadly decline, large caps (market capitalization above $10 billion) are holding up, with 70 stocks in positive territory on the day.",
+   "body": "Investing.com While US stocks broadly decline, large caps (market capitalization above $10 billion) are holding up, with 70 stocks in positive territory on the day. Here are the 10 biggest gainers, based on screener snapshots that may lag live prices, as of Dec. 10, 2026, at approximately 2:21 p.m. EST. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Who's Holding Up Stock Take Consumer Cyclicals Bounce inside a deep downtrend Strength with a positive month behind it Technology Defensive-style gain Real Estate…",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/large-cap-us-stocks-holding-195622565.html"
+   ],
+   "publishedAt": "2026-12-10T20:05:37Z",
+   "topic": "Markets",
+   "id": "7092B14C14A0EC348C99558BB7BF6938",
+   "provider": "Bigdata.com",
+   "sentiment": 0.52
+  },
+  {
    "title": "Daily Roundup of Key US Economic Data for Dec. 10",
    "source": "MT Newswires",
    "summary": "03:02 PM EST, 12/10/2026 (MT Newswires) -- The consumer price index fell by 0.1% in November and was up 0.2% excluding food and energy prices, both right on expectations.",
@@ -794,6 +850,20 @@
    "id": "725B81A985D6D3F93F8420B5EE9E2CED",
    "provider": "Bigdata.com",
    "sentiment": -0.07
+  },
+  {
+   "title": "Putin's year-end news conference: What are the key takeaways?",
+   "source": "Al Jazeera",
+   "summary": "Putin claims Moscow advancing in Ukraine's Donetsk, with spring set as a target for full control.",
+   "body": "Putin claims Moscow advancing in Ukraine's Donetsk, with spring set as a target for full control. Russian President Vladimir Putin has sat down for his annual nationally televised news conference to air his views on domestic and global developments, including the war in Ukraine and the \"stable\" economy. First held by Putin in 2001, the highly orchestrated conference on Thursday features questions from journalists and the public as the nearly five-year-long full-scale invasion of Ukraine increasingly strains the economy. The 74-year-old Russian president used the approximately four-hour-long broadcast to speak about a wide range of matters, such as Russia's economic performance and the…",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways       "
+   ],
+   "publishedAt": "2026-12-10T20:00:35Z",
+   "topic": "World",
+   "id": "610B18569DAF1D447B41312976FD4ECF",
+   "provider": "Bigdata.com",
+   "sentiment": -0.52
   },
   {
    "title": "UN to delay poll on next leader as Britain holds firm against UAE candidate,...",
@@ -894,20 +964,6 @@
    "sentiment": -0.33
   },
   {
-   "title": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
-   "source": "MSN (UK Edition)",
-   "summary": "Russia's nuclear weapons stock was \"many times larger than the combined potential of all NATO countries put together\" and \"capable of destroying a potential aggressor\".",
-   "body": "Russia's nuclear weapons stock was \"many times larger than the combined potential of all NATO countries put together\" and \"capable of destroying a potential aggressor\". He also dismissed France's ability to provide a so-called nuclear umbrella for the whole of Europe, which has long relied on an understanding that the United States would provide protection through NATO. \"The nuclear capabilities of France and the United States are simply not comparable. Only amateurs can say that a French umbrella can be deployed in place of an American one,\" he said. Asked about the high-stakes presidential election in France next year, Putin said he hoped the next French leader would abandon…",
-   "sources": [
-    "https://www.msn.com/en-gb/news/other/putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference/ar-AA2jhRuf"
-   ],
-   "publishedAt": "2026-12-10T17:51:46Z",
-   "topic": "World",
-   "id": "40BFF6EB357330F17A4F9FC805CE9E06",
-   "provider": "Bigdata.com",
-   "sentiment": -0.47
-  },
-  {
    "title": "The Coming Fight Over the U.S.-Israel Military Alliance",
    "source": "Drop Site News",
    "summary": "Congress stripped a controversial plan from the NDAA that would have legally bound the U.S",
@@ -933,20 +989,6 @@
    "sentiment": -0.65
   },
   {
-   "title": "Wall Street Slides Despite Cooling Inflation Data",
-   "source": "Yahoo! Finance",
-   "summary": "By industry, Energy prices came down -4.6%, with Gasoline -8.6% (so imagine where these headline numbers would have been if these numbers had been up), while Food was +0.5%, Housing +0.4% and Transportation +0.3%.",
-   "body": "By industry, Energy prices came down -4.6%, with Gasoline -8.6% (so imagine where these headline numbers would have been if these numbers had been up), while Food was +0.5%, Housing +0.4% and Transportation +0.3%. As we have surmised from other recent economic data, many months of higher energy prices have leeched into other aspects of the U.S. economy, and remain higher even as shirt-term energy prices come down. Weekly Jobless Claims Near 4-Year Lows: 1.661 Million Thursday morning's Initial Jobless Claims were a smidge higher than anticipated - +193K versus +192K - while last week's +181K remained unchanged. These numbers remain in very healthy labor market territory (sub-200K) and…",
-   "sources": [
-    "https://finance.yahoo.com/economy/articles/wall-street-slides-despite-cooling-145600655.html"
-   ],
-   "publishedAt": "2026-12-10T16:21:00Z",
-   "topic": "Markets",
-   "id": "F6A3F465966C5B336B79AF7EB49354DA",
-   "provider": "Bigdata.com",
-   "sentiment": -0.37
-  },
-  {
    "title": "HEATED DEBATE: Is the West to Blame for Russia’s Invasion of Ukraine? Mehdi vs John Mearsheimer",
    "source": "Zeteo",
    "summary": "Zeteo’s editor-in-chief challenges the legendary political scientist on his controversial views on Russia-Ukraine, and compares them to his stance on Israel-Palestine, in Part Two of this interview.",
@@ -958,20 +1000,6 @@
    "topic": "Independent"
   },
   {
-   "title": "Ukraine-Russia war latest: Putin threatens global expansion of conflict in response to ship attacks",
-   "source": "EUROPE SAYS",
-   "summary": "Want to bookmark your favourite articles and stories to read or reference later?",
-   "body": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Join today Already a member? Your support helps us to tell the story From reproductive rights to climate change to Big Tech, The Independent is on the ground when the story is developing. Whether it's investigating the financials of Elon Musk's pro-Trump PAC or producing our latest documentary, 'The A Word', which shines a light on the American women fighting for reproductive rights, we know how important it is to parse out the facts from the messaging. At such a critical moment in US history, we need reporters on the ground. Your donation allows us to keep sending…",
-   "sources": [
-    "https://www.europesays.com/russia/100381/"
-   ],
-   "publishedAt": "2026-12-10T15:58:45Z",
-   "topic": "World",
-   "id": "36D05BD1116ED272A200F3F98D62FA9A",
-   "provider": "Bigdata.com",
-   "sentiment": -0.13
-  },
-  {
    "title": "Democratic leadership surrenders on FISA; November temps exceed 2C; HIV deaths in Zambia spiked after USAID cuts",
    "source": "Drop Site News",
    "summary": "Drop Site Daily: December 10, 2026.",
@@ -981,34 +1009,6 @@
    ],
    "publishedAt": "2026-12-10T15:19:46Z",
    "topic": "Independent"
-  },
-  {
-   "title": "US Stock Market: Farmmi Surges 493.51% as Technology Stocks Decline",
-   "source": "Analytics Insight",
-   "summary": "US stocks showed mixed trends on December 10, with Farmmi surging 493.51%.",
-   "body": "US stocks showed mixed trends on December 10, with Farmmi surging 493.51%. TradingView data highlighted sector weakness, active technology shares, market breadth, and scheduled corporate earnings announcements across several industries for investors tracking Wall Street. US stocks remained in focus on December 10, 2026, as TradingView's market dashboard highlighted mixed sector performance, active trading in major technology companies, and sharp moves in individual stocks. Farmmi, Inc. Class A emerged as the biggest gainer on the platform's listed market snapshot, while several companies recorded significant declines. The TradingView US stocks page provides an overview of market activity…",
-   "sources": [
-    "https://www.analyticsinsight.net/stocks/us-stock-market-farmmi-surges-49351-as-technology-stocks-decline"
-   ],
-   "publishedAt": "2026-12-10T15:02:24Z",
-   "topic": "Markets",
-   "id": "70F76164D27C3A0079A3B4D4D0663167",
-   "provider": "Bigdata.com",
-   "sentiment": 0.11
-  },
-  {
-   "title": "Dow Tumbles 500 Points; US Inflation Rate Holds At 3.7%",
-   "source": "Benzinga",
-   "summary": "U.S.",
-   "body": "U.S. stocks traded mostly lower this morning, with the Dow Jones index falling around 500 points on Thursday. Following the market opening Thursday, the Dow traded down 0.99% to 50,232.83 while the NASDAQ slipped 0.02% to 24,058.92. The S&P 500 also fell, dropping, 0.35% to 7,232.44. Leading and Lagging Sectors Information technology shares rose by 0.3% on Thursday. In trading on Thursday, industrials stocks fell 1.4%. Consumer prices rose 3.7% in November from a year earlier, matching economists' expectations and unchanged from the previous reading, according to the Bureau of Labor Statistics report released Thursday. On a monthly basis, the Consumer Price Index fell 0.1%, in line with…",
-   "sources": [
-    "https://www.benzinga.com/node/64032953?utm_campaign=partner_feed&utm_medium=feed&utm_source=ravenpack"
-   ],
-   "publishedAt": "2026-12-10T14:49:57Z",
-   "topic": "Markets",
-   "id": "E3DC44B1558B4888424CC091511B4675",
-   "provider": "Bigdata.com",
-   "sentiment": -0.54
   },
   {
    "title": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
