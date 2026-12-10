@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T00:02:04Z",
+ "updatedAt": "2026-12-10T00:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 50314.5391,
-   "changePct": 0.34,
+   "price": 50189.0117,
+   "changePct": 0.09,
    "prevClose": 50143.6797,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1506.8199,
-   "changePct": 0.05,
+   "price": 1505.46,
+   "changePct": -0.04,
    "prevClose": 1506.03,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "WTI",
@@ -144,7 +144,7 @@
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -154,20 +154,20 @@
    "price": 84.21,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T23:10:02Z"
+   "asOf": "2026-12-10T00:10:33Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 88.19,
-   "changePct": -0.52,
+   "price": 88.22,
+   "changePct": -0.49,
    "prevClose": 88.65,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -177,19 +177,19 @@
    "price": 101.36,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T23:10:02Z"
+   "asOf": "2026-12-10T00:10:33Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 35.05,
-   "changePct": -0.17,
+   "price": 34.96,
+   "changePct": -0.43,
    "prevClose": 35.11,
-   "note": "Gasoline 22.54 · Diesel 60.06",
+   "note": "Gasoline 22.47 · Diesel 59.93",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.69,
-   "changePct": 2.81,
+   "price": 3.689,
+   "changePct": 2.79,
    "prevClose": 3.589,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.496,
-   "changePct": -0.02,
+   "price": 2.4944,
+   "changePct": -0.08,
    "prevClose": 2.4965,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3892,
-   "changePct": -0.48,
+   "price": 3.3863,
+   "changePct": -0.56,
    "prevClose": 3.4054,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -240,9 +240,9 @@
    "unit": "$/gal",
    "decimals": 3,
    "price": 3.22,
-   "changePct": -4.5,
+   "changePct": -5.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T23:10:02Z"
+   "asOf": "2026-12-10T00:10:33Z"
   },
   {
    "symbol": "JET",
@@ -253,7 +253,7 @@
    "price": 2.96,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T23:10:02Z"
+   "asOf": "2026-12-10T00:10:33Z"
   },
   {
    "symbol": "PROPANE",
@@ -264,7 +264,7 @@
    "price": 0.96,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-09T23:10:02Z"
+   "asOf": "2026-12-10T00:10:33Z"
   },
   {
    "symbol": "US-REG",
@@ -276,7 +276,7 @@
    "changePct": 0.04,
    "note": "Week ago 3.4961 · Year ago 2.9451",
    "source": "AAA",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": 0.08,
    "note": "Week ago 3.665 · Year ago 3.79",
    "source": "AAA",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:05:33Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.56,
    "note": "Week ago 5.5961 · Year ago 3.6884",
    "source": "AAA",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,46 +312,46 @@
    "changePct": 0.11,
    "note": "Week ago 4.546 · Year ago 4.549",
    "source": "AAA",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:05:33Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3854.6001,
-   "changePct": 1.27,
+   "price": 3844.5,
+   "changePct": 1.01,
    "prevClose": 3806.1001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 47.06,
-   "changePct": 3.21,
+   "price": 46.94,
+   "changePct": 2.95,
    "prevClose": 45.595,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.683,
-   "changePct": 1.38,
+   "price": 5.676,
+   "changePct": 1.26,
    "prevClose": 5.6055,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -364,7 +364,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "DXY",
@@ -377,7 +377,7 @@
    "high52": 105.31,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "VIX",
@@ -389,7 +389,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-10T00:02:04Z"
+   "asOf": "2026-12-10T00:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -399,7 +399,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-09T23:10:02Z"
+   "asOf": "2026-12-10T00:10:33Z"
   }
  ],
  "weather": {
@@ -760,7 +760,21 @@
  },
  "news": [
   {
-   "title": "The NDAA and FISA Fights + the Dem Firm Lobbying for the UAE",
+   "title": "The Democrats' Recent Silence on Climate Change is Shameful",
+   "source": "Progressive Magazine",
+   "summary": "As of this writing, we are in an unprecedented streak of consecutive days with average global temperatures of approximately 36 degrees Fahrenheit, warmer than the preindustrial baseline.",
+   "body": "As of this writing, we are in an unprecedented streak of consecutive days with average global temperatures of approximately 36 degrees Fahrenheit, warmer than the preindustrial baseline. The Paris Agreement, which aimed to limit global average temperature rises to the 2-degree Celsius benchmark, warned that sustained temperatures above that level would create the risk of environmental changes that humanity could never reverse. In essence, the planet would be condemned to a future of catastrophic weather events, rising sea levels, mass extinction of plants and animals, and vast swaths of the earth's arid regions being rendered uninhabitable. The catastrophe is already upon us. The Lancet…",
+   "sources": [
+    "https://progressive.org/latest/the-democrats-recent-silence-on-climate-change-is-shameful-kleinknecht-20261209/"
+   ],
+   "publishedAt": "2026-12-09T23:49:06Z",
+   "topic": "World",
+   "id": "D5B6F2C2EE6F9C1FB850A400CC38443F",
+   "provider": "Bigdata.com",
+   "sentiment": -0.77
+  },
+  {
+   "title": "UAE Paid Firm Led by Senior Democratic Operatives to Lobby on Sudan War",
    "source": "Drop Site News",
    "summary": "Former top Democratic operatives represented the UAE government while lobbying lawmakers over Abu Dhabi’s support for the genocidal RSF militia.",
    "body": "Former top Democratic operatives represented the UAE government while lobbying lawmakers over Abu Dhabi’s support for the genocidal RSF militia.",
@@ -769,6 +783,20 @@
    ],
    "publishedAt": "2026-12-09T23:18:47Z",
    "topic": "Independent"
+  },
+  {
+   "title": "US markets trade mixed in morning session ahead of key Federal Reserve policy decision",
+   "source": "NewKerala.com",
+   "summary": "Adobe Systems was the biggest loser, falling 3.10 per cent to USD 213.75.",
+   "body": "Adobe Systems was the biggest loser, falling 3.10 per cent to USD 213.75. Microsoft declined 2.29 per cent to USD 465.94, while CrowdStrike Holdings dropped 2.15 per cent to USD 251.69. On the S&P 500, Coinbase Global surged 8.48 per cent to USD 107.04, followed by Micron Technology, which gained 6.24 per cent to USD 706.65. Super Micro Computer rose 4.97 per cent to USD 23.45. Among the index's major laggards, Adobe Systems fell 3.10 per cent to USD 213.75, Microsoft declined 2.29 per cent to USD 465.94, and CrowdStrike Holdings slipped 2.15 per cent to USD 251.69. The US central bank is expected to raise interest rates by 25 basis points on Wednesday. New economic projections and…",
+   "sources": [
+    "https://www.newkerala.com/news/a/us-markets-trade-mixed-morning-session-ahead-key-358.htm"
+   ],
+   "publishedAt": "2026-12-09T23:09:59Z",
+   "topic": "Markets",
+   "id": "AE0D8366362951EAE0A0D65B441F323C",
+   "provider": "Bigdata.com",
+   "sentiment": -0.45
   },
   {
    "title": "Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills",
@@ -824,20 +852,6 @@
    "sentiment": 0.14
   },
   {
-   "title": "US markets trade mixed in morning session ahead of key Federal Reserve policy decision",
-   "source": "BrazilSun.com",
-   "summary": "New York [US], December 9 (ANI): US stock markets traded mixed in morning trade on Wednesday as investors awaited the Federal Reserve's key policy decision later in the day, with the Dow Jones Industrial Average…",
-   "body": "New York [US], December 9 (ANI): US stock markets traded mixed in morning trade on Wednesday as investors awaited the Federal Reserve's key policy decision later in the day, with the Dow Jones Industrial Average edging lower while the Nasdaq and S&P 500 posted marginal gains. The Dow Jones was trading at 50,734.31, down 4.49 points or 0.01 per cent. The Nasdaq Composite gained 28.78 points or 0.12 per cent to 24,054.88, while the S&P 500 rose 3.85 points or 0.05 per cent to 7,260.93. Among the Dow Jones constituents, Nvidia was the top gainer, rising 2.07 per cent to USD 132.55. American Express gained 1.54 per cent to USD 314.64, while Intel advanced 1.32 per cent to USD 56.08. On the…",
-   "sources": [
-    "https://www.brazilsun.com/news/279493476/us-markets-trade-mixed-in-morning-session-ahead-of-key-federal-reserve-policy-decision"
-   ],
-   "publishedAt": "2026-12-09T22:30:19Z",
-   "topic": "Markets",
-   "id": "416B25E16FB36E0B1CB7C6DBD10305C9",
-   "provider": "Bigdata.com",
-   "sentiment": -0.16
-  },
-  {
    "title": "Voters Betrayed: Democratic and Republican Hawks Deal Blow to End Iran War",
    "source": "Zeteo",
    "summary": "Voters rejected Trump’s war",
@@ -877,20 +891,6 @@
    "sentiment": -0.6
   },
   {
-   "title": "How major US stock indexes fared Wednesday 12/9/2026",
-   "source": "The Joplin Globe",
-   "summary": "Wall Street swung through unsettled trading after the Federal Reserve hiked its main interest rate to get inflation under control and indicated more increases are on the way.",
-   "body": "Wall Street swung through unsettled trading after the Federal Reserve hiked its main interest rate to get inflation under control and indicated more increases are on the way. After meandering through Wednesday morning, the S&P 500 fell as much as 1.4% following the Fed's announcement before clawing back all of it. The index ended the day virtually unchanged. The Dow Jones Industrial Average also finished nearly flat following wide swings, while the Nasdaq composite added 0.2%. Javascript is required for you to be able to read premium content. Please enable it in your browser settings.",
-   "sources": [
-    "https://www.joplinglobe.com/region/national_business/how-major-us-stock-indexes-fared-wednesday-12-9-2026/article_3dd02ce8-ef7d-55cd-86f8-1e3648533526.html"
-   ],
-   "publishedAt": "2026-12-09T21:32:35Z",
-   "topic": "Markets",
-   "id": "BF5310A3D7948B84C7ADDD8D2339B732",
-   "provider": "Bigdata.com",
-   "sentiment": -0.25
-  },
-  {
    "title": "New Iran Weapons Show How They Are STILL Winning The War vs USA",
    "source": "Drop Site News",
    "summary": "War Brief: Episode 11.",
@@ -902,18 +902,46 @@
    "topic": "Independent"
   },
   {
+   "title": "Brent Above $90, Swinging on Hormuz Risk and Surplus Worry",
+   "source": "Progressive Farmer",
+   "summary": "January RBOB gasoline jumped $0.0491, or 2.01%, to settle at $2.4876 gallon after trading between $2.4193 and $2.4910.",
+   "body": "January RBOB gasoline jumped $0.0491, or 2.01%, to settle at $2.4876 gallon after trading between $2.4193 and $2.4910. In currency trading, the U.S. Dollar Index was up 0.070 points, or 0.07%, at 104.700 against a basket of major currencies in late afternoon trade. Traders weighed persistent Strait of Hormuz tanker and mine hazards against rising Persian Gulf exports, which reached over 80% of pre-war levels in November. Saudi Aramco's decision to slash January crude prices for Asian buyers to multi-decade lows and OPEC+ plans to hold quotas into 2027 kept longer-term surplus expectations intact. A jump in Chinese November crude imports to 12.24 million barrels per day (bpd) offered…",
+   "sources": [
+    "https://www.dtnpf.com/agriculture/web/Ag/news/world-policy/article/2026/12/08/brent-90-swinging-hormuz-risk-worry"
+   ],
+   "publishedAt": "2026-12-09T21:24:44Z",
+   "topic": "Energy",
+   "id": "464BE867BFFF646871481EAC8E581636",
+   "provider": "Bigdata.com",
+   "sentiment": -0.33
+  },
+  {
    "title": "Russian bombardments continue in Ukraine as Trump threatens to pull U.S. support",
-   "source": "Arizona Public Media",
+   "source": "WLRN",
    "summary": "Russia continues to bombard Ukrainian cities, destroying homes and infrastructure, as President Trump threatens on Truth Social to pull U.S.",
    "body": "Russia continues to bombard Ukrainian cities, destroying homes and infrastructure, as President Trump threatens on Truth Social to pull U.S. support from Ukraine if Congress fails to prevent a government shutdown. Meanwhile, Ukrainian President Volodymyr Zelenskyy told Politico that the Trump administration doesn't want a Ukrainian victory in the war. CNN chief international security correspondent Nick Paton Walsh speaks with Here & Now's Robin Young about the latest developments.",
    "sources": [
-    "https://www.azpm.org/2026-12-09/russian-bombardments-continue-in-ukraine-as-trump-threatens-to-pull-u-s-support"
+    "https://www.wlrn.org/npr-breaking-news/2026-12-09/russian-bombardments-continue-in-ukraine-as-trump-threatens-to-pull-u-s-support"
    ],
-   "publishedAt": "2026-12-09T21:10:05Z",
+   "publishedAt": "2026-12-09T20:35:49Z",
    "topic": "World",
-   "id": "CCF347F9CD087422668CAF2C91A030BF",
+   "id": "B188E06E1D712256C89CCC0474C958F2",
    "provider": "Bigdata.com",
    "sentiment": -0.62
+  },
+  {
+   "title": "Schumer's exit and the Democrats' hour",
+   "source": "The Mining Journal",
+   "summary": "So, this is -- or should be -- the Democrats' hour.",
+   "body": "So, this is -- or should be -- the Democrats' hour. Not only do they have strong majorities, but they couldn't wish for a stronger public mandate to reform America's corrupted system of monopoly capitalism. Bernie Sanders, Elizabeth Warren, and AOC will have more influence and seniority in the next Congress than ever. Oligarchic wealth combined with the threats of AI have put the nation on notice that our futures are now in the hands of a handful of centi-billionaires whose only interest is consolidating even more wealth and power: people like Jensen Huang, Elon Musk, and Jeff Bezos. Most of the public -- including rural red precincts that are now refusing to allow AI data centers in…",
+   "sources": [
+    "https://www.miningjournal.net/opinion/2026/12/schumers-exit-and-the-democrats-hour/"
+   ],
+   "publishedAt": "2026-12-09T20:12:51Z",
+   "topic": "World",
+   "id": "F63141D19521C8171D5CB2B04B6BF07C",
+   "provider": "Bigdata.com",
+   "sentiment": -0.61
   },
   {
    "title": "Violent Youth Crime Is Up in NYC. More Cops Haven’t Solved It.",
@@ -967,46 +995,18 @@
    "sentiment": 0.12
   },
   {
-   "title": "US House to consider bill with new China tech curbs amid Nvidia scandal",
-   "source": "Fidelity",
-   "summary": "Bill would ban exports of Nvidia Blackwell chips to China for next 18 months Measure would bar Chinese vehicles in US until at least Senate aides say House bill does not reflect bicameral By David Shepardson and…",
-   "body": "Bill would ban exports of Nvidia Blackwell chips to China for next 18 months Measure would bar Chinese vehicles in US until at least Senate aides say House bill does not reflect bicameral By David Shepardson and Karen Freifeld WASHINGTON Dec 9 (Reuters) - A senior House Republican released the text of a more than 4,000-page annual defense bill on Tuesday that would curb China's access to American AI chips and strengthen a ban on Chinese vehicles in the US. The bill, which the House could vote on as soon as this week, reflects mounting pressure on Washington to crack down on Chinese access to sensitive American technology. pressure is fueled by a scandal engulfing Nvidia ( NVDA ) and…",
+   "title": "U.S. Stocks Lack Direction Ahead Of Fed Announcement",
+   "source": "Nasdaq",
+   "summary": "Fed officials are also due to provide their latest economic projections, including their forecasts for where rates will be at the end of 2027.",
+   "body": "Fed officials are also due to provide their latest economic projections, including their forecasts for where rates will be at the end of 2027. CME Group's FedWatch Tool is currently indicating a 94.9 percent chance of a quarter point rate hike today and a 67.0 percent chance of another quarter point rate hike in January. In U.S. economic news, a report released by the National Association of Realtors showed an extended nosedive in existing home sales in the U.S. in the month of November. NAR said existing home sales plunged by 6.2 percent to an annual rate of 3.49 million in November after plummeting by 6.3 percent to a revised rate of 3.72 million in October. Economists had expected…",
    "sources": [
-    "https://www.fidelity.com/news/article/technology/202612091104RTRSNEWSCOMBINED_L1N47K01P_1"
+    "https://www.nasdaq.com/articles/us-stocks-lack-direction-ahead-fed-announcement"
    ],
-   "publishedAt": "2026-12-09T17:06:48Z",
-   "topic": "World",
-   "id": "CDA4446DFB44CC5A561B5E511036C0DA",
+   "publishedAt": "2026-12-09T16:42:09Z",
+   "topic": "Markets",
+   "id": "903BBF181EFAB6BC89DC4F0CA7F2BB75",
    "provider": "Bigdata.com",
-   "sentiment": -0.77
-  },
-  {
-   "title": "A rising superpower is threatening America's military advantage",
-   "source": "MSN (International)",
-   "summary": "The threat of a Chinese invasion of Taiwan and the destabilization of the Middle East are two problems that could lead to global conflict.",
-   "body": "The threat of a Chinese invasion of Taiwan and the destabilization of the Middle East are two problems that could lead to global conflict. The political sphere is also problematic. The return of Donald Trump to power has shaken up the Western world order in a way that may not be good. \"The U.S. has 1,791 compared with China's 1,443, a lead of roughly 24%,\" Conte explained. \"This highlights how much of America's overall aircraft advantage comes from other types of military aircraft.\" When combined with the other categories, it's easy to see why the United States is currently the world's greatest military power. Xi said he was visiting the United States ready to \"hold an in-depth dialogue…",
-   "sources": [
-    "https://www.msn.com/en-sg/news/other/a-rising-superpower-is-threatening-america-s-military-advantage/ss-AA2gjRo5"
-   ],
-   "publishedAt": "2026-12-09T16:55:52Z",
-   "topic": "World",
-   "id": "E7DC81EC8C3DB795692933B89068BD5F",
-   "provider": "Bigdata.com",
-   "sentiment": -0.36
-  },
-  {
-   "title": "U.S. Crude Oil Inventories Rise by 2.4 Million barrels in Week to Dec. 4 Provided by Dow Jones",
-   "source": "Morningstar",
-   "summary": "Inventories for U.S.",
-   "body": "Inventories for U.S. crude oil, gasoline, and distillates increased more than expected last week, according to data released Wednesday by the Energy Information Administration. Commercial crude-oil stockpiles, excluding the Strategic Petroleum Reserve, rose by 2.4 million barrels to 424.6 million barrels in the week ended Dec. 4, the EIA said. It's 1% below the five-year average. Analysts surveyed by The Wall Street Journal had predicted crude stockpiles would rise by 700,000 barrels. Oil stored at the Cushing, Okla., Nymex delivery hub fell 500,000 barrels to 24.5 million, the EIA said. Gasoline stockpiles rose by 4.4 million barrels to 223.2 million barrels, and were 1% above the…",
-   "sources": [
-    "https://www.morningstar.com/news/dow-jones/202612095691/us-crude-oil-inventories-rise-by-24-million-barrels-in-week-to-dec-4"
-   ],
-   "publishedAt": "2026-12-09T16:47:22Z",
-   "topic": "Energy",
-   "id": "7CC5C0BEF513076095257428E05E5E0E",
-   "provider": "Bigdata.com",
-   "sentiment": -0.21
+   "sentiment": -0.55
   },
   {
    "title": "Ava DuVernay on ‘Evil’ Trump and Why Abdul El-Sayed Should Run For President",
