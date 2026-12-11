@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T14:02:05Z",
+ "updatedAt": "2026-12-11T14:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "XLY",
@@ -107,44 +107,44 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 46535.6602,
-   "changePct": -0.73,
+   "price": 46555.0,
+   "changePct": -0.69,
    "prevClose": 46879.1289,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1441.4,
+   "price": 1441.3101,
    "changePct": -0.44,
    "prevClose": 1447.74,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 77.65,
-   "changePct": -2.71,
+   "price": 77.48,
+   "changePct": -2.92,
    "prevClose": 79.81,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -154,20 +154,20 @@
    "price": 84.21,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-11T13:10:14Z"
+   "asOf": "2026-12-11T14:10:04Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.6,
-   "changePct": -5.05,
+   "price": 83.4,
+   "changePct": -5.28,
    "prevClose": 88.05,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -177,19 +177,19 @@
    "price": 101.36,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-11T13:10:14Z"
+   "asOf": "2026-12-11T14:10:04Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 35.11,
-   "changePct": 3.17,
+   "price": 34.98,
+   "changePct": 2.79,
    "prevClose": 34.03,
-   "note": "Gasoline 22.53 · Diesel 60.27",
+   "note": "Gasoline 22.55 · Diesel 59.83",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 4.053,
-   "changePct": 0.45,
+   "price": 4.025,
+   "changePct": -0.25,
    "prevClose": 4.035,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.3852,
-   "changePct": -1.96,
+   "price": 2.3816,
+   "changePct": -2.11,
    "prevClose": 2.4329,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.2838,
-   "changePct": 0.56,
+   "price": 3.2693,
+   "changePct": 0.12,
    "prevClose": 3.2654,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -242,7 +242,7 @@
    "price": 3.29,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-11T13:10:14Z"
+   "asOf": "2026-12-11T14:10:04Z"
   },
   {
    "symbol": "JET",
@@ -253,7 +253,7 @@
    "price": 2.96,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-11T13:10:14Z"
+   "asOf": "2026-12-11T14:10:04Z"
   },
   {
    "symbol": "PROPANE",
@@ -264,7 +264,7 @@
    "price": 0.96,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-11T13:10:14Z"
+   "asOf": "2026-12-11T14:10:04Z"
   },
   {
    "symbol": "US-REG",
@@ -272,11 +272,11 @@
    "group": "Pump",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.4631,
-   "changePct": 0.06,
-   "note": "Week ago 3.5028 · Year ago 2.94",
+   "price": 3.4514,
+   "changePct": -0.34,
+   "note": "Week ago 3.4956 · Year ago 2.9399",
    "source": "AAA",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.37,
    "note": "Week ago 3.8474 · Year ago 3.1102",
    "source": "AAA",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -296,11 +296,11 @@
    "group": "Pump",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 5.375,
-   "changePct": -0.67,
-   "note": "Week ago 5.5693 · Year ago 3.6845",
+   "price": 5.3377,
+   "changePct": -0.69,
+   "note": "Week ago 5.5425 · Year ago 3.674",
    "source": "AAA",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,84 +312,84 @@
    "changePct": -0.38,
    "note": "Week ago 6.0637 · Year ago 3.9247",
    "source": "AAA",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3746.3,
-   "changePct": 2.01,
+   "price": 3740.1001,
+   "changePct": 1.84,
    "prevClose": 3672.5,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.71,
-   "changePct": 2.26,
+   "price": 43.49,
+   "changePct": 1.74,
    "prevClose": 42.745,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.496,
-   "changePct": 0.27,
+   "price": 5.479,
+   "changePct": -0.04,
    "prevClose": 5.481,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 4.893,
-   "changePct": -0.73,
+   "price": 4.891,
+   "changePct": -0.77,
    "prevClose": 4.929,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 105.249,
-   "changePct": -0.36,
+   "price": 105.291,
+   "changePct": -0.32,
    "prevClose": 105.634,
    "high52": 105.76,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 26.17,
+   "price": 26.16,
    "changePct": null,
    "prevClose": 26.25,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T14:02:05Z"
+   "asOf": "2026-12-11T14:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -399,7 +399,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-11T13:10:14Z"
+   "asOf": "2026-12-11T14:10:04Z"
   }
  ],
  "weather": {
@@ -762,18 +762,114 @@
  },
  "news": [
   {
-   "title": "NY Crude Extends Slide, Settles in Low $81s as US Stock Rout and Fed's Additional Rate Hike Stoke Demand Concerns",
-   "source": "BigGo Finance",
-   "summary": "The crude market is currently seeing a tug-of-war between looser supply-demand conditions and geopolitical risk.",
-   "body": "The crude market is currently seeing a tug-of-war between looser supply-demand conditions and geopolitical risk. The previous day, on the 9th, WTI had fallen after the US Energy Information Administration's (EIA) weekly US petroleum inventory report showed increases in crude oil and gasoline inventories from the prior week. Some in the market had expected gasoline inventories to edge lower from current levels as the holiday season began, but the inventory build renewed awareness of loose supply-demand conditions. Gold futures fell for the first time in seven sessions. The February 2027 contract, the most actively traded on the Commodity Exchange (COMEX), ended at $3,745.8 per troy ounce…",
-   "sources": [
-    "https://finance.biggo.com/news/17d52fee-597b-410d-ae55-2c21e0f941f4"
-   ],
-   "publishedAt": "2026-12-11T12:24:36Z",
+   "title": "Sector Update: Energy",
+   "source": "MT Newswires",
+   "summary": "09:03 AM EST, 12/11/2026 (MT Newswires) -- Energy stocks were falling premarket Friday, with the State Street Energy Select Sector SPDR ETF (XLE) declining by 3.2%.",
+   "body": "09:03 AM EST, 12/11/2026 (MT Newswires) -- Energy stocks were falling premarket Friday, with the State Street Energy Select Sector SPDR ETF (XLE) declining by 3.2%. The United States Oil Fund (USO) was 4.8% lower and the United States Natural Gas Fund (UNG) was up 0.2%. Front-month US West Texas Intermediate crude oil was 5.1% lower at $77.70 per barrel at the New York Mercantile Exchange. Global benchmark North Sea Brent crude oil fell 5.3% to $85.39 per barrel, and natural gas futures were up 2% at $4.06 per 1 million British Thermal Units. Chevron (CVX) has acquired Lukoil's stake in the West Qurna 2 oilfield in Iraq, Reuters reported, citing Lukoil co-founder Vagit Alekperov. Shares…",
+   "sources": [],
+   "publishedAt": "2026-12-11T14:03:50Z",
    "topic": "Energy",
-   "id": "C5125AE3FD98BECF4447CCC58A213CBB",
+   "id": "1495F788401E2B2EAD0167C7D6677D31",
    "provider": "Bigdata.com",
-   "sentiment": -0.43
+   "sentiment": -0.57
+  },
+  {
+   "title": "The Latest: Senate expects to pass bill to avoid shutdown before midnight deadline",
+   "source": "Winnipeg Free Press",
+   "summary": "FILE - House Minority Leader Hakeem Jeffries of N.Y., reaches over to former House Speaker Rep.",
+   "body": "FILE - House Minority Leader Hakeem Jeffries of N.Y., reaches over to former House Speaker Rep. Nancy Pelosi, D-Calif., as the House convenes for a second day of balloting to elect a speaker, at the Capitol in Washington, Oct. 18, 2023. The Latest: House tees up farm bill vote with rare buy-in from both parties House lawmakers are set to vote Friday on a new five-year farm bill that aims to boost the federal safety net for farmers while delaying for two years looming changes to the nation's nutrition assistance program that were part of the big Republican tax bill last year. Leaders from both parties are encouraging colleagues to vote for the measure, though some of the most conservative…",
+   "sources": [
+    "https://www.winnipegfreepress.com/world/2026/12/11/the-latest-senate-expects-to-pass-bill-to-avoid-shutdown-before-midnight-deadline"
+   ],
+   "publishedAt": "2026-12-11T13:49:08Z",
+   "topic": "World",
+   "id": "4BB12725CF91DC1B4BEE8B10E265016D",
+   "provider": "Bigdata.com",
+   "sentiment": -0.53
+  },
+  {
+   "title": "Bank stocks are crashing. Eight of America's biggest banks are now in a bear market",
+   "source": "Yahoo! News",
+   "summary": "Investors are pulling money out of bank stocks hand over fist.",
+   "body": "Investors are pulling money out of bank stocks hand over fist. Eight of the 10 largest banks in America have now fallen into bear-market territory. A bear market is typically defined as a stock losing 20% or more in value from its recent highs. This is not some obscure corner of the stock market getting roughed up. These are the mega financial institutions sitting at the center of the U.S. economy. The damage is getting downright brutal. Bank of America (BAC) is down 30%. Goldman Sachs (GS) has plunged 31%. Morgan Stanley (MS) has shed 30%. Capital One (COF) is off 35%. Citigroup (C) has fallen 26%. Wells Fargo (WFC) is down 21%, PNC (PNC) has lost 22%, and Truist (TFC) is down 23%. The…",
+   "sources": [
+    "https://sg.finance.yahoo.com/news/bank-stocks-are-crashing-eight-of-americas-biggest-banks-are-now-in-a-bear-market-132653074.html"
+   ],
+   "publishedAt": "2026-12-11T13:38:40Z",
+   "topic": "Markets",
+   "id": "AD7A0FB7A616687B94FD3F28E39420B3",
+   "provider": "Bigdata.com",
+   "sentiment": -0.8
+  },
+  {
+   "title": "US markets point higher as oil prices tumble after power shift in Israel",
+   "source": "Jacksonville Daily Progress",
+   "summary": "U.S.",
+   "body": "U.S. markets are stabilizing from a massive sell-off a day earlier as energy prices tumble following a power shift in Israel and a forecast of retreating energy demand The per-gallon prices are displayed electronically above the three grades of fuel available at a Shell gasoline station, Tuesday, Nov. 17, 2026, in Englewood, Colo.",
+   "sources": [
+    "https://www.jacksonvilleprogress.com/national/us-markets-point-higher-as-oil-prices-tumble-after-power-shift-in-israel/article_ab0aac5f-5c17-5868-bdb5-3c6093c39845.html"
+   ],
+   "publishedAt": "2026-12-11T13:36:07Z",
+   "topic": "Energy",
+   "id": "97AF945EA63232AF2CECEEA0615F1D26",
+   "provider": "Bigdata.com",
+   "sentiment": 0.06
+  },
+  {
+   "title": "Oil Prices Crash 5% to a Four-Month Low as Netanyahu Falls and the House Votes to End the Iran War",
+   "source": "FinanceFeeds",
+   "summary": "Oil is falling sharply again.",
+   "body": "Oil is falling sharply again. Brent dropped 3.7% to $86.8/bbl, while WTI fell 4.1% to $78.5 intraday, as a broader selloff across equities and commodities added to pressure from expectations of a global oil surplus in 2027. Who wins and who loses Cheaper oil is good news for the US economy and bad news for energy stocks. Shares of Chevron and Exxon Mobil fell in premarket trading on Friday, Barron's reported. Energy producers have been among the biggest beneficiaries of the war, so they are the most exposed to its end. The bigger winner may be the inflation outlook. Energy was the main reason November's consumer price index fell 0.1% on the month: the energy index dropped 4.6% and…",
+   "sources": [
+    "https://financefeeds.com/oil-prices-today-netanyahu-ousted-iran-war-vote/"
+   ],
+   "publishedAt": "2026-12-11T13:22:31Z",
+   "topic": "Energy",
+   "id": "D5D32D5653B33A636E88E7D4FC7BF188",
+   "provider": "Bigdata.com",
+   "sentiment": -0.46
+  },
+  {
+   "title": "Do you fear 'Tatageddon'? Here are Euronews Culture's Words of the Year for 2026",
+   "source": "AOL.com",
+   "summary": "After the US midterm elections, social media became awash with Woke 3.0 memes rubbing the anti-Muslim, anti-trans, anti-everything electorate's noses in the dirt.",
+   "body": "After the US midterm elections, social media became awash with Woke 3.0 memes rubbing the anti-Muslim, anti-trans, anti-everything electorate's noses in the dirt. And it's worth noting that the US was merely the latest in a globe-spanning repudiation of hatred. Earlier elections in Serbia, Hungary and Brazil spawned their own hashtags, movements and memes, suggesting that internet culture remains the ultimate barometer of the zeitgeist. Will the whole world suddenly realise that true freedom means freedom for everyone, regardless of race, class, creed or gender? But the people who spent years mocking safe spaces might soon be begging for one. Thoughts and prayers. There we have it. Share…",
+   "sources": [
+    "https://www.aol.co.uk/articles/fear-tatageddon-euronews-cultures-words-130302000.html"
+   ],
+   "publishedAt": "2026-12-11T13:22:13Z",
+   "topic": "World",
+   "id": "862A29B67B08AFCA9670D96207BF366B",
+   "provider": "Bigdata.com",
+   "sentiment": -0.11
+  },
+  {
+   "title": "Oil Prices Slide as Recovering Gulf Exports Ease Supply Fears",
+   "source": "EUROPE SAYS",
+   "summary": "Reuters also reported that U.S.",
+   "body": "Reuters also reported that U.S. officials had pressed shipping companies and oil traders to increase traffic through the Strait of Hormuz but offered no additional military support, according to people familiar with the talks. More oil can move through the route only if operators are willing to accept the risk. U.S. Crude and Fuel Stocks Build The Energy Information Administration reported that U.S. commercial crude inventories rose by 2.4 million barrels to 424.6 million in the week ended December 4. Analysts polled by Reuters had expected a 1.3-million-barrel increase. Gasoline stocks rose by 4.4 million barrels, also more than expected. The report gave sellers another build to…",
+   "sources": [
+    "https://www.europesays.com/3436013/"
+   ],
+   "publishedAt": "2026-12-11T13:19:17Z",
+   "topic": "Energy",
+   "id": "D7A8DF61FCA603C68CC57FEFAD68A296",
+   "provider": "Bigdata.com",
+   "sentiment": -0.11
+  },
+  {
+   "title": "US Stock Market Today: S&P 500 Futures Edge Higher On Stubborn Inflation And Fed Path",
+   "source": "Simply Wall St",
+   "summary": "Energy & Oil and Gas: Strong 12 months cool as crude softens Energy and Oil and Gas have eased about 1.6% over the week after large 1 year gains near 29.8% and 32.0%.",
+   "body": "Energy & Oil and Gas: Strong 12 months cool as crude softens Energy and Oil and Gas have eased about 1.6% over the week after large 1 year gains near 29.8% and 32.0%. Oil has pulled back to its lowest level since August on Iran de escalation hopes, which feeds straight into pricing for US producers and services firms even as ExxonMobil and others outline 2027 plans. If you own US energy ETFs or individual Oil and Gas names, the chart to watch is crude against Middle East headlines. Softer prices can help inflation across your broader portfolio but may also take some shine off dividend and buyback stories that supported Energy over the past year. Don't Just Read The News, Use It With the…",
+   "sources": [
+    "https://simplywall.st/stocks/us/semiconductors/nasdaq-avgo/broadcom/news/us-stock-market-today-sp-500-futures-edge-higher-on-stubborn"
+   ],
+   "publishedAt": "2026-12-11T13:18:00Z",
+   "topic": "Energy",
+   "id": "CEEFB820C5A3B215E2C3BD99A2AD19BD",
+   "provider": "Bigdata.com",
+   "sentiment": -0.07
   },
   {
    "title": "Oil Price Dip, Tech Bounce Lift Market Sentiment",
@@ -813,20 +909,6 @@
    "id": "701BE3F927B3E3F0BE5F9109B6702AA1",
    "provider": "Bigdata.com",
    "sentiment": 0.14
-  },
-  {
-   "title": "Oil Is Getting Cheaper. Diesel Isn't.",
-   "source": "Yahoo! Finance",
-   "summary": "Oil is getting cheaper.",
-   "body": "Oil is getting cheaper. On December 11, Brent crude fell about 5.4% to around $85 a barrel and West Texas Intermediate dropped by a similar margin to about $77.50, after the U.S. House voted again to curb the Iran war and traders bet on more Middle East supply. Heating oil futures in New York, the benchmark for U.S. diesel prices, fell only about 1.6%. So people read headlines about cheap oil and still pay for expensive fuel. The world has more crude than it needs and too little of the fuel made from it. The U.S. Energy Information Administration estimates that global oil stocks are building by more than 1 million barrels a day this quarter and expects Brent to average $85 in 2027. Yet…",
-   "sources": [
-    "https://finance.yahoo.com/energy/articles/oil-getting-cheaper-diesel-isn-114502506.html"
-   ],
-   "publishedAt": "2026-12-11T11:52:37Z",
-   "topic": "Energy",
-   "id": "911B806BAAA2B96B38511868268B4AC3",
-   "provider": "Bigdata.com",
-   "sentiment": -0.44
   },
   {
    "title": "Oil Prices Slump Amid Political Shifts In US And Israel",
@@ -882,34 +964,6 @@
    "sentiment": -0.52
   },
   {
-   "title": "The commodities feed: Supply outlook weighs on Oil prices",
-   "source": "Fxstreet",
-   "summary": "US natural gas prices extended gains for a fourth consecutive session, with front-month Henry Hub futures trading above $4/MMBtu on Friday morning, their highest level since late January.",
-   "body": "US natural gas prices extended gains for a fourth consecutive session, with front-month Henry Hub futures trading above $4/MMBtu on Friday morning, their highest level since late January. Colder weather forecasts across key demand regions and strong LNG export demand continued to support prices. According to Bloomberg data, gas flows to US Gulf Coast LNG terminals have remained above 21bcf/d, limiting supply available to the domestic market. Meanwhile, EIA data showed that US natural gas inventories fell by 23bcf last week, slightly less than the 28bcf withdrawal expected by the market. Stocks stood at 3.811Tcf, 1.1% above year-ago levels and 4.6% above the five-year average. Oil prices…",
-   "sources": [
-    "https://www.fxstreet.com/analysis/the-commodities-feed-supply-outlook-weighs-on-oil-prices-202612110951"
-   ],
-   "publishedAt": "2026-12-11T10:12:51Z",
-   "topic": "Energy",
-   "id": "75D536747D72F277FFC30F7FA40985F0",
-   "provider": "Bigdata.com",
-   "sentiment": -0.46
-  },
-  {
-   "title": "AnalysisThe U.S. presidential race will soon heat up. Here are the early contenders for each party",
-   "source": "CBC",
-   "summary": "Republican candidates to deal with Trump's shadow, Democrats could have large, 'messy' field Share President Donald Trump speaks at the White House on Nov.",
-   "body": "Republican candidates to deal with Trump's shadow, Democrats could have large, 'messy' field Share President Donald Trump speaks at the White House on Nov. 20 as Vice-President JD Vance, left, and Secretary of State Marco Rubio listen in. Vance, Rubio and other potential Republican candidates face the challenge of running for president after the large shadow cast by Trump and his decade-plus Make America Great Again movement. While two House of Representatives races in the U.S. midterms will go to a runoff in Louisiana on Saturday, attention is increasingly turning to 2028 in the nearly perpetual election cycle of American politics. Potential presidential candidates are being asked in…",
-   "sources": [
-    "https://www.cbc.ca/news/world/us-2028-elections-preview-9.7436876"
-   ],
-   "publishedAt": "2026-12-11T09:19:56Z",
-   "topic": "World",
-   "id": "59674EA2ED9B1409411B643EF369154E",
-   "provider": "Bigdata.com",
-   "sentiment": -0.2
-  },
-  {
    "title": "Coinbase (COIN) Already Runs a 24-Hour Market. What Does It Tell Us?",
    "source": "Insider Monkey",
    "summary": "We recently published 10 Best Exchange, Brokerage, and Financial Market Stocks to Buy as 23-Hour Trading Begins, and Coinbase Global, Inc.",
@@ -922,62 +976,6 @@
    "id": "AA3D002067B92F452BA9AD8EF87896D7",
    "provider": "Bigdata.com",
    "sentiment": 0.05
-  },
-  {
-   "title": "Donald Trump prompts fresh doubts over his mental acuity with baffling remarks",
-   "source": "WION",
-   "summary": "The war, \"won in the first hour\", continues and there is no end in sight despite U.S.",
-   "body": "The war, \"won in the first hour\", continues and there is no end in sight despite U.S. economic sanctions which have made life miserable for millions of Iranians, including those who believed a social media posting by Trump proclaiming, in bold letters, that HELP IS ON THE WAY. The American government is doing no better in bringing to an end the war between Russia and Ukraine, the biggest conflict in Europe since the end of World War II. On this, too, it is obvious that Trump operates in an alternative reality. It is worth remembering that Trump, while he was campaigning for re-election to a second term, repeatedly asserted that he could end the war in a single day. The first time he said…",
-   "sources": [
-    "https://www.wionews.com/opinions/donald-trump-prompts-fresh-doubts-over-his-mental-acuity-with-baffling-remarks-1796955539401"
-   ],
-   "publishedAt": "2026-12-11T02:26:38Z",
-   "topic": "World",
-   "id": "7E14D0DAB076DC1855BDA1AE2D1E609E",
-   "provider": "Bigdata.com",
-   "sentiment": -0.26
-  },
-  {
-   "title": "Top 5 Exchange, Brokerage, and Financial Market Stocks to Buy as 23-Hour Trading Begins",
-   "source": "Yahoo! Finance",
-   "summary": "At three o'clock on a Tuesday morning in New York, the American stock market is now open.",
-   "body": "At three o'clock on a Tuesday morning in New York, the American stock market is now open. Somebody has to be awake to use it. The obvious question is who, and the answer explains why this change happened at all. Foreign investors held $19.86 trillion of United States equities as of June 30, 2025, according to the Treasury's annual survey of foreign portfolio holdings, run jointly with the Federal Reserve. That is up from $16.88 trillion a year earlier, a rise of almost 18% in twelve months. Add in bonds, and the total reaches $35.35 trillion. Look at where that money sits, and the logic of an overnight session becomes obvious. Treasury's country table shows the largest equity holdings…",
-   "sources": [
-    "https://uk.finance.yahoo.com/news/top-5-exchange-brokerage-financial-020339880.html"
-   ],
-   "publishedAt": "2026-12-11T02:18:50Z",
-   "topic": "Markets",
-   "id": "5A20C1D7EAC2E153374490278E25337A",
-   "provider": "Bigdata.com",
-   "sentiment": -0.17
-  },
-  {
-   "title": "Nasdaq (NDAQ) Opened the Overnight Market. So Why Is Its Data Business the Bigger Story?",
-   "source": "Yahoo! Finance",
-   "summary": "We recently published 10 Best Exchange, Brokerage, and Financial Market Stocks to Buy as 23-Hour Trading Begins, and Nasdaq, Inc.",
-   "body": "We recently published 10 Best Exchange, Brokerage, and Financial Market Stocks to Buy as 23-Hour Trading Begins, and Nasdaq, Inc. (NASDAQ:NDAQ) ranked 9th on that list. At three o'clock on a Tuesday morning in New York, the American stock market is now open. Somebody has to be awake to use it. The obvious question is who, and the answer explains why this change happened at all. Foreign investors held of United States equities as of June 30, 2025, according to the Treasury's annual survey of foreign portfolio holdings, run jointly with the Federal Reserve. That is up from $16.88 trillion a year earlier, a rise of almost 18% in twelve months. Add in bonds, and the total reaches $35.35…",
-   "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/nasdaq-ndaq-opened-overnight-market-020832420.html"
-   ],
-   "publishedAt": "2026-12-11T02:17:18Z",
-   "topic": "Markets",
-   "id": "D8AAD8756DE2833AC229BF8F16D8B927",
-   "provider": "Bigdata.com",
-   "sentiment": -0.19
-  },
-  {
-   "title": "LPL Financial (LPLA) Is the Cheapest Stock on Our 23-Hour Trading List. Why?",
-   "source": "Yahoo! Finance",
-   "summary": "We recently published 10 Best Exchange, Brokerage, and Financial Market Stocks to Buy as 23-Hour Trading Begins, and LPL Financial Holdings Inc.",
-   "body": "We recently published 10 Best Exchange, Brokerage, and Financial Market Stocks to Buy as 23-Hour Trading Begins, and LPL Financial Holdings Inc. (NASDAQ:LPLA) ranked 6th on that list. At three o'clock on a Tuesday morning in New York, the American stock market is now open. Somebody has to be awake to use it. The obvious question is who, and the answer explains why this change happened at all. Foreign investors held of United States equities as of June 30, 2025, according to the Treasury's annual survey of foreign portfolio holdings, run jointly with the Federal Reserve. That is up from $16.88 trillion a year earlier, a rise of almost 18% in twelve months. Add in bonds, and the total…",
-   "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/lpl-financial-lpla-cheapest-stock-020702562.html"
-   ],
-   "publishedAt": "2026-12-11T02:17:18Z",
-   "topic": "Markets",
-   "id": "D5B1D7673237785C0C1B14DB6931B391",
-   "provider": "Bigdata.com",
-   "sentiment": -0.19
   },
   {
    "title": "Yes, Abdul El-Sayed Can Run for President in 2028",
