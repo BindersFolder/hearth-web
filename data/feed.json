@@ -1,150 +1,150 @@
 {
- "updatedAt": "2026-12-11T17:02:05Z",
+ "updatedAt": "2026-12-11T17:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 708.67,
-   "changePct": 1.0,
+   "price": 709.425,
+   "changePct": 1.11,
    "prevClose": 701.6201,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 641.862,
-   "changePct": 2.12,
+   "price": 642.83,
+   "changePct": 2.28,
    "prevClose": 628.51,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 494.01,
-   "changePct": 0.59,
+   "price": 494.1,
+   "changePct": 0.61,
    "prevClose": 491.1,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 265.8543,
-   "changePct": 0.85,
+   "price": 265.91,
+   "changePct": 0.87,
    "prevClose": 263.62,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 73.535,
-   "changePct": 1.47,
+   "price": 73.425,
+   "changePct": 1.32,
    "prevClose": 72.4701,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 264.33,
-   "changePct": 2.16,
+   "price": 264.701,
+   "changePct": 2.31,
    "prevClose": 258.73,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 264.485,
-   "changePct": -4.78,
+   "price": 262.8001,
+   "changePct": -5.38,
    "prevClose": 277.75,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 111.205,
-   "changePct": 1.98,
+   "price": 111.41,
+   "changePct": 2.16,
    "prevClose": 109.05,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 116.13,
-   "changePct": 1.81,
+   "price": 116.3,
+   "changePct": 1.96,
    "prevClose": 114.06,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 46741.75,
-   "changePct": -0.29,
+   "price": 46776.6602,
+   "changePct": -0.22,
    "prevClose": 46879.1289,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1442.76,
-   "changePct": -0.34,
+   "price": 1441.37,
+   "changePct": -0.44,
    "prevClose": 1447.74,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 77.32,
-   "changePct": -3.12,
+   "price": 77.24,
+   "changePct": -3.22,
    "prevClose": 79.81,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -154,20 +154,20 @@
    "price": 84.21,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-11T16:10:11Z"
+   "asOf": "2026-12-11T17:10:09Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.48,
-   "changePct": -5.19,
+   "price": 83.44,
+   "changePct": -5.24,
    "prevClose": 88.05,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -177,19 +177,19 @@
    "price": 101.36,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-11T16:10:11Z"
+   "asOf": "2026-12-11T17:10:09Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.13,
-   "changePct": 0.29,
+   "price": 34.17,
+   "changePct": 0.41,
    "prevClose": 34.03,
-   "note": "Gasoline 22.11 · Diesel 58.16",
+   "note": "Gasoline 22.11 · Diesel 58.29",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.997,
-   "changePct": -0.94,
+   "price": 3.975,
+   "changePct": -1.49,
    "prevClose": 4.035,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.3674,
-   "changePct": -2.69,
+   "price": 2.3655,
+   "changePct": -2.77,
    "prevClose": 2.4329,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.2258,
-   "changePct": -1.21,
+   "price": 3.227,
+   "changePct": -1.18,
    "prevClose": 3.2654,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -239,10 +239,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.23,
+   "price": 3.24,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-11T16:10:11Z"
+   "asOf": "2026-12-11T17:10:09Z"
   },
   {
    "symbol": "JET",
@@ -253,7 +253,7 @@
    "price": 2.96,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-11T16:10:11Z"
+   "asOf": "2026-12-11T17:10:09Z"
   },
   {
    "symbol": "PROPANE",
@@ -264,7 +264,7 @@
    "price": 0.96,
    "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-11T16:10:11Z"
+   "asOf": "2026-12-11T17:10:09Z"
   },
   {
    "symbol": "US-REG",
@@ -276,7 +276,7 @@
    "changePct": -0.34,
    "note": "Week ago 3.4956 · Year ago 2.9399",
    "source": "AAA",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.37,
    "note": "Week ago 3.8474 · Year ago 3.1102",
    "source": "AAA",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.69,
    "note": "Week ago 5.5425 · Year ago 3.674",
    "source": "AAA",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,46 +312,46 @@
    "changePct": -0.38,
    "note": "Week ago 6.0637 · Year ago 3.9247",
    "source": "AAA",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3732.0,
-   "changePct": 1.62,
+   "price": 3739.3,
+   "changePct": 1.82,
    "prevClose": 3672.5,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.375,
-   "changePct": 1.47,
+   "price": 43.535,
+   "changePct": 1.85,
    "prevClose": 42.745,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.464,
-   "changePct": -0.31,
+   "price": 5.4645,
+   "changePct": -0.3,
    "prevClose": 5.481,
    "high52": 6.83,
    "low52": 5.21,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -364,42 +364,42 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 105.46,
+   "price": 105.466,
    "changePct": -0.16,
    "prevClose": 105.634,
    "high52": 105.76,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 23.63,
+   "price": 23.62,
    "changePct": null,
    "prevClose": 26.25,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-11T17:02:05Z"
+   "asOf": "2026-12-11T17:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
    "name": "Fear & Greed",
    "group": "Macro",
-   "price": 25,
+   "price": 24.8,
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-12-11T16:10:11Z"
+   "asOf": "2026-12-11T17:10:09Z"
   }
  ],
  "weather": {
@@ -762,6 +762,99 @@
  },
  "news": [
   {
+   "title": "Trump’s Critical Minerals Push Collides With Balochistan’s Insurgency",
+   "source": "Drop Site News",
+   "summary": "How a U.S.-financed, Canadian-owned mine became a target of escalating separatist violence in Pakistan’s Balochistan province.",
+   "body": "How a U.S.-financed, Canadian-owned mine became a target of escalating separatist violence in Pakistan’s Balochistan province.",
+   "sources": [
+    "https://www.dropsitenews.com/p/pakistan-balochistan-reko-diq-trump-minerals"
+   ],
+   "publishedAt": "2026-12-11T17:16:46Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "U.S. Stocks Showing Strong Move Back To The Upside After Yesterday's Sell-Off",
+   "source": "Nasdaq",
+   "summary": "Housing stocks are also seeing substantial strength, as reflected by the 3.1 percent jump by the Philadelphia Housing Sector Index.",
+   "body": "Housing stocks are also seeing substantial strength, as reflected by the 3.1 percent jump by the Philadelphia Housing Sector Index. Telecom, retail and commercial real estate stocks are also seeing considerable strength, while energy stocks are plummeting along with the price of crude oil. With U.S. crude oil futures plunging by more than 6 percent, the NYSE Arca Oil Index and the Philadelphia Oil Service Index are tumbling by 4.7 percent and 4.5 percent respectively. The nosedive by the price of crude oil comes amid hopes of a de-escalation in the Iran conflict following the latest political developments in the U.S. and Israel. On Thursday, the U.S. House of Representatives narrowly…",
+   "sources": [
+    "https://www.nasdaq.com/articles/us-stocks-showing-strong-move-back-upside-after-yesterdays-sell"
+   ],
+   "publishedAt": "2026-12-11T17:04:34Z",
+   "topic": "World",
+   "id": "A103CF2C2FC29914E5F4085246A3A0FC",
+   "provider": "Bigdata.com",
+   "sentiment": -0.52
+  },
+  {
+   "title": "IEA Raises 2027 Oil Demand Forecast, Trims Supply Growth Estimate",
+   "source": "MT Newswires",
+   "summary": "12:00 PM EST, 12/11/2026 (MT Newswires) -- The International Energy Agency said Friday that global oil demand in 2027 is expected to rebound more than previously projected as the supply outlook dimmed amid strikes on…",
+   "body": "12:00 PM EST, 12/11/2026 (MT Newswires) -- The International Energy Agency said Friday that global oil demand in 2027 is expected to rebound more than previously projected as the supply outlook dimmed amid strikes on Middle Eastern and Russian energy infrastructure. The agency now expects oil consumption across the world to rise by an average of 2.2 million barrels a day to 104.4 million in 2027, up from last month's growth forecast of 2 million barrels. Despite the projected rebound, demand will remain below 2025 levels next year as supply disruptions, high prices and structural changes continue to dampen consumption, the IEA said. Oil demand is expected to contract by 2.7 million…",
+   "sources": [],
+   "publishedAt": "2026-12-11T17:00:00Z",
+   "topic": "Energy",
+   "id": "8F2F4A4DFF2772A31A3B7BDDB645FD4D",
+   "provider": "Bigdata.com",
+   "sentiment": -0.53
+  },
+  {
+   "title": "5 Putin gives no timeline for end of Ukraine war in marathon news conference",
+   "source": "Republica",
+   "summary": "MOSCOW, Dec 11: Russian President Vladimir Putin on Thursday declined to say when the Ukraine war would end, vowed to bolster defences in the Kaliningrad exclave and touted Moscow's nuclear arsenal in a hawkish…",
+   "body": "MOSCOW, Dec 11: Russian President Vladimir Putin on Thursday declined to say when the Ukraine war would end, vowed to bolster defences in the Kaliningrad exclave and touted Moscow's nuclear arsenal in a hawkish warning to Kyiv and the West. The Russian leader was speaking at his traditional end-of-year news conference, as Russians ready for a fifth holiday season in wartime amid a conflict that has killed hundreds of thousands. Asked by one reporter directly when the conflict would end, Putin spoke at length about failed 2022 negotiations. He said Russia would seize Ukraine's Donetsk region in its entirety: \"The question, of course, is when. And we will decide what to do after that based…",
+   "sources": [
+    "https://myrepublica.nagariknetwork.com/news/putin-gives-no-timeline-for-end-of-ukraine-war-in-marathon-news-conference-13-67.html"
+   ],
+   "publishedAt": "2026-12-11T16:23:36Z",
+   "topic": "World",
+   "id": "C07D9FFC6F47390844DD45B56BB1A866",
+   "provider": "Bigdata.com",
+   "sentiment": -0.5
+  },
+  {
+   "title": "Washington this Week: Potential U.S. governments shutdown and fading hope of a nearing Canada-U.S. trade deal",
+   "source": "Global News (Canada)",
+   "summary": "Major developments out of Washington this week, from fading hopes of a Canada-U.S.",
+   "body": "Major developments out of Washington this week, from fading hopes of a Canada-U.S. trade deal ahead of next week's G20 to a vote in the senate to avoid a government shutdown. Our Washington Correspondent Reggie Cecchini joins Miranda Anthistle for more.",
+   "sources": [
+    "https://globalnews.ca/video/12189105/washington-this-week-potential-u-s-governments-shutdown-and-fading-hope-of-a-nearing-canada-u-s-trade-deal/"
+   ],
+   "publishedAt": "2026-12-11T16:22:53Z",
+   "topic": "World",
+   "id": "1DC08DB0D8C6B7BFE3F60DCA802AE4D2",
+   "provider": "Bigdata.com",
+   "sentiment": 0.0
+  },
+  {
+   "title": "Republicans Who Live in Glass Houses...",
+   "source": "The Bulwark",
+   "summary": "Others added that staffers are working to fine-tune messaging touting Rubio's accomplishments from the past two years, as well as preparing for at least one more high-profile speech that strikes similar notes to the…",
+   "body": "Others added that staffers are working to fine-tune messaging touting Rubio's accomplishments from the past two years, as well as preparing for at least one more high-profile speech that strikes similar notes to the address on defending Western civilization he gave in Greece in October. Let's dispel once and for all with this fiction that Rubio isn't running. CUBA LIBRE?: Speaking of Marco Rubio: The United States has ramped up pressure on Cuba in an effort to force regime change there. During his two-and-a-half-hour press conference on Wednesday, Rubio did not hide his hope that a democratic transition will occur in Cuba. Though he declined to specify a timeline, Rubio told the press,…",
+   "sources": [
+    "https://www.thebulwark.com/p/republicans-who-live-in-glass-houses-huang-naive-kennedy-moolenaar-rubio-trump-cuba"
+   ],
+   "publishedAt": "2026-12-11T16:10:55Z",
+   "topic": "World",
+   "id": "876B98AFA6DA73878168BF303BE3A035",
+   "provider": "Bigdata.com",
+   "sentiment": -0.24
+  },
+  {
+   "title": "USA Crude Oil Stocks Rise Over 2MM Barrels Week on Week",
+   "source": "Rigzone",
+   "summary": "\"Gasoline and distillate stocks rose by 4.4 and 5.9 million barrels, respectively, as implied demand fell in line with seasonal expectations,\" he added.",
+   "body": "\"Gasoline and distillate stocks rose by 4.4 and 5.9 million barrels, respectively, as implied demand fell in line with seasonal expectations,\" he added. Hansen outlined that crude and fuel futures were trading \"a tad softer following the broadly bearish report\". In a statement posted on his X page looking at the EIA's latest inventory report, Patrick De Haan, Head of Petroleum Analysis at GasBuddy, said, \"Wow - bearish crack spread and products - gasoline inventories and distillate inventories surge over 10 MILLION barrels in one week as refiners keep the pedal to the metal\". In a follow up statement posted on his X page, De Haan said, \"with today's EIA report, feeling more confident…",
+   "sources": [
+    "https://www.rigzone.com/news/usa_crude_oil_stocks_rise_over_2mm_barrels_week_on_week-11-dec-2026-185298-article/"
+   ],
+   "publishedAt": "2026-12-11T16:10:43Z",
+   "topic": "Energy",
+   "id": "C431CA5E856BDA79D3E6C556C85A0393",
+   "provider": "Bigdata.com",
+   "sentiment": -0.44
+  },
+  {
    "title": "Google Whistleblower: ‘1 in 3’ Chance AI Wipes Out 95% of Humanity",
    "source": "Zeteo",
    "summary": "Ex-Google DeepMind researcher Alex Turner talks about weaponizing AI from Iran to Gaza, a possible tech apocalypse within ‘six years,’ and the much-needed AI regulation that might save us all.",
@@ -880,74 +973,18 @@
    "sentiment": -0.46
   },
   {
-   "title": "Do you fear 'Tatageddon'? Here are Euronews Culture's Words of the Year for 2026",
-   "source": "AOL.com",
-   "summary": "After the US midterm elections, social media became awash with Woke 3.0 memes rubbing the anti-Muslim, anti-trans, anti-everything electorate's noses in the dirt.",
-   "body": "After the US midterm elections, social media became awash with Woke 3.0 memes rubbing the anti-Muslim, anti-trans, anti-everything electorate's noses in the dirt. And it's worth noting that the US was merely the latest in a globe-spanning repudiation of hatred. Earlier elections in Serbia, Hungary and Brazil spawned their own hashtags, movements and memes, suggesting that internet culture remains the ultimate barometer of the zeitgeist. Will the whole world suddenly realise that true freedom means freedom for everyone, regardless of race, class, creed or gender? But the people who spent years mocking safe spaces might soon be begging for one. Thoughts and prayers. There we have it. Share…",
+   "title": "Stocks making the biggest moves Friday: AppLovin, Stitch Fix, RH & more",
+   "source": "CNBC.com",
+   "summary": "Follow along as CNBC highlights the biggest stock market moves of the day.",
+   "body": "Follow along as CNBC highlights the biggest stock market moves of the day. Stitch Fix rallied in early trading Friday on the back of better-than-expected results for the fiscal first quarter. Airbnb also climbed following an upgrade at JPMorgan. Meanwhile, RH shares dropped after the company slashed its outlook. Follow along as CNBC highlights the biggest stock market moves of the day. Shares of the sandal company were up nearly 5% in midday trading, aiming to curtail the week's steep decline. Birkenstock cratered 23% on Thursday after issuing disappointing guidance for the fiscal year ending September 2027. Leadership also said that the holiday season has gotten off to a softer start…",
    "sources": [
-    "https://www.aol.co.uk/articles/fear-tatageddon-euronews-cultures-words-130302000.html"
+    "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html"
    ],
-   "publishedAt": "2026-12-11T13:22:13Z",
-   "topic": "World",
-   "id": "862A29B67B08AFCA9670D96207BF366B",
-   "provider": "Bigdata.com",
-   "sentiment": -0.11
-  },
-  {
-   "title": "Oil Prices Slide as Recovering Gulf Exports Ease Supply Fears",
-   "source": "EUROPE SAYS",
-   "summary": "Reuters also reported that U.S.",
-   "body": "Reuters also reported that U.S. officials had pressed shipping companies and oil traders to increase traffic through the Strait of Hormuz but offered no additional military support, according to people familiar with the talks. More oil can move through the route only if operators are willing to accept the risk. U.S. Crude and Fuel Stocks Build The Energy Information Administration reported that U.S. commercial crude inventories rose by 2.4 million barrels to 424.6 million in the week ended December 4. Analysts polled by Reuters had expected a 1.3-million-barrel increase. Gasoline stocks rose by 4.4 million barrels, also more than expected. The report gave sellers another build to…",
-   "sources": [
-    "https://www.europesays.com/3436013/"
-   ],
-   "publishedAt": "2026-12-11T13:19:17Z",
-   "topic": "Energy",
-   "id": "D7A8DF61FCA603C68CC57FEFAD68A296",
-   "provider": "Bigdata.com",
-   "sentiment": -0.11
-  },
-  {
-   "title": "US Stock Market Today: S&P 500 Futures Edge Higher On Stubborn Inflation And Fed Path",
-   "source": "Simply Wall St",
-   "summary": "Energy & Oil and Gas: Strong 12 months cool as crude softens Energy and Oil and Gas have eased about 1.6% over the week after large 1 year gains near 29.8% and 32.0%.",
-   "body": "Energy & Oil and Gas: Strong 12 months cool as crude softens Energy and Oil and Gas have eased about 1.6% over the week after large 1 year gains near 29.8% and 32.0%. Oil has pulled back to its lowest level since August on Iran de escalation hopes, which feeds straight into pricing for US producers and services firms even as ExxonMobil and others outline 2027 plans. If you own US energy ETFs or individual Oil and Gas names, the chart to watch is crude against Middle East headlines. Softer prices can help inflation across your broader portfolio but may also take some shine off dividend and buyback stories that supported Energy over the past year. Don't Just Read The News, Use It With the…",
-   "sources": [
-    "https://simplywall.st/stocks/us/semiconductors/nasdaq-avgo/broadcom/news/us-stock-market-today-sp-500-futures-edge-higher-on-stubborn"
-   ],
-   "publishedAt": "2026-12-11T13:18:00Z",
-   "topic": "Energy",
-   "id": "CEEFB820C5A3B215E2C3BD99A2AD19BD",
-   "provider": "Bigdata.com",
-   "sentiment": -0.07
-  },
-  {
-   "title": "Albanese brings Australia's AI hacking crisis to Trump's G20",
-   "source": "Crypto Wire",
-   "summary": "What is the U.S.",
-   "body": "What is the U.S. doing about AI and code-breaking? In September, Albanese joined leaders from Canada, Germany, Singapore and other countries in a call for tighter control of the most advanced AI models. The call asked for mandatory testing before release and shared reports of safety problems. The U.S. did not sign it. At home, though, the Trump administration has acted as if AI and encryption are an emergency. On December 2, the Office of the National Cyber Director, the National Security Agency (NSA) and the Cybersecurity and Infrastructure Security Agency (CISA) warned that top AI models had solved math problems that could have a direct effect on the cryptography that currently…",
-   "sources": [
-    "https://www.cryptopolitan.com/albanese-australia-ai-hacking-crisis-to-g20/"
-   ],
-   "publishedAt": "2026-12-11T12:53:57Z",
-   "topic": "World",
-   "id": "FEE1D502DBD7E9BC6036D9FC61347A26",
-   "provider": "Bigdata.com",
-   "sentiment": -0.6
-  },
-  {
-   "title": "Oil Price Dip, Tech Bounce Lift Market Sentiment",
-   "source": "RTTNews",
-   "summary": "Both the crude oil price benchmarks plunged more than 5 percent after a U.S.",
-   "body": "Both the crude oil price benchmarks plunged more than 5 percent after a U.S. House vote to curb the Iran war. Gold has rallied more than a quarter percent. Cryptocurrencies mostly declined. Here is a snapshot of the major world markets at this hour. Stock Indexes: DJIA (US30) at 49,268.00, up 0.24% S&P 500 (US500) at 7,073.00, up 0.38% Nasdaq 100 (US Tech 100) at 26,151.00, up 0.66% Germany's DAX at 25,138.30, down 1.80% U.K.'s FTSE 100 at 10,758.35, down 1.09% France's CAC 40 at 8,155.28, down 1.28% Euro Stoxx 50 at 6,015.25, down 1.73% Japan's Nikkei 225 at 57,538.00, down 3.81% Australia's S&P ASX 200 at 8,874.80, down 2.44% China's Shanghai Composite at 3,629.10, down 0.65% Hong…",
-   "sources": [
-    "https://www.rttnews.com/3722643/oil-price-dip-tech-bounce-lift-market-sentiment.aspx?type=cryp"
-   ],
-   "publishedAt": "2026-12-11T12:18:34Z",
+   "publishedAt": "2026-12-11T12:49:26Z",
    "topic": "Markets",
-   "id": "490D20C640E92C36562C6DD309C1FDDC",
+   "id": "9EF3A2A1952CC7F91E19A899ECFB7D5E",
    "provider": "Bigdata.com",
-   "sentiment": -0.37
+   "sentiment": -0.75
   },
   {
    "title": "A Congressman Told Me to ‘Drop Dead.’ I’d Asked About the U.S. Killing 120 Kids",
@@ -959,34 +996,6 @@
    ],
    "publishedAt": "2026-12-11T12:06:56Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Anthropic, OpenAI filed replies to EU's questions, Commission spokesperson says",
-   "source": "Yahoo! News",
-   "summary": "Early AI usage lifts productivity, poorer nations lagging, OECD says LONDON, Dec 11 (Reuters) - Artificial intelligence is already boosting productivity despite low uptake in the workplace so far, the Organisation…",
-   "body": "Early AI usage lifts productivity, poorer nations lagging, OECD says LONDON, Dec 11 (Reuters) - Artificial intelligence is already boosting productivity despite low uptake in the workplace so far, the Organisation for Economic Cooperation and Development said in a US Senate poised to pass spending bill to avert government shutdown By David Morgan WASHINGTON, Dec 11 (Reuters) - The Republican-led US Senate is expected to vote on Friday to extend government funding and head off a damaging shutdown ahead of a midnight deadline Muere en Japón el pequeño macaco Punch TOKIO, 11 dic (Reuters) - Punch, el pequeño macaco japonés, cuya devoción por un orangután de peluche se ganó los corazones de…",
-   "sources": [
-    "https://malaysia.news.yahoo.com/anthropic-openai-filed-replies-eus-114439943.html"
-   ],
-   "publishedAt": "2026-12-11T11:55:06Z",
-   "topic": "World",
-   "id": "701BE3F927B3E3F0BE5F9109B6702AA1",
-   "provider": "Bigdata.com",
-   "sentiment": 0.14
-  },
-  {
-   "title": "Oil Prices Slump Amid Political Shifts In US And Israel",
-   "source": "Nasdaq",
-   "summary": "(RTTNews) - Oil prices slumped around 5 percent on Friday as a strong supply outlook outweighed concerns about rising attacks on tankers in the Middle East.",
-   "body": "(RTTNews) - Oil prices slumped around 5 percent on Friday as a strong supply outlook outweighed concerns about rising attacks on tankers in the Middle East. Political developments in the U.S. and Israel also raised hopes of a de-escalation in the Iran conflict. Benchmark Brent crude futures plummeted 4.6 percent to $86 a barrel while WTI crude futures tumbled 5 percent to $77.86 a barrel. The U.S. House of Representatives narrowly passed a resolution Thursday seeking to halt military action against Iran without congressional approval. The concurrent, non-binding resolution introduced by Republican representative Thomas Massie passed by 213-208 vote, with support of all Democrats and four…",
-   "sources": [
-    "https://www.nasdaq.com/articles/oil-prices-slump-amid-political-shifts-us-and-israel"
-   ],
-   "publishedAt": "2026-12-11T11:47:26Z",
-   "topic": "World",
-   "id": "1D5B867AB894B2C15E2BBBD1A613B41E",
-   "provider": "Bigdata.com",
-   "sentiment": -0.75
   },
   {
    "title": "How Should the Left Respond to Youth Crime?",
@@ -1008,17 +1017,6 @@
     "https://theintercept.com/2026/12/10/gadi-eisenkot-israel-palestine-west-bank-gaza/"
    ],
    "publishedAt": "2026-12-10T20:36:46Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "The Coming Fight Over the U.S.-Israel Military Alliance",
-   "source": "Drop Site News",
-   "summary": "Congress stripped a controversial plan from the NDAA that would have legally bound the U.S",
-   "body": "Congress stripped a controversial plan from the NDAA that would have legally bound the U.S. military to Israel, setting up a fight over aid in the new Congress.",
-   "sources": [
-    "https://www.dropsitenews.com/p/ndaa-defense-bill-united-states-israel"
-   ],
-   "publishedAt": "2026-12-10T17:35:03Z",
    "topic": "Independent"
   }
  ],
