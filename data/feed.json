@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T01:02:05Z",
+ "updatedAt": "2026-12-14T01:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "XLY",
@@ -107,44 +107,44 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 47714.4414,
-   "changePct": 0.11,
+   "price": 47574.3398,
+   "changePct": -0.19,
    "prevClose": 47663.0,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1475.61,
-   "changePct": 0.57,
+   "price": 1471.99,
+   "changePct": 0.32,
    "prevClose": 1467.28,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 77.66,
-   "changePct": 0.6,
+   "price": 77.77,
+   "changePct": 0.74,
    "prevClose": 77.2,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -154,20 +154,20 @@
    "price": 84.21,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-14T00:10:10Z"
+   "asOf": "2026-12-14T01:10:15Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.56,
-   "changePct": 0.63,
+   "price": 83.69,
+   "changePct": 0.78,
    "prevClose": 83.04,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -177,19 +177,19 @@
    "price": 101.36,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-14T00:10:10Z"
+   "asOf": "2026-12-14T01:10:15Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.06,
-   "changePct": 1.01,
+   "price": 34.04,
+   "changePct": 0.95,
    "prevClose": 33.72,
-   "note": "Gasoline 21.77 · Diesel 58.63",
+   "note": "Gasoline 21.79 · Diesel 58.55",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.879,
-   "changePct": -2.32,
+   "price": 3.877,
+   "changePct": -2.37,
    "prevClose": 3.971,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.3673,
-   "changePct": 0.42,
+   "price": 2.3705,
+   "changePct": 0.56,
    "prevClose": 2.3574,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.2451,
-   "changePct": 1.15,
+   "price": 3.2456,
+   "changePct": 1.16,
    "prevClose": 3.2083,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -239,10 +239,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.22,
-   "changePct": null,
+   "price": 3.24,
+   "changePct": 0.6,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-14T00:10:10Z"
+   "asOf": "2026-12-14T01:10:15Z"
   },
   {
    "symbol": "JET",
@@ -253,7 +253,7 @@
    "price": 2.96,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-14T00:10:10Z"
+   "asOf": "2026-12-14T01:10:15Z"
   },
   {
    "symbol": "PROPANE",
@@ -264,7 +264,7 @@
    "price": 0.96,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-14T00:10:10Z"
+   "asOf": "2026-12-14T01:10:15Z"
   },
   {
    "symbol": "US-REG",
@@ -276,7 +276,7 @@
    "changePct": -0.32,
    "note": "Week ago 3.4796 · Year ago 2.9167",
    "source": "AAA",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.25,
    "note": "Week ago 3.8238 · Year ago 3.1019",
    "source": "AAA",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.51,
    "note": "Week ago 5.4939 · Year ago 3.6554",
    "source": "AAA",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,46 +312,46 @@
    "changePct": -0.17,
    "note": "Week ago 6.0387 · Year ago 3.9258",
    "source": "AAA",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3760.0,
-   "changePct": 0.44,
+   "price": 3762.3999,
+   "changePct": 0.5,
    "prevClose": 3743.7,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 44.06,
-   "changePct": 0.87,
+   "price": 44.27,
+   "changePct": 1.35,
    "prevClose": 43.682,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.491,
-   "changePct": 0.49,
+   "price": 5.507,
+   "changePct": 0.79,
    "prevClose": 5.464,
    "high52": 6.83,
    "low52": 5.27,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -364,20 +364,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 105.504,
+   "price": 105.499,
    "changePct": 0.01,
    "prevClose": 105.493,
    "high52": 105.76,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "VIX",
@@ -389,7 +389,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T01:02:05Z"
+   "asOf": "2026-12-14T01:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -399,7 +399,7 @@
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-12-14T00:10:10Z"
+   "asOf": "2026-12-14T01:10:15Z"
   }
  ],
  "weather": {
@@ -760,6 +760,48 @@
  },
  "news": [
   {
+   "title": "Airline Stocks Rise as Middle East Tensions Ease",
+   "source": "Chosun",
+   "summary": "Behind the broad rally in airline stocks is the observation that political shifts in the United States and Israel will calm the conflict with Iran.",
+   "body": "Behind the broad rally in airline stocks is the observation that political shifts in the United States and Israel will calm the conflict with Iran. Earlier, the U.S. House of Representatives passed a resolution restricting military action against Iran without congressional approval. Subsequently, in Israel, former Prime Minister Benjamin Netanyahu stepped down, and new Prime Minister Gadi Eisenkot officially took office. Markets expect the new prime minister, who is viewed as cautious, to reduce public friction with the United States and lower concerns over escalating armed clashes with Iran and strikes on energy infrastructure in the Middle East. As the possibility of military clashes…",
+   "sources": [
+    "https://www.chosun.com/english/market-money-en/2026/12/14/7UI34JYQBBGYLBQ4IKBPQ7L2GM/"
+   ],
+   "publishedAt": "2026-12-14T00:58:14Z",
+   "topic": "World",
+   "id": "D7792F02055BA1D41C9898EA90AB0437",
+   "provider": "Bigdata.com",
+   "sentiment": -0.43
+  },
+  {
+   "title": "Trump plays down reports of possible US military action against Cuba",
+   "source": "MSN (International)",
+   "summary": "Trump says the US is not considering immediate military action against Cuba, as President Miguel Diaz-Canel warns of a growing threat and says the island is strengthening its defenses.",
+   "body": "Trump says the US is not considering immediate military action against Cuba, as President Miguel Diaz-Canel warns of a growing threat and says the island is strengthening its defenses. US President Donald Trump on Saturday played down media reports of an imminent decision to overthrow Cuba's communist government, while Cuban President Miguel Diaz-Canel said Havana was strengthening its defenses against what he called a \"real and growing \" threat. Two US media outlets reported on Friday that the Trump administration was urging Cuban leaders to go into exile. One also reported that a possible US military incursion could take place before the end of the year. Speaking to reporters at an…",
+   "sources": [
+    "https://www.msn.com/en-xl/news/other/trump-plays-down-reports-of-possible-us-military-action-against-cuba/ar-AA2jrVLk"
+   ],
+   "publishedAt": "2026-12-14T00:30:22Z",
+   "topic": "World",
+   "id": "5EF9ADD29C3E04DFD063CEAFEA3369A4",
+   "provider": "Bigdata.com",
+   "sentiment": -0.46
+  },
+  {
+   "title": "The EU Is Preparing For War With Russia And Russia Is Preparing For War With The EU - When It Erupts, The U.S. Will Get Sucked In Too",
+   "source": "The Most Important News",
+   "summary": "About the Author: Michael Snyder's new book entitled \"10 Prophetic Events That Are Coming Next\" is available in paperback and for the Kindle on Amazon.com.",
+   "body": "About the Author: Michael Snyder's new book entitled \"10 Prophetic Events That Are Coming Next\" is available in paperback and for the Kindle on Amazon.com. He has also written nine other books that are available on Amazon.com including \"Chaos\" , \"End Times\" , \"7 Year Apocalypse\" , \"Lost Prophecies Of The Future Of America\" , \"The Beginning Of The End\" , and \"Living A Life That Really Matters\" . When you purchase any of Michael's books you help to support the work that he is doing. You can also get his articles by email as soon as he publishes them by subscribing to his Substack newsletter . Michael has published thousands of articles on The Economic Collapse Blog , End Of The American…",
+   "sources": [
+    "http://themostimportantnews.com/archives/the-eu-is-preparing-for-war-with-russia-and-russia-is-preparing-for-war-with-the-eu-when-it-erupts-the-u-s-will-get-sucked-in-too"
+   ],
+   "publishedAt": "2026-12-14T00:12:23Z",
+   "topic": "World",
+   "id": "0F2567A85FB2CD203F6E51079BB1B0DF",
+   "provider": "Bigdata.com",
+   "sentiment": -0.28
+  },
+  {
    "title": "60 Minutes Transcript: Ecuador is \"the new frontier\" of the Trump administration's war on cocaine",
    "source": "CBS News",
    "summary": "Daniel Noboa: It was a direct threat to the government saying that these criminals thought they were in control.",
@@ -883,20 +925,6 @@
    "sentiment": -0.07
   },
   {
-   "title": "Thanks To Donald Trump, There's A New World Order In Energy",
-   "source": "CleanTechnica",
-   "summary": "Way to go, Donald.",
-   "body": "Way to go, Donald. Billions squandered and for what? To prove what a feckless, clueless dictator you are? If so, \"Mission Accomplished!\" as Republicans like to say when their excursions into insanity invariably come acropper. Preparing For Future Energy Shocks Perhaps the most significant result of the Iran war fiasco, however, is something the brainiacs in this administration never anticipated. According to the New York Times, \"The war with Iran is encouraging consumers and policymakers to insulate themselves from the gyrations of oil and gas prices. That means different things in different places. More electric cars in Vietnam. More oil refining in South Africa. More solar panels in…",
-   "sources": [
-    "https://cleantechnica.com/2026/12/13/thanks-to-donald-trump-theres-a-new-world-order-in-energy/"
-   ],
-   "publishedAt": "2026-12-13T17:06:56Z",
-   "topic": "World",
-   "id": "38561A2CFF7FAE93B2D60C59BC2FB143",
-   "provider": "Bigdata.com",
-   "sentiment": -0.56
-  },
-  {
    "title": "Diesel seen lower by P3.50 to P4.10/liter this week",
    "source": "Manila Standard",
    "summary": "On Dec.",
@@ -920,34 +948,6 @@
    ],
    "publishedAt": "2026-12-13T15:02:19Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Trump plays down reports of possible US military action against Cuba",
-   "source": "Deutsche Welle",
-   "summary": "Trump says the US is not considering immediate military action against Cuba, as President Miguel Diaz-Canel warns of a growing threat and says the island is strengthening its defenses.",
-   "body": "Trump says the US is not considering immediate military action against Cuba, as President Miguel Diaz-Canel warns of a growing threat and says the island is strengthening its defenses. US President Donald Trump on Saturday played down media reports of an imminent decision to overthrow Cuba 's communist government, while Cuban President Miguel Diaz-Canel said Havana was strengthening its defenses against what he called a \"real and growing\" threat. Two US media outlets reported on Friday that the Trump administration was urging Cuban leaders to go into exile. One also reported that a possible US military incursion could take place before the end of the year. Speaking to reporters at an…",
-   "sources": [
-    "https://www.dw.com/en/trump-plays-down-reports-of-possible-us-military-action-against-cuba/a-80211462"
-   ],
-   "publishedAt": "2026-12-13T09:19:43Z",
-   "topic": "World",
-   "id": "D3864C2E14A273DA6F8912339CEDDDE1",
-   "provider": "Bigdata.com",
-   "sentiment": -0.46
-  },
-  {
-   "title": "Trump's G20 summit to feature Putin on Zoom, dinner with Xi",
-   "source": "New Straits Times",
-   "summary": "But specific issues, including the Chinese spy scandal engulfing AI chip giant Nvidia, are unlikely to be discussed, US officials said.",
-   "body": "But specific issues, including the Chinese spy scandal engulfing AI chip giant Nvidia, are unlikely to be discussed, US officials said. GLOBAL TURBULENCE - Trump, who has declared a \"Golden Age of America\" despite voter anger over the cost of living, is keen to use the US-hosted summit to focus on the world economy. But the turbulent global situation will loom over leaders amid the chandeliers and gold decor at Doral. Trump is expected to discuss the Ukraine war with G20 leaders, US officials said. \"The president's working very hard to help get a conclusion to that war, and it will be an issue that I'm sure he'll want to talk about, and that foreign leaders will want to talk about,\" a…",
-   "sources": [
-    "https://www.nst.com.my/world/world/2026/12/1598525/trumps-g20-summit-feature-putin-zoom-dinner-xi"
-   ],
-   "publishedAt": "2026-12-13T09:11:14Z",
-   "topic": "World",
-   "id": "6627045A10DF4815AAF6C84B8F619D39",
-   "provider": "Bigdata.com",
-   "sentiment": -0.25
   },
   {
    "title": "11-Day-Old Baby Dies From Cold. Palestinians Cry, ‘Have Some Compassion for Us’ as Storms Batter Gaza",
