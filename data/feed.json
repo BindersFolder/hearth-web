@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T07:02:05Z",
+ "updatedAt": "2026-12-14T07:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "XLY",
@@ -107,44 +107,44 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 47403.4688,
-   "changePct": -0.35,
+   "price": 47511.5508,
+   "changePct": -0.12,
    "prevClose": 47568.3984,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1481.6801,
-   "changePct": 0.86,
+   "price": 1485.88,
+   "changePct": 1.15,
    "prevClose": 1469.0,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 77.99,
-   "changePct": 0.31,
+   "price": 77.81,
+   "changePct": 0.08,
    "prevClose": 77.75,
    "high52": 119.48,
    "low52": 54.98,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -161,13 +161,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.94,
-   "changePct": 0.29,
+   "price": 83.72,
+   "changePct": 0.02,
    "prevClose": 83.7,
    "high52": 126.1,
    "low52": 58.72,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -184,12 +184,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 33.99,
-   "changePct": -0.12,
+   "price": 33.91,
+   "changePct": -0.35,
    "prevClose": 34.03,
-   "note": "Gasoline 21.78 · Diesel 58.41",
+   "note": "Gasoline 21.81 · Diesel 58.12",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.913,
-   "changePct": 0.33,
+   "price": 3.92,
+   "changePct": 0.51,
    "prevClose": 3.9,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.3754,
-   "changePct": 0.26,
+   "price": 2.3718,
+   "changePct": 0.11,
    "prevClose": 2.3692,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.2477,
-   "changePct": 0.05,
+   "price": 3.2364,
+   "changePct": -0.3,
    "prevClose": 3.2462,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -276,7 +276,7 @@
    "changePct": -0.32,
    "note": "Week ago 3.4796 · Year ago 2.9167",
    "source": "AAA",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.25,
    "note": "Week ago 3.8238 · Year ago 3.1019",
    "source": "AAA",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.51,
    "note": "Week ago 5.4939 · Year ago 3.6554",
    "source": "AAA",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,46 +312,46 @@
    "changePct": -0.17,
    "note": "Week ago 6.0387 · Year ago 3.9258",
    "source": "AAA",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3730.5,
-   "changePct": -0.03,
+   "price": 3734.3,
+   "changePct": 0.07,
    "prevClose": 3731.6001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.275,
-   "changePct": -0.57,
+   "price": 43.43,
+   "changePct": -0.22,
    "prevClose": 43.525,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.4105,
-   "changePct": -0.62,
+   "price": 5.419,
+   "changePct": -0.46,
    "prevClose": 5.444,
    "high52": 6.83,
    "low52": 5.27,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -364,20 +364,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 105.54,
-   "changePct": -0.01,
+   "price": 105.501,
+   "changePct": -0.05,
    "prevClose": 105.55,
    "high52": 105.76,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "VIX",
@@ -389,7 +389,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-14T07:02:05Z"
+   "asOf": "2026-12-14T07:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -406,23 +406,14 @@
   "location": "Cornwall-on-Hudson, NY",
   "condition": "cloud",
   "conditionText": "Mostly Cloudy",
-  "temp": 43,
+  "temp": 44,
   "high": 65,
   "low": 59,
-  "humidity": 82,
+  "humidity": 81,
   "wind": 2,
   "summary": "Rain after 9am. Cloudy. High near 65, with temperatures falling to around 62 in the afternoon. Southeast wind 2 to 14 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible. Rain. Cloudy. Low around 59, with temperatures rising to around 61…",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-14T01:00:00-05:00",
-    "temp": 43,
-    "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
-    "precipPct": 2,
-    "wind": 2,
-    "humidity": 82
-   },
    {
     "time": "2026-12-14T02:00:00-05:00",
     "temp": 44,
@@ -629,6 +620,15 @@
     "precipPct": 100,
     "wind": 14,
     "humidity": 93
+   },
+   {
+    "time": "2026-12-15T01:00:00-05:00",
+    "temp": 61,
+    "condition": "rain",
+    "conditionText": "Chance Light Rain",
+    "precipPct": 44,
+    "wind": 13,
+    "humidity": 97
    }
   ],
   "daily": [
@@ -755,6 +755,104 @@
  },
  "news": [
   {
+   "title": "Just IN Petrol could drop to GH¢11 per litre from December 16 - Energy analyst",
+   "source": "GhanaWeb",
+   "summary": "Petroleum prices are expected to decline at the pumps from Wednesday, December 16, 2026, with petrol projected to sell at around GH¢11 per litre.",
+   "body": "Petroleum prices are expected to decline at the pumps from Wednesday, December 16, 2026, with petrol projected to sell at around GH¢11 per litre. Energy analyst Benjamin Nsiah says the anticipated reduction is driven by sustained declines in crude oil and refined petroleum product prices on the international market. According to a myjoyonline.com report on December 14, 2026, Nsiah indicated that the International Energy Agency's forecast of a crude oil supply glut from the first quarter of 2027, alongside expectations of an easing of tensions in the Middle East, has contributed to the fall in global crude oil prices. He also cited the recent interest rate increase by the United States…",
+   "sources": [
+    "https://www.ghanaweb.com/GhanaHomePage/business/Petrol-could-drop-to-GH-11-per-litre-from-December-16-Energy-analyst-2065861"
+   ],
+   "publishedAt": "2026-12-14T06:57:05Z",
+   "topic": "Energy",
+   "id": "92CF6F4A616CD874F569FE58AF40A2BF",
+   "provider": "Bigdata.com",
+   "sentiment": -0.62
+  },
+  {
+   "title": "Natural Gas and Oil Forecast: Houthi Strikes Lift WTI, Can It Clear $79.57?",
+   "source": "FXEmpire",
+   "summary": "Europe Brent spot price FOB, daily, since June 2026.",
+   "body": "Europe Brent spot price FOB, daily, since June 2026. Natural Gas: Short Covering Runs Into a Warm December January gas futures traded above $4 for much of Friday before settling 0.1% lower at $3.971 per MMBtu, still up 10.8% on the week, Dow Jones reported. Speculators had raised their net short positions to the highest since February 2020 the week before, according to CFTC data, and analysts said some of the gains came from short-covering. Lower 48 output has averaged 115.41 bcfd so far in December, on track to beat August's 114.91 bcfd record, according to LSEG data, and meteorologists still expect mostly warmer-than-normal weather through December 26. In my view, with near-record…",
+   "sources": [
+    "https://www.fxempire.com/forecasts/article/natural-gas-and-oil-forecast-houthi-strikes-lift-wti-can-it-clear-79-57-1651981"
+   ],
+   "publishedAt": "2026-12-14T06:50:49Z",
+   "topic": "Energy",
+   "id": "A479DA4F48D4DBFC06B2FA3B296C662B",
+   "provider": "Bigdata.com",
+   "sentiment": -0.02
+  },
+  {
+   "title": "US-Iran War Live Updates: US Iran Tensions, Brent Crude Oil Prices, Trump Iran strike, Israel PM Gadi Eisenkot, Strait of Hormuz attacks, US blockade Today Latest Updates",
+   "source": "EUROPE SAYS",
+   "summary": "Axios also reported that Saudi Arabia's defence minister will urge Trump to ease tensions with Iran.",
+   "body": "Axios also reported that Saudi Arabia's defence minister will urge Trump to ease tensions with Iran. Gulf states are under pressure from drone attacks, and Riyadh is said to want a calmer approach. Strait of Hormuz: The IRGC says five tankers hit naval mines in the past 24 hours. US Central Command says the claim is false, and an IRGC spokesman, Hossein Mohebbi, replied on X. Israel: New Foreign Minister Yair Lapid pledged on Sunday to confront Iran, Hezbollah and Hamas \"without hesitation\" while working to restore Israel's standing abroad. Thousands joined rallies in Tel Aviv for and against the new government. Yemen and Saudi Arabia: The Houthis claim attacks on Riyadh, Jeddah and a…",
+   "sources": [
+    "https://www.europesays.com/3442050/"
+   ],
+   "publishedAt": "2026-12-14T06:39:07Z",
+   "topic": "World",
+   "id": "7D4127F0C502B37DE6F01B230B60BE71",
+   "provider": "Bigdata.com",
+   "sentiment": -0.4
+  },
+  {
+   "title": "Global conflict is increasing, driven by a surge in cheap and mass produced drones, new report says",
+   "source": "CNN",
+   "summary": "\"There has been a change in tactics on the part of the Russians.",
+   "body": "\"There has been a change in tactics on the part of the Russians. They now are much more willing to attack areas where civilians are, so urban areas across Ukraine, and they are spreading the conflict much more across the country,\" Raleigh said. \"That indicates that they are feeling emboldened.\" '2027 will be worse' Looking ahead to 2027, ACLED predicts global powers will continue carving out spheres of influences around shipping chokepoints and ports. The conflict monitoring organization said it expects the conflict in the Strait of Hormuz to continue to roil next year and the conflict in the Red Sea to worsen. The organization highlighted that the United States has been consolidating…",
+   "sources": [
+    "https://us.cnn.com/2026/12/14/world/global-conflict-acled-report-drone-strikes-intl-vis"
+   ],
+   "publishedAt": "2026-12-14T06:35:31Z",
+   "topic": "World",
+   "id": "6B9B3FD59C61A7C6EE5476851680B167",
+   "provider": "Bigdata.com",
+   "sentiment": -0.72
+  },
+  {
+   "title": "Last Week, A Broad Selloff, Not A Crash",
+   "source": "Benzinga",
+   "summary": "President Trump criticized the decision on Truth Social.",
+   "body": "President Trump criticized the decision on Truth Social. He wrote that the Fed was trying to kill the best economy in U.S. history. The next day, as equities sank, he called the policy crazy and noted the loss of 1,500 points and $2.3 trillion. Fed Chair Kevin Walsh offered no guidance about January and has never submitted a dot plot. He opposes promising a rate path in advance. What makes this week unusual is not the size of the drop. It is the spread. 10 of the 11 S&P 500 sectors declined. Only communication services rose, largely because Meta gained nearly 10%. Energy lost 6.5% as U.S. oil fell more than 7%. Utilities dropped nearly 6%. Materials lost 5.2%. Industrials, consumer…",
+   "sources": [
+    "https://www.benzinga.com/node/64107222?utm_campaign=partner_feed&utm_medium=feed&utm_source=ravenpack"
+   ],
+   "publishedAt": "2026-12-14T06:28:54Z",
+   "topic": "Markets",
+   "id": "FF106A5C3F8897838E78FFDE4AF1BF44",
+   "provider": "Bigdata.com",
+   "sentiment": -0.5
+  },
+  {
+   "title": "US reportedly offers Cuban leaders exile as military threats mount",
+   "source": "Jamaica Gleaner",
+   "summary": "US President Donald Trump has downplayed reports that his administration is considering military action to overthrow Cuba's communist government before the end of the year, even as tensions between Washington and…",
+   "body": "US President Donald Trump has downplayed reports that his administration is considering military action to overthrow Cuba's communist government before the end of the year, even as tensions between Washington and Havana continue to escalate. Speaking to reporters on Saturday at Palm Beach International Airport in Florida, Trump said his administration was \"not thinking about that quite yet, but Cuba's in dire trouble.\" He, however, suggested that developments involving the Caribbean island were likely in the near future, adding that \"something will probably happen with Cuba over the not-too-distant future\". He pointed to Cuba's worsening energy crisis, which has been exacerbated by…",
+   "sources": [
+    "http://jamaica-gleaner.com/article/news/20261214/us-reportedly-offers-cuban-leaders-exile-military-threats-mount"
+   ],
+   "publishedAt": "2026-12-14T06:24:23Z",
+   "topic": "World",
+   "id": "640FDC0E0E7831D6F6BDDB3085A2D709",
+   "provider": "Bigdata.com",
+   "sentiment": -0.61
+  },
+  {
+   "title": "What's Left?",
+   "source": "The American Conservative",
+   "summary": "There was an emphasis on roots and a break from the dehumanizing and soul-crushing Cold War on the 1960s \"right\" as well, embodied in such disparate figures as Robert Nisbet, Russell Kirk, and Murray Rothbard.",
+   "body": "There was an emphasis on roots and a break from the dehumanizing and soul-crushing Cold War on the 1960s \"right\" as well, embodied in such disparate figures as Robert Nisbet, Russell Kirk, and Murray Rothbard. In fact, this crazily fecund world is the subject of one of the most eagerly anticipated books of 2027: Jesse Walker's The Anarchist and the Republican , which examines the lives and works of Karl Hess, the Goldwaterite-cum-Wobbly anarchist, and John McClaughry, the Reaganite town-meeting Jeffersonian in the hills of Vermont. You'll search in vain for any such ferment in the Trump-cowed right. Power to the neighborhoods! Small is beautiful! No place like home! Sentiments grounded…",
+   "sources": [
+    "https://www.theamericanconservative.com/whats-left/"
+   ],
+   "publishedAt": "2026-12-14T06:19:22Z",
+   "topic": "World",
+   "id": "CF72434E00B4D24C09A8D18039759E3E",
+   "provider": "Bigdata.com",
+   "sentiment": -0.27
+  },
+  {
    "title": "Fresh diesel, gasoline rollbacks set this week",
    "source": "Philippine Daily Inquirer",
    "summary": "MANILA, Philippines - Local pump prices are set to drop by as much as P4.30 per liter this week as global oil supply improves amid cooling tensions between the United States and Iran, the Department of Energy (DOE) said.",
@@ -767,20 +865,6 @@
    "id": "F5CF3714CD8B7CE86234D38EA149C134",
    "provider": "Bigdata.com",
    "sentiment": -0.03
-  },
-  {
-   "title": "Global conflict is increasing, driven by a surge in cheap and mass produced drones, new report says",
-   "source": "CNN",
-   "summary": "\"There has been a change in tactics on the part of the Russians.",
-   "body": "\"There has been a change in tactics on the part of the Russians. They now are much more willing to attack areas where civilians are, so urban areas across Ukraine, and they are spreading the conflict much more across the country,\" Raleigh said. \"That indicates that they are feeling emboldened.\" '2027 will be worse' Looking ahead to 2027, ACLED predicts global powers will continue carving out spheres of influences around shipping chokepoints and ports. The conflict monitoring organization said it expects the conflict in the Strait of Hormuz to continue to roil next year and the conflict in the Red Sea to worsen. The organization highlighted that the United States has been consolidating…",
-   "sources": [
-    "https://www.cnn.com/2026/12/14/world/global-conflict-acled-report-drone-strikes-intl-vis"
-   ],
-   "publishedAt": "2026-12-14T06:01:53Z",
-   "topic": "World",
-   "id": "3A76AC196C466974E491E1347D6168FF",
-   "provider": "Bigdata.com",
-   "sentiment": -0.72
   },
   {
    "title": "East Front News #124: Germany wants to deploy radars in Poland and Romania",
@@ -839,62 +923,6 @@
    "sentiment": -0.22
   },
   {
-   "title": "AI threat looms large as Trump prepares to host world powers",
-   "source": "ABC Online",
-   "summary": "While wars rage, tariffs wreak havoc on trade relationships and climate disruption causes growing problems, a different issue of great urgency will hover over the upcoming G20 meeting: artificial intelligence.",
-   "body": "While wars rage, tariffs wreak havoc on trade relationships and climate disruption causes growing problems, a different issue of great urgency will hover over the upcoming G20 meeting: artificial intelligence. It's a sign of the times that the leaders who will be attending the Group of 20 meeting in Miami, Florida, cannot even agree on the name of what they're talking about. US President Donald Trump insists it should be called \"super intelligence\", not artificial intelligence, while others continue to call it AI. But the name is not the problem. The problem is that some of the countries attending - including Australia and the host, the US - have in recent weeks experienced alarming…",
-   "sources": [
-    "https://www.abc.net.au/news/2026-12-14/ai-threat-looms-large-as-trump-prepares-to-host-world-powers/107492130"
-   ],
-   "publishedAt": "2026-12-14T02:17:38Z",
-   "topic": "World",
-   "id": "304B917E14D3C9DE4F96085E3A1FB21B",
-   "provider": "Bigdata.com",
-   "sentiment": -0.44
-  },
-  {
-   "title": "Airline Stocks Rise as Middle East Tensions Ease",
-   "source": "Chosun",
-   "summary": "Behind the broad rally in airline stocks is the observation that political shifts in the United States and Israel will calm the conflict with Iran.",
-   "body": "Behind the broad rally in airline stocks is the observation that political shifts in the United States and Israel will calm the conflict with Iran. Earlier, the U.S. House of Representatives passed a resolution restricting military action against Iran without congressional approval. Subsequently, in Israel, former Prime Minister Benjamin Netanyahu stepped down, and new Prime Minister Gadi Eisenkot officially took office. Markets expect the new prime minister, who is viewed as cautious, to reduce public friction with the United States and lower concerns over escalating armed clashes with Iran and strikes on energy infrastructure in the Middle East. As the possibility of military clashes…",
-   "sources": [
-    "https://www.chosun.com/english/market-money-en/2026/12/14/7UI34JYQBBGYLBQ4IKBPQ7L2GM/"
-   ],
-   "publishedAt": "2026-12-14T00:58:14Z",
-   "topic": "World",
-   "id": "D7792F02055BA1D41C9898EA90AB0437",
-   "provider": "Bigdata.com",
-   "sentiment": -0.43
-  },
-  {
-   "title": "Trump plays down reports of possible US military action against Cuba",
-   "source": "MSN (International)",
-   "summary": "Trump says the US is not considering immediate military action against Cuba, as President Miguel Diaz-Canel warns of a growing threat and says the island is strengthening its defenses.",
-   "body": "Trump says the US is not considering immediate military action against Cuba, as President Miguel Diaz-Canel warns of a growing threat and says the island is strengthening its defenses. US President Donald Trump on Saturday played down media reports of an imminent decision to overthrow Cuba's communist government, while Cuban President Miguel Diaz-Canel said Havana was strengthening its defenses against what he called a \"real and growing \" threat. Two US media outlets reported on Friday that the Trump administration was urging Cuban leaders to go into exile. One also reported that a possible US military incursion could take place before the end of the year. Speaking to reporters at an…",
-   "sources": [
-    "https://www.msn.com/en-xl/news/other/trump-plays-down-reports-of-possible-us-military-action-against-cuba/ar-AA2jrVLk"
-   ],
-   "publishedAt": "2026-12-14T00:30:22Z",
-   "topic": "World",
-   "id": "5EF9ADD29C3E04DFD063CEAFEA3369A4",
-   "provider": "Bigdata.com",
-   "sentiment": -0.46
-  },
-  {
-   "title": "Advantage Energy (TSX:AAV) Focuses on Natural Gas Production - Kalkine Media",
-   "source": "Kalkine Media",
-   "summary": "Company releases are the primary record of what a listed business has shared with the market.",
-   "body": "Company releases are the primary record of what a listed business has shared with the market. For Advantage Energy, the latest corporate update provides readers with information directly from the company, setting out the facts management has chosen to share and the context in which they were released. Readers following oil and gas stocks often build their understanding of a company by reading successive releases together. Advantage Energy is listed on the TSX, which provides a public market for its shares and sets listing standards for issuers. For readers following oil and gas stocks, the exchange listing also makes it straightforward to locate company filings, view trading information…",
-   "sources": [
-    "https://kalkinemedia.com/ca/stocks/oil-gas/advantage-energy-tsxaav-focuses-on-natural-gas-production"
-   ],
-   "publishedAt": "2026-12-13T23:56:42Z",
-   "topic": "Energy",
-   "id": "B7FCA5D4D2B9AA692D517B36C3046DAD",
-   "provider": "Bigdata.com",
-   "sentiment": 0.03
-  },
-  {
    "title": "Oil crashes up to 6% as peace hopes, shifting politics shake energy markets",
    "source": "Gulf News",
    "summary": "Oil crashes up to 6% as peace hopes, shifting politics shake energy markets Crude oil hits four-month low amid shifting politics and market pressures A truck drives past an oil storage facility next to an oil…",
@@ -907,20 +935,6 @@
    "id": "D590837F0FD04B3913A63383CB97E9D1",
    "provider": "Bigdata.com",
    "sentiment": -0.64
-  },
-  {
-   "title": "Hormuz shock continues to weigh on global oil supply and demand",
-   "source": "Hellenic Shipping News Worldwide",
-   "summary": "Weaker fuel demand is undercutting refining margins, with gasoline cracks collapsing to negative territory in Europe and Singapore.",
-   "body": "Weaker fuel demand is undercutting refining margins, with gasoline cracks collapsing to negative territory in Europe and Singapore. Gasoline demand has come under increasing pressure from higher prices and a continued shift towards EVs and other modes of transport in many markets. Diesel and jet fuel cracks have also eased from record highs, but wholesale prices remain well above pre-war levels. Tightness in global diesel/gasoil markets is expected to extend into 2027 as easing prices and the replenishment of depleted consumer heating oil tanks boost demand at a time when refinery throughputs remain under pressure. Following a 1.7 mb/d build in October, global observed inventories fell…",
-   "sources": [
-    "https://www.hellenicshippingnews.com/hormuz-shock-continues-to-weigh-on-global-oil-supply-and-demand/"
-   ],
-   "publishedAt": "2026-12-13T22:18:52Z",
-   "topic": "Energy",
-   "id": "B90C556E14E34A373FE5E94986A8AFD8",
-   "provider": "Bigdata.com",
-   "sentiment": -0.54
   },
   {
    "title": "I Read the Milwaukee Shooter’s Manifesto. He Sounds Like Trump, Vance, Musk, and Loomer",
