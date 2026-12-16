@@ -1,150 +1,150 @@
 {
- "updatedAt": "2026-12-16T16:02:06Z",
+ "updatedAt": "2026-12-16T16:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 689.54,
-   "changePct": 0.27,
+   "price": 688.93,
+   "changePct": 0.18,
    "prevClose": 687.69,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 630.6982,
-   "changePct": 0.88,
+   "price": 629.22,
+   "changePct": 0.65,
    "prevClose": 625.1719,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 477.17,
-   "changePct": 0.12,
+   "price": 476.975,
+   "changePct": 0.08,
    "prevClose": 476.61,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 255.8123,
-   "changePct": -0.1,
+   "price": 255.47,
+   "changePct": -0.23,
    "prevClose": 256.07,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 71.525,
-   "changePct": -2.11,
+   "price": 71.6798,
+   "changePct": -1.9,
    "prevClose": 73.07,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 259.61,
-   "changePct": 0.82,
+   "price": 259.18,
+   "changePct": 0.65,
    "prevClose": 257.51,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 275.36,
-   "changePct": -1.69,
+   "price": 274.09,
+   "changePct": -2.15,
    "prevClose": 280.1,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 107.3,
-   "changePct": -0.66,
+   "price": 107.27,
+   "changePct": -0.69,
    "prevClose": 108.01,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 112.935,
-   "changePct": -0.7,
+   "price": 112.71,
+   "changePct": -0.9,
    "prevClose": 113.73,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 42698.6484,
-   "changePct": -3.47,
+   "price": 42672.4414,
+   "changePct": -3.53,
    "prevClose": 44235.0586,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1309.91,
-   "changePct": -5.01,
+   "price": 1312.3,
+   "changePct": -4.84,
    "prevClose": 1379.03,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 77.95,
-   "changePct": 1.84,
+   "price": 77.8,
+   "changePct": 1.65,
    "prevClose": 76.54,
    "high52": 119.48,
    "low52": 55.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -154,20 +154,20 @@
    "price": 84.21,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-14T19:10:10Z"
+   "asOf": "2026-12-16T16:10:19Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 83.98,
-   "changePct": 1.93,
+   "price": 83.83,
+   "changePct": 1.75,
    "prevClose": 82.39,
    "high52": 126.1,
    "low52": 58.91,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -177,19 +177,19 @@
    "price": 101.36,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-14T19:10:10Z"
+   "asOf": "2026-12-16T16:10:19Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 33.6,
-   "changePct": 1.79,
+   "price": 33.61,
+   "changePct": 1.82,
    "prevClose": 33.01,
-   "note": "Gasoline 21.99 · Diesel 56.82",
+   "note": "Gasoline 22.18 · Diesel 56.45",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.926,
-   "changePct": 1.06,
+   "price": 3.935,
+   "changePct": 1.29,
    "prevClose": 3.885,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.3795,
-   "changePct": 1.62,
+   "price": 2.3805,
+   "changePct": 1.67,
    "prevClose": 2.3415,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.2087,
-   "changePct": 2.13,
+   "price": 3.1965,
+   "changePct": 1.74,
    "prevClose": 3.1418,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -239,10 +239,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.18,
-   "changePct": -1.2,
+   "price": 3.21,
+   "changePct": 2.2,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-14T19:10:10Z"
+   "asOf": "2026-12-16T16:10:19Z"
   },
   {
    "symbol": "JET",
@@ -253,7 +253,7 @@
    "price": 2.96,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-14T19:10:10Z"
+   "asOf": "2026-12-16T16:10:19Z"
   },
   {
    "symbol": "PROPANE",
@@ -264,7 +264,7 @@
    "price": 0.96,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-14T19:10:10Z"
+   "asOf": "2026-12-16T16:10:19Z"
   },
   {
    "symbol": "US-REG",
@@ -276,7 +276,7 @@
    "changePct": -0.51,
    "note": "Week ago 3.4609 · Year ago 2.9066",
    "source": "AAA",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.52,
    "note": "Week ago 3.7866 · Year ago 3.0949",
    "source": "AAA",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.57,
    "note": "Week ago 5.4111 · Year ago 3.6414",
    "source": "AAA",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,94 +312,94 @@
    "changePct": -0.38,
    "note": "Week ago 5.9847 · Year ago 3.9186",
    "source": "AAA",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3647.6001,
-   "changePct": -1.66,
+   "price": 3644.1001,
+   "changePct": -1.76,
    "prevClose": 3709.2,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 41.89,
-   "changePct": -2.27,
+   "price": 41.825,
+   "changePct": -2.43,
    "prevClose": 42.865,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.3065,
-   "changePct": -0.83,
+   "price": 5.299,
+   "changePct": -0.97,
    "prevClose": 5.351,
    "high52": 6.83,
    "low52": 5.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 4.873,
-   "changePct": 0.7,
+   "price": 4.863,
+   "changePct": 0.5,
    "prevClose": 4.839,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.413,
-   "changePct": 0.39,
+   "price": 106.454,
+   "changePct": 0.43,
    "prevClose": 105.998,
    "high52": 106.11,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 24.99,
+   "price": 25.01,
    "changePct": null,
    "prevClose": 25.38,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T16:02:06Z"
+   "asOf": "2026-12-16T16:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
    "name": "Fear & Greed",
    "group": "Macro",
-   "price": 24.6,
+   "price": 21.3,
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-12-14T19:10:10Z"
+   "asOf": "2026-12-16T16:10:19Z"
   }
  ],
  "weather": {
@@ -409,11 +409,20 @@
   "temp": 41,
   "high": 43,
   "low": 29,
-  "humidity": 86,
-  "wind": 13,
-  "summary": "Rain showers before 4pm. Mostly cloudy. High near 43, with temperatures falling to around 38 in the afternoon. Northwest wind 5 to 21 mph, with gusts as high as 39 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible. Mostly clear. Low around 29, with temperatures rising to around…",
+  "humidity": 89,
+  "wind": 9,
+  "summary": "Rain showers before 4pm. Mostly cloudy. High near 43, with temperatures falling to around 38 in the afternoon. Northwest wind 6 to 21 mph, with gusts as high as 39 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible. Mostly clear. Low around 29, with temperatures rising to around…",
   "alerts": [],
   "hourly": [
+   {
+    "time": "2026-12-16T10:00:00-05:00",
+    "temp": 41,
+    "condition": "rain",
+    "conditionText": "Rain Showers",
+    "precipPct": 77,
+    "wind": 9,
+    "humidity": 89
+   },
    {
     "time": "2026-12-16T11:00:00-05:00",
     "temp": 41,
@@ -620,15 +629,6 @@
     "precipPct": 0,
     "wind": 1,
     "humidity": 72
-   },
-   {
-    "time": "2026-12-17T10:00:00-05:00",
-    "temp": 38,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 1,
-    "humidity": 64
    }
   ],
   "daily": [
@@ -639,8 +639,8 @@
     "conditionText": "Rain Showers",
     "precipPct": 77,
     "wind": 21,
-    "windText": "NW 5 to 21 mph",
-    "summary": "Rain showers before 4pm. Mostly cloudy. High near 43, with temperatures falling to around 38 in the afternoon. Northwest wind 5 to 21 mph, with gusts as high as 39 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
+    "windText": "NW 6 to 21 mph",
+    "summary": "Rain showers before 4pm. Mostly cloudy. High near 43, with temperatures falling to around 38 in the afternoon. Northwest wind 6 to 21 mph, with gusts as high as 39 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
     "low": 29,
     "night": {
      "low": 29,
@@ -762,6 +762,44 @@
  },
  "news": [
   {
+   "title": "Update: Weekly US Crude Inventories Fall By 2.1 Million Barrels, EIA Says",
+   "source": "MT Newswires - Global Energy",
+   "summary": "US commercial crude oil inventories declined by 2.1 million barrels to 422.5 mmbbls in the week ended Dec.",
+   "body": "US commercial crude oil inventories declined by 2.1 million barrels to 422.5 mmbbls in the week ended Dec. 11, the Energy Information Administration said in its weekly report released Wednesday. Crude inventories are 1% below the five-year average, the EIA said. The draw contrasted with analysts' estimate of a 2.1-mmbbl build, Investing.com data showed. US Strategic Petroleum Reserve inventories fell to 263.1 million barrels in the week ended Dec. 11 from 267.1 million a week earlier, a decline of 4 million barrels, EIA data showed. Crude oil input to refineries dropped by 272,000 b/d from the previous week, averaging about 17.2 mmb/d in the week ended Dec. 11. Crude oil production fell…",
+   "sources": [],
+   "publishedAt": "2026-12-16T15:52:11Z",
+   "topic": "Energy",
+   "id": "E32AFD5FE630955B12CCC2F9DE0D1171",
+   "provider": "Bigdata.com",
+   "sentiment": -0.19
+  },
+  {
+   "title": "US Total Crude Oil Stocks Fall Unexpectedly in Week Ended Dec. 11",
+   "source": "MT Newswires",
+   "summary": "10:42 AM EST, 12/16/2026 (MT Newswires) -- US crude oil stocks, including those in the Strategic Petroleum Reserve, fell by 6.0 million barrels in the week ended Dec.",
+   "body": "10:42 AM EST, 12/16/2026 (MT Newswires) -- US crude oil stocks, including those in the Strategic Petroleum Reserve, fell by 6.0 million barrels in the week ended Dec. 11 following a decrease of 1.0 million barrels in the previous week. Excluding inventories in the SPR, commercial crude oil stocks decreased by 2.1 million barrels after a 2.4-million barrel gain in the previous week, compared to the 2.2 million barrel increase expected in a survey compiled by Bloomberg. Stocks in the SPR declined by 4.0 million in the week after falling by 3.4 million in the previous week. Overall crude oil stocks were down 0.9% from the previous week and were still 18.0% lower a year earlier. Crude oil…",
+   "sources": [],
+   "publishedAt": "2026-12-16T15:42:42Z",
+   "topic": "Energy",
+   "id": "DAC0DC0B5F0717ECA9C3358A7B968488",
+   "provider": "Bigdata.com",
+   "sentiment": -0.18
+  },
+  {
+   "title": "US crude oil inventories (DOE) fell unexpectedly last week",
+   "source": "Finwire",
+   "summary": "US crude oil inventories, excluding strategic reserves, fell by 2.1 million barrels last week.",
+   "body": "US crude oil inventories, excluding strategic reserves, fell by 2.1 million barrels last week. According to Bloomberg, the market expected an increase of 2.3 million barrels. The previous week's figure was 2.4. Gasoline inventories increased by 3.1 million barrels. The market expected an increase of 2.4 million barrels. The previous week's figure was 4.4. Distillate inventories rose by 0.6 million barrels. The market expected an increase of 1.6 million barrels. The previous week's figure was 5.9. The statistics are presented by the US Department of Energy, DOE. |US|Week 50|Consensus|Week 49| |---|---|---|---| |DOE crude oil inventories, change|-2.1|2.3|2.4| |DOE gasoline inventories,…",
+   "sources": [
+    "http://media.finwire.com/media/FWE01076D4-table-1"
+   ],
+   "publishedAt": "2026-12-16T15:32:15Z",
+   "topic": "Energy",
+   "id": "84CB6995604D1C5FC21CEA29EC9BAE3B",
+   "provider": "Bigdata.com",
+   "sentiment": 0.0
+  },
+  {
    "title": "Border Patrol agent charged with murdering Alex Pretti; Gaza’s dialysis services in jeopardy; 340+ journalists detained globally in 2026",
    "source": "Drop Site News",
    "summary": "Drop Site Daily: December 16, 2026.",
@@ -771,20 +809,6 @@
    ],
    "publishedAt": "2026-12-16T15:30:38Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Gold and silver prices slide as as markets digest mixed U.S. retail sales - Kitco AM Report",
-   "source": "Kitco News",
-   "summary": "The ongoing conflict between the United States and Iran and threats to commercial shipping through the Strait of Hormuz remain significant sources of uncertainty for energy markets.",
-   "body": "The ongoing conflict between the United States and Iran and threats to commercial shipping through the Strait of Hormuz remain significant sources of uncertainty for energy markets. For precious metals investors, a sustained recovery in crude oil prices could undermine the disinflationary benefits of November's declining gasoline prices, reinforcing expectations for higher interest rates despite the potential for increased geopolitical safe-haven demand. The key outside markets today see the U.S. dollar index higher and trading around 106.2. Nymex WTI crude oil futures are firmer and trading above $76 a barrel, while Brent crude is trading around $84 a barrel. The yield on the benchmark…",
-   "sources": [
-    "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-slide-markets-digest-mixed-us-retail-sales-kitco-am"
-   ],
-   "publishedAt": "2026-12-16T15:03:36Z",
-   "topic": "Energy",
-   "id": "82B3B34EC2676EFA1B6AA8DFDF891521",
-   "provider": "Bigdata.com",
-   "sentiment": -0.25
   },
   {
    "title": "Lana Nusseibeh, Candidate for Top UN Job, Assisted UAE's Favors to Jeffrey Epstein",
@@ -836,20 +860,6 @@
    "id": "3EBE2E53171D3970B06CC1C016158A4A",
    "provider": "Bigdata.com",
    "sentiment": -0.28
-  },
-  {
-   "title": "Oil prices rise almost 3% on Middle East tanker attacks",
-   "source": "StreetInsider.com",
-   "summary": "LONDON, Dec 16 (Reuters) - Oil benchmarks rose by nearly 3% on Wednesday, buoyed by a surprise drop in US crude stockpiles and the latest attacks on tankers in the Gulf, though concern over weakening demand and…",
-   "body": "LONDON, Dec 16 (Reuters) - Oil benchmarks rose by nearly 3% on Wednesday, buoyed by a surprise drop in US crude stockpiles and the latest attacks on tankers in the Gulf, though concern over weakening demand and oversupply limited gains. Brent crude futures rose $2.35, or 2.8%, to $85.52 a barrel by 1330 â? GMT while US West Texas Intermediate futures gained $1.92, or 2.5%, to $78. The contracts had fallen by about 2% to four-month lows on Tuesday, pressured by a strong dollar and expectations of a global supply surplus. A drone attack struck a tanker on Tuesday as it loaded fuel near Iraq's Basra port, three security and port officials told Reuters. The Iraqi Oil Ministry later confirmed…",
-   "sources": [
-    "https://www.streetinsider.com/General+News/Oil+prices+rise+almost+3%25+on+Middle+East+tanker+attacks/27480623.html"
-   ],
-   "publishedAt": "2026-12-16T13:49:23Z",
-   "topic": "Energy",
-   "id": "8CB131473F13C26D11D4A06619928A76",
-   "provider": "Bigdata.com",
-   "sentiment": -0.59
   },
   {
    "title": "The Jewish President Who Knelt for a Nazi Collaborator",
@@ -945,20 +955,6 @@
    ],
    "publishedAt": "2026-12-16T12:08:28Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Oil rebounds slightly but remains near four-month lows",
-   "source": "StreetInsider.com",
-   "summary": "\"When the risk of renewed supply disruptions is weighed against the anticipated global stock build pencilled in for 2027, the latter wins out, for now,\" said PVM oil analyst Tamas Varga.",
-   "body": "\"When the risk of renewed supply disruptions is weighed against the anticipated global stock build pencilled in for 2027, the latter wins out, for now,\" said PVM oil analyst Tamas Varga. An unexpected drawdown in US crude inventories also supported prices. US crude inventories fell by 1.43 million barrels in the week ended December 11, sources said, citing data from the American Petroleum Institute. Analysts polled by Reuters had â? expected an increase. Gasoline stocks rose by 495,000 barrels while distillate inventories gained 255,000 barrels compared with a week earlier, the sources said. However, market gains remained capped by the prospect of weak demand â? and a forecast surplus in…",
-   "sources": [
-    "https://www.streetinsider.com/General+News/Oil+rebounds+slightly+but+remains+near+four-month+lows/27480623.html"
-   ],
-   "publishedAt": "2026-12-16T12:05:23Z",
-   "topic": "Energy",
-   "id": "247DC3B3AD0CF6C01A3E3B93C63A569B",
-   "provider": "Bigdata.com",
-   "sentiment": -0.23
   },
   {
    "title": "Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails",
