@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T12:02:05Z",
+ "updatedAt": "2026-12-16T12:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "SNOW",
@@ -83,19 +83,19 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
    "price": 108.01,
-   "changePct": -0.77,
-   "prevClose": 108.85,
+   "changePct": 0.0,
+   "prevClose": 108.01,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "XLY",
@@ -107,44 +107,44 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 43881.0,
-   "changePct": -0.8,
+   "price": 43911.9102,
+   "changePct": -0.73,
    "prevClose": 44235.0586,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1371.08,
-   "changePct": -0.58,
+   "price": 1367.87,
+   "changePct": -0.81,
    "prevClose": 1379.03,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 77.03,
-   "changePct": 0.64,
+   "price": 77.19,
+   "changePct": 0.85,
    "prevClose": 76.54,
    "high52": 119.48,
    "low52": 55.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -161,13 +161,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 82.79,
-   "changePct": 0.49,
+   "price": 82.97,
+   "changePct": 0.7,
    "prevClose": 82.39,
    "high52": 126.1,
    "low52": 58.91,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -184,12 +184,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 32.23,
-   "changePct": -2.36,
+   "price": 32.18,
+   "changePct": -2.51,
    "prevClose": 33.01,
-   "note": "Gasoline 21.42 · Diesel 53.85",
+   "note": "Gasoline 21.33 · Diesel 53.89",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.93,
-   "changePct": 1.16,
+   "price": 3.938,
+   "changePct": 1.36,
    "prevClose": 3.885,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.3441,
-   "changePct": 0.11,
+   "price": 2.3457,
+   "changePct": 0.18,
    "prevClose": 2.3415,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.1162,
-   "changePct": -0.81,
+   "price": 3.1209,
+   "changePct": -0.67,
    "prevClose": 3.1418,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -276,7 +276,7 @@
    "changePct": -0.51,
    "note": "Week ago 3.4609 · Year ago 2.9066",
    "source": "AAA",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.52,
    "note": "Week ago 3.7866 · Year ago 3.0949",
    "source": "AAA",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.57,
    "note": "Week ago 5.4111 · Year ago 3.6414",
    "source": "AAA",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,46 +312,46 @@
    "changePct": -0.38,
    "note": "Week ago 5.9847 · Year ago 3.9186",
    "source": "AAA",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3676.3999,
-   "changePct": -0.88,
+   "price": 3674.3999,
+   "changePct": -0.94,
    "prevClose": 3709.2,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 42.22,
-   "changePct": -1.5,
+   "price": 42.21,
+   "changePct": -1.53,
    "prevClose": 42.865,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.3245,
-   "changePct": -0.5,
+   "price": 5.3295,
+   "changePct": -0.4,
    "prevClose": 5.351,
    "high52": 6.83,
    "low52": 5.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -364,32 +364,32 @@
    "high52": 5.36,
    "low52": 0.0,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.34,
-   "changePct": 0.32,
+   "price": 106.321,
+   "changePct": 0.3,
    "prevClose": 105.998,
    "high52": 105.96,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 24.53,
+   "price": 24.66,
    "changePct": null,
    "prevClose": 25.38,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-16T12:02:05Z"
+   "asOf": "2026-12-16T12:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -411,7 +411,7 @@
   "low": 29,
   "humidity": 86,
   "wind": 5,
-  "summary": "Rain showers before 4pm. Mostly cloudy. High near 43, with temperatures falling to around 38 in the afternoon. Northwest wind 5 to 21 mph, with gusts as high as 39 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible. Mostly clear. Low around 29, with temperatures rising…",
+  "summary": "Rain showers before 4pm. Mostly cloudy. High near 43, with temperatures falling to around 38 in the afternoon. Northwest wind 5 to 21 mph, with gusts as high as 39 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible. Mostly clear. Low around 29, with temperatures rising to around…",
   "alerts": [],
   "hourly": [
    {
@@ -640,7 +640,7 @@
     "precipPct": 77,
     "wind": 21,
     "windText": "NW 5 to 21 mph",
-    "summary": "Rain showers before 4pm. Mostly cloudy. High near 43, with temperatures falling to around 38 in the afternoon. Northwest wind 5 to 21 mph, with gusts as high as 39 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible.",
+    "summary": "Rain showers before 4pm. Mostly cloudy. High near 43, with temperatures falling to around 38 in the afternoon. Northwest wind 5 to 21 mph, with gusts as high as 39 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
     "low": 29,
     "night": {
      "low": 29,
@@ -762,6 +762,31 @@
  },
  "news": [
   {
+   "title": "U.S. Air Force Officer Objects Over Iran School Strike: ‘Who Are We Doing This For?’",
+   "source": "Zeteo",
+   "summary": "A lieutenant turned conscientious objector over the killing of 120 children gives Zeteo his first video interview",
+   "body": "A lieutenant turned conscientious objector over the killing of 120 children gives Zeteo his first video interview. Plus, charges are finally brought against one of the killers of Alex Pretti.",
+   "sources": [
+    "https://zeteo.com/p/us-air-force-officer-objects-over"
+   ],
+   "publishedAt": "2026-12-16T12:08:28Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "Oil rebounds slightly but remains near four-month lows",
+   "source": "The Kansas City Star",
+   "summary": "\"When the risk of renewed supply disruptions is weighed against the anticipated global stock build pencilled in for 2027, the latter wins out, for now,\" said PVM oil analyst Tamas Varga.",
+   "body": "\"When the risk of renewed supply disruptions is weighed against the anticipated global stock build pencilled in for 2027, the latter wins out, for now,\" said PVM oil analyst Tamas Varga. An unexpected drawdown in US crude inventories also supported prices. US crude inventories fell by 1.43 million barrels in the week ended December 11, sources said, citing data from the American Petroleum Institute. Analysts polled by Reuters had expected an increase. Gasoline stocks rose by 495,000 barrels while distillate inventories gained 255,000 barrels compared with a week earlier, the sources said. However, market gains remained capped by the prospect of weak demand and a forecast surplus in…",
+   "sources": [
+    "https://www.kansascity.com/news/nation-world/national/article318577852.html"
+   ],
+   "publishedAt": "2026-12-16T11:19:46Z",
+   "topic": "Energy",
+   "id": "10C15383A2C3A578A8C74CA4B7036739",
+   "provider": "Bigdata.com",
+   "sentiment": -0.37
+  },
+  {
    "title": "Oil Prices Recover Modestly as US Crude Inventories Fall but Supply Surplus Concerns Persist",
    "source": "Yahoo! Finance",
    "summary": "Oil prices edged higher on Wednesday following an unexpected decline in US crude inventories and continued supply disruptions in the Middle East.",
@@ -774,20 +799,6 @@
    "id": "568D2617405C6BF03DA2B7C63512154C",
    "provider": "Bigdata.com",
    "sentiment": -0.5
-  },
-  {
-   "title": "Oil rebounds slightly but remains near four-month lows",
-   "source": "RTE Ireland",
-   "summary": "\"When the risk of renewed supply disruptions is weighed against the anticipated global stock build pencilled in for 2027, the latter wins out, for now,\" said PVM oil analyst Tamas Varga.",
-   "body": "\"When the risk of renewed supply disruptions is weighed against the anticipated global stock build pencilled in for 2027, the latter wins out, for now,\" said PVM oil analyst Tamas Varga. An unexpected drawdown in US crude inventories also supported prices. US crude inventories fell by 1.43 million barrels in the week ended December 11, sources said, citing data from the American Petroleum Institute. Analysts polled by Reuters had expected an increase. Gasoline stocks rose by 495,000 barrels while distillate inventories gained 255,000 barrels compared with a week earlier, the sources said. However, market gains remained capped by the prospect of weak demand and a forecast surplus in…",
-   "sources": [
-    "https://www.rte.ie/news/business/2026/1216/1603088-world-oil-prices/"
-   ],
-   "publishedAt": "2026-12-16T10:35:15Z",
-   "topic": "Energy",
-   "id": "00AAE1BC7800BC363DA607C46FF93946",
-   "provider": "Bigdata.com",
-   "sentiment": -0.36
   },
   {
    "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Trump Backs Jensen Huang Amid China Chip Probe - HEI, NDSN, PRAX in Focus",
@@ -841,6 +852,20 @@
    "id": "69B027BA35C5D4F2DC5D2614A383E5A7",
    "provider": "Bigdata.com",
    "sentiment": -0.44
+  },
+  {
+   "title": "Argus offers insights into what may surprise commodity markets in 2027",
+   "source": "Morningstar",
+   "summary": "At the same time, biofuels blending requirements keep rising, and electrification has accelerated in European car fleets, depressing demand.",
+   "body": "At the same time, biofuels blending requirements keep rising, and electrification has accelerated in European car fleets, depressing demand. The Dangote refinery in Nigeria is running at its hardest ever, turning the country into a net gasoline exporter. And macroeconomic factors are bearish - European currencies are weakening, and interest rates are on the rise. Crack spreads could therefore be so bad that another European refinery decides to close. The picture is somewhat different on the other side of the Atlantic. US refiners are likely to go into heavy maintenance at the start of the year. Work was delayed by many for as long as possible as refiners cashed in on record margins after…",
+   "sources": [
+    "https://www.morningstar.com/news/pr-newswire/20261216da20942/argus-offers-insights-into-what-may-surprise-commodity-markets-in-2027"
+   ],
+   "publishedAt": "2026-12-16T09:18:06Z",
+   "topic": "Energy",
+   "id": "1E225D8CD1202A73A696D5E3A09A37E5",
+   "provider": "Bigdata.com",
+   "sentiment": -0.55
   },
   {
    "title": "Reporting the Truth Is Getting More Dangerous",
@@ -966,20 +991,6 @@
    "sentiment": -0.54
   },
   {
-   "title": "Oil prices edge higher on US inventory draw",
-   "source": "AOL.com",
-   "summary": "Brent futures rose 41 cents, or 0.49%,to $83.58 a barrel as of 0134 GMT, while US West Texas Intermediate futures rose 26 cents, or 0.34%, to $76.34.",
-   "body": "Brent futures rose 41 cents, or 0.49%,to $83.58 a barrel as of 0134 GMT, while US West Texas Intermediate futures rose 26 cents, or 0.34%, to $76.34. US oil inventories fell by 1.43 million barrels in the week ended December 11, sources said, citing data from the American Petroleum Institute. Gasoline stocks rose by 495,000 barrels, while distillate inventories rose by 255,000 barrels, compared with a week earlier, the sources said. Analysts polled by Reuters had expected a build in US oil inventories. Market gains remained capped by the prospect of weak demand and a forecast surplus in supply, analysts said. \"Although ongoing disruptions in the Middle East and Russia pose upside risks,…",
-   "sources": [
-    "https://www.aol.com/articles/oil-prices-edge-higher-us-015956000.html"
-   ],
-   "publishedAt": "2026-12-16T02:16:48Z",
-   "topic": "Energy",
-   "id": "ED1C50CDC2EA5C7395FED4A269A2F74B",
-   "provider": "Bigdata.com",
-   "sentiment": -0.38
-  },
-  {
    "title": "Dems ‘Sure as Hell Better’ Vote to End Iran War, Says Chris Van Hollen",
    "source": "Zeteo",
    "summary": "Progressive Senator Chris Van Hollen speaks to Mehdi about the Eisenkot government, losing the leadership race to Chuck Schumer, and whether he’s again considering a 2028 presidential run.",
@@ -988,17 +999,6 @@
     "https://zeteo.com/p/van-hollen-iran-war-schumer"
    ],
    "publishedAt": "2026-12-16T02:00:56Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "A Republican Told Us to ‘Drop Dead’ – and Proved Why DC Needs Zeteo",
-   "source": "Zeteo",
-   "summary": "A congressman harassed Prem so he would stop doing his job as a journalist",
-   "body": "A congressman harassed Prem so he would stop doing his job as a journalist. Help us fight back against this kind of intimidation.",
-   "sources": [
-    "https://zeteo.com/p/a-republican-told-us-to-drop-dead"
-   ],
-   "publishedAt": "2026-12-15T21:01:18Z",
    "topic": "Independent"
   },
   {
