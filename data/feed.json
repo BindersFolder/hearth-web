@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T09:17:04Z",
+ "updatedAt": "2026-12-17T09:32:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,19 +23,19 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
    "price": 479.43,
-   "changePct": 0.59,
-   "prevClose": 476.61,
+   "changePct": -0.18,
+   "prevClose": 480.29,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,19 +47,19 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
    "price": 72.35,
-   "changePct": -0.99,
-   "prevClose": 73.07,
+   "changePct": 0.05,
+   "prevClose": 72.3135,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "XLY",
@@ -107,44 +107,44 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 44893.4609,
-   "changePct": 2.07,
+   "price": 45074.0898,
+   "changePct": 2.48,
    "prevClose": 43982.3281,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1404.55,
-   "changePct": 3.37,
+   "price": 1413.01,
+   "changePct": 4.0,
    "prevClose": 1358.7,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 79.51,
-   "changePct": -0.51,
+   "price": 79.35,
+   "changePct": -0.71,
    "prevClose": 79.92,
    "high52": 119.48,
    "low52": 55.76,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -161,13 +161,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 86.16,
-   "changePct": -0.28,
+   "price": 85.95,
+   "changePct": -0.52,
    "prevClose": 86.4,
    "high52": 126.1,
    "low52": 59.41,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -184,12 +184,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 35.26,
-   "changePct": 0.8,
+   "price": 35.18,
+   "changePct": 0.57,
    "prevClose": 34.98,
-   "note": "Gasoline 23.04 · Diesel 59.69",
+   "note": "Gasoline 23.03 · Diesel 59.48",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.895,
-   "changePct": -0.97,
+   "price": 3.883,
+   "changePct": -1.27,
    "prevClose": 3.933,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4417,
-   "changePct": -0.47,
+   "price": 2.4375,
+   "changePct": -0.64,
    "prevClose": 2.4532,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3144,
-   "changePct": 0.41,
+   "price": 3.3054,
+   "changePct": 0.13,
    "prevClose": 3.301,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "DIESEL",
@@ -272,11 +272,11 @@
    "group": "Pump",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3793,
-   "changePct": -0.51,
-   "note": "Week ago 3.4609 · Year ago 2.9066",
+   "price": 3.3662,
+   "changePct": -0.39,
+   "note": "Week ago 3.4631 · Year ago 2.9053",
    "source": "AAA",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -284,11 +284,11 @@
    "group": "Pump",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.6837,
-   "changePct": -0.52,
-   "note": "Week ago 3.7866 · Year ago 3.0949",
+   "price": 3.6629,
+   "changePct": -0.56,
+   "note": "Week ago 3.769 · Year ago 3.0882",
    "source": "AAA",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -296,11 +296,11 @@
    "group": "Pump",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 5.1868,
-   "changePct": -0.57,
-   "note": "Week ago 5.4111 · Year ago 3.6414",
+   "price": 5.1468,
+   "changePct": -0.77,
+   "note": "Week ago 5.375 · Year ago 3.6416",
    "source": "AAA",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -308,50 +308,50 @@
    "group": "Pump",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 5.8644,
-   "changePct": -0.38,
-   "note": "Week ago 5.9847 · Year ago 3.9186",
+   "price": 5.8359,
+   "changePct": -0.49,
+   "note": "Week ago 5.9667 · Year ago 3.9181",
    "source": "AAA",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3694.8,
-   "changePct": -0.01,
+   "price": 3698.3999,
+   "changePct": 0.08,
    "prevClose": 3695.3,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.355,
-   "changePct": 0.72,
+   "price": 43.435,
+   "changePct": 0.91,
    "prevClose": 43.045,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.465,
-   "changePct": 0.9,
+   "price": 5.4665,
+   "changePct": 0.92,
    "prevClose": 5.4165,
    "high52": 6.83,
    "low52": 5.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "US10Y",
@@ -364,32 +364,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.345,
-   "changePct": -0.13,
+   "price": 106.263,
+   "changePct": -0.21,
    "prevClose": 106.486,
    "high52": 106.65,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 22.36,
+   "price": 22.23,
    "changePct": null,
    "prevClose": 23.75,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T09:17:04Z"
+   "asOf": "2026-12-17T09:32:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -755,6 +755,28 @@
  },
  "news": [
   {
+   "title": "Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota",
+   "source": "The Intercept",
+   "summary": "Local authorities couldn’t make a decision on charging Raymundo Gutierrez because the feds didn’t share information",
+   "body": "Local authorities couldn’t make a decision on charging Raymundo Gutierrez because the feds didn’t share information. A new bill in Congress would make them.",
+   "sources": [
+    "https://theintercept.com/2026/12/17/alex-pretti-charges-raymundo-gutierrez/"
+   ],
+   "publishedAt": "2026-12-17T09:30:00Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "CUNY Fired Prof After She Received $5 Donation for Pro-Palestine Pamphlet, Says Union",
+   "source": "The Intercept",
+   "summary": "“The idea that’s a fireable offense is wild and totally disproportionate,” said the union head, accusing CUNY of employing McCarthyite tactics.",
+   "body": "“The idea that’s a fireable offense is wild and totally disproportionate,” said the union head, accusing CUNY of employing McCarthyite tactics.",
+   "sources": [
+    "https://theintercept.com/2026/12/17/cuny-professor-fired-palestine/"
+   ],
+   "publishedAt": "2026-12-17T09:00:00Z",
+   "topic": "Independent"
+  },
+  {
    "title": "Union Bancaire Privee UBP SA - UBP House View - December 2026",
    "source": "PubT",
    "summary": "Changes in political majorities in many countries The political landscape shifted in 2026, with new majorities taking office in several countries.",
@@ -951,17 +973,6 @@
    "sentiment": 0.28
   },
   {
-   "title": "U.S. Military May Have Used Civilians as Human Shields During Iran War",
-   "source": "The Intercept",
-   "summary": "A report details a “new doctrine” of hiding U.S",
-   "body": "A report details a “new doctrine” of hiding U.S. personnel in hotels and office buildings, exposing locals to grave danger.",
-   "sources": [
-    "https://theintercept.com/2026/12/16/iran-us-military-civilian-human-shields/"
-   ],
-   "publishedAt": "2026-12-17T00:01:00Z",
-   "topic": "Independent"
-  },
-  {
    "title": "Ex-Israeli Prime Minister vs. Mehdi: Most HEATED Zeteo Interview of the Year",
    "source": "Zeteo",
    "summary": "Mehdi challenges an angry Ehud Olmert on Israel’s new government, Gaza’s genocide, and his own former government killing civilians in Gaza.",
@@ -992,17 +1003,6 @@
     "https://zeteo.com/p/a-neo-nazi-terrorized-a-mosque-maga"
    ],
    "publishedAt": "2026-12-16T17:24:58Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Leading Abortion Group Rejects Democrats’ Plan to Restore Roe “Status Quo”",
-   "source": "The Intercept",
-   "summary": "A group of abortion providers argues that the Democrats’ signature effort to enshrine the protections of Roe v",
-   "body": "A group of abortion providers argues that the Democrats’ signature effort to enshrine the protections of Roe v. Wade doesn’t go far enough.",
-   "sources": [
-    "https://theintercept.com/2026/12/16/abortion-democrats-roe-wade-womens-health/"
-   ],
-   "publishedAt": "2026-12-16T16:30:00Z",
    "topic": "Independent"
   },
   {
