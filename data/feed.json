@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T14:02:05Z",
+ "updatedAt": "2026-12-17T14:17:06Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "XLY",
@@ -107,44 +107,44 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 45429.4102,
-   "changePct": 3.29,
+   "price": 45323.7305,
+   "changePct": 3.05,
    "prevClose": 43982.3281,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1443.9,
-   "changePct": 6.27,
+   "price": 1444.8,
+   "changePct": 6.34,
    "prevClose": 1358.7,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 80.39,
-   "changePct": 0.59,
+   "price": 80.63,
+   "changePct": 0.89,
    "prevClose": 79.92,
    "high52": 119.48,
    "low52": 55.76,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -154,20 +154,20 @@
    "price": 77.73,
    "changePct": -1.8,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-17T13:10:12Z"
+   "asOf": "2026-12-17T14:10:18Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 86.96,
-   "changePct": 0.65,
+   "price": 87.17,
+   "changePct": 0.89,
    "prevClose": 86.4,
    "high52": 126.1,
    "low52": 59.41,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -177,19 +177,19 @@
    "price": 83.33,
    "changePct": -1.1,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-17T13:10:12Z"
+   "asOf": "2026-12-17T14:10:18Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.9,
-   "changePct": -0.23,
+   "price": 34.6,
+   "changePct": -1.09,
    "prevClose": 34.98,
-   "note": "Gasoline 22.51 · Diesel 59.66",
+   "note": "Gasoline 22.19 · Diesel 59.42",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.71,
-   "changePct": -5.67,
+   "price": 3.713,
+   "changePct": -5.59,
    "prevClose": 3.933,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4501,
-   "changePct": -0.13,
+   "price": 2.4481,
+   "changePct": -0.21,
    "prevClose": 2.4532,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3345,
-   "changePct": 1.01,
+   "price": 3.3346,
+   "changePct": 1.02,
    "prevClose": 3.301,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "DIESEL",
@@ -239,10 +239,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.35,
-   "changePct": 2.8,
+   "price": 3.34,
+   "changePct": 2.5,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-17T13:10:12Z"
+   "asOf": "2026-12-17T14:10:18Z"
   },
   {
    "symbol": "JET",
@@ -253,7 +253,7 @@
    "price": 2.71,
    "changePct": -1.1,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-17T13:10:12Z"
+   "asOf": "2026-12-17T14:10:18Z"
   },
   {
    "symbol": "PROPANE",
@@ -264,7 +264,7 @@
    "price": 0.94,
    "changePct": -2.1,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-17T13:10:12Z"
+   "asOf": "2026-12-17T14:10:18Z"
   },
   {
    "symbol": "US-REG",
@@ -276,7 +276,7 @@
    "changePct": -0.39,
    "note": "Week ago 3.4631 · Year ago 2.9053",
    "source": "AAA",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.56,
    "note": "Week ago 3.769 · Year ago 3.0882",
    "source": "AAA",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.77,
    "note": "Week ago 5.375 · Year ago 3.6416",
    "source": "AAA",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,46 +312,46 @@
    "changePct": -0.49,
    "note": "Week ago 5.9667 · Year ago 3.9181",
    "source": "AAA",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3694.7,
-   "changePct": -0.02,
+   "price": 3687.3999,
+   "changePct": -0.21,
    "prevClose": 3695.3,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.595,
-   "changePct": 1.28,
+   "price": 43.54,
+   "changePct": 1.15,
    "prevClose": 43.045,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.4395,
-   "changePct": 0.42,
+   "price": 5.437,
+   "changePct": 0.38,
    "prevClose": 5.4165,
    "high52": 6.83,
    "low52": 5.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "US10Y",
@@ -364,32 +364,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.189,
-   "changePct": -0.28,
+   "price": 106.306,
+   "changePct": -0.17,
    "prevClose": 106.486,
    "high52": 106.65,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 22.22,
+   "price": 22.09,
    "changePct": null,
    "prevClose": 23.75,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-17T14:02:05Z"
+   "asOf": "2026-12-17T14:17:06Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -399,7 +399,7 @@
    "changePct": null,
    "note": "Extreme fear",
    "source": "Stocklake",
-   "asOf": "2026-12-17T13:10:12Z"
+   "asOf": "2026-12-17T14:10:18Z"
   }
  ],
  "weather": {
@@ -762,18 +762,60 @@
  },
  "news": [
   {
-   "title": "Crisis everywhere: Priyanka tears into BJP over US tariffs, donation 'theft'",
-   "source": "Press Trust of India",
-   "summary": "Crisis everywhere: Priyanka tears into BJP over US tariffs, donation 'theft'",
-   "body": "Crisis everywhere: Priyanka tears into BJP over US tariffs, donation 'theft'",
+   "title": "BBC Pick of the stats: Wrexham v QPR",
+   "source": "Yahoo! News",
+   "summary": "Trump vetoes Epstein files transparency bill minutes before deadline US President Donald Trump vetoed a bill that would have forced the release of more files on Jeffrey Epstein minutes before it was due to become law…",
+   "body": "Trump vetoes Epstein files transparency bill minutes before deadline US President Donald Trump vetoed a bill that would have forced the release of more files on Jeffrey Epstein minutes before it was due to become law on Thursday, sparking fury among lawmakers who said they would vote on overriding his decision. Trump's decision immediately drew criticism from across the political divide, forcing a potentially damaging showdown with lawmakers who had overwhelmingly approved the bill 419-4 in the House and unanimously in the Senate. France's Macron revives plan to ban social media for under-15s PARIS, Dec 17 () - French President Emmanuel Macron said on Thursday that his government will…",
    "sources": [
-    "https://www.ptinews.com/story/national/Crisis-everywhere-Priyanka-tears-into-BJP-over-US-tariffs-donation-theft/4366860"
+    "https://malaysia.news.yahoo.com/pick-stats-wrexham-v-qpr-132623114.html"
    ],
-   "publishedAt": "2026-12-17T12:50:43Z",
+   "publishedAt": "2026-12-17T13:42:59Z",
    "topic": "World",
-   "id": "80A14922DFCD45D655A7CDF988840600",
+   "id": "B56642486CB5883D7661943E5DA6E6D0",
    "provider": "Bigdata.com",
-   "sentiment": -0.57
+   "sentiment": -0.72
+  },
+  {
+   "title": "Why your gas bill still stings, despite cheaper oil",
+   "source": "IdahoStatesman.com",
+   "summary": "Wars in the Middle East have disrupted crude oil supplies, while Ukrainian drone strikes on Russian refineries and Iranian attacks in the Persian Gulf affected global refining capacity, the Dallas Fed reported.",
+   "body": "Wars in the Middle East have disrupted crude oil supplies, while Ukrainian drone strikes on Russian refineries and Iranian attacks in the Persian Gulf affected global refining capacity, the Dallas Fed reported. More Oil Coverage: Happy Holidays! Fuel prices are diving, for now Chevron CEO sends stark warning about future fuel prices Citi sees ExxonMobil's growth spurt fading after 2030 Because of that, international buyers are relying more on U.S. fuel exports, which has led U.S. refineries to run close to their limits. According to Energy Information Administration (EIA) data, U.S. refinery utilization hit 97.5% to 97.8% in late November and early December 2026. \"We've never seen U.S.…",
+   "sources": [
+    "https://www.idahostatesman.com/news/business/article318602432.html"
+   ],
+   "publishedAt": "2026-12-17T13:41:50Z",
+   "topic": "Energy",
+   "id": "FA7A3B7EBE052FCF7F51C1D5E26B7CA7",
+   "provider": "Bigdata.com",
+   "sentiment": -0.49
+  },
+  {
+   "title": "Siebert Financial Corporation - The Economy's Check-Engine Light Is On. The Fed Is Still Driving.",
+   "source": "PubT",
+   "summary": "Now, the engine.",
+   "body": "Now, the engine. Seventy-five minutes earlier, at 8:30, the Census Bureau gave us retail sales for November. The headline was flat. Sounds like the light was correct then. Not so fast. You know I love the fine print-let's have a look. Sales at gas stations fell 5.3%, and they fell because the price of gasoline came down. Spending less to fill your tank is not weakness, my friends. It is a raise. So economists strip out the noisy parts and look at what they call the control group (the slice of retail sales that feeds into GDP-it leaves out autos, gasoline, building materials and restaurants). That number ROSE 0.7%. Economists were expecting 0.4%. And this was November, with the holiday…",
+   "sources": [
+    "https://blog.siebert.com/the-economys-check-engine-light-is-on.-the-fed-is-still-driving"
+   ],
+   "publishedAt": "2026-12-17T13:16:50Z",
+   "topic": "Energy",
+   "id": "C5F321548EDC66614A3158DAEC2418D6",
+   "provider": "Bigdata.com",
+   "sentiment": -0.08
+  },
+  {
+   "title": "Trump vetoes Epstein files bill, rejecting bipartisan demands for more transparency",
+   "source": "NBC Washington DC",
+   "summary": "Trump's veto may not stand for long.",
+   "body": "Trump's veto may not stand for long. The House will immediately turn to an override of Trump's veto Thursday morning when members come into session. President Donald Trump on Wednesday vetoed a bill that had sought to compel his administration to release more records on Jeffrey Epstein, refusing to bow for a second time to bipartisan demands for further transparency around the convicted sex offender and former friend. Trump's veto may not stand for long. The House will immediately turn to an override of Trump's veto Thursday morning when members come into session. The Senate may quickly follow suit, ensuring the bill becomes law. If successful, it will be the first override of a Trump…",
+   "sources": [
+    "https://www.nbcwashington.com/news/national-international/trump-veto-jeffrey-epstein-files-bill/4197280/"
+   ],
+   "publishedAt": "2026-12-17T13:08:23Z",
+   "topic": "World",
+   "id": "D992EF70B655B712B250EA76846235F7",
+   "provider": "Bigdata.com",
+   "sentiment": -0.42
   },
   {
    "title": "Natural Gas reaches fresh weekly lows below $3.30",
@@ -899,20 +941,6 @@
    "sentiment": -0.2
   },
   {
-   "title": "Gas Prices Are Lower, but Still Unseasonably High",
-   "source": "News Break",
-   "summary": "(This content was created with the help of AI .",
-   "body": "(This content was created with the help of AI . Gas is getting cheaper, but don't mistake it for cheap. The national average for regular gasoline has slid to about $3.40 a gallon, its lowest point since early March, as US crude prices have dropped roughly 25% since late October to around $76 a barrel. Analysts say Democrats' midterm gains may limit President Trump's scope to escalate the Iran conflict, helping ease crude prices, and global forecasters now see an oil surplus building as Persian Gulf exports recover, CNBC reports. Still, drivers aren't exactly celebrating. Mid-December pump prices are the highest on record, about 50 cents above last year. Diesel has fallen to roughly $5.22…",
-   "sources": [
-    "https://www.newsbreak.com/newser-363861062/5072474809644-gas-prices-are-lower-but-still-unseasonably-high"
-   ],
-   "publishedAt": "2026-12-17T08:36:59Z",
-   "topic": "Energy",
-   "id": "1C8A864DB899446B6A3C24DFE96072E5",
-   "provider": "Bigdata.com",
-   "sentiment": -0.35
-  },
-  {
    "title": "G20 takeaways: AI anxiety, Putin's virtual return, Trump-branded diplomacy, rekindled Xi bromance",
    "source": "News Break",
    "summary": "Concerns about artificial intelligence drove much of the discussions, revealing a divide between Europe and the U.S.",
@@ -925,20 +953,6 @@
    "id": "88533505C64D9DA7CDE4A8A2523EA23C",
    "provider": "Bigdata.com",
    "sentiment": -0.31
-  },
-  {
-   "title": "Five things to expect in 2027 Five things to expect in 2027",
-   "source": "Republica",
-   "summary": "FRANCE, Dec 17: Things are set to heat up in 2027.",
-   "body": "FRANCE, Dec 17: Things are set to heat up in 2027. From rising temperatures to Democratic control of the US Congress to another total solar eclipse, here are five events to look out for in the coming year. El Nino in a hotter world - The current El Nino warming pattern is the strongest ever observed, according to the World Meteorological Organization, and is expected to push temperatures to new record highs next year. El Nino is a naturally occurring weather phenomenon that emerges from the Pacific approximately every two to seven years. It shifts global rain patterns and brings higher temperatures to much of the planet. This year's El Nino has already affected maize in central America,…",
-   "sources": [
-    "https://myrepublica.nagariknetwork.com/news/five-things-to-expect-in-2027-30-37.html"
-   ],
-   "publishedAt": "2026-12-17T08:24:35Z",
-   "topic": "World",
-   "id": "E05ED9A726A46C36786C28D9A83686D5",
-   "provider": "Bigdata.com",
-   "sentiment": -0.61
   },
   {
    "title": "Economic & market highlights (Dec 17, 2026)",
@@ -967,20 +981,6 @@
    "id": "2AEB735B4405446F04F3B7CC62A4BBA0",
    "provider": "Bigdata.com",
    "sentiment": 0.15
-  },
-  {
-   "title": "Petrol, Diesel Prices Today (December 17): Check Latest Rates In Delhi, Mumbai, Chennai, Kolkata, Bengaluru",
-   "source": "HDFC Sky",
-   "summary": "Adding to the upward pressure, US crude inventories fell by 2.1 million barrels to 422.5 million barrels in the week ended December 11, according to the Energy Information Administration.",
-   "body": "Adding to the upward pressure, US crude inventories fell by 2.1 million barrels to 422.5 million barrels in the week ended December 11, according to the Energy Information Administration. Analysts had expected inventories to increase by 860,000 barrels. The larger-than-expected drawdown provided further support to prices, suggesting tighter near-term availability in the US market. However, concerns over weakening demand and an anticipated global supply surplus continue to limit the potential for a sustained rally. The International Energy Agency has projected that global oil supply will exceed demand by 2.5 million barrels per day next year, although this is lower than its previous…",
-   "sources": [
-    "https://hdfcsky.com/news/petrol-and-diesel-prices-today-december-17-2026-check-fuel-rates-in-delhi-mumbai-chennai-bengaluru-hyderabad-kolkata-noida"
-   ],
-   "publishedAt": "2026-12-17T05:22:03Z",
-   "topic": "Energy",
-   "id": "76BB3BC4ACF083730564311BCB295515",
-   "provider": "Bigdata.com",
-   "sentiment": -0.47
   },
   {
    "title": "Ex-Israeli Prime Minister vs. Mehdi: Most HEATED Zeteo Interview of the Year",
