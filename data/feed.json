@@ -1,150 +1,150 @@
 {
- "updatedAt": "2026-12-18T16:02:05Z",
+ "updatedAt": "2026-12-18T16:17:06Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 724.88,
-   "changePct": 1.33,
+   "price": 725.665,
+   "changePct": 1.44,
    "prevClose": 715.34,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 672.39,
-   "changePct": 1.7,
+   "price": 673.725,
+   "changePct": 1.9,
    "prevClose": 661.14,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 496.03,
-   "changePct": 1.28,
+   "price": 496.045,
+   "changePct": 1.29,
    "prevClose": 489.74,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 267.34,
-   "changePct": 1.17,
+   "price": 267.03,
+   "changePct": 1.05,
    "prevClose": 264.25,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 71.9601,
-   "changePct": -1.34,
+   "price": 72.085,
+   "changePct": -1.17,
    "prevClose": 72.9348,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 276.87,
-   "changePct": 1.73,
+   "price": 277.405,
+   "changePct": 1.93,
    "prevClose": 272.15,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 295.625,
-   "changePct": 4.89,
+   "price": 296.1,
+   "changePct": 5.06,
    "prevClose": 281.83,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 113.78,
-   "changePct": 2.39,
+   "price": 113.8,
+   "changePct": 2.41,
    "prevClose": 111.12,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 117.835,
-   "changePct": 2.15,
+   "price": 118.03,
+   "changePct": 2.31,
    "prevClose": 115.36,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 45318.6406,
-   "changePct": 1.22,
+   "price": 45244.5391,
+   "changePct": 1.06,
    "prevClose": 44771.1406,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1493.3,
-   "changePct": 4.03,
+   "price": 1490.26,
+   "changePct": 3.82,
    "prevClose": 1435.4,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 81.3,
-   "changePct": 0.91,
+   "price": 81.26,
+   "changePct": 0.86,
    "prevClose": 80.57,
    "high52": 119.48,
    "low52": 55.76,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -154,20 +154,20 @@
    "price": 77.73,
    "changePct": -1.8,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-18T15:10:28Z"
+   "asOf": "2026-12-18T16:10:37Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 88.33,
-   "changePct": 1.01,
+   "price": 88.22,
+   "changePct": 0.88,
    "prevClose": 87.45,
    "high52": 126.1,
    "low52": 59.41,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -177,19 +177,19 @@
    "price": 83.33,
    "changePct": -1.1,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-18T15:10:28Z"
+   "asOf": "2026-12-18T16:10:37Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.62,
-   "changePct": -1.06,
+   "price": 34.91,
+   "changePct": -0.23,
    "prevClose": 34.99,
-   "note": "Gasoline 22.47 · Diesel 58.93",
+   "note": "Gasoline 22.55 · Diesel 59.65",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.59,
-   "changePct": -0.61,
+   "price": 3.595,
+   "changePct": -0.47,
    "prevClose": 3.612,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4708,
-   "changePct": 0.77,
+   "price": 2.4716,
+   "changePct": 0.8,
    "prevClose": 2.4519,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3387,
-   "changePct": -0.36,
+   "price": 3.3549,
+   "changePct": 0.12,
    "prevClose": 3.3508,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "DIESEL",
@@ -239,10 +239,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.33,
-   "changePct": -0.3,
+   "price": 3.34,
+   "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-18T15:10:28Z"
+   "asOf": "2026-12-18T16:10:37Z"
   },
   {
    "symbol": "JET",
@@ -253,7 +253,7 @@
    "price": 2.71,
    "changePct": -1.1,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-18T15:10:28Z"
+   "asOf": "2026-12-18T16:10:37Z"
   },
   {
    "symbol": "PROPANE",
@@ -264,7 +264,7 @@
    "price": 0.94,
    "changePct": -2.1,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-18T15:10:28Z"
+   "asOf": "2026-12-18T16:10:37Z"
   },
   {
    "symbol": "US-REG",
@@ -276,7 +276,7 @@
    "changePct": -0.19,
    "note": "Week ago 3.4514 · Year ago 2.8956",
    "source": "AAA",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.46,
    "note": "Week ago 3.7551 · Year ago 3.0827",
    "source": "AAA",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.74,
    "note": "Week ago 5.3377 · Year ago 3.635",
    "source": "AAA",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,94 +312,94 @@
    "changePct": -0.33,
    "note": "Week ago 5.9439 · Year ago 3.9147",
    "source": "AAA",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3652.7,
-   "changePct": -1.03,
+   "price": 3654.3999,
+   "changePct": -0.99,
    "prevClose": 3690.8,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 42.585,
-   "changePct": -0.7,
+   "price": 42.565,
+   "changePct": -0.75,
    "prevClose": 42.885,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.4445,
-   "changePct": -0.17,
+   "price": 5.4455,
+   "changePct": -0.16,
    "prevClose": 5.454,
    "high52": 6.83,
    "low52": 5.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 4.987,
-   "changePct": 0.32,
+   "price": 4.985,
+   "changePct": 0.28,
    "prevClose": 4.971,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.366,
-   "changePct": 0.38,
+   "price": 106.381,
+   "changePct": 0.39,
    "prevClose": 105.968,
    "high52": 106.65,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 18.71,
+   "price": 18.39,
    "changePct": null,
    "prevClose": 20.39,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T16:02:05Z"
+   "asOf": "2026-12-18T16:17:06Z"
   },
   {
    "symbol": "FEAR_GREED",
    "name": "Fear & Greed",
    "group": "Macro",
-   "price": 33.6,
+   "price": 40.7,
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-18T15:10:28Z"
+   "asOf": "2026-12-18T16:10:37Z"
   }
  ],
  "weather": {
@@ -762,6 +762,34 @@
  },
  "news": [
   {
+   "title": "U.S. Stocks Extending Recent Upward Trend",
+   "source": "RTTNews",
+   "summary": "After showing a lack of direction early in the session, stocks have moved mostly higher over the course of the trading day on Friday.",
+   "body": "After showing a lack of direction early in the session, stocks have moved mostly higher over the course of the trading day on Friday. The major averages have all moved to the upside, extending the strong upward move seen over the two previous sessions. The major averages have reached new highs for the session in recent trading. The Dow is up 558.94 points or 1.1 percent at 49,532.73, the Nasdaq is up 210.01 points or 0.9 percent at 24,630.18 and the S&P 500 is up 67.28 points or 0.9 percent at 7,263.88. This article is available exclusively to RTT Biotech Investor and Intelligent Investor subscribers. Start Free Trial FREE 7-Day Trial - No Payment Required",
+   "sources": [
+    "https://www.rttnews.com/3724461/u-s-stocks-extending-recent-upward-trend.aspx"
+   ],
+   "publishedAt": "2026-12-18T15:58:13Z",
+   "topic": "Markets",
+   "id": "A5F6DC1943E66E54D605A585C631D0A0",
+   "provider": "Bigdata.com",
+   "sentiment": 0.51
+  },
+  {
+   "title": "Dollar Firms on Hawkish Fed President Williams",
+   "source": "Bloomington Livestock Exchange",
+   "summary": "The dollar index (DXY00) is up by +0.32% today.",
+   "body": "The dollar index (DXY00) is up by +0.32% today. The dollar is moving higher today on hawkish comments from New York Fed President John Williams, who said interest rates will likely need to rise to keep the US economy in balance. The dollar added to its gains today after the University of Michigan US Dec consumer sentiment index was revised upward to a 10-month high. Today's gains in the dollar are limited by the wider-than-expected US Q3 current account balance and the larger-than-expected decline in Nov leading indicators. The US Q3 current account balance ran a deficit of -$361.4 billion, wider than expectations of -$339.0 billion and the largest deficit in 1.5 years. US Nov leading…",
+   "sources": [
+    "https://bloomingtonlivestock.com/news/story/9350948/dollar-firms-on-hawkish-fed-president-williams"
+   ],
+   "publishedAt": "2026-12-18T15:45:58Z",
+   "topic": "Markets",
+   "id": "AE1C5038BCB8917AEC51444E3C068CB4",
+   "provider": "Bigdata.com",
+   "sentiment": -0.06
+  },
+  {
    "title": "Another newborn freezes to death in Gaza; Congress overrides Trump veto of Epstein bill; U.S. strike on Caribbean boat kills three",
    "source": "Drop Site News",
    "summary": "Drop Site Daily: December 18, 2026.",
@@ -773,32 +801,74 @@
    "topic": "Independent"
   },
   {
-   "title": "Be Part Of Something Bigger",
-   "source": "Yahoo! News",
-   "summary": "These are just a handful of the thousands of stories our newsroom brought to readers this year.",
-   "body": "These are just a handful of the thousands of stories our newsroom brought to readers this year. Behind each one are journalists who care deeply about their work and are committed to bringing you stories you might not find anywhere else. Politics: A War Nobody Voted For. A Press That Won't Back Down. We have ambitious plans for 2027. But at a time when the free press is facing extraordinary challenges, we can't take the future of this work for granted. If you've turned to HuffPost throughout the year, we're asking you to stand with us this holiday season. Whether you're becoming a supporter for the first time or making an additional contribution, every act of support brings us closer to…",
+   "title": "US stocks are drifting higher a day after Wall Street's euphoric rally",
+   "source": "ITV.com",
+   "summary": "Outside of tech, Nike fell 4.6% after reporting weaker profit and revenue for the latest quarter than analysts expected.",
+   "body": "Outside of tech, Nike fell 4.6% after reporting weaker profit and revenue for the latest quarter than analysts expected. It also said it still expects its revenue to fall over this full fiscal year from the prior one. Winnebago Industries sank 2.2% after the seller of recreational vehicles likewise fell short of analysts' expectations for profit and revenue in the latest quarter. CEO Michael Happe cited \"macroeconomic uncertainty and softer retail demand\" that's affecting the industry. In the bond market, Treasury yields held relatively steady following their jump from the prior day. The 10-year Treasury yield edged down to 4.98% from 4.99% late Thursday. More modest moves in the oil…",
    "sources": [
-    "https://malaysia.news.yahoo.com/part-something-bigger-144038431.html"
+    "https://www.itv.com/news/2026-12-18/us-stocks-are-drifting-higher-a-day-after-wall-streets-euphoric-rally"
    ],
-   "publishedAt": "2026-12-18T15:00:02Z",
-   "topic": "World",
-   "id": "298D1727F47102CA33ADBA03DCD59C32",
+   "publishedAt": "2026-12-18T15:33:28Z",
+   "topic": "Markets",
+   "id": "D717401C4B3220C254CAB16679B171D4",
    "provider": "Bigdata.com",
-   "sentiment": -0.62
+   "sentiment": -0.22
   },
   {
    "title": "US stocks are drifting in mixed trading after Wall Street's euphoria fades",
-   "source": "Killeen Daily Herald",
-   "summary": "The euphoria that swept Wall Street a day before has faded, and U.S.",
-   "body": "The euphoria that swept Wall Street a day before has faded, and U.S. stocks are drifting in mixed trading NEW YORK (AP) - The euphoria that swept Wall Street a day before has faded, and U.S. stocks are drifting in mixed trading. The S&P 500 edged up by 0.1%, coming off one of its best days of the year. The Dow Jones Industrial Average added 229 points, and the Nasdaq composite slipped 0.1%. Micron Technology was one of the heaviest weights on the market. It's under pressure to perform nearly perfectly after its stock price more than tripled for the year so far coming into the day. Treasury yields held relatively steady in the bond market. THIS IS A UPDATE.",
+   "source": "Central Florida News 13",
+   "summary": "Outside of tech, Nike fell 4.6% after reporting weaker profit and revenue for the latest quarter than analysts expected.",
+   "body": "Outside of tech, Nike fell 4.6% after reporting weaker profit and revenue for the latest quarter than analysts expected. It also said it still expects its revenue to fall over this full fiscal year from the prior one. Winnebago Industries sank 2.2% after the seller of recreational vehicles likewise fell short of analysts' expectations for profit and revenue in the latest quarter. CEO Michael Happe cited \"macroeconomic uncertainty and softer retail demand\" that's affecting the industry. In the bond market, Treasury yields held relatively steady following their jump from the prior day. The 10-year Treasury yield edged down to 4.98% from 4.99% late Thursday. More modest moves in the oil…",
    "sources": [
-    "https://kdhnews.com/news/nation/us-stocks-are-drifting-in-mixed-trading-after-wall-streets-euphoria-fades/article_0f90d2f8-7b6c-54ab-8f54-86d57e6d7e03.html"
+    "http://www.mynews13.com/fl/orlando/ap-top-news/2026/12/18/us-stocks-are-drifting-in-mixed-trading-after-wall-streets-euphoria-fades"
    ],
-   "publishedAt": "2026-12-18T14:50:27Z",
+   "publishedAt": "2026-12-18T15:33:26Z",
    "topic": "Markets",
-   "id": "C669695695D013F2FC53D1A905734B98",
+   "id": "A768C54C16AD1FAC7428D2DA0EEB91EF",
    "provider": "Bigdata.com",
-   "sentiment": -0.07
+   "sentiment": -0.22
+  },
+  {
+   "title": "USA Crude Oil Stocks Drop Over 2MM Barrels Week on Week",
+   "source": "Rigzone",
+   "summary": "Over the past four weeks, total product supplied averaged 20.6 million barrels per day, \"up 0.4 percent year over year,\" the EIA pointed out.",
+   "body": "Over the past four weeks, total product supplied averaged 20.6 million barrels per day, \"up 0.4 percent year over year,\" the EIA pointed out. \"The four-week average for gasoline product supplied decreased 0.6 percent year over year to 8.6 million barrels per day, while the four-week average for distillate product supplied increased 2.0 percent to 3.8 million barrels per day,\" it added. \"The four-week average for jet fuel product supplied decreased 1.9 percent year over year,\" the EIA continued. In commentary sent to Rigzone following the publication of the EIA's latest weekly petroleum status report, David Russell, Global Head of Market Strategy at TradeStation, highlighted that \"crude…",
+   "sources": [
+    "https://www.rigzone.com/news/usa_crude_oil_stocks_drop_over_2mm_barrels_week_on_week-18-dec-2026-185355-article/"
+   ],
+   "publishedAt": "2026-12-18T15:23:49Z",
+   "topic": "Energy",
+   "id": "BB2A7F70FD155065C04839F3E41ED5CE",
+   "provider": "Bigdata.com",
+   "sentiment": -0.24
+  },
+  {
+   "title": "Oil heads for strong weekly gains as Middle East tensions escalate",
+   "source": "Economies.com",
+   "summary": "US inventories and global demand Oil prices drew additional support this week from an unexpected decline in US commercial crude inventories, which fell by 2.1 million barrels to 422.5 million barrels, marking their…",
+   "body": "US inventories and global demand Oil prices drew additional support this week from an unexpected decline in US commercial crude inventories, which fell by 2.1 million barrels to 422.5 million barrels, marking their first weekly decline in six weeks. However, gasoline inventories increased by 3.1 million barrels, while distillate stockpiles rose by approximately 600,000 barrels, reflecting a less encouraging picture for domestic fuel consumption. Concerns over excess global supplies also persist, with global crude inventories estimated to be accumulating at a rate exceeding 1.2 million barrels per day during the fourth quarter. The broader economic environment remains challenging for oil…",
+   "sources": [
+    "https://www.economies.com/commodities/oil-news/oil-heads-for-strong-weekly-gains-as-middle-east-tensions-escalate-51256"
+   ],
+   "publishedAt": "2026-12-18T15:21:48Z",
+   "topic": "Energy",
+   "id": "521F708E957F7A85B518306AADFEFA70",
+   "provider": "Bigdata.com",
+   "sentiment": -0.51
+  },
+  {
+   "title": "Is Trump Planning to Invade Cuba? Havana Prepares for US Attack: Reports | Firstpost America | N18G",
+   "source": "Firstpost",
+   "summary": "In this video, Firstpost explains the rising tensions between the United States and Cuba as President Donald Trump's administration weighs its options over Havana.",
+   "body": "In this video, Firstpost explains the rising tensions between the United States and Cuba as President Donald Trump's administration weighs its options over Havana. With reports of US military planning for a potential operation against Cuba, questions are mounting over a possible American military strike, special operations forces, Guantanamo Bay and Washington's strategy towards the Cuban government. Is Trump considering military intervention, or is this part of a wider campaign of economic pressure and political negotiations? As Cuba strengthens its military defences, the world watches the escalating US-Cuba crisis. Josh Barnes brings you the details on Firstpost America....",
+   "sources": [
+    "https://www.firstpost.com/videos/firstpost-america/is-trump-planning-to-invade-cuba-havana-prepares-for-us-attack-reports-firstpost-america-n18g-vd2416477/"
+   ],
+   "publishedAt": "2026-12-18T15:17:41Z",
+   "topic": "World",
+   "id": "967C67B8BA372D3DF98EAAD4FD729250",
+   "provider": "Bigdata.com",
+   "sentiment": -0.1
   },
   {
    "title": "The Energy Market Is Changing, but Oil and Natural Gas Aren't Going Away",
@@ -829,20 +899,6 @@
    "sentiment": -0.6
   },
   {
-   "title": "Catalysts in Petroleum Refining Market Forecast to Grow from $6.35 Billion (2026) to $8.29 Billion by 2030, Profiling BASF, Honeywell UOP, Johnson Matthey & 18 Other Key Players",
-   "source": "Yahoo! Finance",
-   "summary": "Growing global demand for transportation fuels remains a major market driver.",
-   "body": "Growing global demand for transportation fuels remains a major market driver. Rising passenger travel and freight activity are increasing fuel consumption across road, aviation, and marine transportation networks. Petroleum refining catalysts help producers increase gasoline, diesel, and jet fuel yields, enhance product quality, improve crude oil conversion efficiency, and meet increasingly stringent environmental requirements. Recent fuel consumption data underscores this demand. According to Statistics Canada, net gasoline sales increased by 2.0% from 2022 to reach 41.5 billion litres in 2023. Continued mobility growth, combined with sustained commercial transportation activity, is…",
-   "sources": [
-    "https://finance.yahoo.com/energy/articles/catalysts-petroleum-refining-market-forecast-141800925.html"
-   ],
-   "publishedAt": "2026-12-18T14:29:14Z",
-   "topic": "Energy",
-   "id": "AD5334747C464447CA365E4B7B0E25C0",
-   "provider": "Bigdata.com",
-   "sentiment": 0.67
-  },
-  {
    "title": "Oil Jumps 4%, Rallying 2nd Day in Row on Gulf Attacks",
    "source": "Progressive Farmer",
    "summary": "Barani Krishnan DTN Refined Fuels Market Reporter SECAUCUS, N.J.",
@@ -855,20 +911,6 @@
    "id": "0E5B3975EF5180125DD7BFD19392479A",
    "provider": "Bigdata.com",
    "sentiment": 0.06
-  },
-  {
-   "title": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers",
-   "source": "EUROPE SAYS",
-   "summary": "Wright told Reuters the administration would like to see more crude from the United States, Venezuela and elsewhere in the Western Hemisphere reach China.",
-   "body": "Wright told Reuters the administration would like to see more crude from the United States, Venezuela and elsewhere in the Western Hemisphere reach China. The talks could influence future trade flows, but they do not address the immediate risk to Gulf shipping. Traders will be watching for commercial agreements and cargoes before judging how much oil might move. U.S. Crude Draw Meets Gasoline Build U.S. crude inventories fell by 2.1 million barrels in the week ended December 11, compared with expectations for an 860,000-barrel build in a Reuters poll. Stocks at Cushing, Oklahoma, fell by 257,000 barrels, while net crude imports dropped by 1.69 million barrels per day. The import decline…",
-   "sources": [
-    "https://www.europesays.com/3451880/"
-   ],
-   "publishedAt": "2026-12-18T14:20:49Z",
-   "topic": "Energy",
-   "id": "162085AC60BF249A3C8A0B0E3339110C",
-   "provider": "Bigdata.com",
-   "sentiment": -0.37
   },
   {
    "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
@@ -949,34 +991,6 @@
    "sentiment": -0.33
   },
   {
-   "title": "Lennar Highlights Real Estate Market Woes",
-   "source": "TalkMarkets",
-   "summary": "Lennar's quarterly report says mortgage rates are strangling new home sales, even though new homes are a primary source of housing supply in some markets.",
-   "body": "Lennar's quarterly report says mortgage rates are strangling new home sales, even though new homes are a primary source of housing supply in some markets. What To Watch Today Market Trading Update Yesterday, we discussed the Nasdaq's first \"death cross\" since April 2025 and whether fundamentals are breaking alongside price. Today, let's turn to the other sector carrying the market's anxiety. Money center bank stocks are in a bear market. The question I keep getting is whether JPM, BAC, and GS are cheap enough to own. The damage is real. The KBW Bank Index closed 22.1% below its August 14 record. Eight of the 10 largest U.S. banks are down at least 20%. At Wednesday's close, Goldman sat…",
-   "sources": [
-    "https://talkmarkets.com/article/lennar-highlights-real-estate-market-woes"
-   ],
-   "publishedAt": "2026-12-18T10:19:31Z",
-   "topic": "Markets",
-   "id": "208B07BC258E8D1F89448C8DF557EF57",
-   "provider": "Bigdata.com",
-   "sentiment": -0.6
-  },
-  {
-   "title": "Currency Crunch: U.S. Dollar Still Global Standard, But Doubts Persist",
-   "source": "iHeartRadio",
-   "summary": "Kinney notes that there are legitimate questions facing the long-term economic state of the U.S.",
-   "body": "Kinney notes that there are legitimate questions facing the long-term economic state of the U.S. \"People are doubting the financial stability of the country right now,\" he tells KTRH. \"They're worried about the debt load, inflation, cryptocurrency, China...all of these are weighing heavily on the average consumer.\" Indeed, the growing national debt load alone may be the biggest threat to American currency, with government debt projected to reach more than 100 percent of the economy in a decade. \"We're going to spend money any way the wind blows, and this goes for Republicans, Democrats, Independents, whoever's in charge,\" says Kinney. \"So there has really been no visual fiscal…",
-   "sources": [
-    "https://woai.iheart.com/featured/san-antonios-first-news/content/2026-12-17-currency-crunch-us-dollar-still-global-standard-but-doubts-persist/"
-   ],
-   "publishedAt": "2026-12-18T10:14:38Z",
-   "topic": "Markets",
-   "id": "414E898E034FB4773300EEDF0B21ADB9",
-   "provider": "Bigdata.com",
-   "sentiment": -0.54
-  },
-  {
    "title": "“We Are Killing Kids”: Air Force Member Died by Suicide After Coming Home From Iran War",
    "source": "The Intercept",
    "summary": "The military won’t give his father the suicide note, but the airman had shown signs of profound moral distress.",
@@ -986,20 +1000,6 @@
    ],
    "publishedAt": "2026-12-18T10:00:00Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Stock Market Timer: US Stock Markets Recorded Strong Growth Yesterday",
-   "source": "Ground News",
-   "summary": "The US stock market saw a very solid rebound yesterday, led by the technology sector.",
-   "body": "The US stock market saw a very solid rebound yesterday, led by the technology sector.",
-   "sources": [
-    "https://ground.news/article/stock-market-timer-us-stock-markets-recorded-strong-growth-yesterday"
-   ],
-   "publishedAt": "2026-12-18T08:42:52Z",
-   "topic": "Markets",
-   "id": "6109BE3E8C0C6715771BB7A3378A0E72",
-   "provider": "Bigdata.com",
-   "sentiment": 0.52
   },
   {
    "title": "Mehdi Debunks Israeli Propaganda on Stephen A. Smith’s Show",
