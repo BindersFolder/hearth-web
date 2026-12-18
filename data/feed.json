@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T01:02:06Z",
+ "updatedAt": "2026-12-18T01:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "XLY",
@@ -107,44 +107,44 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 45288.8906,
-   "changePct": 0.52,
+   "price": 45256.5391,
+   "changePct": 0.45,
    "prevClose": 45052.4492,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1454.08,
-   "changePct": 0.43,
+   "price": 1449.86,
+   "changePct": 0.14,
    "prevClose": 1447.88,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 80.6,
-   "changePct": 0.85,
+   "price": 80.46,
+   "changePct": 0.68,
    "prevClose": 79.92,
    "high52": 119.48,
    "low52": 55.76,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -154,20 +154,20 @@
    "price": 77.73,
    "changePct": -1.8,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-18T00:10:13Z"
+   "asOf": "2026-12-18T01:10:14Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 87.36,
-   "changePct": 1.11,
+   "price": 87.39,
+   "changePct": 1.15,
    "prevClose": 86.4,
    "high52": 126.1,
    "low52": 59.41,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -177,19 +177,19 @@
    "price": 83.33,
    "changePct": -1.1,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-18T00:10:13Z"
+   "asOf": "2026-12-18T01:10:14Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.87,
-   "changePct": -0.31,
+   "price": 35.02,
+   "changePct": 0.11,
    "prevClose": 34.98,
-   "note": "Gasoline 22.45 · Diesel 59.71",
+   "note": "Gasoline 22.51 · Diesel 60.04",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.633,
-   "changePct": -7.63,
+   "price": 3.626,
+   "changePct": -7.81,
    "prevClose": 3.933,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4535,
-   "changePct": 0.01,
+   "price": 2.4516,
+   "changePct": -0.07,
    "prevClose": 2.4532,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3408,
-   "changePct": 1.21,
+   "price": 3.3452,
+   "changePct": 1.34,
    "prevClose": 3.301,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -240,9 +240,9 @@
    "unit": "$/gal",
    "decimals": 3,
    "price": 3.34,
-   "changePct": 2.5,
+   "changePct": 0.0,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-18T00:10:13Z"
+   "asOf": "2026-12-18T01:10:14Z"
   },
   {
    "symbol": "JET",
@@ -253,7 +253,7 @@
    "price": 2.71,
    "changePct": -1.1,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-18T00:10:13Z"
+   "asOf": "2026-12-18T01:10:14Z"
   },
   {
    "symbol": "PROPANE",
@@ -264,7 +264,7 @@
    "price": 0.94,
    "changePct": -2.1,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-18T00:10:13Z"
+   "asOf": "2026-12-18T01:10:14Z"
   },
   {
    "symbol": "US-REG",
@@ -276,7 +276,7 @@
    "changePct": -0.39,
    "note": "Week ago 3.4631 · Year ago 2.9053",
    "source": "AAA",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.56,
    "note": "Week ago 3.769 · Year ago 3.0882",
    "source": "AAA",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.77,
    "note": "Week ago 5.375 · Year ago 3.6416",
    "source": "AAA",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,46 +312,46 @@
    "changePct": -0.49,
    "note": "Week ago 5.9667 · Year ago 3.9181",
    "source": "AAA",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3713.3999,
-   "changePct": 0.49,
+   "price": 3714.7,
+   "changePct": 0.52,
    "prevClose": 3695.3,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.51,
-   "changePct": 1.08,
+   "price": 43.365,
+   "changePct": 0.74,
    "prevClose": 43.045,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.4825,
-   "changePct": 1.22,
+   "price": 5.469,
+   "changePct": 0.97,
    "prevClose": 5.4165,
    "high52": 6.83,
    "low52": 5.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -364,20 +364,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.028,
-   "changePct": -0.43,
+   "price": 105.943,
+   "changePct": -0.51,
    "prevClose": 106.486,
    "high52": 106.65,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "VIX",
@@ -389,7 +389,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T01:02:06Z"
+   "asOf": "2026-12-18T01:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -399,7 +399,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-18T00:10:13Z"
+   "asOf": "2026-12-18T01:10:14Z"
   }
  ],
  "weather": {
@@ -760,18 +760,74 @@
  },
  "news": [
   {
+   "title": "A year in milliseconds: 2026 Radar Year in Review",
+   "source": "ITWire",
+   "summary": "By that measure, the U.S.",
+   "body": "By that measure, the U.S. midterm elections drove the year's biggest surge in news reading. On November 4, as results showed Democrats winning the House and the Senate, traffic to news sites rose 95% above normal, nearly three times any other moment. But the Iran war was the story that kept coming back. Six of the 10 biggest news moments were tied to the war, starting with news regarding the first U.S.-Israeli strikes on March 1, which drove a 33% surge. Readers came back for the two-week ceasefire brokered by Pakistan on April 7, Iran naming Mojtaba Khamenei as its new supreme leader on March 9, and the deal to end the war on June 15. U.S. President Donald Trump's State of the Union…",
+   "sources": [
+    "https://itwire.com/guest-articles/guest-opinion/a-year-in-milliseconds-2026-radar-year-in-review"
+   ],
+   "publishedAt": "2026-12-18T00:34:57Z",
+   "topic": "World",
+   "id": "D389243AE9882722C2A20B6588F81776",
+   "provider": "Bigdata.com",
+   "sentiment": -0.15
+  },
+  {
    "title": "Americans reveal what they really think about war with China",
    "source": "MSN (International)",
    "summary": "Tensions between Canada and the United States have reached new highs following the collapse of trade talks between the two countries at the end of August, and outrage with Washington appears to have also trickled…",
    "body": "Tensions between Canada and the United States have reached new highs following the collapse of trade talks between the two countries at the end of August, and outrage with Washington appears to have also trickled down to everyday Canadians. According to the findings, 73% of Democrats preferred de-escalation through diplomacy, while just 29% of Republicans reported the same. Just 7% of Democrats wanted the US to build up its military strength in Asia, whereas 37% of Republicans supported this plan. Whether the United States will ultimately have a showdown with China has yet to be seen. According to the findings, 73% of Democrats preferred de-escalation through diplomacy, while just 29% of…",
    "sources": [
-    "https://www.msn.com/en-xl/news/other/americans-reveal-what-they-really-think-about-war-with-china/ss-AA2jKoow"
+    "https://www.msn.com/en-gb/news/other/americans-reveal-what-they-really-think-about-war-with-china/ss-AA2jK1Wr"
    ],
-   "publishedAt": "2026-12-18T00:03:47Z",
+   "publishedAt": "2026-12-18T00:08:26Z",
    "topic": "World",
-   "id": "4344E476BD5F2C7397AA442FAD33E1FA",
+   "id": "6D14618DB6700C105095B016BB9CA15E",
    "provider": "Bigdata.com",
    "sentiment": -0.21
+  },
+  {
+   "title": "Oil Price Forecast: Eight Tankers Hit, Brent Still Under $90",
+   "source": "TalkMarkets",
+   "summary": "The reason to care about a three dollar move in crude is what it does four links down.",
+   "body": "The reason to care about a three dollar move in crude is what it does four links down. Inflation first. November's core producer prices rose 0.4% against 0.2% expected, and retail sales were flat only because gasoline fell about 11% and pulled service station receipts down 5.3%. The energy line has been flattering the headline for two months. Brent is now roughly 7% above Tuesday's close, so that flattering line starts to reverse within weeks. The dollar next. The dollar index reached 106.59 on Wednesday, its highest since March 2025, then slipped about 0.4% on Thursday as traders took some profit. Fed funds futures put an 83% probability on a 25 basis point hike in January, according to…",
+   "sources": [
+    "https://talkmarkets.com/article/oil-price-forecast-eight-tankers-hit-brent-still-under-90"
+   ],
+   "publishedAt": "2026-12-18T00:05:17Z",
+   "topic": "Energy",
+   "id": "31100F6A25B02E3416D3BA4885169FB4",
+   "provider": "Bigdata.com",
+   "sentiment": -0.31
+  },
+  {
+   "title": "US stocks notch best day since Huang's reinstatement",
+   "source": "Moneycontrol.com",
+   "summary": "Investors also parsed data about initial jobless claims, which fell in the week through Dec.",
+   "body": "Investors also parsed data about initial jobless claims, which fell in the week through Dec. 12 to a historic low, pointing to resilience in the labor market. However, the numbers also came after a wave of cyberattacks prompted several states to pull their systems offline, disrupting applications and payments for some out-of-work Americans. Further economic data showed US construction starts of new homes fell in November and building permits slid to the lowest since 2020. Stock markets elsewhere joined in the euphoria in US equities, with Europe's Stoxx 600 snapping a five-day losing streak and Asian equities rising by the most this month. Bonds retreated as haven demand ebbed. The US…",
+   "sources": [
+    "https://www.moneycontrol.com/news/business/markets/us-stocks-notch-best-day-since-huang-s-reinstatement-14106569.html"
+   ],
+   "publishedAt": "2026-12-18T00:04:58Z",
+   "topic": "Markets",
+   "id": "9815CA9952946E92425BE183FC1E1FB0",
+   "provider": "Bigdata.com",
+   "sentiment": -0.62
+  },
+  {
+   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto | BBC News",
+   "source": "Central Charts",
+   "summary": "Interested in global news with an impartial perspective?",
+   "body": "Interested in global news with an impartial perspective? Want to see behind-the-scenes footage directly from the front-line? Our YouTube channel has all this and more, bringing you specially selected clips from the world's most trusted news source.",
+   "sources": [
+    "https://www.centralcharts.com/en/news/5905266-new-epstein-files-bill-becomes-law-after-us-congress-overrides-trump-veto-bbc-news"
+   ],
+   "publishedAt": "2026-12-18T00:01:44Z",
+   "topic": "World",
+   "id": "3818FDB8CBDEE3B28C43EA77CE4FF1D8",
+   "provider": "Bigdata.com",
+   "sentiment": 0.05
   },
   {
    "title": "Stocks notch best day since Huang's reinstatement",
@@ -825,20 +881,6 @@
    "id": "091D4CE8BE2BC5CE4D397851EE2F947D",
    "provider": "Bigdata.com",
    "sentiment": -0.49
-  },
-  {
-   "title": "Recap 2026: The Year in Crude Oil",
-   "source": "Hellenic Shipping News Worldwide",
-   "summary": "Politics punctures the premium The tide turned with the US midterm elections.",
-   "body": "Politics punctures the premium The tide turned with the US midterm elections. Brent plunged by $8.22/bbl on the day to $95.31/bbl at 09.00 GMT on 5 November, after Trump's Republican Party lost control of both houses of Congress. Brent slumped 15% in the week to 10 November and Trump later postponed a decision on renewed strikes against Iran until next year. Later in December, the US Federal Reserve raised its key interest rate by 25 basis points to 4-4.25%, following its first hike since 2023 in September, as US inflation held at 3.7% in the 12 months to November. The year ahead Brent is expected to enter 2027 caught between two opposing forces: the risk of further supply disruptions…",
-   "sources": [
-    "https://www.hellenicshippingnews.com/recap-2026-the-year-in-crude-oil/"
-   ],
-   "publishedAt": "2026-12-17T22:19:09Z",
-   "topic": "World",
-   "id": "9A9092AE9FBBE454A63F6D1CC4619BD6",
-   "provider": "Bigdata.com",
-   "sentiment": -0.64
   },
   {
    "title": "Epstein transparency bill becomes law after Senate joins House in overriding Trump's veto",
@@ -904,34 +946,6 @@
    "sentiment": 0.55
   },
   {
-   "title": "New documentary raises scrutiny over then-Prince Andrew's role in Epstein scandal",
-   "source": "NBC Washington DC",
-   "summary": "The prince was later stripped of his royal titles and now goes by Andrew Mountbatten-Windsor, although he has strenuously denied having had sex with Giuffre, as well as any wrongdoing in connection with Epstein.",
-   "body": "The prince was later stripped of his royal titles and now goes by Andrew Mountbatten-Windsor, although he has strenuously denied having had sex with Giuffre, as well as any wrongdoing in connection with Epstein. NBC News has reached out to Mountbatten-Windsor's representatives for comment on the latest allegations but did not immediately hear back. U.S. & World The day's top national and international news. Holidays 1 hour ago Trending News 2 hours ago The Epstein Files Transparency Act II (EFTA II) would allow state attorneys general, the victims of Jeffrey Epstein and his conspirators, and members of Congress to sue the DOJ for access to unreleased files. The documentary also features…",
-   "sources": [
-    "https://www.nbcwashington.com/news/national-international/documentary-prince-andrew-epstein-virginia-giuffre/4197461/"
-   ],
-   "publishedAt": "2026-12-17T17:59:36Z",
-   "topic": "World",
-   "id": "7F21B2C333F373C36790B94C2261C1EA",
-   "provider": "Bigdata.com",
-   "sentiment": -0.64
-  },
-  {
-   "title": "Chinese Vehicle Ban One Step Closer To Reality After Getting Senate Approval",
-   "source": "AOL.com",
-   "summary": "The Fuel Up We're now just eight days away from Christmas, and as an early present, we're all getting lower fuel prices.",
-   "body": "The Fuel Up We're now just eight days away from Christmas, and as an early present, we're all getting lower fuel prices. Sure, they're not at the levels they were at before the U.S. and Israel's war with Iran first started in February of this year, but we're getting there. WTI Crude Oil futures and Brent Crude prices are holding fairly steady, sitting at $81 and $89, respectively, at the time of publication. Here's where national average prices stand right now, according to AAA: It all means the average price of a gallon of regular gas dropped a entire cent overnight to $3.37, according to AAA. Diesel was also down, with prices dropping 4 cents to $5.15. On the radio: Bruce Springsteen -…",
-   "sources": [
-    "https://www.aol.com/articles/chinese-vehicle-ban-one-step-154120000.html"
-   ],
-   "publishedAt": "2026-12-17T17:44:37Z",
-   "topic": "Energy",
-   "id": "FD168EE668B70E4A1553B9A4D505A398",
-   "provider": "Bigdata.com",
-   "sentiment": -0.14
-  },
-  {
    "title": "Analysis-US bank stocks endure worst rout in decades as pitfalls multiply",
    "source": "Charlotte Observer",
    "summary": "Shares of the biggest US banks, including JPMorgan Chase, Bank of America, Morgan Stanley and Goldman Sachs, have fallen at least 20% from recent highs.",
@@ -958,20 +972,6 @@
    "id": "14EA69474C1B466BD270A7D28304B15E",
    "provider": "Bigdata.com",
    "sentiment": 0.21
-  },
-  {
-   "title": "Stocks Rally on Strength in Chipmakers",
-   "source": "Nasdaq",
-   "summary": "Higher bond yields today are negative for stocks, as the 10-year T-note yield is up +7 bp to 4.97%.",
-   "body": "Higher bond yields today are negative for stocks, as the 10-year T-note yield is up +7 bp to 4.97%. Weaker-than-expected US economic news today is negative for stocks. Nov housing starts fell more than expected to a 6-month low, and Nov building permits unexpectedly fell to a 6.5-year low. Also, the Dec Philadelphia Fed business outlook survey unexpectedly fell to a 7-month low, and the Nov import price index ex-petroleum rose by the most in seven months. US weekly initial unemployment claims unexpectedly fell -14,000 to 181,000, matching a 57-year low from November 27 and showing a stronger labor market than expectations of an increase to 195,000. US Nov housing starts fell -7.1% m/m to…",
-   "sources": [
-    "https://www.nasdaq.com/articles/stocks-rally-strength-chipmakers"
-   ],
-   "publishedAt": "2026-12-17T16:51:18Z",
-   "topic": "Markets",
-   "id": "B4550683BE7C82C4BCE2ECE0276BE9FA",
-   "provider": "Bigdata.com",
-   "sentiment": -0.52
   },
   {
    "title": "House passes short FISA extension; Trump vetoes Epstein bill; Israel approves new West Bank colonization under Eisenkot",
