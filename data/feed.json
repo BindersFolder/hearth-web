@@ -1,150 +1,150 @@
 {
- "updatedAt": "2026-12-18T17:02:05Z",
+ "updatedAt": "2026-12-18T17:17:06Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 727.61,
-   "changePct": 1.72,
+   "price": 727.53,
+   "changePct": 1.7,
    "prevClose": 715.34,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 676.19,
-   "changePct": 2.28,
+   "price": 675.885,
+   "changePct": 2.23,
    "prevClose": 661.14,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 497.21,
-   "changePct": 1.53,
+   "price": 497.16,
+   "changePct": 1.52,
    "prevClose": 489.74,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 268.0725,
-   "changePct": 1.45,
+   "price": 267.785,
+   "changePct": 1.34,
    "prevClose": 264.25,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 72.155,
-   "changePct": -1.07,
+   "price": 72.1456,
+   "changePct": -1.08,
    "prevClose": 72.9348,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 278.4667,
-   "changePct": 2.32,
+   "price": 278.325,
+   "changePct": 2.27,
    "prevClose": 272.15,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 295.765,
-   "changePct": 4.94,
+   "price": 295.945,
+   "changePct": 5.01,
    "prevClose": 281.83,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 113.8,
-   "changePct": 2.41,
+   "price": 113.7412,
+   "changePct": 2.36,
    "prevClose": 111.12,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 118.135,
-   "changePct": 2.41,
+   "price": 118.2,
+   "changePct": 2.46,
    "prevClose": 115.36,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 45461.1094,
-   "changePct": 1.54,
+   "price": 45296.3203,
+   "changePct": 1.17,
    "prevClose": 44771.1406,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1501.25,
-   "changePct": 4.59,
+   "price": 1488.4399,
+   "changePct": 3.7,
    "prevClose": 1435.4,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 80.71,
-   "changePct": 0.17,
+   "price": 80.96,
+   "changePct": 0.48,
    "prevClose": 80.57,
    "high52": 119.48,
    "low52": 55.76,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -154,20 +154,20 @@
    "price": 77.73,
    "changePct": -1.8,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-18T16:10:41Z"
+   "asOf": "2026-12-18T17:10:15Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 87.71,
-   "changePct": 0.3,
+   "price": 87.91,
+   "changePct": 0.53,
    "prevClose": 87.45,
    "high52": 126.1,
    "low52": 59.41,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -177,19 +177,19 @@
    "price": 83.33,
    "changePct": -1.1,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-18T16:10:41Z"
+   "asOf": "2026-12-18T17:10:15Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.7,
-   "changePct": -0.83,
+   "price": 34.69,
+   "changePct": -0.86,
    "prevClose": 34.99,
-   "note": "Gasoline 22.49 · Diesel 59.12",
+   "note": "Gasoline 22.42 · Diesel 59.24",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.572,
-   "changePct": -1.11,
+   "price": 3.584,
+   "changePct": -0.78,
    "prevClose": 3.612,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4572,
-   "changePct": 0.22,
+   "price": 2.4615,
+   "changePct": 0.39,
    "prevClose": 2.4519,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3294,
-   "changePct": -0.64,
+   "price": 3.338,
+   "changePct": -0.38,
    "prevClose": 3.3508,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "DIESEL",
@@ -239,10 +239,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.34,
-   "changePct": 0.0,
+   "price": 3.33,
+   "changePct": -0.3,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-18T16:10:41Z"
+   "asOf": "2026-12-18T17:10:15Z"
   },
   {
    "symbol": "JET",
@@ -253,7 +253,7 @@
    "price": 2.71,
    "changePct": -1.1,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-18T16:10:41Z"
+   "asOf": "2026-12-18T17:10:15Z"
   },
   {
    "symbol": "PROPANE",
@@ -264,7 +264,7 @@
    "price": 0.94,
    "changePct": -2.1,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-18T16:10:41Z"
+   "asOf": "2026-12-18T17:10:15Z"
   },
   {
    "symbol": "US-REG",
@@ -276,7 +276,7 @@
    "changePct": -0.19,
    "note": "Week ago 3.4514 · Year ago 2.8956",
    "source": "AAA",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.46,
    "note": "Week ago 3.7551 · Year ago 3.0827",
    "source": "AAA",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.74,
    "note": "Week ago 5.3377 · Year ago 3.635",
    "source": "AAA",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,84 +312,84 @@
    "changePct": -0.33,
    "note": "Week ago 5.9439 · Year ago 3.9147",
    "source": "AAA",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3668.3999,
-   "changePct": -0.61,
+   "price": 3667.7,
+   "changePct": -0.63,
    "prevClose": 3690.8,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 43.02,
-   "changePct": 0.31,
+   "price": 42.955,
+   "changePct": 0.16,
    "prevClose": 42.885,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.461,
-   "changePct": 0.13,
+   "price": 5.4595,
+   "changePct": 0.1,
    "prevClose": 5.454,
    "high52": 6.83,
    "low52": 5.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 4.981,
-   "changePct": 0.2,
+   "price": 4.983,
+   "changePct": 0.24,
    "prevClose": 4.971,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.259,
+   "price": 106.256,
    "changePct": 0.27,
    "prevClose": 105.968,
    "high52": 106.65,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 18.01,
+   "price": 18.02,
    "changePct": null,
    "prevClose": 20.39,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T17:02:05Z"
+   "asOf": "2026-12-18T17:17:06Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -399,7 +399,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-18T16:10:41Z"
+   "asOf": "2026-12-18T17:10:15Z"
   }
  ],
  "weather": {
@@ -762,32 +762,100 @@
  },
  "news": [
   {
-   "title": "U.S. Stocks Extending Recent Upward Trend",
-   "source": "RTTNews",
-   "summary": "After showing a lack of direction early in the session, stocks have moved mostly higher over the course of the trading day on Friday.",
-   "body": "After showing a lack of direction early in the session, stocks have moved mostly higher over the course of the trading day on Friday. The major averages have all moved to the upside, extending the strong upward move seen over the two previous sessions. The major averages have reached new highs for the session in recent trading. The Dow is up 558.94 points or 1.1 percent at 49,532.73, the Nasdaq is up 210.01 points or 0.9 percent at 24,630.18 and the S&P 500 is up 67.28 points or 0.9 percent at 7,263.88. This article is available exclusively to RTT Biotech Investor and Intelligent Investor subscribers. Start Free Trial FREE 7-Day Trial - No Payment Required",
-   "sources": [
-    "https://www.rttnews.com/3724461/u-s-stocks-extending-recent-upward-trend.aspx"
-   ],
-   "publishedAt": "2026-12-18T15:58:13Z",
-   "topic": "Markets",
-   "id": "A5F6DC1943E66E54D605A585C631D0A0",
+   "title": "Crude Oil holds above $80 as tanker attacks feed a recovery",
+   "source": "FXStreet News",
+   "summary": "The limit is that the barrels still appear to be arriving.",
+   "body": "The limit is that the barrels still appear to be arriving. DBS puts Gulf exports at 80%-90% of their pre-war level even with the attacks. While the International Energy Agency (IEA) expects a substantial surplus in 2027, the Organization of the Petroleum Exporting Countries (OPEC) does not (OPEC is also the one selling it). US Crude Oil inventories fell in Wednesday's report, but gasoline inventories rose by more. That probably explains why two days of rises have stopped at the same price. On the calendar Baker Hughes publishes its US rig count at 18:00 GMT on Friday. The American Petroleum Institute (API) inventory count follows at 21:30 GMT on Tuesday, December 22. The Energy…",
+   "sources": [],
+   "publishedAt": "2026-12-18T16:51:44Z",
+   "topic": "Energy",
+   "id": "A7A22EE11ACDC69F84CF6F83232EE27B",
    "provider": "Bigdata.com",
-   "sentiment": 0.51
+   "sentiment": -0.45
   },
   {
-   "title": "Dollar Firms on Hawkish Fed President Williams",
-   "source": "Bloomington Livestock Exchange",
-   "summary": "The dollar index (DXY00) is up by +0.32% today.",
-   "body": "The dollar index (DXY00) is up by +0.32% today. The dollar is moving higher today on hawkish comments from New York Fed President John Williams, who said interest rates will likely need to rise to keep the US economy in balance. The dollar added to its gains today after the University of Michigan US Dec consumer sentiment index was revised upward to a 10-month high. Today's gains in the dollar are limited by the wider-than-expected US Q3 current account balance and the larger-than-expected decline in Nov leading indicators. The US Q3 current account balance ran a deficit of -$361.4 billion, wider than expectations of -$339.0 billion and the largest deficit in 1.5 years. US Nov leading…",
+   "title": "US stocks rally a 3rd straight day as companies keep reporting fatter profits",
+   "source": "Journal-News",
+   "summary": "Another encouraging signal was that consumers' expectations for inflation in the coming year eased.",
+   "body": "Another encouraging signal was that consumers' expectations for inflation in the coming year eased. That could prevent a worst-case spiral where expectations for high inflation lead to behaviors that worsen it. Outside of tech, Nike fell 3.8% after reporting weaker profit and revenue for the latest quarter than analysts expected. In the bond market, Treasury yields held relatively steady following their jump from the prior day. The 10-year Treasury yield edged down to 4.98% from 4.99% late Thursday. More modest moves in the oil market helped to keep yields in check. The price for a barrel of Brent crude oil added 0.4% to $89.99 following jumps of more than 3.5% in each of the prior two…",
    "sources": [
-    "https://bloomingtonlivestock.com/news/story/9350948/dollar-firms-on-hawkish-fed-president-williams"
+    "https://www.journal-news.com/nation-world/us-stocks-rally-a-3rd-straight-day-as-companies-keep-reporting-fatter-profits/article_4c478ba1-755d-5a5d-9193-a85aa1015585.html"
    ],
-   "publishedAt": "2026-12-18T15:45:58Z",
+   "publishedAt": "2026-12-18T16:48:09Z",
    "topic": "Markets",
-   "id": "AE1C5038BCB8917AEC51444E3C068CB4",
+   "id": "C199F8680C5B149A372A8AF3455F0EA7",
    "provider": "Bigdata.com",
-   "sentiment": -0.06
+   "sentiment": 0.11
+  },
+  {
+   "title": "US stocks rise as megacaps, financials cushion Micron led chip selloff",
+   "source": "The Economic Times",
+   "summary": "(Disclaimer: This article is based on inputs from agencies.",
+   "body": "(Disclaimer: This article is based on inputs from agencies. These do not represent the views of The Economic Times)",
+   "sources": [
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-rise-as-megacaps-financials-cushion-micron-led-chip-selloff/articleshow/136858195.cms"
+   ],
+   "publishedAt": "2026-12-18T16:39:22Z",
+   "topic": "Markets",
+   "id": "05EC1A3756A9B43D19C8D0C536946ABF",
+   "provider": "Bigdata.com",
+   "sentiment": 0.0
+  },
+  {
+   "title": "Is the Stock Market Open for Christmas and New Year's? Here's the Holiday Trading Schedule",
+   "source": "AOL.com",
+   "summary": "The final breaks in the year's trading schedule are nearly here.",
+   "body": "The final breaks in the year's trading schedule are nearly here. U.S. stock and bond markets will close for Christmas on Friday, Dec. 25. The stock market will close at 1 p.m. ET on Thursday, Dec. 24, for Christmas Eve. Bond markets will also close early, at 2 p.m. ET, that day. The next full break comes on Friday, Jan. 1, with stock and bond markets closed for New Year's Day. Bond markets will close early, at 2 p.m. ET, on Thursday, Dec. 31, for New Year's Eve. After that, another trading break is due for mid-January. Stock and bond markets will both be closed on Monday, Jan. 18, for Martin Luther King Jr. Day. Go beyond the day's market moves with Value Add, where you'll find sharp…",
+   "sources": [
+    "https://www.aol.com/articles/stock-market-open-christmas-holiday-162320000.html"
+   ],
+   "publishedAt": "2026-12-18T16:31:50Z",
+   "topic": "Markets",
+   "id": "2DEFB80AB92BBBEFD55138D3276378BB",
+   "provider": "Bigdata.com",
+   "sentiment": 0.03
+  },
+  {
+   "title": "Stocks Climb on AI Trade Optimism",
+   "source": "Barchart",
+   "summary": "Stock moves may be exaggerated today as volatility increases due to the quarterly event known as triple witching, when options, futures, and derivative contracts expire or get rolled over.",
+   "body": "Stock moves may be exaggerated today as volatility increases due to the quarterly event known as triple witching, when options, futures, and derivative contracts expire or get rolled over. According to Citigroup, a record $7.6 trillion of notional-value options across indexes, single stocks and ETFs is set to run off. The US Q3 current account deficit of $361.4 billion was wider than the expected $339.0 billion and the largest deficit in 1.5 years. US Nov leading economic indicators fell -0.5% m/m, weaker than expectations of -0.1% m/m and the biggest decline in 8 months. The University of Michigan US Dec consumer sentiment index was revised upward by +0.7 to a 10-month high of 56.4,…",
+   "sources": [
+    "https://www.barchart.com/story/news/9351755/stocks-climb-on-ai-trade-optimism"
+   ],
+   "publishedAt": "2026-12-18T16:27:48Z",
+   "topic": "Markets",
+   "id": "0D41B3C4CC50F6F2FDB638E7AB473202",
+   "provider": "Bigdata.com",
+   "sentiment": -0.16
+  },
+  {
+   "title": "U.S. Stocks Extending Recent Upward Trend",
+   "source": "Nasdaq",
+   "summary": "Networking, telecom and retail stocks are also seeing considerable strength, while semiconductor stocks are bucking the uptrend.",
+   "body": "Networking, telecom and retail stocks are also seeing considerable strength, while semiconductor stocks are bucking the uptrend. The Philadelphia Semiconductor Index has climbed well off its worst levels but remains down by 1.7 percent amid a negative reaction to quarterly results from Micron Technology (MU). Shares of Micron are plunging by 9.6 percent after the chipmaker reported fiscal first quarter results that exceeded analyst estimates on both the top and bottom lines but delivered an underwhelming fiscal second quarter sales forecast. Micron also said expects AI-related spending to multiply in fiscal 2027, adding to investor concerns around spending and returns. In overseas…",
+   "sources": [
+    "https://www.nasdaq.com/articles/us-stocks-extending-recent-upward-trend"
+   ],
+   "publishedAt": "2026-12-18T16:13:44Z",
+   "topic": "Markets",
+   "id": "2081CD64401ACE50445E3C4C3011CF9C",
+   "provider": "Bigdata.com",
+   "sentiment": -0.16
+  },
+  {
+   "title": "US stocks are drifting higher a day after Wall Street's euphoric rally",
+   "source": "The Globe And Mail",
+   "summary": "Outside of tech, Nike fell 4.6% after reporting weaker profit and revenue for the latest quarter than analysts expected.",
+   "body": "Outside of tech, Nike fell 4.6% after reporting weaker profit and revenue for the latest quarter than analysts expected. It also said it still expects its revenue to fall over this full fiscal year from the prior one. Winnebago Industries sank 2.2% after the seller of recreational vehicles likewise fell short of analysts' expectations for profit and revenue in the latest quarter. CEO Michael Happe cited \"macroeconomic uncertainty and softer retail demand\" that's affecting the industry. In the bond market, Treasury yields held relatively steady following their jump from the prior day. The 10-year Treasury yield edged down to 4.98% from 4.99% late Thursday. More modest moves in the oil…",
+   "sources": [
+    "https://www.theglobeandmail.com/investing/markets/indices/NASX/pressreleases/9342777/us-stocks-rise-toward-the-finish-of-their-first-winning-week-in-the-last-3/"
+   ],
+   "publishedAt": "2026-12-18T16:07:50Z",
+   "topic": "Markets",
+   "id": "7D73DAC3DDE0F690DC5EB6B9E3A040C8",
+   "provider": "Bigdata.com",
+   "sentiment": -0.22
   },
   {
    "title": "Another newborn freezes to death in Gaza; Congress overrides Trump veto of Epstein bill; U.S. strike on Caribbean boat kills three",
@@ -799,34 +867,6 @@
    ],
    "publishedAt": "2026-12-18T15:35:19Z",
    "topic": "Independent"
-  },
-  {
-   "title": "US stocks are drifting higher a day after Wall Street's euphoric rally",
-   "source": "ITV.com",
-   "summary": "Outside of tech, Nike fell 4.6% after reporting weaker profit and revenue for the latest quarter than analysts expected.",
-   "body": "Outside of tech, Nike fell 4.6% after reporting weaker profit and revenue for the latest quarter than analysts expected. It also said it still expects its revenue to fall over this full fiscal year from the prior one. Winnebago Industries sank 2.2% after the seller of recreational vehicles likewise fell short of analysts' expectations for profit and revenue in the latest quarter. CEO Michael Happe cited \"macroeconomic uncertainty and softer retail demand\" that's affecting the industry. In the bond market, Treasury yields held relatively steady following their jump from the prior day. The 10-year Treasury yield edged down to 4.98% from 4.99% late Thursday. More modest moves in the oil…",
-   "sources": [
-    "https://www.itv.com/news/2026-12-18/us-stocks-are-drifting-higher-a-day-after-wall-streets-euphoric-rally"
-   ],
-   "publishedAt": "2026-12-18T15:33:28Z",
-   "topic": "Markets",
-   "id": "D717401C4B3220C254CAB16679B171D4",
-   "provider": "Bigdata.com",
-   "sentiment": -0.22
-  },
-  {
-   "title": "US stocks are drifting in mixed trading after Wall Street's euphoria fades",
-   "source": "Central Florida News 13",
-   "summary": "Outside of tech, Nike fell 4.6% after reporting weaker profit and revenue for the latest quarter than analysts expected.",
-   "body": "Outside of tech, Nike fell 4.6% after reporting weaker profit and revenue for the latest quarter than analysts expected. It also said it still expects its revenue to fall over this full fiscal year from the prior one. Winnebago Industries sank 2.2% after the seller of recreational vehicles likewise fell short of analysts' expectations for profit and revenue in the latest quarter. CEO Michael Happe cited \"macroeconomic uncertainty and softer retail demand\" that's affecting the industry. In the bond market, Treasury yields held relatively steady following their jump from the prior day. The 10-year Treasury yield edged down to 4.98% from 4.99% late Thursday. More modest moves in the oil…",
-   "sources": [
-    "http://www.mynews13.com/fl/orlando/ap-top-news/2026/12/18/us-stocks-are-drifting-in-mixed-trading-after-wall-streets-euphoria-fades"
-   ],
-   "publishedAt": "2026-12-18T15:33:26Z",
-   "topic": "Markets",
-   "id": "A768C54C16AD1FAC7428D2DA0EEB91EF",
-   "provider": "Bigdata.com",
-   "sentiment": -0.22
   },
   {
    "title": "USA Crude Oil Stocks Drop Over 2MM Barrels Week on Week",
@@ -899,20 +939,6 @@
    "sentiment": -0.6
   },
   {
-   "title": "Oil Jumps 4%, Rallying 2nd Day in Row on Gulf Attacks",
-   "source": "Progressive Farmer",
-   "summary": "Barani Krishnan DTN Refined Fuels Market Reporter SECAUCUS, N.J.",
-   "body": "Barani Krishnan DTN Refined Fuels Market Reporter SECAUCUS, N.J. (DTN) -- Oil and refined product futures surged for a second day in a row Thursday as drone and projectile strikes on tankers across the Persian Gulf revived acute supply-disruption fears, adding to support from U.S. crude stockpile draws. NYMEX January WTI crude futures settled up $3.17, or 4.05%, at $81.51 bbl after reaching an intraday high of $82.05, building on Wednesday's $2.26 gain. ICE February Brent crude jumped $3.48, or 4.04%, to settle at $89.66 bbl after peaking at $89.74, extending Wednesday's $3.01 advance. Downstream, NYMEX January ULSD futures surged $0.1026, or 3.16%, to settle at $3.3443 gallon, while…",
-   "sources": [
-    "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row"
-   ],
-   "publishedAt": "2026-12-18T14:24:54Z",
-   "topic": "Energy",
-   "id": "0E5B3975EF5180125DD7BFD19392479A",
-   "provider": "Bigdata.com",
-   "sentiment": 0.06
-  },
-  {
    "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
    "source": "KUNC 91.5 FM",
    "summary": "This was the fifth congressional hearing related to the Nvidia scandal in a month, and NPR's Maham Javaid says Congress is just gearing up.",
@@ -952,20 +978,6 @@
    "sentiment": -0.16
   },
   {
-   "title": "The Young Republicans Don't Know What to Do Now",
-   "source": "The Nation Magazine",
-   "summary": "Over the last few months, we've seen an inspiring resurgence of progressive movements around the world.",
-   "body": "Over the last few months, we've seen an inspiring resurgence of progressive movements around the world. This has been on the electoral front-from the incredible blue wave at home, to President Lula's stunning comeback in Brazil, and Serbia's radical student-led new government-and also through bold youth protests in the streets of France, India, and Albania. But there have also been setbacks. The far right has more power in Germany and Spain than at any time since the 20th-century fascist dictatorships. And here in the United States, Donald Trump remains in power for another two years, armed with the power to wage war, detain and deport our neighbors, and cause untold harm to our…",
-   "sources": [
-    "https://www.thenation.com/article/politics/ny-young-republican-gala-dispatch/"
-   ],
-   "publishedAt": "2026-12-18T11:13:14Z",
-   "topic": "World",
-   "id": "D697393FF2EB4D11E97B00421E30B564",
-   "provider": "Bigdata.com",
-   "sentiment": -0.22
-  },
-  {
    "title": "The Left Doesn’t Have a Presidential Candidate. Yet.",
    "source": "The Intercept",
    "summary": "Who will carry progressive momentum into the 2028 Democratic presidential primary? For now, it depends on who you ask.",
@@ -975,20 +987,6 @@
    ],
    "publishedAt": "2026-12-18T11:00:00Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Take Five: Festive cheer? Or time for a lie-down?",
-   "source": "Durham Herald-Sun",
-   "summary": "It's not just stocks.",
-   "body": "It's not just stocks. Gold - which glittered last year - is down 14% in 2026 and set for its biggest annual drop since 2013. Government bonds have mostly been a flop, too, due to rising global interest rates, meaning the only real winners have been king dollar, which is on course for its best year since 2015, having soared nearly 8%, and oil, although the commodity's hot streak looks to have cooled. 3/ A PRICEY CHRISTMAS How much the Federal Reserve tightens policy next year, as inflation runs hot, is one of the big questions for markets and a key economic gauge next week will set things up for 2027. Wednesday's release of the monthly personal consumption expenditures price index, which…",
-   "sources": [
-    "https://www.heraldsun.com/news/business/article318618669.html"
-   ],
-   "publishedAt": "2026-12-18T10:28:44Z",
-   "topic": "Markets",
-   "id": "619C2B20FA55A9ABE80CD4D481EF3B34",
-   "provider": "Bigdata.com",
-   "sentiment": -0.33
   },
   {
    "title": "“We Are Killing Kids”: Air Force Member Died by Suicide After Coming Home From Iran War",
