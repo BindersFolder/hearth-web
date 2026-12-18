@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T10:02:05Z",
+ "updatedAt": "2026-12-18T10:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "XLY",
@@ -107,19 +107,19 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 44268.1406,
-   "changePct": -1.12,
+   "price": 44244.1602,
+   "changePct": -1.18,
    "prevClose": 44771.1406,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "ETH-USD",
@@ -131,20 +131,20 @@
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 80.07,
-   "changePct": -0.62,
+   "price": 80.4,
+   "changePct": -0.21,
    "prevClose": 80.57,
    "high52": 119.48,
    "low52": 55.76,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -161,13 +161,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 86.85,
-   "changePct": -0.69,
+   "price": 87.24,
+   "changePct": -0.24,
    "prevClose": 87.45,
    "high52": 126.1,
    "low52": 59.41,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -184,12 +184,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.63,
-   "changePct": -1.03,
+   "price": 34.86,
+   "changePct": -0.37,
    "prevClose": 34.99,
-   "note": "Gasoline 22.66 · Diesel 58.58",
+   "note": "Gasoline 22.77 · Diesel 59.02",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.587,
-   "changePct": -0.69,
+   "price": 3.575,
+   "changePct": -1.02,
    "prevClose": 3.612,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.446,
-   "changePct": -0.24,
+   "price": 2.4565,
+   "changePct": 0.19,
    "prevClose": 2.4519,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3012,
-   "changePct": -1.48,
+   "price": 3.3196,
+   "changePct": -0.93,
    "prevClose": 3.3508,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -276,7 +276,7 @@
    "changePct": -0.39,
    "note": "Week ago 3.4631 · Year ago 2.9053",
    "source": "AAA",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.56,
    "note": "Week ago 3.769 · Year ago 3.0882",
    "source": "AAA",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.77,
    "note": "Week ago 5.375 · Year ago 3.6416",
    "source": "AAA",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,46 +312,46 @@
    "changePct": -0.49,
    "note": "Week ago 5.9667 · Year ago 3.9181",
    "source": "AAA",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3667.0,
-   "changePct": -0.64,
+   "price": 3665.8,
+   "changePct": -0.68,
    "prevClose": 3690.8,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 42.66,
-   "changePct": -0.52,
+   "price": 42.675,
+   "changePct": -0.49,
    "prevClose": 42.885,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.4365,
-   "changePct": -0.32,
+   "price": 5.44,
+   "changePct": -0.26,
    "prevClose": 5.454,
    "high52": 6.83,
    "low52": 5.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -364,20 +364,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.05,
-   "changePct": 0.08,
+   "price": 106.093,
+   "changePct": 0.12,
    "prevClose": 105.968,
    "high52": 106.65,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "VIX",
@@ -389,7 +389,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-18T10:02:05Z"
+   "asOf": "2026-12-18T10:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -405,24 +405,15 @@
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "clearNight",
-  "conditionText": "Partly Cloudy",
-  "temp": 30,
+  "conditionText": "Mostly Clear",
+  "temp": 29,
   "high": 47,
   "low": 27,
-  "humidity": 78,
+  "humidity": 81,
   "wind": 1,
   "summary": "Mostly sunny. High near 47, with temperatures falling to around 45 in the afternoon. Southwest wind 2 to 6 mph. Partly cloudy, with a low around 27. Wind chill values as low as 24. West wind around 5 mph. Mostly sunny. High near 41, with temperatures falling to around 38 in the afternoon. Northwest wind around 5 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-18T04:00:00-05:00",
-    "temp": 30,
-    "condition": "clearNight",
-    "conditionText": "Partly Cloudy",
-    "precipPct": 1,
-    "wind": 1,
-    "humidity": 78
-   },
    {
     "time": "2026-12-18T05:00:00-05:00",
     "temp": 29,
@@ -629,6 +620,15 @@
     "precipPct": 0,
     "wind": 3,
     "humidity": 75
+   },
+   {
+    "time": "2026-12-19T04:00:00-05:00",
+    "temp": 28,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
+    "precipPct": 0,
+    "wind": 3,
+    "humidity": 78
    }
   ],
   "daily": [
@@ -755,6 +755,34 @@
  },
  "news": [
   {
+   "title": "Epstein bill: Trump's first scared reaction on TV as Congress overrides his veto on releasing files",
+   "source": "Hindustan Times",
+   "summary": "US President Donald Trump has suffered a rare bipartisan setback after Congress voted to override his veto on legislation linked to the release of Jeffrey Epstein's files.",
+   "body": "US President Donald Trump has suffered a rare bipartisan setback after Congress voted to override his veto on legislation linked to the release of Jeffrey Epstein's files. The move marks a major development in the politically charged battle over the disclosure of documents connected to the disgraced financier and convicted sex offender. Trump's first televised reaction following the congressional vote has drawn attention, as pressure mounts for greater transparency over Epstein's connections and associates. Why did Congress defy the president, and what could the release of the files reveal? The latest showdown raises fresh questions about accountability, political pressure and the White…",
+   "sources": [
+    "https://www.hindustantimes.com/videos/epstein-bill-trumps-first-scared-reaction-on-tv-as-congress-overrides-his-veto-on-releasing-files-101797587245952.html"
+   ],
+   "publishedAt": "2026-12-18T10:01:38Z",
+   "topic": "World",
+   "id": "1FED5BCA534A364673E26DD9DC04457B",
+   "provider": "Bigdata.com",
+   "sentiment": -0.69
+  },
+  {
+   "title": "Russia's refinery runs fall to post-Soviet low of 3.3mn bpd as drones hit a plant every 1.7 days - IEA",
+   "source": "Yahoo! Finance",
+   "summary": "Russian oil refining production 2026 'At present, we have taken 57% of oil refining offline,' Ukraine's commander-in-chief Mykhailo Drapatyi told a news conference on December 6, the reported.",
+   "body": "Russian oil refining production 2026 'At present, we have taken 57% of oil refining offline,' Ukraine's commander-in-chief Mykhailo Drapatyi told a news conference on December 6, the reported. He gave no baseline, and Russia has classified its refinery data since 2022, so Kyiv's figure cannot be checked. The shortfall is showing at the pumps, even though demand falls as winter sets in. Petrol was on sale at only 42% of Russian filling stations in early December, down from 73% on November 22, the IEA said, citing fuel-monitoring websites. Shortages reached Moscow and its region at the end of November, and Deputy Prime Minister Alexander Novak promised more imports from near and far…",
+   "sources": [
+    "https://finance.yahoo.com/energy/articles/russias-refinery-runs-fall-post-085118097.html"
+   ],
+   "publishedAt": "2026-12-18T09:08:02Z",
+   "topic": "Energy",
+   "id": "CD2E3FAE9A8A9FB90871E7B726969378",
+   "provider": "Bigdata.com",
+   "sentiment": -0.61
+  },
+  {
    "title": "Stock Market Timer: US Stock Markets Recorded Strong Growth Yesterday",
    "source": "Ground News",
    "summary": "The US stock market saw a very solid rebound yesterday, led by the technology sector.",
@@ -823,20 +851,6 @@
    "id": "E57565C527B94413168935556D8C0181",
    "provider": "Bigdata.com",
    "sentiment": 0.12
-  },
-  {
-   "title": "What's Trump got to hide in the Epstein files?",
-   "source": "Apple Corporate Website",
-   "summary": "Moments before midnight Donald Trump used his Presidential veto to attempt to stop the release of the last two million Epstein files.",
-   "body": "Moments before midnight Donald Trump used his Presidential veto to attempt to stop the release of the last two million Epstein files. Lawmakers on both sides of the house revolted - promising to get them made public. But even if they do, few will forget how hard the President worked to stop Americans and the rest of the world finding out what was in there. So what is Trump running scared of? And why is he making it so obvious? Emily's new documentary \"Epstein: Secrets, Power and Lies\" is on C4 today (Thursday) at 9pm and streaming if you want to hear more about how the paedophile financier was protected for so many years. Later: Andy Burnham's ten-year plan suggests he wants to be PM…",
-   "sources": [
-    "https://podcasts.apple.com/gb/podcast/whats-trump-got-to-hide-in-the-epstein-files/id1640878689?i=1000808064378"
-   ],
-   "publishedAt": "2026-12-18T04:20:31Z",
-   "topic": "World",
-   "id": "095221FC85CAE5B83FE13E710669733B",
-   "provider": "Bigdata.com",
-   "sentiment": -0.27
   },
   {
    "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 17, 2026",
@@ -955,17 +969,6 @@
    "id": "091D4CE8BE2BC5CE4D397851EE2F947D",
    "provider": "Bigdata.com",
    "sentiment": -0.49
-  },
-  {
-   "title": "Trump’s Epstein and Nvidia Cover-Ups Just Imploded Simultaneously",
-   "source": "Zeteo",
-   "summary": "Donald Trump had a terrible day on Capitol Hill, as Republicans voted to override his Epstein files veto and beat up his commerce secretary over the Nvidia scandal.",
-   "body": "Donald Trump had a terrible day on Capitol Hill, as Republicans voted to override his Epstein files veto and beat up his commerce secretary over the Nvidia scandal.",
-   "sources": [
-    "https://zeteo.com/p/trump-epstein-nvidia-cover-ups-implode"
-   ],
-   "publishedAt": "2026-12-17T20:35:08Z",
-   "topic": "Independent"
   },
   {
    "title": "House passes short FISA extension; Trump vetoes Epstein bill; Israel approves new West Bank colonization under Eisenkot",
