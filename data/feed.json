@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T02:02:06Z",
+ "updatedAt": "2026-12-20T02:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 46912.1406,
-   "changePct": -0.55,
+   "price": 46681.8086,
+   "changePct": -1.04,
    "prevClose": 47170.2617,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1560.51,
-   "changePct": 0.22,
+   "price": 1554.52,
+   "changePct": -0.17,
    "prevClose": 1557.11,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "WTI",
@@ -144,7 +144,7 @@
    "high52": 119.48,
    "low52": 55.76,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -154,7 +154,7 @@
    "price": 77.73,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-20T01:10:26Z"
+   "asOf": "2026-12-20T02:10:13Z"
   },
   {
    "symbol": "BRENT",
@@ -167,7 +167,7 @@
    "high52": 126.1,
    "low52": 59.45,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -177,7 +177,7 @@
    "price": 83.33,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-20T01:10:26Z"
+   "asOf": "2026-12-20T02:10:13Z"
   },
   {
    "symbol": "CRACK",
@@ -189,7 +189,7 @@
    "prevClose": 34.99,
    "note": "Gasoline 21.76 · Diesel 58.68",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -203,7 +203,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -217,7 +217,7 @@
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -231,7 +231,7 @@
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -242,7 +242,7 @@
    "price": 3.33,
    "changePct": -0.3,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-20T01:10:26Z"
+   "asOf": "2026-12-20T02:10:13Z"
   },
   {
    "symbol": "JET",
@@ -253,7 +253,7 @@
    "price": 2.71,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-20T01:10:26Z"
+   "asOf": "2026-12-20T02:10:13Z"
   },
   {
    "symbol": "PROPANE",
@@ -264,7 +264,7 @@
    "price": 0.94,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-20T01:10:26Z"
+   "asOf": "2026-12-20T02:10:13Z"
   },
   {
    "symbol": "US-REG",
@@ -276,7 +276,7 @@
    "changePct": -0.32,
    "note": "Week ago 3.4339 · Year ago 2.8815",
    "source": "AAA",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.38,
    "note": "Week ago 3.7408 · Year ago 3.0778",
    "source": "AAA",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.59,
    "note": "Week ago 5.3025 · Year ago 3.6234",
    "source": "AAA",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,7 +312,7 @@
    "changePct": -0.27,
    "note": "Week ago 5.9283 · Year ago 3.9065",
    "source": "AAA",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "GOLD",
@@ -325,7 +325,7 @@
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "SILVER",
@@ -338,7 +338,7 @@
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "COPPER",
@@ -351,7 +351,7 @@
    "high52": 6.83,
    "low52": 5.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -364,7 +364,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "DXY",
@@ -377,7 +377,7 @@
    "high52": 106.65,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "VIX",
@@ -389,7 +389,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-20T02:02:06Z"
+   "asOf": "2026-12-20T02:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -399,7 +399,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-20T01:10:26Z"
+   "asOf": "2026-12-20T02:10:13Z"
   }
  ],
  "weather": {
@@ -760,6 +760,34 @@
  },
  "news": [
   {
+   "title": "National gas price falls to $3.36 a gallon",
+   "source": "11 Alive (US)",
+   "summary": "National average gas price fell to $3.36 a gallon, $0.10 lower than last week; still $0.50 higher than last year's Christmas Day average.",
+   "body": "National average gas price fell to $3.36 a gallon, $0.10 lower than last week; still $0.50 higher than last year's Christmas Day average.",
+   "sources": [
+    "https://www.11alive.com/video/traffic/gas-prices/national-gas-price-falls-to-336-a-gallon/85-0139312d-9eda-453f-93a9-ee407e42607c"
+   ],
+   "publishedAt": "2026-12-20T01:56:34Z",
+   "topic": "Energy",
+   "id": "7D84604589EFBE1E11775AF1F0E76F06",
+   "provider": "Bigdata.com",
+   "sentiment": -0.24
+  },
+  {
+   "title": "Carlson says Trump, Miller 'betrayed' voters",
+   "source": "AOL.com",
+   "summary": "Conservative commentator Tucker Carlson accused both President Trump and White House chief of staff Stephen Miller of betraying voters, saying they \"only cared about Israel.\" \"I feel like I did a lot more for them…",
+   "body": "Conservative commentator Tucker Carlson accused both President Trump and White House chief of staff Stephen Miller of betraying voters, saying they \"only cared about Israel.\" \"I feel like I did a lot more for them than they did for me and both of them betrayed their voters,\" Carslon said in a Friday episode of his podcast. \"Stephen Miller who I thought was all about immigration pushed the Iran war. How does that help immigration? You're causing massive refugee flows to the West when you start a war,\" he added. \"He didn't care. He only cared about Israel.\" Carlson continued, \"And Trump, same thing. Only cared about Israel.\" The war in Iran - which the U.S. launched alongside Israel in…",
+   "sources": [
+    "https://www.aol.com/articles/carlson-says-trump-miller-betrayed-225044000.html"
+   ],
+   "publishedAt": "2026-12-20T01:13:43Z",
+   "topic": "World",
+   "id": "F1A61194AD93297958F9A8C72817588A",
+   "provider": "Bigdata.com",
+   "sentiment": -0.45
+  },
+  {
    "title": "Oil Prices Slide Toward Four-Month Low",
    "source": "Adalytica.com",
    "summary": "Oil prices are sliding back toward a four-month low, underscoring a market where weakening consumption is now outweighing geopolitical supply threats and keeping a lid on energy equities.",
@@ -922,20 +950,6 @@
    "topic": "Independent"
   },
   {
-   "title": "Why Cheaper Oil Won't Bring Down Your Electricity Bill",
-   "source": "RocketNews",
-   "summary": "Americans are experiencing relief at the gasoline pump, with the national average price of regular gasoline falling to approximately $3.46 per gallon by December 10.",
-   "body": "Americans are experiencing relief at the gasoline pump, with the national average price of regular gasoline falling to approximately $3.46 per gallon by December 10. The U.S. Energy Information Administration expects this downward trend to continue into 2027 as global oil supplies increase, with projections showing gasoline averaging $3.52 per gallon next year compared with $3.84 in 2026. However, residential electricity prices are moving in the opposite direction, with the EIA estimating a 5.3% increase in 2026 and forecasting another 2.8% increase in 2027. The divergence between falling gasoline prices and rising electricity costs stems from fundamental differences in how these two…",
-   "sources": [
-    "https://rocketnews.com/2026/12/why-cheaper-oil-wont-bring-down-your-electricity-bill/"
-   ],
-   "publishedAt": "2026-12-19T14:37:06Z",
-   "topic": "Energy",
-   "id": "1138ABCFA94C76528C064E5CF0B9DE30",
-   "provider": "Bigdata.com",
-   "sentiment": -0.08
-  },
-  {
    "title": "Martin Gamble on US markets: AI rally, Micron, Oracle, Nike",
    "source": "AJ Bell Youinvest Corporate Website",
    "summary": "Electronics manufacturer Jabil was among Wednesday's biggest winners, jumping approximately 21% after stronger-than-expected quarterly results and an upgraded outlook for AI-related revenue.",
@@ -984,20 +998,6 @@
    "id": "9C01FC13FEE0D5FF337E83181849A3D3",
    "provider": "Bigdata.com",
    "sentiment": -0.36
-  },
-  {
-   "title": "COUNTERPOINT: Political leaders must commit to climate policies today for a better tomorrow",
-   "source": "Wyoming Tribune-Eagle",
-   "summary": "The U.S.",
-   "body": "The U.S. midterm elections have completely changed the makeup of the incoming 120th Congress. Polls show that record turnout was driven by concerns about the high cost of living, opposition to proliferating data centers and a backlash against wealth and power concentration. President Donald Trump's war against Iran, inhumane ICE raids and his anti-science, authoritarian agenda are incredibly unpopular and also drove voter sentiment. A deeper look at voter concerns also shows that climate and energy issues are threaded throughout. The Trump administration's war against Iran, tariffs and attacks on clean energy policies are driving up the cost of living, especially energy costs. The…",
-   "sources": [
-    "https://www.wyomingnews.com/opinion/guest_column/counterpoint-political-leaders-must-commit-to-climate-policies-today-for-a-better-tomorrow/article_0620e154-2c96-4f0b-81f5-0dab32b6a119.html"
-   ],
-   "publishedAt": "2026-12-19T12:24:48Z",
-   "topic": "World",
-   "id": "89291C7E16F201111FB0E31510DD6465",
-   "provider": "Bigdata.com",
-   "sentiment": -0.72
   },
   {
    "title": "From AI to Imperial Decline, Infrastructure Tells the Story",
