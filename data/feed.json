@@ -1,150 +1,150 @@
 {
- "updatedAt": "2026-12-22T17:02:05Z",
+ "updatedAt": "2026-12-22T17:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 726.5,
-   "changePct": -0.83,
+   "price": 725.53,
+   "changePct": -0.97,
    "prevClose": 732.6,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 665.77,
-   "changePct": -2.0,
+   "price": 664.97,
+   "changePct": -2.12,
    "prevClose": 679.3569,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 496.17,
-   "changePct": -0.33,
+   "price": 495.54,
+   "changePct": -0.46,
    "prevClose": 497.8252,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 265.1,
-   "changePct": -1.07,
+   "price": 265.035,
+   "changePct": -1.1,
    "prevClose": 267.97,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 71.1203,
-   "changePct": -0.84,
+   "price": 71.03,
+   "changePct": -0.96,
    "prevClose": 71.72,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 274.16,
-   "changePct": -1.98,
+   "price": 273.8106,
+   "changePct": -2.1,
    "prevClose": 279.69,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 292.51,
-   "changePct": -1.51,
+   "price": 291.685,
+   "changePct": -1.79,
    "prevClose": 297.0,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 115.615,
-   "changePct": 0.43,
+   "price": 115.5882,
+   "changePct": 0.41,
    "prevClose": 115.1208,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 117.595,
+   "price": 117.6,
    "changePct": -0.13,
    "prevClose": 117.75,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 45290.6094,
-   "changePct": 0.67,
+   "price": 45105.3906,
+   "changePct": 0.25,
    "prevClose": 44990.9805,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1467.83,
-   "changePct": -1.21,
+   "price": 1465.4399,
+   "changePct": -1.37,
    "prevClose": 1485.8,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 84.19,
-   "changePct": 3.31,
+   "price": 84.05,
+   "changePct": 3.14,
    "prevClose": 81.49,
    "high52": 119.48,
    "low52": 55.76,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -154,20 +154,20 @@
    "price": 77.73,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-22T16:10:11Z"
+   "asOf": "2026-12-22T17:10:10Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 90.96,
-   "changePct": 2.9,
+   "price": 90.92,
+   "changePct": 2.85,
    "prevClose": 88.4,
    "high52": 126.1,
    "low52": 59.45,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -177,19 +177,19 @@
    "price": 83.33,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-22T16:10:11Z"
+   "asOf": "2026-12-22T17:10:10Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.29,
-   "changePct": -1.52,
+   "price": 34.22,
+   "changePct": -1.72,
    "prevClose": 34.82,
-   "note": "Gasoline 21.18 · Diesel 60.50",
+   "note": "Gasoline 21.15 · Diesel 60.37",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.576,
-   "changePct": 2.2,
+   "price": 3.59,
+   "changePct": 2.6,
    "prevClose": 3.499,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.5088,
-   "changePct": 1.45,
+   "price": 2.5048,
+   "changePct": 1.29,
    "prevClose": 2.473,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.445,
-   "changePct": 2.47,
+   "price": 3.4385,
+   "changePct": 2.28,
    "prevClose": 3.3618,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -242,7 +242,7 @@
    "price": 3.44,
    "changePct": 2.4,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-22T16:10:11Z"
+   "asOf": "2026-12-22T17:10:10Z"
   },
   {
    "symbol": "JET",
@@ -253,7 +253,7 @@
    "price": 2.71,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-22T16:10:11Z"
+   "asOf": "2026-12-22T17:10:10Z"
   },
   {
    "symbol": "PROPANE",
@@ -264,7 +264,7 @@
    "price": 0.94,
    "changePct": null,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-22T16:10:11Z"
+   "asOf": "2026-12-22T17:10:10Z"
   },
   {
    "symbol": "US-REG",
@@ -276,7 +276,7 @@
    "changePct": 0.31,
    "note": "Week ago 3.3967 · Year ago 2.8548",
    "source": "AAA",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.25,
    "note": "Week ago 3.703 · Year ago 3.0666",
    "source": "AAA",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.03,
    "note": "Week ago 5.2166 · Year ago 3.5884",
    "source": "AAA",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,46 +312,46 @@
    "changePct": -0.29,
    "note": "Week ago 5.8866 · Year ago 3.9016",
    "source": "AAA",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3612.6001,
-   "changePct": -0.01,
+   "price": 3613.0,
+   "changePct": 0.0,
    "prevClose": 3613.0,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 41.49,
-   "changePct": -0.6,
+   "price": 41.48,
+   "changePct": -0.62,
    "prevClose": 41.74,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.4625,
-   "changePct": -0.23,
+   "price": 5.4525,
+   "changePct": -0.41,
    "prevClose": 5.475,
    "high52": 6.83,
    "low52": 5.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "US10Y",
@@ -364,32 +364,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.15,
-   "changePct": -0.1,
+   "price": 106.14,
+   "changePct": -0.11,
    "prevClose": 106.259,
    "high52": 106.65,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 17.63,
+   "price": 17.59,
    "changePct": null,
    "prevClose": 17.01,
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T17:02:05Z"
+   "asOf": "2026-12-22T17:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -399,7 +399,7 @@
    "changePct": null,
    "note": "Fear",
    "source": "Stocklake",
-   "asOf": "2026-12-22T16:10:11Z"
+   "asOf": "2026-12-22T17:10:10Z"
   }
  ],
  "weather": {
@@ -809,6 +809,17 @@
  },
  "news": [
   {
+   "title": "Dr. Hussam Abu Safiya’s Son Tells Zeteo His Dad Needs Saving Before It’s Too Late",
+   "source": "Zeteo",
+   "summary": "On the second anniversary of the Palestinian doctor’s now-infamous detention, his son details Israel’s brutality towards Gaza’s kidnapped and tortured doctors.",
+   "body": "On the second anniversary of the Palestinian doctor’s now-infamous detention, his son details Israel’s brutality towards Gaza’s kidnapped and tortured doctors.",
+   "sources": [
+    "https://zeteo.com/p/dr-hussam-abu-safiya-needs-saving"
+   ],
+   "publishedAt": "2026-12-22T17:01:14Z",
+   "topic": "Independent"
+  },
+  {
    "title": "Six members of Maradona's medical team guilty of contributing to his death",
    "source": "BBC",
    "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
@@ -817,6 +828,17 @@
     "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
    ],
    "publishedAt": "2026-12-22T16:48:48Z",
+   "topic": "World"
+  },
+  {
+   "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+   "source": "BBC",
+   "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+   "body": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-22T16:41:08Z",
    "topic": "World"
   },
   {
@@ -908,18 +930,7 @@
    "topic": "News"
   },
   {
-   "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-   "source": "BBC",
-   "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-   "body": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-22T12:57:35Z",
-   "topic": "World"
-  },
-  {
-   "title": "Trump’s Brazen Corruption Won’t Take a Holiday",
+   "title": "First Draft: Trump’s Brazen Corruption Won’t Take a Holiday",
    "source": "Zeteo",
    "summary": "The president’s allies are fighting over a literal goldmine while he eyes another bit of DC history for another monument to himself",
    "body": "The president’s allies are fighting over a literal goldmine while he eyes another bit of DC history for another monument to himself. Rahm Emanuel, meanwhile, wants a fight on Medicare for All.",
@@ -996,17 +1007,6 @@
    "topic": "Independent"
   },
   {
-   "title": "First Draft: JD Vance Booed by the Right, as Hapless Veep Heads for Disaster",
-   "source": "Zeteo",
-   "summary": "The vice president flamed out at Turning Point USA, inviting comparisons with another weirdo (fictional) VP",
-   "body": "The vice president flamed out at Turning Point USA, inviting comparisons with another weirdo (fictional) VP. Marco Rubio burnished his own presidential hopes by victimizing the vulnerable.",
-   "sources": [
-    "https://zeteo.com/p/jd-vance-booed-by-the-right-as-hapless"
-   ],
-   "publishedAt": "2026-12-21T12:14:51Z",
-   "topic": "Independent"
-  },
-  {
    "title": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
    "source": "The Intercept",
    "summary": "An analysis of more than 650 cases found that sexual assault convictions in the military result in less jail time for service members nearing retirement",
@@ -1018,14 +1018,14 @@
    "topic": "Independent"
   },
   {
-   "title": "Ansarallah Takes Strategic Mountain, USA To Restart MQ-9, Iran Increases Attacks On Tankers",
-   "source": "Drop Site News",
-   "summary": "War Brief: Episode 12.",
-   "body": "War Brief: Episode 12",
+   "title": "Trump Pick Who Refused to Say if Women Could Be Fired for Abortions Won’t Get Vote",
+   "source": "The Intercept",
+   "summary": "After a vote on Matt Zandi’s nomination was withdrawn, Trump’s controversial EEOC pick will face an uphill battle in a Democratic Senate.",
+   "body": "After a vote on Matt Zandi’s nomination was withdrawn, Trump’s controversial EEOC pick will face an uphill battle in a Democratic Senate.",
    "sources": [
-    "https://www.dropsitenews.com/p/ansarallah-takes-strategic-mountain"
+    "https://theintercept.com/2026/12/20/trump-abortions-eeoc-matt-zandi-vote/"
    ],
-   "publishedAt": "2026-12-20T17:05:35Z",
+   "publishedAt": "2026-12-20T18:02:37Z",
    "topic": "Independent"
   }
  ],
