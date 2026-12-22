@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T04:02:05Z",
+ "updatedAt": "2026-12-22T04:17:06Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "XLY",
@@ -107,44 +107,44 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 45769.5781,
-   "changePct": 1.73,
+   "price": 45746.9883,
+   "changePct": 1.68,
    "prevClose": 44990.9805,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1505.5601,
-   "changePct": 1.33,
+   "price": 1503.3,
+   "changePct": 1.18,
    "prevClose": 1485.8,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 81.3,
-   "changePct": -0.09,
+   "price": 81.25,
+   "changePct": -0.15,
    "prevClose": 81.37,
    "high52": 119.48,
    "low52": 55.76,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -161,13 +161,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 88.26,
-   "changePct": -0.16,
+   "price": 88.16,
+   "changePct": -0.27,
    "prevClose": 88.4,
    "high52": 126.1,
    "low52": 59.45,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -184,12 +184,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 34.85,
-   "changePct": -0.46,
+   "price": 34.83,
+   "changePct": -0.51,
    "prevClose": 35.01,
-   "note": "Gasoline 22.38 · Diesel 59.78",
+   "note": "Gasoline 22.35 · Diesel 59.78",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.533,
-   "changePct": 0.54,
+   "price": 3.515,
+   "changePct": 0.03,
    "prevClose": 3.514,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4685,
-   "changePct": -0.12,
+   "price": 2.4667,
+   "changePct": -0.19,
    "prevClose": 2.4715,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3591,
-   "changePct": -0.32,
+   "price": 3.3579,
+   "changePct": -0.36,
    "prevClose": 3.3699,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "DIESEL",
@@ -276,7 +276,7 @@
    "changePct": -0.06,
    "note": "Week ago 3.4171 · Year ago 2.8579",
    "source": "AAA",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.2,
    "note": "Week ago 3.7241 · Year ago 3.0686",
    "source": "AAA",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.7,
    "note": "Week ago 5.2403 · Year ago 3.6028",
    "source": "AAA",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,46 +312,46 @@
    "changePct": -0.19,
    "note": "Week ago 5.9064 · Year ago 3.8966",
    "source": "AAA",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3630.3999,
-   "changePct": -1.48,
+   "price": 3626.8999,
+   "changePct": -1.58,
    "prevClose": 3685.1001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 42.0,
-   "changePct": -3.63,
+   "price": 41.87,
+   "changePct": -3.92,
    "prevClose": 43.58,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.486,
-   "changePct": -0.9,
+   "price": 5.4765,
+   "changePct": -1.07,
    "prevClose": 5.536,
    "high52": 6.83,
    "low52": 5.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "US10Y",
@@ -364,20 +364,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.272,
-   "changePct": -0.08,
+   "price": 106.232,
+   "changePct": -0.11,
    "prevClose": 106.354,
    "high52": 106.65,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "VIX",
@@ -389,7 +389,7 @@
    "high52": 40.03,
    "low52": 13.38,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-22T04:02:05Z"
+   "asOf": "2026-12-22T04:17:06Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -762,8 +762,8 @@
   {
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "source": "BBC",
-   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-   "body": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+   "body": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
    "sources": [
     "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
    ],
