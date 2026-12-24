@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T11:02:04Z",
+ "updatedAt": "2026-12-24T11:17:02Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "XLY",
@@ -107,44 +107,44 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 48060.1797,
-   "changePct": 2.25,
+   "price": 48183.1289,
+   "changePct": 2.51,
    "prevClose": 47002.8594,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1560.1,
-   "changePct": 2.35,
+   "price": 1562.1801,
+   "changePct": 2.48,
    "prevClose": 1524.34,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 81.12,
-   "changePct": -3.21,
+   "price": 81.08,
+   "changePct": -3.26,
    "prevClose": 83.81,
    "high52": 119.48,
    "low52": 55.76,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -154,20 +154,20 @@
    "price": 86.64,
    "changePct": 2.6,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-24T03:10:12Z"
+   "asOf": "2026-12-24T11:10:18Z"
   },
   {
    "symbol": "BRENT",
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 88.31,
-   "changePct": -2.59,
+   "price": 88.27,
+   "changePct": -2.64,
    "prevClose": 90.66,
    "high52": 126.1,
    "low52": 59.45,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -177,19 +177,19 @@
    "price": 93.05,
    "changePct": 1.1,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-24T03:10:12Z"
+   "asOf": "2026-12-24T11:10:18Z"
   },
   {
    "symbol": "CRACK",
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 33.86,
-   "changePct": 1.62,
+   "price": 33.9,
+   "changePct": 1.74,
    "prevClose": 33.32,
-   "note": "Gasoline 22.37 · Diesel 56.85",
+   "note": "Gasoline 22.40 · Diesel 56.89",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 3.101,
-   "changePct": -12.55,
+   "price": 3.107,
+   "changePct": -12.38,
    "prevClose": 3.546,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.464,
-   "changePct": -0.78,
+   "price": 2.4639,
+   "changePct": -0.79,
    "prevClose": 2.4834,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.2849,
+   "price": 3.285,
    "changePct": -3.37,
    "prevClose": 3.3995,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "DIESEL",
@@ -239,10 +239,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.3,
-   "changePct": 0.3,
+   "price": 3.28,
+   "changePct": -0.3,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-24T03:10:12Z"
+   "asOf": "2026-12-24T11:10:18Z"
   },
   {
    "symbol": "JET",
@@ -253,7 +253,7 @@
    "price": 2.96,
    "changePct": 2.1,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-24T03:10:12Z"
+   "asOf": "2026-12-24T11:10:18Z"
   },
   {
    "symbol": "PROPANE",
@@ -264,7 +264,7 @@
    "price": 1.13,
    "changePct": 6.6,
    "source": "OilPriceAPI",
-   "asOf": "2026-12-24T03:10:12Z"
+   "asOf": "2026-12-24T11:10:18Z"
   },
   {
    "symbol": "US-REG",
@@ -276,7 +276,7 @@
    "changePct": -0.15,
    "note": "Week ago 3.3662 · Year ago 2.8543",
    "source": "AAA",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.28,
    "note": "Week ago 3.6629 · Year ago 3.0596",
    "source": "AAA",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.33,
    "note": "Week ago 5.1468 · Year ago 3.5886",
    "source": "AAA",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,46 +312,40 @@
    "changePct": -0.17,
    "note": "Week ago 5.8359 · Year ago 3.8993",
    "source": "AAA",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3663.3,
-   "changePct": 1.82,
+   "price": 3662.7,
+   "changePct": 1.8,
    "prevClose": 3597.8,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 42.73,
-   "changePct": 3.93,
-   "prevClose": 41.115,
-   "high52": 121.3,
-   "low52": 40.05,
-   "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "price": 42.51,
+   "changePct": 1.3,
+   "source": "OilPriceAPI",
+   "asOf": "2026-12-24T11:10:18Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.5205,
-   "changePct": 1.5,
-   "prevClose": 5.439,
-   "high52": 6.83,
-   "low52": 5.19,
-   "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "price": 5.46,
+   "changePct": 0.9,
+   "source": "OilPriceAPI",
+   "asOf": "2026-12-24T11:10:18Z"
   },
   {
    "symbol": "US10Y",
@@ -364,32 +358,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.277,
+   "price": 106.279,
    "changePct": -0.03,
    "prevClose": 106.31,
    "high52": 106.65,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 15.58,
+   "price": 15.6,
    "changePct": null,
    "prevClose": 15.68,
    "high52": 40.03,
    "low52": 13.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-24T11:02:04Z"
+   "asOf": "2026-12-24T11:17:02Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -399,7 +393,7 @@
    "changePct": null,
    "note": "Neutral",
    "source": "Stocklake",
-   "asOf": "2026-12-24T02:10:13Z"
+   "asOf": "2026-12-24T11:10:18Z"
   }
  ],
  "weather": {
@@ -840,6 +834,28 @@
  },
  "news": [
   {
+   "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+   "source": "BBC",
+   "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+   "body": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-24T11:15:33Z",
+   "topic": "World"
+  },
+  {
+   "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+   "source": "NPR",
+   "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+   "body": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+   "sources": [
+    "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+   ],
+   "publishedAt": "2026-12-24T11:13:06Z",
+   "topic": "News"
+  },
+  {
    "title": "The CIA Still Doesn’t Want You to Know About What It Did in Mexico",
    "source": "The Intercept",
    "summary": "The fight to declassify records from the agency’s decades of meddling in Mexico continues.",
@@ -851,7 +867,7 @@
    "topic": "Independent"
   },
   {
-   "title": "Ukraine and European allies call for 48-hour truce to be extended",
+   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
    "source": "BBC",
    "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
    "body": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
@@ -895,12 +911,12 @@
    "topic": "News"
   },
   {
-   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+   "title": "Listen to NPR's favorite student podcasts from fourth graders",
    "source": "NPR",
-   "summary": "Women who are vaccinators are welcomed into homes when a man might not be",
-   "body": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
+   "summary": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge",
+   "body": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions.",
    "sources": [
-    "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban"
+    "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026"
    ],
    "publishedAt": "2026-12-24T10:00:00Z",
    "topic": "News"
@@ -917,17 +933,6 @@
    "topic": "News"
   },
   {
-   "title": "Listen to NPR's favorite student podcasts from fourth graders",
-   "source": "NPR",
-   "summary": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge",
-   "body": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions.",
-   "sources": [
-    "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026"
-   ],
-   "publishedAt": "2026-12-24T10:00:00Z",
-   "topic": "News"
-  },
-  {
    "title": "US and China agree to extend trade truce by six months",
    "source": "BBC",
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
@@ -939,6 +944,17 @@
    "topic": "World"
   },
   {
+   "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+   "source": "BBC",
+   "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+   "body": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-24T04:06:39Z",
+   "topic": "World"
+  },
+  {
    "title": "Peru landslide death toll jumps as rescue efforts continue",
    "source": "BBC",
    "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
@@ -947,28 +963,6 @@
     "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
    ],
    "publishedAt": "2026-12-24T03:38:18Z",
-   "topic": "World"
-  },
-  {
-   "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-   "source": "BBC",
-   "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-   "body": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-24T03:20:17Z",
-   "topic": "World"
-  },
-  {
-   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-   "source": "BBC",
-   "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-   "body": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-24T01:46:12Z",
    "topic": "World"
   },
   {
