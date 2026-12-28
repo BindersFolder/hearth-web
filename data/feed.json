@@ -1,150 +1,150 @@
 {
- "updatedAt": "2026-12-28T20:17:05Z",
+ "updatedAt": "2026-12-28T20:32:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 738.73,
+   "price": 738.74,
    "changePct": -0.15,
    "prevClose": 739.8415,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 678.2019,
+   "price": 678.17,
    "changePct": -0.23,
    "prevClose": 679.749,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 504.36,
+   "price": 504.35,
    "changePct": 0.05,
    "prevClose": 504.09,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 267.165,
-   "changePct": -0.35,
+   "price": 267.275,
+   "changePct": -0.31,
    "prevClose": 268.1,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 71.0201,
-   "changePct": -1.22,
+   "price": 71.03,
+   "changePct": -1.21,
    "prevClose": 71.9,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 279.27,
-   "changePct": -0.21,
+   "price": 279.255,
+   "changePct": -0.22,
    "prevClose": 279.86,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 301.285,
-   "changePct": 1.44,
+   "price": 301.88,
+   "changePct": 1.64,
    "prevClose": 297.0,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 117.045,
-   "changePct": -0.56,
+   "price": 117.005,
+   "changePct": -0.59,
    "prevClose": 117.7,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 118.54,
-   "changePct": -0.22,
+   "price": 118.5,
+   "changePct": -0.25,
    "prevClose": 118.8,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 48636.9609,
-   "changePct": -1.24,
+   "price": 48578.5508,
+   "changePct": -1.36,
    "prevClose": 49249.0781,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1551.42,
-   "changePct": -1.67,
+   "price": 1550.34,
+   "changePct": -1.73,
    "prevClose": 1577.6899,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 80.18,
-   "changePct": -1.06,
+   "price": 80.35,
+   "changePct": -0.85,
    "prevClose": 81.04,
    "high52": 119.48,
    "low52": 55.76,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -161,13 +161,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 88.18,
-   "changePct": -0.03,
+   "price": 88.35,
+   "changePct": 0.16,
    "prevClose": 88.21,
    "high52": 126.1,
    "low52": 59.45,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -184,12 +184,12 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 32.67,
-   "changePct": 3.09,
+   "price": 32.77,
+   "changePct": 3.41,
    "prevClose": 31.69,
-   "note": "Gasoline 22.06 · Diesel 53.91",
+   "note": "Gasoline 22.07 · Diesel 54.17",
    "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +197,13 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 2.755,
-   "changePct": -7.02,
+   "price": 2.754,
+   "changePct": -7.05,
    "prevClose": 2.963,
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +211,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4342,
-   "changePct": 0.06,
+   "price": 2.4385,
+   "changePct": 0.23,
    "prevClose": 2.4328,
    "high52": 3.82,
    "low52": 1.67,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +225,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.1926,
-   "changePct": 0.19,
+   "price": 3.2029,
+   "changePct": 0.51,
    "prevClose": 3.1867,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "DIESEL",
@@ -276,7 +276,7 @@
    "changePct": -0.19,
    "note": "Week ago 3.3403 · Year ago 2.8284",
    "source": "AAA",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +288,7 @@
    "changePct": -0.08,
    "note": "Week ago 3.6176 · Year ago 3.0509",
    "source": "AAA",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +300,7 @@
    "changePct": -0.1,
    "note": "Week ago 5.0203 · Year ago 3.5649",
    "source": "AAA",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,46 +312,46 @@
    "changePct": -0.16,
    "note": "Week ago 5.7747 · Year ago 3.8874",
    "source": "AAA",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3603.3,
-   "changePct": -0.7,
+   "price": 3604.8999,
+   "changePct": -0.65,
    "prevClose": 3628.6001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 42.005,
-   "changePct": -0.86,
+   "price": 42.05,
+   "changePct": -0.76,
    "prevClose": 42.37,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.4825,
-   "changePct": -0.21,
+   "price": 5.4845,
+   "changePct": -0.17,
    "prevClose": 5.494,
    "high52": 6.83,
    "low52": 5.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "US10Y",
@@ -364,32 +364,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.425,
-   "changePct": 0.14,
+   "price": 106.416,
+   "changePct": 0.13,
    "prevClose": 106.274,
    "high52": 106.65,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 15.61,
+   "price": 15.55,
    "changePct": null,
    "prevClose": 14.82,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-28T20:17:05Z"
+   "asOf": "2026-12-28T20:32:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -406,12 +406,12 @@
   "location": "Cornwall-on-Hudson, NY",
   "condition": "rain",
   "conditionText": "Rain",
-  "temp": 38,
+  "temp": 40,
   "high": 41,
   "low": 38,
   "humidity": 100,
-  "wind": 23,
-  "summary": "Rain. Cloudy, with a high near 41. North wind around 23 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible. Rain. Cloudy, with a low around 38. North wind 7 to 20 mph, with gusts as high as 38 mph. Chance of precipitation is 100%. New rainfall…",
+  "wind": 20,
+  "summary": "Rain. Cloudy, with a high near 41. North wind 20 to 23 mph, with gusts as high as 39 mph. Chance of precipitation is 90%. New rainfall amounts between three quarters and one inch possible. Rain. Cloudy, with a low around 38. North wind 7 to 24 mph, with gusts as high as 38 mph. Chance of precipitation is 100%. New rainfall…",
   "alerts": [
    {
     "title": "Flood Watch",
@@ -498,40 +498,16 @@
     "ends": "2026-12-28T16:00:00-05:00",
     "source": "NWS Upton NY",
     "emergency": false
-   },
-   {
-    "title": "Flood Advisory",
-    "severity": "Minor",
-    "detail": "Flood Advisory issued December 27 at 3:51PM EST until December 28 at 4:00PM EST by NWS Upton NY",
-    "body": "* WHAT...Minor to locally moderate flooding caused by storm surge up\nthe Hudson River, accompanied by heavy rainfall runoff and elevated\nstreamflows during the times of high tide Monday afternoon.\n\n* WHERE...East Central Orange County in southeastern New York...\nRockland County in southeastern New York...\nCentral Westchester County in southeastern New York...\n\n* WHEN...Until 400 PM EST Monday.\n\n* IMPACTS...Minor to locally moderate flooding (1 to 2 ft inundation\nabove ground) caused by storm surge up the Hudson River,\naccompanied by heavy rainfall runoff and elevated streamflows\nduring the times of high tide Monday afternoon. elevated\nstreamflows Monday afternoon.\n\n* ADDITIONAL DETAILS...\n- At 348 PM EST, Storm surge and heavy rainfall\n\n-  - HUDSON RIVER AT PIERMONT NY MLLW CATEGORIES - MINOR 5.9 FT,\nMODERATE 6.9 FT, MAJOR 7.9 FT MHHW CATEGORIES - MINOR 1.9 FT,\nMODERATE 2.9 FT, MAJOR 3.9 FT\n\nTOTAL      TOTAL    DEPARTURE\nDAY/TIME    TIDE       TIDE     FROM NORM   WAVES    FLOOD\nFT MLLW    FT MHHW       FT       FT      IMPACT\n--------  ---------  ---------  ---------  -------  --------\n28/01 AM   4.4/ 4.9   0.4/ 0.9   1.1/ 1.6    N/A      NONE\n28/01 PM   6.2/ 6.8   2.2/ 2.7   2.7/ 3.2    1-2    MIN-MOD\n29/02 AM   5.2/ 5.7   1.3/ 1.8   2.1/ 2.6    N/A      NONE\n29/02 PM   4.5/ 5.0   0.5/ 1.0   1.2/ 1.7    N/A      NONE\n30/03 AM   4.2/ 4.7   0.2/ 0.7   1.0/ 1.5    N/A      NONE\n-\nhttp://www.weather.gov/safety/flood\n\n* INSTRUCTIONS...Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nStay away or be swept away. River banks and culverts can become\nunstable and unsafe.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
-    "areas": [
-     "Orange, NY",
-     "Rockland, NY",
-     "Westchester, NY"
-    ],
-    "starts": "2026-12-27T15:51:00-05:00",
-    "ends": "2026-12-28T16:00:00-05:00",
-    "source": "NWS Upton NY",
-    "emergency": false
    }
   ],
   "hourly": [
-   {
-    "time": "2026-12-28T14:00:00-05:00",
-    "temp": 38,
-    "condition": "rain",
-    "conditionText": "Rain",
-    "precipPct": 100,
-    "wind": 23,
-    "humidity": 100
-   },
    {
     "time": "2026-12-28T15:00:00-05:00",
     "temp": 40,
     "condition": "rain",
     "conditionText": "Rain",
     "precipPct": 92,
-    "wind": 23,
+    "wind": 20,
     "humidity": 100
    },
    {
@@ -549,7 +525,7 @@
     "condition": "rain",
     "conditionText": "Rain",
     "precipPct": 82,
-    "wind": 21,
+    "wind": 23,
     "humidity": 96
    },
    {
@@ -558,7 +534,7 @@
     "condition": "rain",
     "conditionText": "Rain",
     "precipPct": 75,
-    "wind": 20,
+    "wind": 24,
     "humidity": 100
    },
    {
@@ -567,7 +543,7 @@
     "condition": "rain",
     "conditionText": "Light Rain",
     "precipPct": 98,
-    "wind": 18,
+    "wind": 24,
     "humidity": 96
    },
    {
@@ -731,6 +707,15 @@
     "precipPct": 0,
     "wind": 10,
     "humidity": 70
+   },
+   {
+    "time": "2026-12-29T14:00:00-05:00",
+    "temp": 46,
+    "condition": "sun",
+    "conditionText": "Mostly Sunny",
+    "precipPct": 0,
+    "wind": 10,
+    "humidity": 68
    }
   ],
   "daily": [
@@ -739,16 +724,16 @@
     "high": 41,
     "condition": "rain",
     "conditionText": "Rain",
-    "precipPct": 100,
+    "precipPct": 92,
     "wind": 23,
-    "windText": "N 23 mph",
-    "summary": "Rain. Cloudy, with a high near 41. North wind around 23 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
+    "windText": "N 20 to 23 mph",
+    "summary": "Rain. Cloudy, with a high near 41. North wind 20 to 23 mph, with gusts as high as 39 mph. Chance of precipitation is 90%. New rainfall amounts between three quarters and one inch possible.",
     "low": 38,
     "night": {
      "low": 38,
      "condition": "rain",
      "conditionText": "Rain",
-     "summary": "Rain. Cloudy, with a low around 38. North wind 7 to 20 mph, with gusts as high as 38 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+     "summary": "Rain. Cloudy, with a low around 38. North wind 7 to 24 mph, with gusts as high as 38 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
      "precipPct": 98
     }
    },
@@ -863,6 +848,17 @@
   ]
  },
  "news": [
+  {
+   "title": "Trump Claims Island He Starved and Bombed “Spent a Lot of Money” Funding Left-Wing Protests in U.S.",
+   "source": "The Intercept",
+   "summary": "Trump plunged Cuba into rolling blackouts with a blockade before he attacked",
+   "body": "Trump plunged Cuba into rolling blackouts with a blockade before he attacked. He accused the cash-strapped country of “funding and fueling” anti-ICE protests in Minnesota and Black Lives Matter.",
+   "sources": [
+    "https://theintercept.com/2026/12/28/trump-cuba-black-lives-matter-minnesota/"
+   ],
+   "publishedAt": "2026-12-28T20:20:31Z",
+   "topic": "Independent"
+  },
   {
    "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
    "source": "NPR",
