@@ -1,137 +1,137 @@
 {
- "updatedAt": "2026-12-30T19:17:05Z",
+ "updatedAt": "2026-12-30T19:32:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 728.57,
-   "changePct": -1.0,
+   "price": 727.71,
+   "changePct": -1.12,
    "prevClose": 735.92,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 667.74,
-   "changePct": -0.97,
+   "price": 666.4,
+   "changePct": -1.16,
    "prevClose": 674.25,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 498.82,
-   "changePct": -0.99,
+   "price": 498.35,
+   "changePct": -1.08,
    "prevClose": 503.8,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 262.36,
-   "changePct": -1.6,
+   "price": 262.04,
+   "changePct": -1.72,
    "prevClose": 266.63,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 69.91,
-   "changePct": -0.1,
+   "price": 69.725,
+   "changePct": -0.36,
    "prevClose": 69.98,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 274.94,
-   "changePct": -0.96,
+   "price": 274.4368,
+   "changePct": -1.14,
    "prevClose": 277.5925,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 307.1632,
-   "changePct": 1.13,
+   "price": 306.28,
+   "changePct": 0.84,
    "prevClose": 303.74,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 114.22,
-   "changePct": -1.41,
+   "price": 114.085,
+   "changePct": -1.52,
    "prevClose": 115.85,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 117.36,
-   "changePct": -0.9,
+   "price": 117.24,
+   "changePct": -1.0,
    "prevClose": 118.42,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 48310.6289,
-   "changePct": 0.59,
+   "price": 48196.4609,
+   "changePct": 0.35,
    "prevClose": 48029.25,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1558.23,
-   "changePct": 1.45,
+   "price": 1552.16,
+   "changePct": 1.06,
    "prevClose": 1535.9301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.24,
    "note": "Week ago 3.3592 · Year ago 2.8343",
    "source": "AAA",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.24,
    "note": "Week ago 3.5977 · Year ago 3.0489",
    "source": "AAA",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.18,
    "note": "Week ago 5.0046 · Year ago 3.564",
    "source": "AAA",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.21,
    "note": "Week ago 5.7435 · Year ago 3.8873",
    "source": "AAA",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "GOLD",
@@ -332,38 +332,38 @@
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 5.062,
-   "changePct": -0.04,
+   "price": 5.052,
+   "changePct": -0.24,
    "prevClose": 5.064,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.924,
-   "changePct": 0.16,
+   "price": 106.878,
+   "changePct": 0.11,
    "prevClose": 106.758,
    "high52": 106.83,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 16.98,
+   "price": 17.03,
    "changePct": null,
    "prevClose": 15.55,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T19:17:05Z"
+   "asOf": "2026-12-30T19:32:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -736,6 +736,17 @@
  },
  "news": [
   {
+   "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+   "source": "BBC",
+   "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+   "body": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-30T19:17:46Z",
+   "topic": "World"
+  },
+  {
    "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
    "source": "BBC",
    "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
@@ -755,6 +766,17 @@
     "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
    ],
    "publishedAt": "2026-12-30T18:09:22Z",
+   "topic": "World"
+  },
+  {
+   "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+   "source": "BBC",
+   "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+   "body": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-30T18:02:06Z",
    "topic": "World"
   },
   {
@@ -791,17 +813,6 @@
    "topic": "News"
   },
   {
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "source": "BBC",
-   "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "body": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-30T16:27:31Z",
-   "topic": "World"
-  },
-  {
    "title": "“Slow genocide” in Israeli prisons; U.S. grounds flights in Thailand, targeting Iranians abroad; Ivory Coast to deploy troops to Haiti",
    "source": "Drop Site News",
    "summary": "Drop Site Daily: December 30, 2026.",
@@ -811,17 +822,6 @@
    ],
    "publishedAt": "2026-12-30T16:20:47Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-   "source": "BBC",
-   "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-   "body": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-30T16:12:12Z",
-   "topic": "World"
   },
   {
    "title": "27 ways to change your life in 2027",
