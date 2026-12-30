@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T10:47:04Z",
+ "updatedAt": "2026-12-30T10:55:29Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "XLY",
@@ -107,44 +107,41 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 48667.4414,
-   "changePct": 1.33,
+   "price": 48774.0312,
+   "changePct": 1.55,
    "prevClose": 48029.25,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1575.1899,
-   "changePct": 2.56,
+   "price": 1578.88,
+   "changePct": 2.8,
    "prevClose": 1535.9301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 77.36,
-   "changePct": -0.82,
-   "prevClose": 78.0,
-   "high52": 119.48,
-   "low52": 55.76,
-   "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "price": 81.01,
+   "changePct": -0.8,
+   "source": "OilPriceAPI",
+   "asOf": "2026-12-24T11:10:23Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -161,13 +158,13 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 85.56,
-   "changePct": -0.64,
+   "price": 85.48,
+   "changePct": -0.73,
    "prevClose": 86.11,
    "high52": 126.1,
    "low52": 59.45,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -184,12 +181,10 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 32.89,
-   "changePct": 0.98,
-   "prevClose": 32.57,
-   "note": "Gasoline 24.05 · Diesel 50.56",
-   "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-30T10:47:04Z"
+   "price": 33.79,
+   "changePct": null,
+   "note": "Gasoline 22.31 · Diesel 56.75",
+   "source": "OilPriceAPI (computed)"
   },
   {
    "symbol": "NATGAS",
@@ -203,7 +198,7 @@
    "high52": 7.83,
    "low52": 2.48,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +206,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4146,
-   "changePct": 0.09,
-   "prevClose": 2.4124,
-   "high52": 3.82,
-   "low52": 1.67,
-   "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "price": 2.46,
+   "changePct": 0.4,
+   "source": "OilPriceAPI",
+   "asOf": "2026-12-24T11:10:23Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +217,13 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.0456,
-   "changePct": -0.89,
+   "price": 3.0487,
+   "changePct": -0.79,
    "prevClose": 3.0729,
    "high52": 5.43,
    "low52": 2.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "DIESEL",
@@ -276,7 +268,7 @@
    "changePct": 0.24,
    "note": "Week ago 3.3592 · Year ago 2.8343",
    "source": "AAA",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +280,7 @@
    "changePct": -0.24,
    "note": "Week ago 3.5977 · Year ago 3.0489",
    "source": "AAA",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +292,7 @@
    "changePct": -0.18,
    "note": "Week ago 5.0046 · Year ago 3.564",
    "source": "AAA",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,46 +304,46 @@
    "changePct": -0.21,
    "note": "Week ago 5.7435 · Year ago 3.8873",
    "source": "AAA",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3560.0,
-   "changePct": -0.16,
+   "price": 3559.6001,
+   "changePct": -0.17,
    "prevClose": 3565.6001,
    "high52": 5586.2,
    "low52": 3425.2,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 41.22,
-   "changePct": -0.24,
+   "price": 41.205,
+   "changePct": -0.28,
    "prevClose": 41.32,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.5135,
-   "changePct": 1.24,
+   "price": 5.5085,
+   "changePct": 1.15,
    "prevClose": 5.446,
    "high52": 6.83,
    "low52": 5.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "US10Y",
@@ -364,32 +356,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.91,
-   "changePct": 0.14,
+   "price": 106.92,
+   "changePct": 0.15,
    "prevClose": 106.758,
    "high52": 106.83,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 15.72,
+   "price": 15.73,
    "changePct": null,
    "prevClose": 15.55,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T10:47:04Z"
+   "asOf": "2026-12-30T10:55:29Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -755,6 +747,28 @@
  },
  "news": [
   {
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "source": "BBC",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "body": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-30T10:47:35Z",
+   "topic": "World"
+  },
+  {
+   "title": "Five moments that defined the U.S.-Cuba relationship",
+   "source": "NPR",
+   "summary": "Trump's strikes in Havana takes the U.S.",
+   "body": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+   "sources": [
+    "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship"
+   ],
+   "publishedAt": "2026-12-30T10:45:00Z",
+   "topic": "News"
+  },
+  {
    "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
    "source": "BBC",
    "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
@@ -810,17 +824,6 @@
    "topic": "News"
   },
   {
-   "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
-   "source": "NPR",
-   "summary": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile",
-   "body": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use.",
-   "sources": [
-    "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore"
-   ],
-   "publishedAt": "2026-12-30T10:00:00Z",
-   "topic": "News"
-  },
-  {
    "title": "Adoption rights campaigner Philomena Lee dies",
    "source": "BBC",
    "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
@@ -851,17 +854,6 @@
     "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
    ],
    "publishedAt": "2026-12-30T07:34:28Z",
-   "topic": "World"
-  },
-  {
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "source": "BBC",
-   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "body": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-30T03:43:45Z",
    "topic": "World"
   },
   {
