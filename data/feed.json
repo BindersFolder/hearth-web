@@ -1,137 +1,137 @@
 {
- "updatedAt": "2026-12-30T16:25:31Z",
+ "updatedAt": "2026-12-30T16:32:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 732.005,
-   "changePct": -0.53,
+   "price": 731.77,
+   "changePct": -0.56,
    "prevClose": 735.92,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 671.1501,
-   "changePct": -0.46,
+   "price": 671.07,
+   "changePct": -0.47,
    "prevClose": 674.25,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 500.61,
-   "changePct": -0.63,
+   "price": 500.54,
+   "changePct": -0.65,
    "prevClose": 503.8,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 263.115,
-   "changePct": -1.32,
+   "price": 263.07,
+   "changePct": -1.34,
    "prevClose": 266.63,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 69.629,
-   "changePct": -0.5,
+   "price": 69.745,
+   "changePct": -0.34,
    "prevClose": 69.98,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 276.34,
+   "price": 276.35,
    "changePct": -0.45,
    "prevClose": 277.5925,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 312.66,
-   "changePct": 2.94,
+   "price": 312.93,
+   "changePct": 3.03,
    "prevClose": 303.74,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 114.86,
-   "changePct": -0.85,
+   "price": 114.77,
+   "changePct": -0.93,
    "prevClose": 115.85,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 117.9,
-   "changePct": -0.44,
+   "price": 117.83,
+   "changePct": -0.5,
    "prevClose": 118.42,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 48734.4688,
-   "changePct": 1.47,
+   "price": 48770.7891,
+   "changePct": 1.54,
    "prevClose": 48029.25,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1571.64,
-   "changePct": 2.32,
+   "price": 1574.58,
+   "changePct": 2.52,
    "prevClose": 1535.9301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.24,
    "note": "Week ago 3.3592 · Year ago 2.8343",
    "source": "AAA",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.24,
    "note": "Week ago 3.5977 · Year ago 3.0489",
    "source": "AAA",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.18,
    "note": "Week ago 5.0046 · Year ago 3.564",
    "source": "AAA",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.21,
    "note": "Week ago 5.7435 · Year ago 3.8873",
    "source": "AAA",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "GOLD",
@@ -332,38 +332,38 @@
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 5.058,
-   "changePct": -0.12,
+   "price": 5.068,
+   "changePct": 0.08,
    "prevClose": 5.064,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.9,
-   "changePct": 0.13,
+   "price": 106.89,
+   "changePct": 0.12,
    "prevClose": 106.758,
    "high52": 106.83,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 16.18,
+   "price": 16.21,
    "changePct": null,
    "prevClose": 15.55,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:25:31Z"
+   "asOf": "2026-12-30T16:32:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -378,16 +378,25 @@
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
-  "condition": "cloud",
-  "conditionText": "Partly Sunny",
-  "temp": 37,
+  "condition": "sun",
+  "conditionText": "Mostly Sunny",
+  "temp": 36,
   "high": 41,
   "low": 24,
-  "humidity": 64,
-  "wind": 13,
-  "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. Northwest wind around 14 mph. Mostly clear. Low around 24, with temperatures rising to around 26 overnight. Wind chill values as low as 20. Northwest wind 5 to 10 mph. Mostly sunny. High near 42, with temperatures falling to around 37 in the…",
+  "humidity": 69,
+  "wind": 10,
+  "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. Northwest wind 7 to 14 mph. Mostly clear. Low around 24, with temperatures rising to around 26 overnight. Wind chill values as low as 20. Northwest wind 5 to 10 mph. Mostly sunny. High near 42, with temperatures falling to around 37 in the…",
   "alerts": [],
   "hourly": [
+   {
+    "time": "2026-12-30T10:00:00-05:00",
+    "temp": 36,
+    "condition": "sun",
+    "conditionText": "Mostly Sunny",
+    "precipPct": 0,
+    "wind": 10,
+    "humidity": 69
+   },
    {
     "time": "2026-12-30T11:00:00-05:00",
     "temp": 37,
@@ -594,15 +603,6 @@
     "precipPct": 0,
     "wind": 3,
     "humidity": 72
-   },
-   {
-    "time": "2026-12-31T10:00:00-05:00",
-    "temp": 33,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 63
    }
   ],
   "daily": [
@@ -611,10 +611,10 @@
     "high": 41,
     "condition": "sun",
     "conditionText": "Mostly Sunny",
-    "precipPct": 0,
+    "precipPct": 1,
     "wind": 14,
-    "windText": "NW 14 mph",
-    "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. Northwest wind around 14 mph.",
+    "windText": "NW 7 to 14 mph",
+    "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. Northwest wind 7 to 14 mph.",
     "low": 24,
     "night": {
      "low": 24,
@@ -736,6 +736,28 @@
  },
  "news": [
   {
+   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+   "source": "BBC",
+   "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+   "body": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-30T16:27:31Z",
+   "topic": "World"
+  },
+  {
+   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "source": "BBC",
+   "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+   "body": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-30T16:25:19Z",
+   "topic": "World"
+  },
+  {
    "title": "“Slow genocide” in Israeli prisons; U.S. grounds flights in Thailand, targeting Iranians abroad; Ivory Coast to deploy troops to Haiti",
    "source": "Drop Site News",
    "summary": "Drop Site Daily: December 30, 2026.",
@@ -749,8 +771,8 @@
   {
    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
    "source": "BBC",
-   "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a Cuban shipyard.",
-   "body": "The Cuban president strikes a defiant note two days after the US military launched an attack against a Cuban shipyard.",
+   "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+   "body": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
    "sources": [
     "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
    ],
@@ -791,17 +813,6 @@
    "topic": "News"
   },
   {
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "source": "BBC",
-   "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "body": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-30T15:10:12Z",
-   "topic": "World"
-  },
-  {
    "title": "Zeteo Picks Its Hero, Villain, and War Criminal of 2026",
    "source": "Zeteo",
    "summary": "Check out our 2026 yearbook to see our picks for Cutest Couple, Loser of the Year, and more!.",
@@ -811,17 +822,6 @@
    ],
    "publishedAt": "2026-12-30T15:01:49Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "source": "BBC",
-   "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-   "body": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-30T13:14:06Z",
-   "topic": "World"
   },
   {
    "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
