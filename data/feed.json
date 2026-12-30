@@ -1,150 +1,150 @@
 {
- "updatedAt": "2026-12-30T16:02:05Z",
+ "updatedAt": "2026-12-30T16:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 733.52,
-   "changePct": -0.33,
+   "price": 732.54,
+   "changePct": -0.46,
    "prevClose": 735.92,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 672.8127,
-   "changePct": -0.21,
+   "price": 671.82,
+   "changePct": -0.36,
    "prevClose": 674.25,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 501.62,
-   "changePct": -0.43,
+   "price": 500.91,
+   "changePct": -0.57,
    "prevClose": 503.8,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 263.8399,
-   "changePct": -1.05,
+   "price": 263.3,
+   "changePct": -1.25,
    "prevClose": 266.63,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 69.905,
-   "changePct": -0.11,
+   "price": 69.745,
+   "changePct": -0.34,
    "prevClose": 69.98,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 277.035,
-   "changePct": -0.2,
+   "price": 276.6,
+   "changePct": -0.36,
    "prevClose": 277.5925,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 314.66,
-   "changePct": 3.6,
+   "price": 313.18,
+   "changePct": 3.11,
    "prevClose": 303.74,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 115.045,
-   "changePct": -0.69,
+   "price": 114.9348,
+   "changePct": -0.79,
    "prevClose": 115.85,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 118.105,
-   "changePct": -0.27,
+   "price": 117.975,
+   "changePct": -0.38,
    "prevClose": 118.42,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 48796.0312,
-   "changePct": 1.6,
+   "price": 48781.25,
+   "changePct": 1.57,
    "prevClose": 48029.25,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1574.75,
-   "changePct": 2.53,
+   "price": 1573.09,
+   "changePct": 2.42,
    "prevClose": 1535.9301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "WTI",
    "name": "WTI futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 76.91,
-   "changePct": -1.4,
+   "price": 76.8,
+   "changePct": -1.54,
    "prevClose": 78.0,
    "high52": 119.48,
    "low52": 55.76,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "WTI-SPOT",
@@ -161,13 +161,10 @@
    "name": "Brent futures",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 84.95,
-   "changePct": -1.35,
-   "prevClose": 86.11,
-   "high52": 126.1,
-   "low52": 59.45,
-   "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "price": 88.26,
+   "changePct": -0.2,
+   "source": "OilPriceAPI",
+   "asOf": "2026-12-24T11:10:23Z"
   },
   {
    "symbol": "BRENT-SPOT",
@@ -184,12 +181,10 @@
    "name": "3-2-1 crack spread",
    "group": "Energy",
    "unit": "$/bbl",
-   "price": 33.46,
-   "changePct": 2.73,
-   "prevClose": 32.57,
-   "note": "Gasoline 24.73 · Diesel 50.94",
-   "source": "Yahoo Finance (computed)",
-   "asOf": "2026-12-30T16:02:05Z"
+   "price": 33.79,
+   "changePct": null,
+   "note": "Gasoline 22.31 · Diesel 56.75",
+   "source": "OilPriceAPI (computed)"
   },
   {
    "symbol": "NATGAS",
@@ -197,13 +192,10 @@
    "group": "Energy",
    "unit": "$/MMBtu",
    "decimals": 3,
-   "price": 2.743,
-   "changePct": -1.86,
-   "prevClose": 2.795,
-   "high52": 7.83,
-   "low52": 2.48,
-   "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "price": 3.43,
+   "changePct": -2.6,
+   "source": "OilPriceAPI",
+   "asOf": "2026-12-24T11:10:23Z"
   },
   {
    "symbol": "RBOB",
@@ -211,13 +203,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 2.4199,
-   "changePct": 0.31,
-   "prevClose": 2.4124,
-   "high52": 3.82,
-   "low52": 1.67,
-   "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "price": 2.46,
+   "changePct": 0.4,
+   "source": "OilPriceAPI",
+   "asOf": "2026-12-24T11:10:23Z"
   },
   {
    "symbol": "ULSD",
@@ -225,13 +214,10 @@
    "group": "Fuel",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.044,
-   "changePct": -0.94,
-   "prevClose": 3.0729,
-   "high52": 5.43,
-   "low52": 2.05,
-   "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "price": 3.28,
+   "changePct": -1.2,
+   "source": "OilPriceAPI",
+   "asOf": "2026-12-24T11:10:23Z"
   },
   {
    "symbol": "DIESEL",
@@ -276,7 +262,7 @@
    "changePct": 0.24,
    "note": "Week ago 3.3592 · Year ago 2.8343",
    "source": "AAA",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -288,7 +274,7 @@
    "changePct": -0.24,
    "note": "Week ago 3.5977 · Year ago 3.0489",
    "source": "AAA",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -300,7 +286,7 @@
    "changePct": -0.18,
    "note": "Week ago 5.0046 · Year ago 3.564",
    "source": "AAA",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -312,84 +298,81 @@
    "changePct": -0.21,
    "note": "Week ago 5.7435 · Year ago 3.8873",
    "source": "AAA",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "GOLD",
    "name": "Gold",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 3549.1001,
-   "changePct": -0.46,
-   "prevClose": 3565.6001,
-   "high52": 5586.2,
-   "low52": 3425.2,
-   "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "price": 3646.39,
+   "changePct": 0.7,
+   "source": "OilPriceAPI",
+   "asOf": "2026-12-24T11:10:23Z"
   },
   {
    "symbol": "SILVER",
    "name": "Silver",
    "group": "Metals",
    "unit": "$/oz",
-   "price": 41.035,
-   "changePct": -0.69,
+   "price": 40.89,
+   "changePct": -1.04,
    "prevClose": 41.32,
    "high52": 121.3,
    "low52": 40.05,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "COPPER",
    "name": "Copper",
    "group": "Metals",
    "unit": "$/lb",
-   "price": 5.512,
-   "changePct": 1.21,
+   "price": 5.506,
+   "changePct": 1.1,
    "prevClose": 5.446,
    "high52": 6.83,
    "low52": 5.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "US10Y",
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 5.068,
-   "changePct": 0.08,
+   "price": 5.066,
+   "changePct": 0.04,
    "prevClose": 5.064,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.801,
-   "changePct": 0.04,
+   "price": 106.84,
+   "changePct": 0.08,
    "prevClose": 106.758,
    "high52": 106.83,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 16.05,
+   "price": 15.92,
    "changePct": null,
    "prevClose": 15.55,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T16:02:05Z"
+   "asOf": "2026-12-30T16:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -411,7 +394,7 @@
   "low": 24,
   "humidity": 69,
   "wind": 10,
-  "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. Northwest wind 7 to 14 mph. Mostly clear. Low around 24, with temperatures rising to around 26 overnight. Wind chill values as low as 20. Northwest wind 5 to 10 mph. Mostly sunny. High near 42, with temperatures falling to around 37 in the…",
+  "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. Northwest wind 10 to 14 mph. Mostly clear. Low around 24, with temperatures rising to around 26 overnight. Wind chill values as low as 20. Northwest wind 5 to 10 mph. Mostly sunny. High near 42, with temperatures falling to around 37 in the…",
   "alerts": [],
   "hourly": [
    {
@@ -637,10 +620,10 @@
     "high": 41,
     "condition": "sun",
     "conditionText": "Mostly Sunny",
-    "precipPct": 1,
+    "precipPct": 0,
     "wind": 14,
-    "windText": "NW 7 to 14 mph",
-    "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. Northwest wind 7 to 14 mph.",
+    "windText": "NW 10 to 14 mph",
+    "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. Northwest wind 10 to 14 mph.",
     "low": 24,
     "night": {
      "low": 24,
