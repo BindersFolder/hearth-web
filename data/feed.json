@@ -1,137 +1,137 @@
 {
- "updatedAt": "2026-12-30T17:02:05Z",
+ "updatedAt": "2026-12-30T17:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 731.68,
-   "changePct": -0.58,
+   "price": 731.98,
+   "changePct": -0.54,
    "prevClose": 735.92,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 671.23,
-   "changePct": -0.45,
+   "price": 671.8622,
+   "changePct": -0.35,
    "prevClose": 674.25,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 500.41,
-   "changePct": -0.67,
+   "price": 500.38,
+   "changePct": -0.68,
    "prevClose": 503.8,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 262.59,
-   "changePct": -1.52,
+   "price": 262.77,
+   "changePct": -1.45,
    "prevClose": 266.63,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 69.51,
-   "changePct": -0.67,
+   "price": 69.57,
+   "changePct": -0.59,
    "prevClose": 69.98,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 276.37,
-   "changePct": -0.44,
+   "price": 276.63,
+   "changePct": -0.35,
    "prevClose": 277.5925,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 311.36,
-   "changePct": 2.51,
+   "price": 311.68,
+   "changePct": 2.61,
    "prevClose": 303.74,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 114.73,
-   "changePct": -0.97,
+   "price": 114.76,
+   "changePct": -0.94,
    "prevClose": 115.85,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 117.845,
-   "changePct": -0.49,
+   "price": 117.88,
+   "changePct": -0.46,
    "prevClose": 118.42,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 48558.3984,
-   "changePct": 1.1,
+   "price": 48693.4414,
+   "changePct": 1.38,
    "prevClose": 48029.25,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1565.4,
-   "changePct": 1.92,
+   "price": 1569.45,
+   "changePct": 2.18,
    "prevClose": 1535.9301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.24,
    "note": "Week ago 3.3592 · Year ago 2.8343",
    "source": "AAA",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.24,
    "note": "Week ago 3.5977 · Year ago 3.0489",
    "source": "AAA",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.18,
    "note": "Week ago 5.0046 · Year ago 3.564",
    "source": "AAA",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.21,
    "note": "Week ago 5.7435 · Year ago 3.8873",
    "source": "AAA",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -332,38 +332,38 @@
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 5.062,
-   "changePct": -0.04,
+   "price": 5.06,
+   "changePct": -0.08,
    "prevClose": 5.064,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.969,
-   "changePct": 0.2,
+   "price": 106.992,
+   "changePct": 0.22,
    "prevClose": 106.758,
    "high52": 106.83,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 16.42,
+   "price": 16.34,
    "changePct": null,
    "prevClose": 15.55,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-30T17:02:05Z"
+   "asOf": "2026-12-30T17:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -736,6 +736,17 @@
  },
  "news": [
   {
+   "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+   "source": "BBC",
+   "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+   "body": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-30T17:04:41Z",
+   "topic": "World"
+  },
+  {
    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
    "source": "BBC",
    "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
@@ -788,17 +799,6 @@
     "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
    ],
    "publishedAt": "2026-12-30T15:35:16Z",
-   "topic": "World"
-  },
-  {
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "source": "BBC",
-   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-   "body": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-30T15:32:19Z",
    "topic": "World"
   },
   {
