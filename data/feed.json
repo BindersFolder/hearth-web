@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:17:07Z",
+ "updatedAt": "2026-12-31T23:32:06Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49267.0391,
-   "changePct": -1.36,
+   "price": 49174.5391,
+   "changePct": -1.55,
    "prevClose": 49947.9297,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1597.0,
-   "changePct": 0.16,
+   "price": 1594.79,
+   "changePct": 0.02,
    "prevClose": 1594.4301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.03,
    "note": "Week ago 3.3541 · Year ago 2.839",
    "source": "AAA",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.36,
    "note": "Week ago 3.5878 · Year ago 3.0445",
    "source": "AAA",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.55,
    "note": "Week ago 4.9881 · Year ago 3.5661",
    "source": "AAA",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.7337 · Year ago 3.8847",
    "source": "AAA",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "GOLD",
@@ -338,7 +338,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "DXY",
@@ -351,7 +351,7 @@
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:17:07Z"
+   "asOf": "2026-12-31T23:32:06Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -734,6 +734,28 @@
  },
  "news": [
   {
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "source": "BBC",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "body": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-31T23:26:28Z",
+   "topic": "World"
+  },
+  {
+   "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+   "source": "NPR",
+   "summary": "A Trump-friendly planning commission approved his D.C",
+   "body": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+   "sources": [
+    "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+   ],
+   "publishedAt": "2026-12-31T23:16:36Z",
+   "topic": "News"
+  },
+  {
    "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
    "source": "NPR",
    "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
@@ -833,17 +855,6 @@
    "topic": "News"
   },
   {
-   "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-   "source": "BBC",
-   "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-   "body": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-31T17:09:13Z",
-   "topic": "World"
-  },
-  {
    "title": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why",
    "source": "The Intercept",
    "summary": "Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman",
@@ -896,17 +907,6 @@
     "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker"
    ],
    "publishedAt": "2026-12-31T12:23:21Z",
-   "topic": "News"
-  },
-  {
-   "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-   "source": "NPR",
-   "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-   "body": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-   "sources": [
-    "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
-   ],
-   "publishedAt": "2026-12-31T11:13:35Z",
    "topic": "News"
   },
   {
