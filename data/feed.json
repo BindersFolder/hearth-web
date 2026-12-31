@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:02:04Z",
+ "updatedAt": "2026-12-31T23:17:07Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49462.8984,
-   "changePct": -0.97,
+   "price": 49267.0391,
+   "changePct": -1.36,
    "prevClose": 49947.9297,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1603.42,
-   "changePct": 0.56,
+   "price": 1597.0,
+   "changePct": 0.16,
    "prevClose": 1594.4301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.03,
    "note": "Week ago 3.3541 · Year ago 2.839",
    "source": "AAA",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.36,
    "note": "Week ago 3.5878 · Year ago 3.0445",
    "source": "AAA",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.55,
    "note": "Week ago 4.9881 · Year ago 3.5661",
    "source": "AAA",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.7337 · Year ago 3.8847",
    "source": "AAA",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "GOLD",
@@ -338,20 +338,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 107.449,
+   "price": 107.447,
    "changePct": 0.42,
    "prevClose": 106.999,
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:02:04Z"
+   "asOf": "2026-12-31T23:17:07Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -381,11 +381,11 @@
   "condition": "sun",
   "conditionText": "Sunny",
   "temp": 38,
-  "high": 41,
-  "low": 23,
+  "high": 38,
+  "low": 22,
   "humidity": 59,
   "wind": 3,
-  "summary": "Sunny. High near 41, with temperatures falling to around 38 in the afternoon. Northwest wind 3 to 7 mph. Partly cloudy. Low around 23, with temperatures rising to around 25 overnight. Northwest wind 0 to 3 mph. Sunny. High near 42, with temperatures falling to around 38 in the afternoon. Wind chill values as low as 24.…",
+  "summary": "Mostly clear, with a low around 22. Wind chill values as low as 23. Northwest wind around 2 mph. Mostly clear, with a low around 22. Wind chill values as low as 23. Northwest wind around 2 mph. Sunny. High near 42, with temperatures falling to around 38 in the afternoon. Wind chill values as low as 22. West wind around 2 mph.",
   "alerts": [],
   "hourly": [
    {
@@ -608,21 +608,19 @@
   "daily": [
    {
     "date": "2026-12-31",
-    "high": 41,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 7,
-    "windText": "NW 3 to 7 mph",
-    "summary": "Sunny. High near 41, with temperatures falling to around 38 in the afternoon. Northwest wind 3 to 7 mph.",
-    "low": 23,
+    "low": 22,
     "night": {
-     "low": 23,
+     "low": 22,
      "condition": "clearNight",
-     "conditionText": "Partly Cloudy",
-     "summary": "Partly cloudy. Low around 23, with temperatures rising to around 25 overnight. Northwest wind 0 to 3 mph.",
+     "conditionText": "Mostly Clear",
+     "summary": "Mostly clear, with a low around 22. Wind chill values as low as 23. Northwest wind around 2 mph.",
      "precipPct": 0
-    }
+    },
+    "high": 38,
+    "conditionText": "Mostly Clear",
+    "condition": "clearNight",
+    "summary": "Mostly clear, with a low around 22. Wind chill values as low as 23. Northwest wind around 2 mph.",
+    "precipPct": 0
    },
    {
     "date": "2027-01-01",
@@ -631,14 +629,14 @@
     "conditionText": "Sunny",
     "precipPct": 1,
     "wind": 2,
-    "windText": "SW 2 mph",
-    "summary": "Sunny. High near 42, with temperatures falling to around 38 in the afternoon. Wind chill values as low as 24. Southwest wind around 2 mph.",
+    "windText": "W 2 mph",
+    "summary": "Sunny. High near 42, with temperatures falling to around 38 in the afternoon. Wind chill values as low as 22. West wind around 2 mph.",
     "low": 29,
     "night": {
      "low": 29,
      "condition": "snow",
      "conditionText": "Mostly Cloudy then Chance Light Snow",
-     "summary": "A chance of snow after 4am. Mostly cloudy. Low around 29, with temperatures rising to around 31 overnight. North wind around 1 mph. Chance of precipitation is 30%. Little or no snow accumulation expected.",
+     "summary": "A chance of snow after 4am. Mostly cloudy. Low around 29, with temperatures rising to around 31 overnight. West wind around 2 mph. Chance of precipitation is 30%. Little or no snow accumulation expected.",
      "precipPct": 32
     }
    },
@@ -649,14 +647,14 @@
     "conditionText": "Chance Light Snow",
     "precipPct": 32,
     "wind": 9,
-    "windText": "N 2 to 9 mph",
-    "summary": "A chance of snow before 1pm. Partly sunny. High near 38, with temperatures falling to around 35 in the afternoon. North wind 2 to 9 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+    "windText": "N 3 to 9 mph",
+    "summary": "A chance of snow before 1pm. Partly sunny. High near 38, with temperatures falling to around 35 in the afternoon. North wind 3 to 9 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
     "low": 22,
     "night": {
      "low": 22,
      "condition": "clearNight",
      "conditionText": "Mostly Clear",
-     "summary": "Mostly clear. Low around 22, with temperatures rising to around 24 overnight.",
+     "summary": "Mostly clear. Low around 22, with temperatures rising to around 24 overnight. North wind around 8 mph.",
      "precipPct": 4
     }
    },
@@ -668,7 +666,7 @@
     "precipPct": 0,
     "wind": 8,
     "windText": "N 5 to 8 mph",
-    "summary": "Sunny, with a high near 37.",
+    "summary": "Sunny. High near 37, with temperatures falling to around 34 in the afternoon.",
     "low": 21,
     "night": {
      "low": 21,
@@ -728,7 +726,7 @@
      "low": 33,
      "condition": "snow",
      "conditionText": "Chance Rain And Snow",
-     "summary": "A chance of rain and snow before 10pm, then a chance of rain and snow between 10pm and 4am, then a chance of rain and snow. Mostly cloudy, with a low around 33.",
+     "summary": "A chance of rain and snow before 10pm, then a chance of rain and snow between 10pm and 4am, then a chance of rain and snow. Mostly cloudy, with a low around 33. Chance of precipitation is 40%.",
      "precipPct": 36
     }
    }
