@@ -1,137 +1,137 @@
 {
- "updatedAt": "2026-12-31T15:32:06Z",
+ "updatedAt": "2026-12-31T15:47:06Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 724.9499,
-   "changePct": -0.63,
+   "price": 723.15,
+   "changePct": -0.88,
    "prevClose": 729.5745,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 663.61,
-   "changePct": -0.9,
+   "price": 661.81,
+   "changePct": -1.17,
    "prevClose": 669.63,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 495.5088,
-   "changePct": -0.63,
+   "price": 494.3151,
+   "changePct": -0.87,
    "prevClose": 498.63,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 260.195,
-   "changePct": -0.83,
+   "price": 259.52,
+   "changePct": -1.09,
    "prevClose": 262.38,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 70.85,
-   "changePct": 1.94,
+   "price": 70.67,
+   "changePct": 1.68,
    "prevClose": 69.5,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 273.23,
-   "changePct": -0.92,
+   "price": 272.51,
+   "changePct": -1.18,
    "prevClose": 275.76,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 312.0,
-   "changePct": 1.5,
+   "price": 311.6875,
+   "changePct": 1.39,
    "prevClose": 307.4,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 113.655,
-   "changePct": -0.72,
+   "price": 113.39,
+   "changePct": -0.95,
    "prevClose": 114.48,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 116.595,
-   "changePct": -0.92,
+   "price": 116.365,
+   "changePct": -1.12,
    "prevClose": 117.68,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 50271.4219,
-   "changePct": 0.65,
+   "price": 50194.0312,
+   "changePct": 0.49,
    "prevClose": 49947.9297,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1626.25,
-   "changePct": 2.0,
+   "price": 1621.01,
+   "changePct": 1.67,
    "prevClose": 1594.4301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.03,
    "note": "Week ago 3.3541 · Year ago 2.839",
    "source": "AAA",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.36,
    "note": "Week ago 3.5878 · Year ago 3.0445",
    "source": "AAA",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.55,
    "note": "Week ago 4.9881 · Year ago 3.5661",
    "source": "AAA",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.7337 · Year ago 3.8847",
    "source": "AAA",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "GOLD",
@@ -338,32 +338,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 107.169,
-   "changePct": 0.16,
+   "price": 107.193,
+   "changePct": 0.18,
    "prevClose": 106.999,
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 17.47,
+   "price": 18.05,
    "changePct": null,
    "prevClose": 16.81,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T15:32:06Z"
+   "asOf": "2026-12-31T15:47:06Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -736,6 +736,28 @@
  },
  "news": [
   {
+   "title": "👀 Check Out Who’s Praising Zeteo",
+   "source": "Zeteo",
+   "summary": "Zeteo got a lot of love in 2026, as our new sizzle reel shows.",
+   "body": "Zeteo got a lot of love in 2026, as our new sizzle reel shows. Oh, and 2027 is about to be even bigger for us - and you!",
+   "sources": [
+    "https://zeteo.com/p/check-out-whos-praising-zeteo"
+   ],
+   "publishedAt": "2026-12-31T15:31:05Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "U.S. weighs new attacks on Iran; Israel to join UN Children’s Fund after killing 21,000+ Palestinian children; Al Jazeera journalist killed in Sudan",
+   "source": "Drop Site News",
+   "summary": "Drop Site Daily: December 31, 2026.",
+   "body": "Drop Site Daily: December 31, 2026",
+   "sources": [
+    "https://www.dropsitenews.com/p/united-states-iran-israel-unicef-al-jazeera-journalist-sudan"
+   ],
+   "publishedAt": "2026-12-31T15:30:43Z",
+   "topic": "Independent"
+  },
+  {
    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
    "source": "BBC",
    "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
@@ -923,17 +945,6 @@
    "topic": "Independent"
   },
   {
-   "title": "BTS: Mehdi’s Craziest Interviews of 2026",
-   "source": "Zeteo",
-   "summary": "Step into the mind of Zeteo’s founder and editor-in-chief as he recalls what it was like conducting some of this year’s most intense political interviews.",
-   "body": "Step into the mind of Zeteo’s founder and editor-in-chief as he recalls what it was like conducting some of this year’s most intense political interviews.",
-   "sources": [
-    "https://zeteo.com/p/bts-mehdis-craziest-interviews-of"
-   ],
-   "publishedAt": "2026-12-30T19:30:48Z",
-   "topic": "Independent"
-  },
-  {
    "title": "“Slow genocide” in Israeli prisons; U.S. grounds flights in Thailand, targeting Iranians abroad; Ivory Coast to deploy troops to Haiti",
    "source": "Drop Site News",
    "summary": "Drop Site Daily: December 30, 2026.",
@@ -942,17 +953,6 @@
     "https://www.dropsitenews.com/p/israel-prisons-united-states-thailand-iran-ivory-coast-haiti"
    ],
    "publishedAt": "2026-12-30T16:20:47Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Zeteo Picks Its Hero, Villain, and War Criminal of 2026",
-   "source": "Zeteo",
-   "summary": "Check out our 2026 yearbook to see our picks for Cutest Couple, Loser of the Year, and more!.",
-   "body": "Check out our 2026 yearbook to see our picks for Cutest Couple, Loser of the Year, and more!",
-   "sources": [
-    "https://zeteo.com/p/zeteo-picks-its-hero-villain-and-8c5"
-   ],
-   "publishedAt": "2026-12-30T15:01:49Z",
    "topic": "Independent"
   }
  ],
