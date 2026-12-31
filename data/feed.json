@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T01:02:06Z",
+ "updatedAt": "2026-12-31T01:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 51438.5781,
-   "changePct": 3.4,
+   "price": 51496.7188,
+   "changePct": 3.51,
    "prevClose": 49749.5195,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1647.85,
-   "changePct": 4.2,
+   "price": 1648.8101,
+   "changePct": 4.26,
    "prevClose": 1581.37,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.24,
    "note": "Week ago 3.3592 · Year ago 2.8343",
    "source": "AAA",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.24,
    "note": "Week ago 3.5977 · Year ago 3.0489",
    "source": "AAA",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.18,
    "note": "Week ago 5.0046 · Year ago 3.564",
    "source": "AAA",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.21,
    "note": "Week ago 5.7435 · Year ago 3.8873",
    "source": "AAA",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -338,20 +338,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.952,
-   "changePct": 0.18,
+   "price": 106.985,
+   "changePct": 0.21,
    "prevClose": 106.758,
    "high52": 106.83,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T01:02:06Z"
+   "asOf": "2026-12-31T01:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -734,14 +734,36 @@
  },
  "news": [
   {
-   "title": "Organisers halt Rose Parade as California pummelled by relentless storm",
+   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
    "source": "BBC",
-   "summary": "It marked the first time the parade, a popular New Year's Day event with flower-covered floats, was cancelled due to weather in it's 137-year history.",
-   "body": "It marked the first time the parade, a popular New Year's Day event with flower-covered floats, was cancelled due to weather in it's 137-year history.",
+   "summary": "The latest attacks have drawn condemnation from countries around the world.",
+   "body": "The latest attacks have drawn condemnation from countries around the world.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-31T01:16:09Z",
+   "topic": "World"
+  },
+  {
+   "title": "EXCLUSIVE: New Progressive Bloc Demands Trump and Rubio Free American From Israeli Detention",
+   "source": "Zeteo",
+   "summary": "Israel detained U.S",
+   "body": "Israel detained U.S. citizen Hatem Mohtaseb without charge as he was on his way home to California on Sunday. His family has been unable to reach him.",
+   "sources": [
+    "https://zeteo.com/p/exclusive-new-progressive-bloc-demands"
+   ],
+   "publishedAt": "2026-12-31T01:13:45Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "source": "BBC",
+   "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+   "body": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
    "sources": [
     "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
    ],
-   "publishedAt": "2026-12-31T01:00:16Z",
+   "publishedAt": "2026-12-31T01:09:09Z",
    "topic": "World"
   },
   {
@@ -844,17 +866,6 @@
    "topic": "World"
   },
   {
-   "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-   "source": "BBC",
-   "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-   "body": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-30T18:02:06Z",
-   "topic": "World"
-  },
-  {
    "title": "Greetings from Iraq's central marshes, where water is returning after drought",
    "source": "NPR",
    "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well",
@@ -929,17 +940,6 @@
     "https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/"
    ],
    "publishedAt": "2026-12-29T23:30:48Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Selling Access to Trump’s Truth Social Appears Unconstitutional, Judge Finds",
-   "source": "The Intercept",
-   "summary": "In response to a lawsuit brought by The Intercept, a federal judge said Truth Social likely violated the First and Fifth amendments.",
-   "body": "In response to a lawsuit brought by The Intercept, a federal judge said Truth Social likely violated the First and Fifth amendments.",
-   "sources": [
-    "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/"
-   ],
-   "publishedAt": "2026-12-29T23:29:28Z",
    "topic": "Independent"
   },
   {
