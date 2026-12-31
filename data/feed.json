@@ -1,137 +1,137 @@
 {
- "updatedAt": "2026-12-31T17:02:05Z",
+ "updatedAt": "2026-12-31T17:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 721.33,
-   "changePct": -1.13,
+   "price": 720.24,
+   "changePct": -1.28,
    "prevClose": 729.5745,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 659.7399,
-   "changePct": -1.48,
+   "price": 658.9,
+   "changePct": -1.6,
    "prevClose": 669.63,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 493.25,
-   "changePct": -1.08,
+   "price": 492.62,
+   "changePct": -1.21,
    "prevClose": 498.63,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 259.045,
-   "changePct": -1.27,
+   "price": 258.595,
+   "changePct": -1.44,
    "prevClose": 262.38,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 70.715,
-   "changePct": 1.75,
+   "price": 70.72,
+   "changePct": 1.76,
    "prevClose": 69.5,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 271.595,
-   "changePct": -1.51,
+   "price": 271.3,
+   "changePct": -1.62,
    "prevClose": 275.76,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 308.78,
-   "changePct": 0.45,
+   "price": 307.805,
+   "changePct": 0.13,
    "prevClose": 307.4,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 113.24,
-   "changePct": -1.08,
+   "price": 113.11,
+   "changePct": -1.2,
    "prevClose": 114.48,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 116.26,
-   "changePct": -1.21,
+   "price": 116.1,
+   "changePct": -1.34,
    "prevClose": 117.68,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49058.9609,
-   "changePct": -1.78,
+   "price": 49109.9883,
+   "changePct": -1.68,
    "prevClose": 49947.9297,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1583.4,
-   "changePct": -0.69,
+   "price": 1583.58,
+   "changePct": -0.68,
    "prevClose": 1594.4301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.03,
    "note": "Week ago 3.3541 · Year ago 2.839",
    "source": "AAA",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.36,
    "note": "Week ago 3.5878 · Year ago 3.0445",
    "source": "AAA",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.55,
    "note": "Week ago 4.9881 · Year ago 3.5661",
    "source": "AAA",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.7337 · Year ago 3.8847",
    "source": "AAA",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "GOLD",
@@ -332,38 +332,38 @@
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 5.183,
-   "changePct": 2.51,
+   "price": 5.181,
+   "changePct": 2.47,
    "prevClose": 5.056,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 107.369,
+   "price": 107.375,
    "changePct": 0.35,
    "prevClose": 106.999,
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 18.56,
+   "price": 18.59,
    "changePct": null,
    "prevClose": 16.81,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T17:02:05Z"
+   "asOf": "2026-12-31T17:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -736,6 +736,17 @@
  },
  "news": [
   {
+   "title": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why",
+   "source": "The Intercept",
+   "summary": "Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman",
+   "body": "Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman. But their story doesn't add up.",
+   "sources": [
+    "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/"
+   ],
+   "publishedAt": "2026-12-31T17:02:08Z",
+   "topic": "Independent"
+  },
+  {
    "title": "Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba.",
    "source": "The Intercept",
    "summary": "America’s strikes on Cuba show this administration’s desperation to score a win for empire.",
@@ -931,17 +942,6 @@
     "https://zeteo.com/p/this-year-in-good-news"
    ],
    "publishedAt": "2026-12-30T22:38:51Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "“Are You Kidding Me?”: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer",
-   "source": "The Intercept",
-   "summary": "The Blue Tsunami rode Democrats’ anti-war sentiment — but Chuck Schumer is making committee appointments like it didn’t happen.",
-   "body": "The Blue Tsunami rode Democrats’ anti-war sentiment — but Chuck Schumer is making committee appointments like it didn’t happen.",
-   "sources": [
-    "https://theintercept.com/2026/12/30/fetterman-schumer-senate-foreign-relations-israel-iran-war/"
-   ],
-   "publishedAt": "2026-12-30T22:10:27Z",
    "topic": "Independent"
   },
   {
