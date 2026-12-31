@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-31T21:17:04Z",
+ "updatedAt": "2026-12-31T21:32:04Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 723.38,
-   "changePct": -0.85,
+   "price": 723.41,
+   "changePct": -0.84,
    "prevClose": 729.5745,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,19 +23,19 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 494.33,
-   "changePct": -0.86,
+   "price": 494.26,
+   "changePct": -0.88,
    "prevClose": 498.63,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49188.3203,
-   "changePct": -1.52,
+   "price": 49372.2617,
+   "changePct": -1.15,
    "prevClose": 49947.9297,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1586.58,
-   "changePct": -0.49,
+   "price": 1594.64,
+   "changePct": 0.01,
    "prevClose": 1594.4301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.03,
    "note": "Week ago 3.3541 · Year ago 2.839",
    "source": "AAA",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.36,
    "note": "Week ago 3.5878 · Year ago 3.0445",
    "source": "AAA",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.55,
    "note": "Week ago 4.9881 · Year ago 3.5661",
    "source": "AAA",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.7337 · Year ago 3.8847",
    "source": "AAA",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "GOLD",
@@ -338,32 +338,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 107.484,
+   "price": 107.485,
    "changePct": 0.45,
    "prevClose": 106.999,
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 17.68,
+   "price": 17.69,
    "changePct": null,
    "prevClose": 16.81,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:17:04Z"
+   "asOf": "2026-12-31T21:32:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -736,21 +736,21 @@
  },
  "news": [
   {
-   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "title": "'The toughest year for Cubans' - BBC reports from Havana",
    "source": "BBC",
-   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-   "body": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+   "body": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
    "sources": [
-    "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
    ],
-   "publishedAt": "2026-12-31T21:12:28Z",
+   "publishedAt": "2026-12-31T21:09:02Z",
    "topic": "World"
   },
   {
    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
    "source": "BBC",
-   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day",
-   "body": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.",
+   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+   "body": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
    "sources": [
     "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
    ],
