@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T10:02:06Z",
+ "updatedAt": "2026-12-31T10:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 50812.6602,
-   "changePct": 1.73,
+   "price": 50888.0117,
+   "changePct": 1.88,
    "prevClose": 49947.9297,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1631.99,
-   "changePct": 2.36,
+   "price": 1634.12,
+   "changePct": 2.49,
    "prevClose": 1594.4301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.03,
    "note": "Week ago 3.3541 · Year ago 2.839",
    "source": "AAA",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.36,
    "note": "Week ago 3.5878 · Year ago 3.0445",
    "source": "AAA",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.55,
    "note": "Week ago 4.9881 · Year ago 3.5661",
    "source": "AAA",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.7337 · Year ago 3.8847",
    "source": "AAA",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "GOLD",
@@ -338,32 +338,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.926,
-   "changePct": -0.07,
+   "price": 106.973,
+   "changePct": -0.02,
    "prevClose": 106.999,
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 17.66,
+   "price": 17.59,
    "changePct": null,
    "prevClose": 16.81,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:02:06Z"
+   "asOf": "2026-12-31T10:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -729,6 +729,17 @@
  },
  "news": [
   {
+   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "source": "BBC",
+   "summary": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
+   "body": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-31T10:11:44Z",
+   "topic": "World"
+  },
+  {
    "title": "Top Atlanta Police Official Resigns Under Cloud of Corruption Probe",
    "source": "The Intercept",
    "summary": "Marshall Freeman, who didn’t disclose his interest in a surveillance tech firm, quietly left his job as Atlanta’s top civilian police official.",
@@ -738,6 +749,39 @@
    ],
    "publishedAt": "2026-12-31T10:00:00Z",
    "topic": "Independent"
+  },
+  {
+   "title": "4 tiny tweaks to help you get back into an old hobby",
+   "source": "NPR",
+   "summary": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips",
+   "body": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for.",
+   "sources": [
+    "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby"
+   ],
+   "publishedAt": "2026-12-31T10:00:00Z",
+   "topic": "News"
+  },
+  {
+   "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+   "source": "NPR",
+   "summary": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson",
+   "body": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.",
+   "sources": [
+    "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026"
+   ],
+   "publishedAt": "2026-12-31T10:00:00Z",
+   "topic": "News"
+  },
+  {
+   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "source": "NPR",
+   "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time",
+   "body": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+   "sources": [
+    "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+   ],
+   "publishedAt": "2026-12-31T09:56:52Z",
+   "topic": "News"
   },
   {
    "title": "Morning news brief",
@@ -770,17 +814,6 @@
     "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
    ],
    "publishedAt": "2026-12-31T08:35:33Z",
-   "topic": "World"
-  },
-  {
-   "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
-   "source": "BBC",
-   "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-   "body": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-31T08:27:19Z",
    "topic": "World"
   },
   {
@@ -861,17 +894,6 @@
    "topic": "Independent"
   },
   {
-   "title": "California will ring in the New Year with heavy rain and snow",
-   "source": "NPR",
-   "summary": "A massive winter storm is pounding California with high winds and powerful coastal surf",
-   "body": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
-   "sources": [
-    "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather"
-   ],
-   "publishedAt": "2026-12-30T19:57:31Z",
-   "topic": "News"
-  },
-  {
    "title": "BTS: Mehdi’s Craziest Interviews of 2026",
    "source": "Zeteo",
    "summary": "Step into the mind of Zeteo’s founder and editor-in-chief as he recalls what it was like conducting some of this year’s most intense political interviews.",
@@ -881,28 +903,6 @@
    ],
    "publishedAt": "2026-12-30T19:30:48Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-   "source": "NPR",
-   "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well",
-   "body": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
-   "sources": [
-    "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought"
-   ],
-   "publishedAt": "2026-12-30T17:31:40Z",
-   "topic": "News"
-  },
-  {
-   "title": "Hacker steals Google's powerful AI code, feds search for attacker",
-   "source": "NPR",
-   "summary": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack.",
-   "body": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack",
-   "sources": [
-    "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
-   ],
-   "publishedAt": "2026-12-30T17:16:54Z",
-   "topic": "News"
   },
   {
    "title": "“Slow genocide” in Israeli prisons; U.S. grounds flights in Thailand, targeting Iranians abroad; Ivory Coast to deploy troops to Haiti",
