@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T10:25:28Z",
+ "updatedAt": "2026-12-31T10:32:06Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 50783.4219,
-   "changePct": 1.67,
+   "price": 50738.8789,
+   "changePct": 1.58,
    "prevClose": 49947.9297,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1630.58,
-   "changePct": 2.27,
+   "price": 1630.2,
+   "changePct": 2.24,
    "prevClose": 1594.4301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.03,
    "note": "Week ago 3.3541 · Year ago 2.839",
    "source": "AAA",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.36,
    "note": "Week ago 3.5878 · Year ago 3.0445",
    "source": "AAA",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.55,
    "note": "Week ago 4.9881 · Year ago 3.5661",
    "source": "AAA",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.7337 · Year ago 3.8847",
    "source": "AAA",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "GOLD",
@@ -338,32 +338,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 107.01,
-   "changePct": 0.01,
+   "price": 106.986,
+   "changePct": -0.01,
    "prevClose": 106.999,
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 17.64,
+   "price": 17.68,
    "changePct": null,
    "prevClose": 16.81,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:25:28Z"
+   "asOf": "2026-12-31T10:32:06Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -380,23 +380,14 @@
   "location": "Cornwall-on-Hudson, NY",
   "condition": "cloud",
   "conditionText": "Mostly Cloudy",
-  "temp": 27,
+  "temp": 26,
   "high": 41,
   "low": 22,
-  "humidity": 74,
+  "humidity": 78,
   "wind": 1,
   "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. Northwest wind 1 to 5 mph. Partly cloudy, with a low around 22. Wind chill values as low as 23. West wind around 1 mph. Mostly sunny. High near 43, with temperatures falling to around 38 in the afternoon. Wind chill values as low as 22.…",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-31T04:00:00-05:00",
-    "temp": 27,
-    "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
-    "precipPct": 0,
-    "wind": 1,
-    "humidity": 74
-   },
    {
     "time": "2026-12-31T05:00:00-05:00",
     "temp": 26,
@@ -603,6 +594,15 @@
     "precipPct": 0,
     "wind": 1,
     "humidity": 84
+   },
+   {
+    "time": "2027-01-01T04:00:00-05:00",
+    "temp": 24,
+    "condition": "clearNight",
+    "conditionText": "Mostly Clear",
+    "precipPct": 0,
+    "wind": 1,
+    "humidity": 84
    }
   ],
   "daily": [
@@ -757,17 +757,6 @@
    "body": "Marshall Freeman, who didn’t disclose his interest in a surveillance tech firm, quietly left his job as Atlanta’s top civilian police official.",
    "sources": [
     "https://theintercept.com/2026/12/31/top-atlanta-police-official-resigns-under-cloud-of-corruption-probe/"
-   ],
-   "publishedAt": "2026-12-31T10:00:00Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Trump’s Red Scare Suffers Another Defeat. Let’s Make 2027 the Year of Many More.",
-   "source": "The Intercept",
-   "summary": "The overturned Spokane 3 convictions are a glimmer of hope",
-   "body": "The overturned Spokane 3 convictions are a glimmer of hope. We must free all Trump-era political prisoners, including the Prairieland defendants.",
-   "sources": [
-    "https://theintercept.com/2026/12/31/spokane-prairieland-trump-antifa-ice-protest/"
    ],
    "publishedAt": "2026-12-31T10:00:00Z",
    "topic": "Independent"
@@ -935,6 +924,17 @@
     "https://zeteo.com/p/zeteo-picks-its-hero-villain-and-8c5"
    ],
    "publishedAt": "2026-12-30T15:01:49Z",
+   "topic": "Independent"
+  },
+  {
+   "title": "The Millionaire Workers at the Heart of the Country’s Highest-Profile Labor Battle",
+   "source": "The Intercept",
+   "summary": "In the MLB lockout, the players are facing down even wealthier owners who want to implement a salary cap and break the union.",
+   "body": "In the MLB lockout, the players are facing down even wealthier owners who want to implement a salary cap and break the union.",
+   "sources": [
+    "https://theintercept.com/2026/12/30/mlb-lockout-union-2027-season/"
+   ],
+   "publishedAt": "2026-12-30T11:00:00Z",
    "topic": "Independent"
   },
   {
