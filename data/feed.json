@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T18:47:06Z",
+ "updatedAt": "2026-12-31T19:02:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,79 +11,79 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 659.4,
-   "changePct": -1.53,
+   "price": 659.44,
+   "changePct": -1.52,
    "prevClose": 669.63,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 492.96,
-   "changePct": -1.14,
+   "price": 493.1,
+   "changePct": -1.11,
    "prevClose": 498.63,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 258.905,
-   "changePct": -1.32,
+   "price": 258.99,
+   "changePct": -1.29,
    "prevClose": 262.38,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 70.745,
-   "changePct": 1.79,
+   "price": 70.775,
+   "changePct": 1.83,
    "prevClose": 69.5,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 271.57,
-   "changePct": -1.52,
+   "price": 271.545,
+   "changePct": -1.53,
    "prevClose": 275.76,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 310.175,
-   "changePct": 0.9,
+   "price": 309.495,
+   "changePct": 0.68,
    "prevClose": 307.4,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "XLC",
@@ -95,43 +95,43 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 116.2,
-   "changePct": -1.26,
+   "price": 116.33,
+   "changePct": -1.15,
    "prevClose": 117.68,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49039.75,
-   "changePct": -1.82,
+   "price": 49067.1797,
+   "changePct": -1.76,
    "prevClose": 49947.9297,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1579.1899,
-   "changePct": -0.96,
+   "price": 1578.9,
+   "changePct": -0.97,
    "prevClose": 1594.4301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.03,
    "note": "Week ago 3.3541 · Year ago 2.839",
    "source": "AAA",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.36,
    "note": "Week ago 3.5878 · Year ago 3.0445",
    "source": "AAA",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.55,
    "note": "Week ago 4.9881 · Year ago 3.5661",
    "source": "AAA",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.7337 · Year ago 3.8847",
    "source": "AAA",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "GOLD",
@@ -332,38 +332,38 @@
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 5.206,
-   "changePct": 2.97,
+   "price": 5.204,
+   "changePct": 2.93,
    "prevClose": 5.056,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 107.428,
-   "changePct": 0.4,
+   "price": 107.437,
+   "changePct": 0.41,
    "prevClose": 106.999,
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 18.8,
+   "price": 18.64,
    "changePct": null,
    "prevClose": 16.81,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T18:47:06Z"
+   "asOf": "2026-12-31T19:02:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -383,20 +383,11 @@
   "temp": 41,
   "high": 41,
   "low": 23,
-  "humidity": 50,
+  "humidity": 53,
   "wind": 7,
   "summary": "Sunny. High near 41, with temperatures falling to around 38 in the afternoon. Northwest wind 3 to 7 mph. Partly cloudy. Low around 23, with temperatures rising to around 25 overnight. Northwest wind 0 to 3 mph. Sunny. High near 42, with temperatures falling to around 38 in the afternoon. Wind chill values as low as 24.…",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-31T13:00:00-05:00",
-    "temp": 41,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 7,
-    "humidity": 50
-   },
    {
     "time": "2026-12-31T14:00:00-05:00",
     "temp": 41,
@@ -603,6 +594,15 @@
     "precipPct": 1,
     "wind": 1,
     "humidity": 59
+   },
+   {
+    "time": "2027-01-01T13:00:00-05:00",
+    "temp": 41,
+    "condition": "sun",
+    "conditionText": "Mostly Sunny",
+    "precipPct": 1,
+    "wind": 2,
+    "humidity": 55
    }
   ],
   "daily": [
@@ -735,6 +735,17 @@
   ]
  },
  "news": [
+  {
+   "title": "‘Insanity’: Trump Weighs Escalating His Wars on Cuba and Iran in the New Year",
+   "source": "Zeteo",
+   "summary": "The president is considering starting the new year by ramping up two failing wars at once, even as U.S",
+   "body": "The president is considering starting the new year by ramping up two failing wars at once, even as U.S. intel shows neither the Cubans nor Iranians are breaking.",
+   "sources": [
+    "https://zeteo.com/p/trump-weighs-escalating-cuba-iran"
+   ],
+   "publishedAt": "2026-12-31T18:56:07Z",
+   "topic": "Independent"
+  },
   {
    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
    "source": "BBC",
@@ -931,17 +942,6 @@
     "https://zeteo.com/p/exclusive-new-progressive-bloc-demands"
    ],
    "publishedAt": "2026-12-31T01:13:45Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "This Year... in Good News!",
-   "source": "Zeteo",
-   "summary": "We round up some of the stories that brought us hope, even in this chaotic world.",
-   "body": "We round up some of the stories that brought us hope, even in this chaotic world.",
-   "sources": [
-    "https://zeteo.com/p/this-year-in-good-news"
-   ],
-   "publishedAt": "2026-12-30T22:38:51Z",
    "topic": "Independent"
   },
   {
