@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:32:06Z",
+ "updatedAt": "2026-12-31T23:47:07Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49174.5391,
-   "changePct": -1.55,
+   "price": 49216.6016,
+   "changePct": -1.46,
    "prevClose": 49947.9297,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1594.79,
+   "price": 1594.71,
    "changePct": 0.02,
    "prevClose": 1594.4301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.03,
    "note": "Week ago 3.3541 · Year ago 2.839",
    "source": "AAA",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.36,
    "note": "Week ago 3.5878 · Year ago 3.0445",
    "source": "AAA",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.55,
    "note": "Week ago 4.9881 · Year ago 3.5661",
    "source": "AAA",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.7337 · Year ago 3.8847",
    "source": "AAA",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "GOLD",
@@ -338,7 +338,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "DXY",
@@ -351,7 +351,7 @@
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T23:32:06Z"
+   "asOf": "2026-12-31T23:47:07Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -378,33 +378,24 @@
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
-  "condition": "sun",
-  "conditionText": "Sunny",
-  "temp": 38,
-  "high": 38,
+  "condition": "clearNight",
+  "conditionText": "Partly Cloudy",
+  "temp": 37,
+  "high": 37,
   "low": 22,
-  "humidity": 59,
-  "wind": 3,
+  "humidity": 54,
+  "wind": 2,
   "summary": "Mostly clear, with a low around 22. Wind chill values as low as 23. Northwest wind around 2 mph. Mostly clear, with a low around 22. Wind chill values as low as 23. Northwest wind around 2 mph. Sunny. High near 42, with temperatures falling to around 38 in the afternoon. Wind chill values as low as 22. West wind around 2 mph.",
   "alerts": [],
   "hourly": [
    {
-    "time": "2026-12-31T17:00:00-05:00",
-    "temp": 38,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 3,
-    "humidity": 59
-   },
-   {
     "time": "2026-12-31T18:00:00-05:00",
-    "temp": 36,
+    "temp": 37,
     "condition": "clearNight",
     "conditionText": "Partly Cloudy",
     "precipPct": 0,
-    "wind": 3,
-    "humidity": 64
+    "wind": 2,
+    "humidity": 54
    },
    {
     "time": "2026-12-31T19:00:00-05:00",
@@ -413,151 +404,151 @@
     "conditionText": "Partly Cloudy",
     "precipPct": 0,
     "wind": 2,
-    "humidity": 64
+    "humidity": 58
    },
    {
     "time": "2026-12-31T20:00:00-05:00",
     "temp": 32,
-    "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
     "precipPct": 0,
-    "wind": 1,
+    "wind": 2,
     "humidity": 66
    },
    {
     "time": "2026-12-31T21:00:00-05:00",
     "temp": 32,
-    "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
     "precipPct": 0,
-    "wind": 1,
-    "humidity": 69
+    "wind": 2,
+    "humidity": 66
    },
    {
     "time": "2026-12-31T22:00:00-05:00",
-    "temp": 31,
-    "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
+    "temp": 30,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
     "precipPct": 0,
-    "wind": 0,
-    "humidity": 72
+    "wind": 2,
+    "humidity": 70
    },
    {
     "time": "2026-12-31T23:00:00-05:00",
-    "temp": 30,
-    "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
+    "temp": 29,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
     "precipPct": 0,
-    "wind": 0,
-    "humidity": 75
+    "wind": 2,
+    "humidity": 74
    },
    {
     "time": "2027-01-01T00:00:00-05:00",
-    "temp": 29,
-    "condition": "clearNight",
-    "conditionText": "Partly Cloudy",
-    "precipPct": 0,
-    "wind": 0,
-    "humidity": 78
-   },
-   {
-    "time": "2027-01-01T01:00:00-05:00",
-    "temp": 29,
-    "condition": "clearNight",
-    "conditionText": "Partly Cloudy",
-    "precipPct": 0,
-    "wind": 0,
-    "humidity": 78
-   },
-   {
-    "time": "2027-01-01T02:00:00-05:00",
     "temp": 28,
     "condition": "clearNight",
     "conditionText": "Mostly Clear",
     "precipPct": 0,
-    "wind": 0,
+    "wind": 2,
     "humidity": 78
    },
    {
-    "time": "2027-01-01T03:00:00-05:00",
-    "temp": 26,
+    "time": "2027-01-01T01:00:00-05:00",
+    "temp": 28,
     "condition": "clearNight",
     "conditionText": "Mostly Clear",
     "precipPct": 0,
-    "wind": 0,
-    "humidity": 85
+    "wind": 2,
+    "humidity": 77
+   },
+   {
+    "time": "2027-01-01T02:00:00-05:00",
+    "temp": 26,
+    "condition": "clearNight",
+    "conditionText": "Clear",
+    "precipPct": 0,
+    "wind": 2,
+    "humidity": 82
+   },
+   {
+    "time": "2027-01-01T03:00:00-05:00",
+    "temp": 25,
+    "condition": "clearNight",
+    "conditionText": "Clear",
+    "precipPct": 0,
+    "wind": 2,
+    "humidity": 86
    },
    {
     "time": "2027-01-01T04:00:00-05:00",
-    "temp": 26,
+    "temp": 25,
     "condition": "clearNight",
-    "conditionText": "Mostly Clear",
+    "conditionText": "Clear",
     "precipPct": 0,
-    "wind": 0,
-    "humidity": 81
+    "wind": 2,
+    "humidity": 86
    },
    {
     "time": "2027-01-01T05:00:00-05:00",
-    "temp": 25,
+    "temp": 23,
     "condition": "clearNight",
-    "conditionText": "Mostly Clear",
+    "conditionText": "Clear",
     "precipPct": 0,
-    "wind": 0,
-    "humidity": 84
+    "wind": 2,
+    "humidity": 91
    },
    {
     "time": "2027-01-01T06:00:00-05:00",
-    "temp": 24,
+    "temp": 23,
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 0,
-    "wind": 0,
-    "humidity": 88
+    "wind": 2,
+    "humidity": 90
    },
    {
     "time": "2027-01-01T07:00:00-05:00",
-    "temp": 25,
+    "temp": 22,
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 1,
-    "wind": 0,
-    "humidity": 84
+    "wind": 2,
+    "humidity": 96
    },
    {
     "time": "2027-01-01T08:00:00-05:00",
-    "temp": 25,
+    "temp": 22,
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 1,
-    "wind": 0,
-    "humidity": 88
+    "wind": 2,
+    "humidity": 100
    },
    {
     "time": "2027-01-01T09:00:00-05:00",
-    "temp": 29,
+    "temp": 27,
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 1,
-    "wind": 0,
-    "humidity": 85
+    "wind": 2,
+    "humidity": 93
    },
    {
     "time": "2027-01-01T10:00:00-05:00",
-    "temp": 33,
+    "temp": 30,
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 1,
-    "wind": 0,
-    "humidity": 75
+    "wind": 2,
+    "humidity": 84
    },
    {
     "time": "2027-01-01T11:00:00-05:00",
-    "temp": 36,
+    "temp": 35,
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 1,
-    "wind": 1,
-    "humidity": 67
+    "wind": 2,
+    "humidity": 69
    },
    {
     "time": "2027-01-01T12:00:00-05:00",
@@ -565,7 +556,7 @@
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 1,
-    "wind": 1,
+    "wind": 2,
     "humidity": 59
    },
    {
@@ -603,6 +594,15 @@
     "precipPct": 1,
     "wind": 2,
     "humidity": 59
+   },
+   {
+    "time": "2027-01-01T17:00:00-05:00",
+    "temp": 38,
+    "condition": "sun",
+    "conditionText": "Mostly Sunny",
+    "precipPct": 1,
+    "wind": 2,
+    "humidity": 62
    }
   ],
   "daily": [
@@ -616,7 +616,7 @@
      "summary": "Mostly clear, with a low around 22. Wind chill values as low as 23. Northwest wind around 2 mph.",
      "precipPct": 0
     },
-    "high": 38,
+    "high": 37,
     "conditionText": "Mostly Clear",
     "condition": "clearNight",
     "summary": "Mostly clear, with a low around 22. Wind chill values as low as 23. Northwest wind around 2 mph.",
@@ -741,7 +741,7 @@
    "sources": [
     "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
    ],
-   "publishedAt": "2026-12-31T23:26:28Z",
+   "publishedAt": "2026-12-31T23:45:47Z",
    "topic": "World"
   },
   {
@@ -855,7 +855,7 @@
    "topic": "News"
   },
   {
-   "title": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why",
+   "title": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why.",
    "source": "The Intercept",
    "summary": "Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman",
    "body": "Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman. But their story doesn't add up.",
