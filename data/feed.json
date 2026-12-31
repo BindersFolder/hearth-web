@@ -1,137 +1,137 @@
 {
- "updatedAt": "2026-12-31T16:02:06Z",
+ "updatedAt": "2026-12-31T16:17:06Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 722.95,
-   "changePct": -0.91,
+   "price": 722.24,
+   "changePct": -1.01,
    "prevClose": 729.5745,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 661.445,
-   "changePct": -1.22,
+   "price": 660.605,
+   "changePct": -1.35,
    "prevClose": 669.63,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 494.3,
-   "changePct": -0.87,
+   "price": 494.04,
+   "changePct": -0.92,
    "prevClose": 498.63,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 259.44,
-   "changePct": -1.12,
+   "price": 259.42,
+   "changePct": -1.13,
    "prevClose": 262.38,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 70.51,
-   "changePct": 1.45,
+   "price": 70.58,
+   "changePct": 1.55,
    "prevClose": 69.5,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 272.33,
-   "changePct": -1.24,
+   "price": 272.0401,
+   "changePct": -1.35,
    "prevClose": 275.76,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 311.2175,
-   "changePct": 1.24,
+   "price": 310.44,
+   "changePct": 0.99,
    "prevClose": 307.4,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 113.44,
-   "changePct": -0.91,
+   "price": 113.27,
+   "changePct": -1.06,
    "prevClose": 114.48,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 116.335,
-   "changePct": -1.14,
+   "price": 116.33,
+   "changePct": -1.15,
    "prevClose": 117.68,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49547.0391,
-   "changePct": -0.8,
+   "price": 49381.9414,
+   "changePct": -1.13,
    "prevClose": 49947.9297,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1605.22,
-   "changePct": 0.68,
+   "price": 1596.84,
+   "changePct": 0.15,
    "prevClose": 1594.4301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.03,
    "note": "Week ago 3.3541 · Year ago 2.839",
    "source": "AAA",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.36,
    "note": "Week ago 3.5878 · Year ago 3.0445",
    "source": "AAA",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.55,
    "note": "Week ago 4.9881 · Year ago 3.5661",
    "source": "AAA",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.7337 · Year ago 3.8847",
    "source": "AAA",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "GOLD",
@@ -332,38 +332,38 @@
    "name": "10-year yield",
    "group": "Macro",
    "unit": "%",
-   "price": 5.181,
-   "changePct": 2.47,
+   "price": 5.189,
+   "changePct": 2.63,
    "prevClose": 5.056,
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 107.194,
-   "changePct": 0.18,
+   "price": 107.219,
+   "changePct": 0.21,
    "prevClose": 106.999,
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 18.36,
+   "price": 18.33,
    "changePct": null,
    "prevClose": 16.81,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T16:02:06Z"
+   "asOf": "2026-12-31T16:17:06Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -857,23 +857,23 @@
    "topic": "Independent"
   },
   {
-   "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
-   "source": "NPR",
-   "summary": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson",
-   "body": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.",
-   "sources": [
-    "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026"
-   ],
-   "publishedAt": "2026-12-31T10:00:00Z",
-   "topic": "News"
-  },
-  {
    "title": "4 tiny tweaks to help you get back into an old hobby",
    "source": "NPR",
    "summary": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips",
    "body": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for.",
    "sources": [
     "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby"
+   ],
+   "publishedAt": "2026-12-31T10:00:00Z",
+   "topic": "News"
+  },
+  {
+   "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+   "source": "NPR",
+   "summary": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson",
+   "body": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.",
+   "sources": [
+    "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026"
    ],
    "publishedAt": "2026-12-31T10:00:00Z",
    "topic": "News"
