@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T10:17:05Z",
+ "updatedAt": "2026-12-31T10:25:28Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 50888.0117,
-   "changePct": 1.88,
+   "price": 50783.4219,
+   "changePct": 1.67,
    "prevClose": 49947.9297,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1634.12,
-   "changePct": 2.49,
+   "price": 1630.58,
+   "changePct": 2.27,
    "prevClose": 1594.4301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.03,
    "note": "Week ago 3.3541 · Year ago 2.839",
    "source": "AAA",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.36,
    "note": "Week ago 3.5878 · Year ago 3.0445",
    "source": "AAA",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.55,
    "note": "Week ago 4.9881 · Year ago 3.5661",
    "source": "AAA",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.7337 · Year ago 3.8847",
    "source": "AAA",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "GOLD",
@@ -338,32 +338,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 106.973,
-   "changePct": -0.02,
+   "price": 107.01,
+   "changePct": 0.01,
    "prevClose": 106.999,
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 17.59,
+   "price": 17.64,
    "changePct": null,
    "prevClose": 16.81,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T10:17:05Z"
+   "asOf": "2026-12-31T10:25:28Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -729,6 +729,17 @@
  },
  "news": [
   {
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "source": "BBC",
+   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "body": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-31T10:21:51Z",
+   "topic": "World"
+  },
+  {
    "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
    "source": "BBC",
    "summary": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
@@ -751,15 +762,15 @@
    "topic": "Independent"
   },
   {
-   "title": "4 tiny tweaks to help you get back into an old hobby",
-   "source": "NPR",
-   "summary": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips",
-   "body": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for.",
+   "title": "Trump’s Red Scare Suffers Another Defeat. Let’s Make 2027 the Year of Many More.",
+   "source": "The Intercept",
+   "summary": "The overturned Spokane 3 convictions are a glimmer of hope",
+   "body": "The overturned Spokane 3 convictions are a glimmer of hope. We must free all Trump-era political prisoners, including the Prairieland defendants.",
    "sources": [
-    "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby"
+    "https://theintercept.com/2026/12/31/spokane-prairieland-trump-antifa-ice-protest/"
    ],
    "publishedAt": "2026-12-31T10:00:00Z",
-   "topic": "News"
+   "topic": "Independent"
   },
   {
    "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
@@ -768,6 +779,17 @@
    "body": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.",
    "sources": [
     "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026"
+   ],
+   "publishedAt": "2026-12-31T10:00:00Z",
+   "topic": "News"
+  },
+  {
+   "title": "4 tiny tweaks to help you get back into an old hobby",
+   "source": "NPR",
+   "summary": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips",
+   "body": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for.",
+   "sources": [
+    "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby"
    ],
    "publishedAt": "2026-12-31T10:00:00Z",
    "topic": "News"
@@ -825,17 +847,6 @@
     "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
    ],
    "publishedAt": "2026-12-31T07:20:23Z",
-   "topic": "World"
-  },
-  {
-   "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-   "source": "BBC",
-   "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-   "body": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-31T06:49:42Z",
    "topic": "World"
   },
   {
@@ -924,17 +935,6 @@
     "https://zeteo.com/p/zeteo-picks-its-hero-villain-and-8c5"
    ],
    "publishedAt": "2026-12-30T15:01:49Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "The Millionaire Workers at the Heart of the Country’s Highest-Profile Labor Battle",
-   "source": "The Intercept",
-   "summary": "In the MLB lockout, the players are facing down even wealthier owners who want to implement a salary cap and break the union.",
-   "body": "In the MLB lockout, the players are facing down even wealthier owners who want to implement a salary cap and break the union.",
-   "sources": [
-    "https://theintercept.com/2026/12/30/mlb-lockout-union-2027-season/"
-   ],
-   "publishedAt": "2026-12-30T11:00:00Z",
    "topic": "Independent"
   },
   {
