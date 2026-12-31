@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T05:02:07Z",
+ "updatedAt": "2026-12-31T05:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 51295.0898,
-   "changePct": 2.7,
+   "price": 51244.8906,
+   "changePct": 2.6,
    "prevClose": 49947.9297,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1646.41,
-   "changePct": 3.26,
+   "price": 1645.02,
+   "changePct": 3.17,
    "prevClose": 1594.4301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.24,
    "note": "Week ago 3.3592 · Year ago 2.8343",
    "source": "AAA",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.24,
    "note": "Week ago 3.5977 · Year ago 3.0489",
    "source": "AAA",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.18,
    "note": "Week ago 5.0046 · Year ago 3.564",
    "source": "AAA",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.21,
    "note": "Week ago 5.7435 · Year ago 3.8873",
    "source": "AAA",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "GOLD",
@@ -338,20 +338,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 107.011,
-   "changePct": 0.24,
-   "prevClose": 106.758,
+   "price": 107.006,
+   "changePct": 0.01,
+   "prevClose": 106.995,
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T05:02:07Z"
+   "asOf": "2026-12-31T05:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -734,6 +734,17 @@
  },
  "news": [
   {
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "source": "BBC",
+   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "body": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-31T04:30:42Z",
+   "topic": "World"
+  },
+  {
    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
    "source": "BBC",
    "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
@@ -853,17 +864,6 @@
    ],
    "publishedAt": "2026-12-30T19:30:48Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-   "source": "BBC",
-   "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-   "body": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-30T18:49:24Z",
-   "topic": "World"
   },
   {
    "title": "Greetings from Iraq's central marshes, where water is returning after drought",
