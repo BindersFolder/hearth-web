@@ -1,137 +1,137 @@
 {
- "updatedAt": "2026-12-31T20:32:05Z",
+ "updatedAt": "2026-12-31T20:47:07Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
-   "price": 723.205,
-   "changePct": -0.87,
+   "price": 722.63,
+   "changePct": -0.95,
    "prevClose": 729.5745,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "QQQ",
    "name": "Nasdaq 100",
    "group": "Indexes",
-   "price": 662.685,
-   "changePct": -1.04,
+   "price": 661.88,
+   "changePct": -1.16,
    "prevClose": 669.63,
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "DIA",
    "name": "Dow Jones",
    "group": "Indexes",
-   "price": 494.13,
-   "changePct": -0.9,
+   "price": 493.96,
+   "changePct": -0.94,
    "prevClose": 498.63,
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
-   "price": 260.205,
-   "changePct": -0.83,
+   "price": 260.0,
+   "changePct": -0.91,
    "prevClose": 262.38,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "GLDM",
    "name": "Gold MiniShares",
    "group": "Following",
-   "price": 70.71,
-   "changePct": 1.74,
+   "price": 70.63,
+   "changePct": 1.63,
    "prevClose": 69.5,
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
-   "price": 272.88,
-   "changePct": -1.04,
+   "price": 272.55,
+   "changePct": -1.16,
    "prevClose": 275.76,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "group": "Following",
-   "price": 313.78,
-   "changePct": 2.08,
+   "price": 313.23,
+   "changePct": 1.9,
    "prevClose": 307.4,
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "XLC",
    "name": "Communication services",
    "group": "Following",
-   "price": 113.76,
-   "changePct": -0.63,
+   "price": 113.695,
+   "changePct": -0.69,
    "prevClose": 114.48,
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "XLY",
    "name": "Consumer discretionary",
    "group": "Following",
-   "price": 117.03,
-   "changePct": -0.55,
+   "price": 116.88,
+   "changePct": -0.68,
    "prevClose": 117.68,
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49208.4609,
-   "changePct": -1.48,
+   "price": 49174.9883,
+   "changePct": -1.55,
    "prevClose": 49947.9297,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1584.62,
-   "changePct": -0.62,
+   "price": 1584.76,
+   "changePct": -0.61,
    "prevClose": 1594.4301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.03,
    "note": "Week ago 3.3541 · Year ago 2.839",
    "source": "AAA",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.36,
    "note": "Week ago 3.5878 · Year ago 3.0445",
    "source": "AAA",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.55,
    "note": "Week ago 4.9881 · Year ago 3.5661",
    "source": "AAA",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.7337 · Year ago 3.8847",
    "source": "AAA",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "GOLD",
@@ -338,32 +338,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 107.461,
-   "changePct": 0.43,
+   "price": 107.465,
+   "changePct": 0.44,
    "prevClose": 106.999,
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 17.99,
+   "price": 17.9,
    "changePct": null,
    "prevClose": 16.81,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T20:32:05Z"
+   "asOf": "2026-12-31T20:47:07Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -738,8 +738,8 @@
   {
    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
    "source": "BBC",
-   "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-   "body": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day",
+   "body": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.",
    "sources": [
     "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
    ],
