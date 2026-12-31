@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-31T09:02:05Z",
+ "updatedAt": "2026-12-31T09:17:05Z",
  "ticker": [
   {
    "symbol": "SPY",
    "name": "S&P 500",
    "group": "Indexes",
    "price": 729.61,
-   "changePct": -0.86,
-   "prevClose": 735.92,
+   "changePct": 0.01,
+   "prevClose": 729.52,
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,19 +35,19 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "IWM",
    "name": "Russell 2000",
    "group": "Indexes",
    "price": 262.45,
-   "changePct": -1.57,
-   "prevClose": 266.63,
+   "changePct": 0.03,
+   "prevClose": 262.38,
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "GLDM",
@@ -59,19 +59,19 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "QQQM",
    "name": "Nasdaq 100 mini",
    "group": "Following",
    "price": 275.75,
-   "changePct": -0.66,
-   "prevClose": 277.5925,
+   "changePct": -0.01,
+   "prevClose": 275.77,
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 50949.3516,
-   "changePct": 2.0,
+   "price": 50995.9297,
+   "changePct": 2.1,
    "prevClose": 49947.9297,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1634.3101,
-   "changePct": 2.5,
+   "price": 1636.7,
+   "changePct": 2.65,
    "prevClose": 1594.4301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.03,
    "note": "Week ago 3.3541 · Year ago 2.839",
    "source": "AAA",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.36,
    "note": "Week ago 3.5878 · Year ago 3.0445",
    "source": "AAA",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.55,
    "note": "Week ago 4.9881 · Year ago 3.5661",
    "source": "AAA",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.7337 · Year ago 3.8847",
    "source": "AAA",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "GOLD",
@@ -338,32 +338,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 107.126,
-   "changePct": 0.12,
+   "price": 107.059,
+   "changePct": 0.06,
    "prevClose": 106.995,
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 17.82,
+   "price": 17.74,
    "changePct": null,
    "prevClose": 16.81,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T09:02:05Z"
+   "asOf": "2026-12-31T09:17:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -731,12 +731,12 @@
   {
    "title": "Dozens feared dead after avalanche buries Kashmir village",
    "source": "BBC",
-   "summary": "Rescue operations are still under way and the death toll has not yet been confirmed.",
-   "body": "Rescue operations are still under way and the death toll has not yet been confirmed.",
+   "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+   "body": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
    "sources": [
     "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
    ],
-   "publishedAt": "2026-12-31T08:48:16Z",
+   "publishedAt": "2026-12-31T09:06:05Z",
    "topic": "World"
   },
   {
