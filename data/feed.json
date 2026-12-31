@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T21:32:04Z",
+ "updatedAt": "2026-12-31T21:47:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49372.2617,
+   "price": 49373.7695,
    "changePct": -1.15,
    "prevClose": 49947.9297,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1594.64,
-   "changePct": 0.01,
+   "price": 1596.17,
+   "changePct": 0.11,
    "prevClose": 1594.4301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.03,
    "note": "Week ago 3.3541 · Year ago 2.839",
    "source": "AAA",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.36,
    "note": "Week ago 3.5878 · Year ago 3.0445",
    "source": "AAA",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.55,
    "note": "Week ago 4.9881 · Year ago 3.5661",
    "source": "AAA",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.7337 · Year ago 3.8847",
    "source": "AAA",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "GOLD",
@@ -338,20 +338,20 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 107.485,
+   "price": 107.48,
    "changePct": 0.45,
    "prevClose": 106.999,
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T21:32:04Z"
+   "asOf": "2026-12-31T21:47:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -736,6 +736,17 @@
  },
  "news": [
   {
+   "title": "Introducing the Fabulous Mr. Gettleman",
+   "source": "Drop Site News",
+   "summary": "COMING SOON.",
+   "body": "COMING SOON",
+   "sources": [
+    "https://www.dropsitenews.com/p/introducing-the-fabulous-mr-gettleman"
+   ],
+   "publishedAt": "2026-12-31T21:34:50Z",
+   "topic": "Independent"
+  },
+  {
    "title": "'The toughest year for Cubans' - BBC reports from Havana",
    "source": "BBC",
    "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
@@ -747,7 +758,7 @@
    "topic": "World"
   },
   {
-   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
    "source": "BBC",
    "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
    "body": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
@@ -942,17 +953,6 @@
     "https://zeteo.com/p/exclusive-new-progressive-bloc-demands"
    ],
    "publishedAt": "2026-12-31T01:13:45Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "“Slow genocide” in Israeli prisons; U.S. grounds flights in Thailand, targeting Iranians abroad; Ivory Coast to deploy troops to Haiti",
-   "source": "Drop Site News",
-   "summary": "Drop Site Daily: December 30, 2026.",
-   "body": "Drop Site Daily: December 30, 2026",
-   "sources": [
-    "https://www.dropsitenews.com/p/israel-prisons-united-states-thailand-iran-ivory-coast-haiti"
-   ],
-   "publishedAt": "2026-12-30T16:20:47Z",
    "topic": "Independent"
   }
  ],
