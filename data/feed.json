@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T08:32:05Z",
+ "updatedAt": "2026-12-31T08:47:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 51087.1094,
-   "changePct": 2.28,
+   "price": 51031.3906,
+   "changePct": 2.17,
    "prevClose": 49947.9297,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1639.3199,
-   "changePct": 2.82,
+   "price": 1637.35,
+   "changePct": 2.69,
    "prevClose": 1594.4301,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "WTI",
@@ -255,11 +255,11 @@
    "group": "Pump",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.337,
-   "changePct": 0.24,
-   "note": "Week ago 3.3592 · Year ago 2.8343",
+   "price": 3.338,
+   "changePct": 0.03,
+   "note": "Week ago 3.3541 · Year ago 2.839",
    "source": "AAA",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -267,11 +267,11 @@
    "group": "Pump",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 3.5558,
-   "changePct": -0.24,
-   "note": "Week ago 3.5977 · Year ago 3.0489",
+   "price": 3.5431,
+   "changePct": -0.36,
+   "note": "Week ago 3.5878 · Year ago 3.0445",
    "source": "AAA",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -279,11 +279,11 @@
    "group": "Pump",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 4.9038,
-   "changePct": -0.18,
-   "note": "Week ago 5.0046 · Year ago 3.564",
+   "price": 4.877,
+   "changePct": -0.55,
+   "note": "Week ago 4.9881 · Year ago 3.5661",
    "source": "AAA",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -291,11 +291,11 @@
    "group": "Pump",
    "unit": "$/gal",
    "decimals": 3,
-   "price": 5.6849,
-   "changePct": -0.21,
-   "note": "Week ago 5.7435 · Year ago 3.8873",
+   "price": 5.6686,
+   "changePct": -0.29,
+   "note": "Week ago 5.7337 · Year ago 3.8847",
    "source": "AAA",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "GOLD",
@@ -338,32 +338,32 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "DXY",
    "name": "Dollar index",
    "group": "Macro",
    "unit": "pts",
-   "price": 107.158,
-   "changePct": 0.15,
+   "price": 107.191,
+   "changePct": 0.18,
    "prevClose": 106.995,
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "VIX",
    "name": "Volatility",
    "group": "Macro",
-   "price": 17.65,
+   "price": 17.59,
    "changePct": null,
    "prevClose": 16.81,
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2026-12-31T08:32:05Z"
+   "asOf": "2026-12-31T08:47:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -380,7 +380,7 @@
   "location": "Cornwall-on-Hudson, NY",
   "condition": "clearNight",
   "conditionText": "Mostly Clear",
-  "temp": 28,
+  "temp": 27,
   "high": 41,
   "low": 22,
   "humidity": 68,
@@ -388,15 +388,6 @@
   "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. Northwest wind 1 to 5 mph. Partly cloudy, with a low around 22. Wind chill values as low as 23. West wind around 1 mph. Mostly sunny. High near 43, with temperatures falling to around 38 in the afternoon. Wind chill values as low as 22.…",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-31T02:00:00-05:00",
-    "temp": 28,
-    "condition": "clearNight",
-    "conditionText": "Mostly Clear",
-    "precipPct": 0,
-    "wind": 1,
-    "humidity": 68
-   },
    {
     "time": "2026-12-31T03:00:00-05:00",
     "temp": 27,
@@ -603,6 +594,15 @@
     "precipPct": 0,
     "wind": 1,
     "humidity": 81
+   },
+   {
+    "time": "2027-01-01T02:00:00-05:00",
+    "temp": 26,
+    "condition": "clearNight",
+    "conditionText": "Mostly Clear",
+    "precipPct": 0,
+    "wind": 1,
+    "humidity": 81
    }
   ],
   "daily": [
@@ -729,6 +729,17 @@
  },
  "news": [
   {
+   "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+   "source": "BBC",
+   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "body": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2026-12-31T08:35:33Z",
+   "topic": "World"
+  },
+  {
    "title": "Trump signs legislation to ban Chinese cars from US market",
    "source": "BBC",
    "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
@@ -770,17 +781,6 @@
     "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
    ],
    "publishedAt": "2026-12-31T01:52:39Z",
-   "topic": "World"
-  },
-  {
-   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-   "source": "BBC",
-   "summary": "The latest attacks have drawn condemnation from countries around the world.",
-   "body": "The latest attacks have drawn condemnation from countries around the world.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-31T01:16:09Z",
    "topic": "World"
   },
   {
