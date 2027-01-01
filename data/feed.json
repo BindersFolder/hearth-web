@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T10:02:04Z",
+ "updatedAt": "2027-01-01T10:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49462.8516,
-   "changePct": 0.3,
+   "price": 49470.6094,
+   "changePct": 0.31,
    "prevClose": 49315.7617,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1610.79,
-   "changePct": 0.84,
+   "price": 1612.13,
+   "changePct": 0.92,
    "prevClose": 1597.38,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": -0.1,
    "note": "Week ago 3.3492 · Year ago 2.8335",
    "source": "AAA",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5839 · Year ago 3.0382",
    "source": "AAA",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.49,
    "note": "Week ago 4.9726 · Year ago 3.5594",
    "source": "AAA",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.728 · Year ago 3.8852",
    "source": "AAA",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -338,7 +338,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -351,7 +351,7 @@
    "high52": 107.51,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:02:04Z"
+   "asOf": "2027-01-01T10:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -729,6 +729,28 @@
  },
  "news": [
   {
+   "title": "US working to get stranded Americans out of Cuba, Trump says",
+   "source": "BBC",
+   "summary": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
+   "body": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2027-01-01T10:08:20Z",
+   "topic": "World"
+  },
+  {
+   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+   "source": "BBC",
+   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+   "body": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2027-01-01T10:06:43Z",
+   "topic": "World"
+  },
+  {
    "title": "A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence",
    "source": "The Intercept",
    "summary": "A majority of countries in the world have signed onto a nuclear weapons ban as the U.S",
@@ -749,28 +771,6 @@
    ],
    "publishedAt": "2027-01-01T09:03:42Z",
    "topic": "News"
-  },
-  {
-   "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-   "source": "BBC",
-   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-   "body": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2027-01-01T07:50:49Z",
-   "topic": "World"
-  },
-  {
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "source": "BBC",
-   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-   "body": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2027-01-01T07:43:07Z",
-   "topic": "World"
   },
   {
    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
