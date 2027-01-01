@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T18:47:04Z",
+ "updatedAt": "2027-01-01T18:55:24Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49018.5586,
-   "changePct": -0.6,
+   "price": 49000.8789,
+   "changePct": -0.64,
    "prevClose": 49315.7617,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1614.55,
-   "changePct": 1.07,
+   "price": 1614.13,
+   "changePct": 1.05,
    "prevClose": 1597.38,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": -0.1,
    "note": "Week ago 3.3492 · Year ago 2.8335",
    "source": "AAA",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5839 · Year ago 3.0382",
    "source": "AAA",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.49,
    "note": "Week ago 4.9726 · Year ago 3.5594",
    "source": "AAA",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.728 · Year ago 3.8852",
    "source": "AAA",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "GOLD",
@@ -338,7 +338,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "DXY",
@@ -351,7 +351,7 @@
    "high52": 107.51,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T18:47:04Z"
+   "asOf": "2027-01-01T18:55:24Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -380,138 +380,147 @@
   "location": "Cornwall-on-Hudson, NY",
   "condition": "sun",
   "conditionText": "Mostly Sunny",
-  "temp": 36,
-  "high": 39,
-  "low": 29,
-  "humidity": 64,
-  "wind": 1,
-  "summary": "Mostly sunny. High near 39, with temperatures falling to around 35 in the afternoon. East wind around 1 mph. Snow likely after 2am. Mostly cloudy, with a low around 29. Northeast wind around 3 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible. Snow likely before 10am. Partly sunny.…",
+  "temp": 38,
+  "high": 41,
+  "low": 28,
+  "humidity": 57,
+  "wind": 0,
+  "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. East wind around 1 mph. A chance of snow after 1am. Mostly cloudy. Low around 28, with temperatures rising to around 31 overnight. Northeast wind around 2 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch…",
   "alerts": [],
   "hourly": [
    {
-    "time": "2027-01-01T13:00:00-05:00",
-    "temp": 36,
+    "time": "2027-01-01T12:00:00-05:00",
+    "temp": 38,
     "condition": "sun",
     "conditionText": "Mostly Sunny",
-    "precipPct": 0,
+    "precipPct": 1,
+    "wind": 0,
+    "humidity": 57
+   },
+   {
+    "time": "2027-01-01T13:00:00-05:00",
+    "temp": 40,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
+    "precipPct": 1,
     "wind": 1,
-    "humidity": 64
+    "humidity": 52
    },
    {
     "time": "2027-01-01T14:00:00-05:00",
-    "temp": 37,
+    "temp": 41,
     "condition": "sun",
     "conditionText": "Mostly Sunny",
-    "precipPct": 0,
+    "precipPct": 1,
     "wind": 1,
-    "humidity": 61
+    "humidity": 48
    },
    {
     "time": "2027-01-01T15:00:00-05:00",
+    "temp": 41,
+    "condition": "sun",
+    "conditionText": "Mostly Sunny",
+    "precipPct": 1,
+    "wind": 1,
+    "humidity": 48
+   },
+   {
+    "time": "2027-01-01T16:00:00-05:00",
+    "temp": 39,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
+    "precipPct": 1,
+    "wind": 1,
+    "humidity": 52
+   },
+   {
+    "time": "2027-01-01T17:00:00-05:00",
     "temp": 37,
     "condition": "sun",
     "conditionText": "Mostly Sunny",
+    "precipPct": 1,
+    "wind": 1,
+    "humidity": 54
+   },
+   {
+    "time": "2027-01-01T18:00:00-05:00",
+    "temp": 36,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
+    "precipPct": 1,
+    "wind": 1,
+    "humidity": 59
+   },
+   {
+    "time": "2027-01-01T19:00:00-05:00",
+    "temp": 35,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
     "precipPct": 0,
     "wind": 1,
     "humidity": 61
    },
    {
-    "time": "2027-01-01T16:00:00-05:00",
-    "temp": 36,
-    "condition": "cloud",
-    "conditionText": "Partly Sunny",
-    "precipPct": 0,
-    "wind": 1,
-    "humidity": 64
-   },
-   {
-    "time": "2027-01-01T17:00:00-05:00",
-    "temp": 35,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
+    "time": "2027-01-01T20:00:00-05:00",
+    "temp": 33,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
     "precipPct": 0,
     "wind": 1,
     "humidity": 66
    },
    {
-    "time": "2027-01-01T18:00:00-05:00",
-    "temp": 34,
-    "condition": "clearNight",
-    "conditionText": "Partly Cloudy",
-    "precipPct": 0,
-    "wind": 1,
-    "humidity": 72
-   },
-   {
-    "time": "2027-01-01T19:00:00-05:00",
-    "temp": 33,
-    "condition": "clearNight",
-    "conditionText": "Partly Cloudy",
-    "precipPct": 3,
-    "wind": 1,
-    "humidity": 75
-   },
-   {
-    "time": "2027-01-01T20:00:00-05:00",
-    "temp": 32,
-    "condition": "clearNight",
-    "conditionText": "Partly Cloudy",
-    "precipPct": 3,
-    "wind": 1,
-    "humidity": 78
-   },
-   {
     "time": "2027-01-01T21:00:00-05:00",
     "temp": 32,
-    "condition": "clearNight",
-    "conditionText": "Partly Cloudy",
-    "precipPct": 3,
+    "condition": "cloud",
+    "conditionText": "Mostly Cloudy",
+    "precipPct": 0,
     "wind": 1,
-    "humidity": 78
+    "humidity": 69
    },
    {
     "time": "2027-01-01T22:00:00-05:00",
     "temp": 31,
     "condition": "cloud",
     "conditionText": "Mostly Cloudy",
-    "precipPct": 6,
+    "precipPct": 13,
     "wind": 1,
-    "humidity": 81
+    "humidity": 72
    },
    {
     "time": "2027-01-01T23:00:00-05:00",
-    "temp": 31,
+    "temp": 30,
     "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
-    "precipPct": 6,
+    "conditionText": "Cloudy",
+    "precipPct": 13,
     "wind": 1,
-    "humidity": 81
+    "humidity": 78
    },
    {
     "time": "2027-01-02T00:00:00-05:00",
-    "temp": 31,
+    "temp": 30,
     "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
-    "precipPct": 6,
+    "conditionText": "Cloudy",
+    "precipPct": 13,
     "wind": 1,
-    "humidity": 81
+    "humidity": 78
    },
    {
     "time": "2027-01-02T01:00:00-05:00",
-    "temp": 31,
-    "condition": "cloud",
-    "conditionText": "Cloudy",
-    "precipPct": 6,
+    "temp": 30,
+    "condition": "snow",
+    "conditionText": "Slight Chance Light Snow",
+    "precipPct": 19,
     "wind": 1,
     "humidity": 81
    },
    {
     "time": "2027-01-02T02:00:00-05:00",
-    "temp": 31,
+    "temp": 30,
     "condition": "snow",
     "conditionText": "Slight Chance Light Snow",
-    "precipPct": 16,
-    "wind": 2,
+    "precipPct": 19,
+    "wind": 1,
     "humidity": 81
    },
    {
@@ -519,127 +528,118 @@
     "temp": 31,
     "condition": "snow",
     "conditionText": "Slight Chance Light Snow",
-    "precipPct": 16,
-    "wind": 2,
-    "humidity": 81
+    "precipPct": 19,
+    "wind": 1,
+    "humidity": 78
    },
    {
     "time": "2027-01-02T04:00:00-05:00",
     "temp": 31,
     "condition": "snow",
-    "conditionText": "Light Snow Likely",
-    "precipPct": 58,
-    "wind": 3,
+    "conditionText": "Chance Light Snow",
+    "precipPct": 29,
+    "wind": 2,
     "humidity": 81
    },
    {
     "time": "2027-01-02T05:00:00-05:00",
-    "temp": 30,
+    "temp": 31,
     "condition": "snow",
-    "conditionText": "Light Snow Likely",
-    "precipPct": 58,
+    "conditionText": "Chance Light Snow",
+    "precipPct": 29,
+    "wind": 2,
+    "humidity": 81
+   },
+   {
+    "time": "2027-01-02T06:00:00-05:00",
+    "temp": 29,
+    "condition": "snow",
+    "conditionText": "Chance Light Snow",
+    "precipPct": 29,
     "wind": 3,
     "humidity": 85
    },
    {
-    "time": "2027-01-02T06:00:00-05:00",
+    "time": "2027-01-02T07:00:00-05:00",
     "temp": 30,
     "condition": "snow",
     "conditionText": "Light Snow Likely",
-    "precipPct": 58,
+    "precipPct": 63,
     "wind": 5,
     "humidity": 81
-   },
-   {
-    "time": "2027-01-02T07:00:00-05:00",
-    "temp": 29,
-    "condition": "snow",
-    "conditionText": "Chance Light Snow",
-    "precipPct": 26,
-    "wind": 5,
-    "humidity": 85
    },
    {
     "time": "2027-01-02T08:00:00-05:00",
     "temp": 30,
     "condition": "snow",
-    "conditionText": "Chance Light Snow",
-    "precipPct": 26,
-    "wind": 6,
+    "conditionText": "Light Snow Likely",
+    "precipPct": 63,
+    "wind": 5,
     "humidity": 85
    },
    {
     "time": "2027-01-02T09:00:00-05:00",
-    "temp": 31,
+    "temp": 30,
     "condition": "snow",
-    "conditionText": "Chance Light Snow",
-    "precipPct": 26,
-    "wind": 7,
-    "humidity": 81
+    "conditionText": "Light Snow Likely",
+    "precipPct": 63,
+    "wind": 6,
+    "humidity": 88
    },
    {
     "time": "2027-01-02T10:00:00-05:00",
     "temp": 32,
-    "condition": "cloud",
-    "conditionText": "Mostly Cloudy",
-    "precipPct": 3,
-    "wind": 8,
-    "humidity": 82
+    "condition": "snow",
+    "conditionText": "Slight Chance Light Snow",
+    "precipPct": 24,
+    "wind": 7,
+    "humidity": 85
    },
    {
     "time": "2027-01-02T11:00:00-05:00",
-    "temp": 34,
-    "condition": "cloud",
-    "conditionText": "Partly Sunny",
-    "precipPct": 3,
+    "temp": 33,
+    "condition": "snow",
+    "conditionText": "Slight Chance Light Snow",
+    "precipPct": 24,
     "wind": 8,
-    "humidity": 75
-   },
-   {
-    "time": "2027-01-02T12:00:00-05:00",
-    "temp": 35,
-    "condition": "sun",
-    "conditionText": "Mostly Sunny",
-    "precipPct": 2,
-    "wind": 9,
-    "humidity": 72
+    "humidity": 85
    }
   ],
   "daily": [
    {
     "date": "2027-01-01",
-    "high": 39,
+    "high": 41,
     "condition": "sun",
     "conditionText": "Mostly Sunny",
-    "precipPct": 0,
+    "precipPct": 1,
     "wind": 1,
     "windText": "E 1 mph",
-    "summary": "Mostly sunny. High near 39, with temperatures falling to around 35 in the afternoon. East wind around 1 mph.",
-    "low": 29,
+    "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. East wind around 1 mph.",
+    "low": 28,
     "night": {
-     "low": 29,
+     "low": 28,
      "condition": "snow",
-     "conditionText": "Mostly Cloudy then Light Snow Likely",
-     "summary": "Snow likely after 2am. Mostly cloudy, with a low around 29. Northeast wind around 3 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
-     "precipPct": 58
+     "conditionText": "Mostly Cloudy then Chance Light Snow",
+     "summary": "A chance of snow after 1am. Mostly cloudy. Low around 28, with temperatures rising to around 31 overnight. Northeast wind around 2 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+     "precipPct": 29
     }
    },
    {
     "date": "2027-01-02",
     "high": 37,
     "condition": "snow",
-    "conditionText": "Light Snow Likely then Partly Sunny",
-    "precipPct": 58,
-    "wind": 10,
-    "windText": "N 5 to 10 mph",
-    "summary": "Snow likely before 10am. Partly sunny. High near 37, with temperatures falling to around 33 in the afternoon. Wind chill values as low as 24. North wind 5 to 10 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
+    "conditionText": "Light Snow Likely",
+    "precipPct": 63,
+    "wind": 9,
+    "windText": "N 3 to 9 mph",
+    "summary": "Snow likely before 1pm. Partly sunny. High near 37, with temperatures falling to around 34 in the afternoon. Wind chill values as low as 24. North wind 3 to 9 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
     "low": 22,
     "night": {
      "low": 22,
      "condition": "clearNight",
      "conditionText": "Mostly Clear",
-     "summary": "Mostly clear. Low around 22, with temperatures rising to around 25 overnight. Wind chill values as low as 15. North wind around 10 mph, with gusts as high as 23 mph.",
-     "precipPct": 1
+     "summary": "Mostly clear, with a low around 22. Wind chill values as low as 14. North wind around 9 mph.",
+     "precipPct": 0
     }
    },
    {
@@ -649,92 +649,103 @@
     "conditionText": "Sunny",
     "precipPct": 0,
     "wind": 10,
-    "windText": "N 10 mph",
-    "summary": "Sunny. High near 37, with temperatures falling to around 34 in the afternoon. North wind around 10 mph, with gusts as high as 22 mph.",
+    "windText": "N 7 to 10 mph",
+    "summary": "Sunny. High near 37, with temperatures falling to around 34 in the afternoon. North wind 7 to 10 mph.",
     "low": 22,
     "night": {
      "low": 22,
      "condition": "clearNight",
-     "conditionText": "Clear",
-     "summary": "Clear. Low around 22, with temperatures rising to around 24 overnight.",
+     "conditionText": "Mostly Clear",
+     "summary": "Mostly clear, with a low around 22.",
      "precipPct": 0
     }
    },
    {
     "date": "2027-01-04",
-    "high": 40,
+    "high": 38,
     "condition": "sun",
     "conditionText": "Sunny",
     "precipPct": 0,
-    "wind": 6,
-    "windText": "N 6 mph",
-    "summary": "Sunny, with a high near 40.",
-    "low": 23,
+    "wind": 5,
+    "windText": "N 5 mph",
+    "summary": "Sunny, with a high near 38.",
+    "low": 22,
     "night": {
-     "low": 23,
+     "low": 22,
      "condition": "clearNight",
      "conditionText": "Mostly Clear",
-     "summary": "Mostly clear, with a low around 23.",
-     "precipPct": 0
+     "summary": "Mostly clear, with a low around 22.",
+     "precipPct": 1
     }
    },
    {
     "date": "2027-01-05",
-    "high": 43,
+    "high": 40,
     "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 1,
-    "windText": "W 1 mph",
-    "summary": "Sunny, with a high near 43.",
-    "low": 28,
+    "conditionText": "Mostly Sunny",
+    "precipPct": 1,
+    "wind": 2,
+    "windText": "SW 2 mph",
+    "summary": "Mostly sunny, with a high near 40.",
+    "low": 27,
     "night": {
-     "low": 28,
+     "low": 27,
      "condition": "clearNight",
      "conditionText": "Partly Cloudy",
-     "summary": "Partly cloudy, with a low around 28.",
-     "precipPct": 2
+     "summary": "Partly cloudy, with a low around 27.",
+     "precipPct": 8
     }
    },
    {
     "date": "2027-01-06",
-    "high": 47,
-    "condition": "cloud",
-    "conditionText": "Partly Sunny",
-    "precipPct": 9,
-    "wind": 3,
-    "windText": "SW 0 to 3 mph",
-    "summary": "Partly sunny, with a high near 47.",
-    "low": 35,
+    "high": 45,
+    "condition": "rain",
+    "conditionText": "Slight Chance Light Rain",
+    "precipPct": 20,
+    "wind": 2,
+    "windText": "SW 2 mph",
+    "summary": "A slight chance of rain after 7am. Partly sunny, with a high near 45.",
+    "low": 34,
     "night": {
-     "low": 35,
+     "low": 34,
      "condition": "rain",
      "conditionText": "Chance Light Rain",
-     "summary": "A chance of rain after 7pm. Mostly cloudy, with a low around 35. Chance of precipitation is 30%.",
-     "precipPct": 34
+     "summary": "A chance of rain. Mostly cloudy, with a low around 34. Chance of precipitation is 30%.",
+     "precipPct": 33
     }
    },
    {
     "date": "2027-01-07",
-    "high": 50,
+    "high": 48,
     "condition": "rain",
     "conditionText": "Chance Light Rain",
     "precipPct": 34,
     "wind": 2,
-    "windText": "W 2 mph",
-    "summary": "A chance of rain. Partly sunny, with a high near 50. Chance of precipitation is 30%.",
-    "low": 38,
+    "windText": "SW 2 mph",
+    "summary": "A chance of rain. Mostly cloudy, with a high near 48. Chance of precipitation is 30%.",
+    "low": 37,
     "night": {
-     "low": 38,
+     "low": 37,
      "condition": "rain",
      "conditionText": "Chance Light Rain",
-     "summary": "A chance of rain. Mostly cloudy, with a low around 38.",
-     "precipPct": 28
+     "summary": "A chance of rain. Mostly cloudy, with a low around 37.",
+     "precipPct": 39
     }
    }
   ]
  },
  "news": [
+  {
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "source": "BBC",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "body": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2027-01-01T18:18:02Z",
+   "topic": "World"
+  },
   {
    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
    "source": "BBC",
@@ -760,13 +771,24 @@
   {
    "title": "Trump Aims McCarthy-Era Law at America’s Political Left",
    "source": "The Intercept",
-   "summary": "Reviving the Communist Control Act is Trump's most brazen effort yet to intimidate his political enemies, including the DSA.",
-   "body": "Reviving the Communist Control Act is Trump's most brazen effort yet to intimidate his political enemies, including the DSA.",
+   "summary": "Reviving the Communist Control Act is Trump's latest brazen effort to intimidate his political enemies, including the DSA.",
+   "body": "Reviving the Communist Control Act is Trump's latest brazen effort to intimidate his political enemies, including the DSA.",
    "sources": [
     "https://theintercept.com/2027/01/01/trump-communist-control-act-left-dsa-nspm7/"
    ],
    "publishedAt": "2027-01-01T17:18:42Z",
    "topic": "Independent"
+  },
+  {
+   "title": "Inside Havana shipyard targeted by US strikes",
+   "source": "BBC",
+   "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+   "body": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+   "sources": [
+    "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2027-01-01T17:12:38Z",
+   "topic": "World"
   },
   {
    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
@@ -824,17 +846,6 @@
    "topic": "News"
   },
   {
-   "title": "In pictures: World rings in new year with spectacular celebrations",
-   "source": "BBC",
-   "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-   "body": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2027-01-01T11:47:07Z",
-   "topic": "World"
-  },
-  {
    "title": "Ranking All the Democrats Definitely, Probably, Maybe Not Running for President",
    "source": "The Intercept",
    "summary": "No one wants to admit their 2028 presidential aspirations too early",
@@ -844,17 +855,6 @@
    ],
    "publishedAt": "2027-01-01T11:00:00Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "source": "BBC",
-   "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-   "body": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2027-01-01T10:41:37Z",
-   "topic": "World"
   },
   {
    "title": "A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence",
