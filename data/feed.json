@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T10:47:04Z",
+ "updatedAt": "2027-01-01T11:02:05Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49438.4688,
-   "changePct": 0.25,
+   "price": 49545.0117,
+   "changePct": 0.46,
    "prevClose": 49315.7617,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1613.54,
-   "changePct": 1.01,
+   "price": 1617.39,
+   "changePct": 1.25,
    "prevClose": 1597.38,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": -0.1,
    "note": "Week ago 3.3492 · Year ago 2.8335",
    "source": "AAA",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5839 · Year ago 3.0382",
    "source": "AAA",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.49,
    "note": "Week ago 4.9726 · Year ago 3.5594",
    "source": "AAA",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.728 · Year ago 3.8852",
    "source": "AAA",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "GOLD",
@@ -338,7 +338,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "DXY",
@@ -351,7 +351,7 @@
    "high52": 107.51,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T10:47:04Z"
+   "asOf": "2027-01-01T11:02:05Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -378,8 +378,8 @@
  ],
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
-  "condition": "clearNight",
-  "conditionText": "Clear",
+  "condition": "sun",
+  "conditionText": "Sunny",
   "temp": 24,
   "high": 41,
   "low": 28,
@@ -388,15 +388,6 @@
   "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. Wind chill values as low as 24. West wind around 1 mph. A chance of snow after 1am. Mostly cloudy. Low around 28, with temperatures rising to around 31 overnight. Northeast wind around 2 mph. Chance of precipitation is 30%. New snow…",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2027-01-01T05:00:00-05:00",
-    "temp": 24,
-    "condition": "clearNight",
-    "conditionText": "Clear",
-    "precipPct": 0,
-    "wind": 1,
-    "humidity": 88
-   },
    {
     "time": "2027-01-01T06:00:00-05:00",
     "temp": 24,
@@ -603,6 +594,15 @@
     "precipPct": 29,
     "wind": 2,
     "humidity": 81
+   },
+   {
+    "time": "2027-01-02T05:00:00-05:00",
+    "temp": 31,
+    "condition": "snow",
+    "conditionText": "Chance Light Snow",
+    "precipPct": 29,
+    "wind": 2,
+    "humidity": 81
    }
   ],
   "daily": [
@@ -728,6 +728,17 @@
   ]
  },
  "news": [
+  {
+   "title": "Ranking All the Democrats Definitely, Probably, Maybe Not Running for President",
+   "source": "The Intercept",
+   "summary": "No one wants to admit their 2028 presidential aspirations too early",
+   "body": "No one wants to admit their 2028 presidential aspirations too early. But they’re running.",
+   "sources": [
+    "https://theintercept.com/2027/01/01/ranking-democrats-running-president-2028/"
+   ],
+   "publishedAt": "2027-01-01T11:00:00Z",
+   "topic": "Independent"
+  },
   {
    "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
    "source": "BBC",
@@ -924,17 +935,6 @@
     "https://theintercept.com/2026/12/31/earl-caldwell-press-freedom/"
    ],
    "publishedAt": "2026-12-31T11:00:00Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "Trump’s Red Scare Suffers Another Defeat. Let’s Make 2027 the Year of Many More.",
-   "source": "The Intercept",
-   "summary": "The overturned Spokane 3 convictions are a glimmer of hope",
-   "body": "The overturned Spokane 3 convictions are a glimmer of hope. We must free all Trump-era political prisoners, including the Prairieland defendants.",
-   "sources": [
-    "https://theintercept.com/2026/12/31/spokane-prairieland-trump-antifa-ice-protest/"
-   ],
-   "publishedAt": "2026-12-31T10:00:00Z",
    "topic": "Independent"
   },
   {
