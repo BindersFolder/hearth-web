@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T17:32:04Z",
+ "updatedAt": "2027-01-01T17:47:03Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49270.4688,
-   "changePct": -0.09,
+   "price": 49207.6406,
+   "changePct": -0.22,
    "prevClose": 49315.7617,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1623.52,
-   "changePct": 1.64,
+   "price": 1620.4399,
+   "changePct": 1.44,
    "prevClose": 1597.38,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": -0.1,
    "note": "Week ago 3.3492 · Year ago 2.8335",
    "source": "AAA",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5839 · Year ago 3.0382",
    "source": "AAA",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.49,
    "note": "Week ago 4.9726 · Year ago 3.5594",
    "source": "AAA",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.728 · Year ago 3.8852",
    "source": "AAA",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "GOLD",
@@ -338,7 +338,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "DXY",
@@ -351,7 +351,7 @@
    "high52": 107.51,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T17:32:04Z"
+   "asOf": "2027-01-01T17:47:03Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -379,24 +379,15 @@
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "sun",
-  "conditionText": "Sunny",
-  "temp": 36,
+  "conditionText": "Mostly Sunny",
+  "temp": 38,
   "high": 41,
   "low": 28,
-  "humidity": 61,
-  "wind": 1,
-  "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. Wind chill values as low as 24. West wind around 1 mph. A chance of snow after 1am. Mostly cloudy. Low around 28, with temperatures rising to around 31 overnight. Northeast wind around 2 mph. Chance of precipitation is 30%. New snow…",
+  "humidity": 57,
+  "wind": 0,
+  "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. East wind around 1 mph. A chance of snow after 1am. Mostly cloudy. Low around 28, with temperatures rising to around 31 overnight. Northeast wind around 2 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch…",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2027-01-01T11:00:00-05:00",
-    "temp": 36,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 1,
-    "wind": 1,
-    "humidity": 61
-   },
    {
     "time": "2027-01-01T12:00:00-05:00",
     "temp": 38,
@@ -603,6 +594,15 @@
     "precipPct": 24,
     "wind": 7,
     "humidity": 85
+   },
+   {
+    "time": "2027-01-02T11:00:00-05:00",
+    "temp": 33,
+    "condition": "snow",
+    "conditionText": "Slight Chance Light Snow",
+    "precipPct": 24,
+    "wind": 8,
+    "humidity": 85
    }
   ],
   "daily": [
@@ -613,8 +613,8 @@
     "conditionText": "Mostly Sunny",
     "precipPct": 1,
     "wind": 1,
-    "windText": "W 1 mph",
-    "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. Wind chill values as low as 24. West wind around 1 mph.",
+    "windText": "E 1 mph",
+    "summary": "Mostly sunny. High near 41, with temperatures falling to around 37 in the afternoon. East wind around 1 mph.",
     "low": 28,
     "night": {
      "low": 28,
@@ -736,6 +736,17 @@
  },
  "news": [
   {
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "source": "BBC",
+   "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "body": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2027-01-01T17:37:50Z",
+   "topic": "World"
+  },
+  {
    "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
    "source": "NPR",
    "summary": "Downpours flooded streets and caused mudslides across southern California",
@@ -789,17 +800,6 @@
    ],
    "publishedAt": "2027-01-01T14:44:40Z",
    "topic": "News"
-  },
-  {
-   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-   "source": "BBC",
-   "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-   "body": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2027-01-01T13:10:09Z",
-   "topic": "World"
   },
   {
    "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
