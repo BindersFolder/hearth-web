@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T11:47:04Z",
+ "updatedAt": "2027-01-01T12:02:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49487.8203,
-   "changePct": 0.35,
+   "price": 49426.1094,
+   "changePct": 0.22,
    "prevClose": 49315.7617,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1615.87,
-   "changePct": 1.16,
+   "price": 1612.88,
+   "changePct": 0.97,
    "prevClose": 1597.38,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": -0.1,
    "note": "Week ago 3.3492 · Year ago 2.8335",
    "source": "AAA",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5839 · Year ago 3.0382",
    "source": "AAA",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.49,
    "note": "Week ago 4.9726 · Year ago 3.5594",
    "source": "AAA",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.728 · Year ago 3.8852",
    "source": "AAA",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "GOLD",
@@ -338,7 +338,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "DXY",
@@ -351,7 +351,7 @@
    "high52": 107.51,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T11:47:04Z"
+   "asOf": "2027-01-01T12:02:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -736,6 +736,28 @@
  },
  "news": [
   {
+   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+   "source": "BBC",
+   "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+   "body": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2027-01-01T11:53:42Z",
+   "topic": "World"
+  },
+  {
+   "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+   "source": "NPR",
+   "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+   "body": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+   "sources": [
+    "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
+   ],
+   "publishedAt": "2027-01-01T11:50:49Z",
+   "topic": "News"
+  },
+  {
    "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
    "source": "BBC",
    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
@@ -766,17 +788,6 @@
     "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
    ],
    "publishedAt": "2027-01-01T10:41:37Z",
-   "topic": "World"
-  },
-  {
-   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-   "source": "BBC",
-   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-   "body": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2027-01-01T10:06:43Z",
    "topic": "World"
   },
   {
@@ -843,17 +854,6 @@
     "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
    ],
    "publishedAt": "2027-01-01T05:22:10Z",
-   "topic": "News"
-  },
-  {
-   "title": "The year ahead: What the world can expect in 2027",
-   "source": "NPR",
-   "summary": "2026 began with a dramatic U.S.",
-   "body": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
-   "sources": [
-    "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027"
-   ],
-   "publishedAt": "2027-01-01T05:00:00Z",
    "topic": "News"
   },
   {
