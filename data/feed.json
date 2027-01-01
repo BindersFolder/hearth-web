@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T01:02:06Z",
+ "updatedAt": "2027-01-01T01:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 49238.7891,
-   "changePct": -0.16,
+   "price": 49037.2305,
+   "changePct": -0.56,
    "prevClose": 49315.7617,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1592.65,
-   "changePct": -0.3,
+   "price": 1586.6899,
+   "changePct": -0.67,
    "prevClose": 1597.38,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": 0.03,
    "note": "Week ago 3.3541 · Year ago 2.839",
    "source": "AAA",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.36,
    "note": "Week ago 3.5878 · Year ago 3.0445",
    "source": "AAA",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.55,
    "note": "Week ago 4.9881 · Year ago 3.5661",
    "source": "AAA",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.7337 · Year ago 3.8847",
    "source": "AAA",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -338,7 +338,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -351,7 +351,7 @@
    "high52": 107.02,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-01T01:02:06Z"
+   "asOf": "2027-01-01T01:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -380,23 +380,14 @@
   "location": "Cornwall-on-Hudson, NY",
   "condition": "clearNight",
   "conditionText": "Partly Cloudy",
-  "temp": 34,
-  "high": 34,
+  "temp": 32,
+  "high": 32,
   "low": 22,
-  "humidity": 58,
+  "humidity": 66,
   "wind": 2,
   "summary": "Mostly clear, with a low around 22. Wind chill values as low as 23. Northwest wind around 2 mph. Mostly clear, with a low around 22. Wind chill values as low as 23. Northwest wind around 2 mph. Sunny. High near 42, with temperatures falling to around 38 in the afternoon. Wind chill values as low as 22. West wind around 2 mph.",
   "alerts": [],
   "hourly": [
-   {
-    "time": "2026-12-31T19:00:00-05:00",
-    "temp": 34,
-    "condition": "clearNight",
-    "conditionText": "Partly Cloudy",
-    "precipPct": 0,
-    "wind": 2,
-    "humidity": 58
-   },
    {
     "time": "2026-12-31T20:00:00-05:00",
     "temp": 32,
@@ -603,6 +594,15 @@
     "precipPct": 1,
     "wind": 2,
     "humidity": 63
+   },
+   {
+    "time": "2027-01-01T19:00:00-05:00",
+    "temp": 35,
+    "condition": "clearNight",
+    "conditionText": "Partly Cloudy",
+    "precipPct": 0,
+    "wind": 2,
+    "humidity": 65
    }
   ],
   "daily": [
@@ -616,7 +616,7 @@
      "summary": "Mostly clear, with a low around 22. Wind chill values as low as 23. Northwest wind around 2 mph.",
      "precipPct": 0
     },
-    "high": 34,
+    "high": 32,
     "conditionText": "Mostly Clear",
     "condition": "clearNight",
     "summary": "Mostly clear, with a low around 22. Wind chill values as low as 23. Northwest wind around 2 mph.",
@@ -734,6 +734,17 @@
  },
  "news": [
   {
+   "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+   "source": "BBC",
+   "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+   "body": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2027-01-01T01:08:55Z",
+   "topic": "World"
+  },
+  {
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "source": "BBC",
    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
@@ -831,17 +842,6 @@
    ],
    "publishedAt": "2026-12-31T18:56:07Z",
    "topic": "Independent"
-  },
-  {
-   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "source": "BBC",
-   "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-   "body": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2026-12-31T17:53:40Z",
-   "topic": "World"
   },
   {
    "title": "2026 was the year that AI became impossible to ignore",
