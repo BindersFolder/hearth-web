@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T10:17:04Z",
+ "updatedAt": "2027-01-02T10:25:24Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 47057.1484,
-   "changePct": -0.56,
+   "price": 47141.2188,
+   "changePct": -0.38,
    "prevClose": 47322.0586,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1523.77,
-   "changePct": -1.58,
+   "price": 1525.21,
+   "changePct": -1.48,
    "prevClose": 1548.17,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": -0.01,
    "note": "Week ago 3.3508 · Year ago 2.8301",
    "source": "AAA",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5804 · Year ago 3.0363",
    "source": "AAA",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.3,
    "note": "Week ago 4.9497 · Year ago 3.5511",
    "source": "AAA",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.12,
    "note": "Week ago 5.7248 · Year ago 3.8871",
    "source": "AAA",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "GOLD",
@@ -338,7 +338,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "DXY",
@@ -351,7 +351,7 @@
    "high52": 107.51,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T10:17:04Z"
+   "asOf": "2027-01-02T10:25:24Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -773,6 +773,17 @@
    "topic": "World"
   },
   {
+   "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+   "source": "BBC",
+   "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+   "body": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2027-01-02T06:01:22Z",
+   "topic": "World"
+  },
+  {
    "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
    "source": "NPR",
    "summary": "As Havana shows journalists damage from U.S",
@@ -848,17 +859,6 @@
    ],
    "publishedAt": "2027-01-01T23:44:39Z",
    "topic": "Independent"
-  },
-  {
-   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-   "source": "BBC",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "body": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2027-01-01T22:20:53Z",
-   "topic": "World"
   },
   {
    "title": "Trump Aims McCarthy-Era Law at America’s Political Left",
