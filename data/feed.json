@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T21:25:25Z",
+ "updatedAt": "2027-01-02T21:32:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 46919.6602,
-   "changePct": -0.85,
+   "price": 46953.3516,
+   "changePct": -0.78,
    "prevClose": 47322.0586,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1493.0,
-   "changePct": -3.56,
+   "price": 1494.89,
+   "changePct": -3.44,
    "prevClose": 1548.17,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": -0.01,
    "note": "Week ago 3.3508 · Year ago 2.8301",
    "source": "AAA",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5804 · Year ago 3.0363",
    "source": "AAA",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.3,
    "note": "Week ago 4.9497 · Year ago 3.5511",
    "source": "AAA",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.12,
    "note": "Week ago 5.7248 · Year ago 3.8871",
    "source": "AAA",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "GOLD",
@@ -338,7 +338,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "DXY",
@@ -351,7 +351,7 @@
    "high52": 107.51,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T21:25:25Z"
+   "asOf": "2027-01-02T21:32:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -738,8 +738,8 @@
   {
    "title": "Trump Claims “Colossal Military Victory” in Killing Iran’s Leader",
    "source": "The Intercept",
-   "summary": "A barrage of U.S.-Israeli strikes killed Iran’s supreme leader, Mojtaba Khamenei, according to President Donald Trump.",
-   "body": "A barrage of U.S.-Israeli strikes killed Iran’s supreme leader, Mojtaba Khamenei, according to President Donald Trump.",
+   "summary": "U.S.-Israeli air strikes killed Iran’s supreme leader, Mojtaba Khamenei, according to President Donald Trump.",
+   "body": "U.S.-Israeli air strikes killed Iran’s supreme leader, Mojtaba Khamenei, according to President Donald Trump.",
    "sources": [
     "https://theintercept.com/2027/01/02/israeli-decapitation-strikes-kill-mojtaba-khamenei/"
    ],
@@ -800,6 +800,17 @@
    ],
    "publishedAt": "2027-01-02T17:42:23Z",
    "topic": "News"
+  },
+  {
+   "title": "Gracie Abrams announces engagement to actor Paul Mescal",
+   "source": "BBC",
+   "summary": "The American singer-songwriter shares a picture of her kissing the Gladiator II star with a ring on her finger.",
+   "body": "The American singer-songwriter shares a picture of her kissing the Gladiator II star with a ring on her finger.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cqlyygk5gmglo?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2027-01-02T16:44:47Z",
+   "topic": "World"
   },
   {
    "title": "Congress Can Make It Easier for the Public to Criticize the Powerful",
@@ -877,17 +888,6 @@
    ],
    "publishedAt": "2027-01-02T10:00:00Z",
    "topic": "News"
-  },
-  {
-   "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
-   "source": "BBC",
-   "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
-   "body": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2027-01-02T02:33:52Z",
-   "topic": "World"
   },
   {
    "title": "U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes”",
