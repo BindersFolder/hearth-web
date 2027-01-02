@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T16:02:04Z",
+ "updatedAt": "2027-01-02T16:17:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 46980.0117,
-   "changePct": -0.72,
+   "price": 46904.5312,
+   "changePct": -0.88,
    "prevClose": 47322.0586,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1499.6,
-   "changePct": -3.14,
+   "price": 1498.45,
+   "changePct": -3.21,
    "prevClose": 1548.17,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": -0.01,
    "note": "Week ago 3.3508 · Year ago 2.8301",
    "source": "AAA",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5804 · Year ago 3.0363",
    "source": "AAA",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.3,
    "note": "Week ago 4.9497 · Year ago 3.5511",
    "source": "AAA",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.12,
    "note": "Week ago 5.7248 · Year ago 3.8871",
    "source": "AAA",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "GOLD",
@@ -338,7 +338,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "DXY",
@@ -351,7 +351,7 @@
    "high52": 107.51,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T16:02:04Z"
+   "asOf": "2027-01-02T16:17:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -385,7 +385,7 @@
   "low": 23,
   "humidity": 78,
   "wind": 5,
-  "summary": "Partly sunny. High near 38, with temperatures falling to around 34 in the afternoon. North wind 5 to 10 mph. Mostly clear, with a low around 23. Wind chill values as low as 15. North wind around 8 mph. Sunny. High near 36, with temperatures falling to around 34 in the afternoon. Wind chill values as low as 14. North wind…",
+  "summary": "A slight chance of snow before 10am. Partly sunny. High near 38, with temperatures falling to around 34 in the afternoon. North wind 3 to 10 mph. Chance of precipitation is 20%. Mostly clear, with a low around 23. Wind chill values as low as 15. North wind around 8 mph. Sunny. High near 36, with temperatures falling to…",
   "alerts": [],
   "hourly": [
    {
@@ -609,12 +609,12 @@
    {
     "date": "2027-01-02",
     "high": 38,
-    "condition": "cloud",
-    "conditionText": "Partly Sunny",
-    "precipPct": 4,
+    "condition": "snow",
+    "conditionText": "Slight Chance Light Snow then Partly Sunny",
+    "precipPct": 17,
     "wind": 10,
-    "windText": "N 5 to 10 mph",
-    "summary": "Partly sunny. High near 38, with temperatures falling to around 34 in the afternoon. North wind 5 to 10 mph.",
+    "windText": "N 3 to 10 mph",
+    "summary": "A slight chance of snow before 10am. Partly sunny. High near 38, with temperatures falling to around 34 in the afternoon. North wind 3 to 10 mph. Chance of precipitation is 20%.",
     "low": 23,
     "night": {
      "low": 23,
@@ -735,6 +735,17 @@
   ]
  },
  "news": [
+  {
+   "title": "Congress Can Make It Easier for the Public to Criticize the Powerful",
+   "source": "The Intercept",
+   "summary": "Judges are trying to weaken the landmark New York Times v",
+   "body": "Judges are trying to weaken the landmark New York Times v. Sullivan decision. The new Congress must take action to defend it.",
+   "sources": [
+    "https://theintercept.com/2027/01/02/new-york-times-sullivan-congress-defamation/"
+   ],
+   "publishedAt": "2027-01-02T16:08:19Z",
+   "topic": "Independent"
+  },
   {
    "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
    "source": "BBC",
@@ -931,17 +942,6 @@
     "https://zeteo.com/p/trump-weighs-escalating-cuba-iran"
    ],
    "publishedAt": "2026-12-31T18:56:07Z",
-   "topic": "Independent"
-  },
-  {
-   "title": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why.",
-   "source": "The Intercept",
-   "summary": "Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman",
-   "body": "Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman. But their story doesn’t add up.",
-   "sources": [
-    "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/"
-   ],
-   "publishedAt": "2026-12-31T17:02:08Z",
    "topic": "Independent"
   }
  ],
