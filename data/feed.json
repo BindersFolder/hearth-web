@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T12:17:04Z",
+ "updatedAt": "2027-01-02T12:25:22Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 47157.6094,
-   "changePct": -0.35,
-   "prevClose": 47322.0586,
+   "price": 47147.4609,
+   "changePct": -0.37,
+   "prevClose": 47321.9492,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1533.88,
-   "changePct": -0.92,
-   "prevClose": 1548.17,
+   "price": 1534.54,
+   "changePct": -0.89,
+   "prevClose": 1548.35,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": -0.01,
    "note": "Week ago 3.3508 · Year ago 2.8301",
    "source": "AAA",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5804 · Year ago 3.0363",
    "source": "AAA",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.3,
    "note": "Week ago 4.9497 · Year ago 3.5511",
    "source": "AAA",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.12,
    "note": "Week ago 5.7248 · Year ago 3.8871",
    "source": "AAA",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "GOLD",
@@ -338,7 +338,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "DXY",
@@ -351,7 +351,7 @@
    "high52": 107.51,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T12:17:04Z"
+   "asOf": "2027-01-02T12:25:22Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -379,68 +379,68 @@
  "weather": {
   "location": "Cornwall-on-Hudson, NY",
   "condition": "snow",
-  "conditionText": "Slight Chance Light Snow",
-  "temp": 28,
+  "conditionText": "Chance Light Snow",
+  "temp": 31,
   "high": 37,
   "low": 23,
-  "humidity": 92,
+  "humidity": 78,
   "wind": 3,
-  "summary": "A slight chance of snow before 10am. Partly sunny. High near 37, with temperatures falling to around 34 in the afternoon. Wind chill values as low as 24. North wind 3 to 10 mph. Chance of precipitation is 20%. Mostly clear, with a low around 23. Wind chill values as low as 15. North wind around 9 mph, with gusts as high as…",
+  "summary": "A chance of snow before 10am. Partly sunny. High near 37, with temperatures falling to around 34 in the afternoon. North wind 3 to 10 mph. Chance of precipitation is 30%. Mostly clear, with a low around 23. Wind chill values as low as 15. North wind around 9 mph, with gusts as high as 21 mph. Sunny. High near 36, with…",
   "alerts": [],
   "hourly": [
    {
     "time": "2027-01-02T07:00:00-05:00",
-    "temp": 28,
+    "temp": 31,
     "condition": "snow",
-    "conditionText": "Slight Chance Light Snow",
-    "precipPct": 23,
+    "conditionText": "Chance Light Snow",
+    "precipPct": 34,
     "wind": 3,
-    "humidity": 92
+    "humidity": 78
    },
    {
     "time": "2027-01-02T08:00:00-05:00",
-    "temp": 29,
+    "temp": 32,
     "condition": "snow",
-    "conditionText": "Slight Chance Light Snow",
-    "precipPct": 23,
+    "conditionText": "Chance Light Snow",
+    "precipPct": 34,
     "wind": 5,
-    "humidity": 92
+    "humidity": 75
    },
    {
     "time": "2027-01-02T09:00:00-05:00",
-    "temp": 31,
+    "temp": 32,
     "condition": "snow",
-    "conditionText": "Slight Chance Light Snow",
-    "precipPct": 23,
+    "conditionText": "Chance Light Snow",
+    "precipPct": 34,
     "wind": 6,
-    "humidity": 85
+    "humidity": 75
    },
    {
     "time": "2027-01-02T10:00:00-05:00",
-    "temp": 32,
+    "temp": 33,
     "condition": "cloud",
     "conditionText": "Mostly Cloudy",
-    "precipPct": 7,
+    "precipPct": 4,
     "wind": 7,
-    "humidity": 85
+    "humidity": 72
    },
    {
     "time": "2027-01-02T11:00:00-05:00",
     "temp": 33,
     "condition": "cloud",
     "conditionText": "Mostly Cloudy",
-    "precipPct": 7,
+    "precipPct": 4,
     "wind": 8,
-    "humidity": 82
+    "humidity": 72
    },
    {
     "time": "2027-01-02T12:00:00-05:00",
     "temp": 35,
     "condition": "cloud",
     "conditionText": "Partly Sunny",
-    "precipPct": 7,
+    "precipPct": 4,
     "wind": 8,
-    "humidity": 72
+    "humidity": 69
    },
    {
     "time": "2027-01-02T13:00:00-05:00",
@@ -449,7 +449,7 @@
     "conditionText": "Mostly Sunny",
     "precipPct": 2,
     "wind": 9,
-    "humidity": 69
+    "humidity": 67
    },
    {
     "time": "2027-01-02T14:00:00-05:00",
@@ -474,7 +474,7 @@
     "temp": 36,
     "condition": "sun",
     "conditionText": "Sunny",
-    "precipPct": 2,
+    "precipPct": 1,
     "wind": 10,
     "humidity": 59
    },
@@ -483,7 +483,7 @@
     "temp": 34,
     "condition": "sun",
     "conditionText": "Sunny",
-    "precipPct": 2,
+    "precipPct": 1,
     "wind": 9,
     "humidity": 58
    },
@@ -492,7 +492,7 @@
     "temp": 32,
     "condition": "clearNight",
     "conditionText": "Clear",
-    "precipPct": 2,
+    "precipPct": 1,
     "wind": 8,
     "humidity": 61
    },
@@ -610,18 +610,18 @@
     "date": "2027-01-02",
     "high": 37,
     "condition": "snow",
-    "conditionText": "Slight Chance Light Snow then Partly Sunny",
-    "precipPct": 23,
+    "conditionText": "Chance Light Snow then Partly Sunny",
+    "precipPct": 34,
     "wind": 10,
     "windText": "N 3 to 10 mph",
-    "summary": "A slight chance of snow before 10am. Partly sunny. High near 37, with temperatures falling to around 34 in the afternoon. Wind chill values as low as 24. North wind 3 to 10 mph. Chance of precipitation is 20%.",
+    "summary": "A chance of snow before 10am. Partly sunny. High near 37, with temperatures falling to around 34 in the afternoon. North wind 3 to 10 mph. Chance of precipitation is 30%.",
     "low": 23,
     "night": {
      "low": 23,
      "condition": "clearNight",
      "conditionText": "Mostly Clear",
      "summary": "Mostly clear, with a low around 23. Wind chill values as low as 15. North wind around 9 mph, with gusts as high as 21 mph.",
-     "precipPct": 2
+     "precipPct": 1
     }
    },
    {
@@ -747,23 +747,23 @@
    "topic": "World"
   },
   {
-   "title": "What to do if you're having trouble getting your estrogen patch",
-   "source": "NPR",
-   "summary": "Do call your pharmacist and doctor — but don't just cut the patch in half.",
-   "body": "Do call your pharmacist and doctor — but don't just cut the patch in half.",
-   "sources": [
-    "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq"
-   ],
-   "publishedAt": "2027-01-02T10:00:00Z",
-   "topic": "News"
-  },
-  {
    "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
    "source": "NPR",
    "summary": "For months now, women have been having trouble trying to fill prescriptions for estrogen patches to treat menopause symptoms",
    "body": "For months now, women have been having trouble trying to fill prescriptions for estrogen patches to treat menopause symptoms. Increased demand and a limited number of drugmakers fuel the problem.",
    "sources": [
     "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage"
+   ],
+   "publishedAt": "2027-01-02T10:00:00Z",
+   "topic": "News"
+  },
+  {
+   "title": "What to do if you're having trouble getting your estrogen patch",
+   "source": "NPR",
+   "summary": "Do call your pharmacist and doctor — but don't just cut the patch in half.",
+   "body": "Do call your pharmacist and doctor — but don't just cut the patch in half.",
+   "sources": [
+    "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq"
    ],
    "publishedAt": "2027-01-02T10:00:00Z",
    "topic": "News"
