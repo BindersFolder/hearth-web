@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T06:47:04Z",
+ "updatedAt": "2027-01-02T07:02:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 46884.1094,
+   "price": 46881.1289,
    "changePct": -0.93,
    "prevClose": 47322.0586,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1523.6,
-   "changePct": -1.59,
+   "price": 1523.78,
+   "changePct": -1.58,
    "prevClose": 1548.17,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": -0.1,
    "note": "Week ago 3.3492 · Year ago 2.8335",
    "source": "AAA",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5839 · Year ago 3.0382",
    "source": "AAA",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.49,
    "note": "Week ago 4.9726 · Year ago 3.5594",
    "source": "AAA",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.728 · Year ago 3.8852",
    "source": "AAA",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "GOLD",
@@ -338,7 +338,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "DXY",
@@ -351,7 +351,7 @@
    "high52": 107.51,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T06:47:04Z"
+   "asOf": "2027-01-02T07:02:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -381,11 +381,11 @@
   "condition": "cloud",
   "conditionText": "Cloudy",
   "temp": 30,
-  "high": 29,
-  "low": 29,
+  "high": 37,
+  "low": 23,
   "humidity": 85,
   "wind": 1,
-  "summary": "Snow likely after 2am. Mostly cloudy, with a low around 29. Northeast wind around 3 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible. Snow likely after 2am. Mostly cloudy, with a low around 29. Northeast wind around 3 mph. Chance of precipitation is 60%. New snow accumulation of…",
+  "summary": "A chance of snow before 10am. Partly sunny. High near 37, with temperatures falling to around 34 in the afternoon. Wind chill values as low as 24. North wind 3 to 10 mph. Chance of precipitation is 30%. Little or no snow accumulation expected. Mostly clear, with a low around 23. Wind chill values as low as 15. North wind…",
   "alerts": [],
   "hourly": [
    {
@@ -607,72 +607,56 @@
   ],
   "daily": [
    {
-    "date": "2027-01-01",
-    "low": 29,
-    "night": {
-     "low": 29,
-     "condition": "snow",
-     "conditionText": "Mostly Cloudy then Light Snow Likely",
-     "summary": "Snow likely after 2am. Mostly cloudy, with a low around 29. Northeast wind around 3 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
-     "precipPct": 58
-    },
-    "high": 29,
-    "conditionText": "Mostly Cloudy then Light Snow Likely",
-    "condition": "snow",
-    "summary": "Snow likely after 2am. Mostly cloudy, with a low around 29. Northeast wind around 3 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
-    "precipPct": 58
-   },
-   {
     "date": "2027-01-02",
-    "high": 37,
-    "condition": "snow",
-    "conditionText": "Light Snow Likely then Partly Sunny",
-    "precipPct": 58,
-    "wind": 10,
-    "windText": "N 5 to 10 mph",
-    "summary": "Snow likely before 10am. Partly sunny. High near 37, with temperatures falling to around 33 in the afternoon. Wind chill values as low as 24. North wind 5 to 10 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
-    "low": 22,
-    "night": {
-     "low": 22,
-     "condition": "clearNight",
-     "conditionText": "Mostly Clear",
-     "summary": "Mostly clear. Low around 22, with temperatures rising to around 25 overnight. Wind chill values as low as 15. North wind around 10 mph, with gusts as high as 23 mph.",
-     "precipPct": 1
-    }
-   },
-   {
-    "date": "2027-01-03",
-    "high": 37,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 10,
-    "windText": "N 10 mph",
-    "summary": "Sunny. High near 37, with temperatures falling to around 34 in the afternoon. Wind chill values as low as 14. North wind around 10 mph, with gusts as high as 22 mph.",
-    "low": 22,
-    "night": {
-     "low": 22,
-     "condition": "clearNight",
-     "conditionText": "Clear",
-     "summary": "Clear. Low around 22, with temperatures rising to around 24 overnight. North wind 5 to 8 mph.",
-     "precipPct": 0
-    }
-   },
-   {
-    "date": "2027-01-04",
-    "high": 40,
-    "condition": "sun",
-    "conditionText": "Sunny",
-    "precipPct": 0,
-    "wind": 6,
-    "windText": "N 6 mph",
-    "summary": "Sunny. High near 40, with temperatures falling to around 35 in the afternoon.",
     "low": 23,
     "night": {
      "low": 23,
      "condition": "clearNight",
      "conditionText": "Mostly Clear",
-     "summary": "Mostly clear, with a low around 23.",
+     "summary": "Mostly clear, with a low around 23. Wind chill values as low as 15. North wind around 9 mph, with gusts as high as 21 mph.",
+     "precipPct": 2
+    },
+    "high": 37,
+    "condition": "snow",
+    "conditionText": "Chance Light Snow then Partly Sunny",
+    "precipPct": 33,
+    "wind": 10,
+    "windText": "N 3 to 10 mph",
+    "summary": "A chance of snow before 10am. Partly sunny. High near 37, with temperatures falling to around 34 in the afternoon. Wind chill values as low as 24. North wind 3 to 10 mph. Chance of precipitation is 30%. Little or no snow accumulation expected."
+   },
+   {
+    "date": "2027-01-03",
+    "high": 36,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 0,
+    "wind": 10,
+    "windText": "N 10 mph",
+    "summary": "Sunny. High near 36, with temperatures falling to around 34 in the afternoon. Wind chill values as low as 13. North wind around 10 mph, with gusts as high as 21 mph.",
+    "low": 23,
+    "night": {
+     "low": 23,
+     "condition": "clearNight",
+     "conditionText": "Clear",
+     "summary": "Clear, with a low around 23. North wind 5 to 8 mph.",
+     "precipPct": 0
+    }
+   },
+   {
+    "date": "2027-01-04",
+    "high": 41,
+    "condition": "sun",
+    "conditionText": "Sunny",
+    "precipPct": 0,
+    "wind": 6,
+    "windText": "N 6 mph",
+    "summary": "Sunny. High near 41, with temperatures falling to around 37 in the afternoon.",
+    "low": 24,
+    "night": {
+     "low": 24,
+     "condition": "clearNight",
+     "conditionText": "Mostly Clear",
+     "summary": "Mostly clear, with a low around 24.",
      "precipPct": 0
     }
    },
@@ -683,7 +667,7 @@
     "conditionText": "Sunny",
     "precipPct": 0,
     "wind": 1,
-    "windText": "W 1 mph",
+    "windText": "NE 1 mph",
     "summary": "Sunny, with a high near 43.",
     "low": 28,
     "night": {
@@ -691,7 +675,7 @@
      "condition": "clearNight",
      "conditionText": "Partly Cloudy",
      "summary": "Partly cloudy, with a low around 28.",
-     "precipPct": 2
+     "precipPct": 0
     }
    },
    {
@@ -699,7 +683,7 @@
     "high": 47,
     "condition": "cloud",
     "conditionText": "Partly Sunny",
-    "precipPct": 9,
+    "precipPct": 3,
     "wind": 3,
     "windText": "SW 0 to 3 mph",
     "summary": "Partly sunny, with a high near 47.",
@@ -709,7 +693,7 @@
      "condition": "rain",
      "conditionText": "Chance Light Rain",
      "summary": "A chance of rain after 7pm. Mostly cloudy, with a low around 35. Chance of precipitation is 30%.",
-     "precipPct": 34
+     "precipPct": 29
     }
    },
    {
@@ -717,22 +701,44 @@
     "high": 50,
     "condition": "rain",
     "conditionText": "Chance Light Rain",
-    "precipPct": 34,
+    "precipPct": 29,
     "wind": 2,
-    "windText": "W 2 mph",
-    "summary": "A chance of rain. Partly sunny, with a high near 50. Chance of precipitation is 30%.",
-    "low": 38,
+    "windText": "SW 2 mph",
+    "summary": "A chance of rain. Mostly cloudy, with a high near 50. Chance of precipitation is 30%.",
+    "low": 37,
     "night": {
-     "low": 38,
+     "low": 37,
      "condition": "rain",
-     "conditionText": "Chance Light Rain",
-     "summary": "A chance of rain. Mostly cloudy, with a low around 38. Chance of precipitation is 30%.",
-     "precipPct": 28
+     "conditionText": "Slight Chance Light Rain",
+     "summary": "A slight chance of rain before 1am. Mostly cloudy, with a low around 37.",
+     "precipPct": 16
     }
+   },
+   {
+    "date": "2027-01-08",
+    "high": 52,
+    "condition": "cloud",
+    "conditionText": "Partly Sunny",
+    "precipPct": 13,
+    "wind": 5,
+    "windText": "W 1 to 5 mph",
+    "summary": "Partly sunny, with a high near 52.",
+    "low": null
    }
   ]
  },
  "news": [
+  {
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "source": "BBC",
+   "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+   "body": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+   "sources": [
+    "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
+   ],
+   "publishedAt": "2027-01-02T06:53:12Z",
+   "topic": "World"
+  },
   {
    "title": "What we know about US and Israel's latest strikes on Iran",
    "source": "BBC",
@@ -830,17 +836,6 @@
     "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
    ],
    "publishedAt": "2027-01-01T22:20:53Z",
-   "topic": "World"
-  },
-  {
-   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-   "source": "BBC",
-   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-   "body": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-   "sources": [
-    "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
-   ],
-   "publishedAt": "2027-01-01T18:18:02Z",
    "topic": "World"
   },
   {
