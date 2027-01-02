@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T03:47:04Z",
+ "updatedAt": "2027-01-02T04:02:04Z",
  "ticker": [
   {
    "symbol": "SPY",
@@ -11,7 +11,7 @@
    "high52": 781.62,
    "low52": 629.28,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "QQQ",
@@ -23,7 +23,7 @@
    "high52": 762.86,
    "low52": 555.6,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "DIA",
@@ -35,7 +35,7 @@
    "high52": 546.75,
    "low52": 450.44,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "IWM",
@@ -47,7 +47,7 @@
    "high52": 305.18,
    "low52": 238.69,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "GLDM",
@@ -59,7 +59,7 @@
    "high52": 109.74,
    "low52": 67.78,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "QQQM",
@@ -71,7 +71,7 @@
    "high52": 314.11,
    "low52": 228.75,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "SNOW",
@@ -83,7 +83,7 @@
    "high52": 384.56,
    "low52": 118.3,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "XLC",
@@ -95,7 +95,7 @@
    "high52": 120.4,
    "low52": 99.32,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "XLY",
@@ -107,31 +107,31 @@
    "high52": 125.01,
    "low52": 105.19,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "group": "Crypto",
-   "price": 47277.3281,
-   "changePct": -0.09,
+   "price": 47154.2812,
+   "changePct": -0.35,
    "prevClose": 47322.0586,
    "high52": 97860.6,
    "low52": 40863.93,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "group": "Crypto",
-   "price": 1543.11,
-   "changePct": -0.33,
+   "price": 1539.9301,
+   "changePct": -0.53,
    "prevClose": 1548.17,
    "high52": 3397.9,
    "low52": 1245.52,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "WTI",
@@ -259,7 +259,7 @@
    "changePct": -0.1,
    "note": "Week ago 3.3492 · Year ago 2.8335",
    "source": "AAA",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "NY-REG",
@@ -271,7 +271,7 @@
    "changePct": -0.21,
    "note": "Week ago 3.5839 · Year ago 3.0382",
    "source": "AAA",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "US-DSL",
@@ -283,7 +283,7 @@
    "changePct": -0.49,
    "note": "Week ago 4.9726 · Year ago 3.5594",
    "source": "AAA",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "NY-DSL",
@@ -295,7 +295,7 @@
    "changePct": -0.29,
    "note": "Week ago 5.728 · Year ago 3.8852",
    "source": "AAA",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "GOLD",
@@ -338,7 +338,7 @@
    "high52": 5.36,
    "low52": 3.96,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "DXY",
@@ -351,7 +351,7 @@
    "high52": 107.51,
    "low52": 95.55,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "VIX",
@@ -363,7 +363,7 @@
    "high52": 40.03,
    "low52": 13.8,
    "source": "Yahoo Finance",
-   "asOf": "2027-01-02T03:47:04Z"
+   "asOf": "2027-01-02T04:02:04Z"
   },
   {
    "symbol": "FEAR_GREED",
@@ -734,6 +734,17 @@
  },
  "news": [
   {
+   "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+   "source": "NPR",
+   "summary": "As Havana shows journalists damage from U.S",
+   "body": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+   "sources": [
+    "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
+   ],
+   "publishedAt": "2027-01-02T03:38:24Z",
+   "topic": "News"
+  },
+  {
    "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
    "source": "NPR",
    "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
@@ -863,17 +874,6 @@
     "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center"
    ],
    "publishedAt": "2027-01-01T14:44:40Z",
-   "topic": "News"
-  },
-  {
-   "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-   "source": "NPR",
-   "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S",
-   "body": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
-   "sources": [
-    "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
-   ],
-   "publishedAt": "2027-01-01T12:23:19Z",
    "topic": "News"
   },
   {
